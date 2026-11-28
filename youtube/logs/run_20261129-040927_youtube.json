@@ -1,0 +1,278 @@
+{
+ "platform": "youtube",
+ "made": [],
+ "failures": [
+  "CategoryUnavailable: only 0 clean sources for gta",
+  "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for series, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2",
+  "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player",
+  "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2",
+  "CategoryUnavailable: only 0 clean sources for music",
+  "CategoryUnavailable: only 0 clean sources for podcast"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "gta",
+   "ok": false,
+   "timings": {
+    "gather": 361.1,
+    "total": 361.1
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 53.4,
+    "total": 53.4
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 57.2,
+    "total": 57.2
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 48.7,
+    "total": 48.7
+   }
+  },
+  {
+   "attempt": 5,
+   "category": "marvel",
+   "ok": false,
+   "timings": {
+    "gather": 41.7,
+    "total": 41.7
+   }
+  },
+  {
+   "attempt": 6,
+   "category": "dc",
+   "ok": false,
+   "timings": {
+    "gather": 39.4,
+    "total": 39.4
+   }
+  },
+  {
+   "attempt": 7,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 40.3,
+    "total": 40.3
+   }
+  },
+  {
+   "attempt": 8,
+   "category": "sports",
+   "ok": false,
+   "timings": {
+    "gather": 236.0,
+    "total": 236.0
+   }
+  },
+  {
+   "attempt": 9,
+   "category": "celebrity",
+   "ok": false,
+   "timings": {
+    "gather": 39.5,
+    "total": 39.5
+   }
+  },
+  {
+   "attempt": 10,
+   "category": "comedy",
+   "ok": false,
+   "timings": {
+    "gather": 38.7,
+    "total": 38.7
+   }
+  },
+  {
+   "attempt": 11,
+   "category": "music",
+   "ok": false,
+   "timings": {
+    "gather": 11.0,
+    "total": 11.0
+   }
+  },
+  {
+   "attempt": 12,
+   "category": "podcast",
+   "ok": false,
+   "timings": {
+    "gather": 8.9,
+    "total": 8.9
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 975.9
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 6,
+  "rejected": [
+   {
+    "id": "x42z8NfLZS4",
+    "title": "Leo Messi: On His Future, MLS and FIFA World Cup 2026",
+    "reasons": [
+     "burned-in subtitles",
+     "channel logo on laptop screen",
+     "persistent text overlay",
+     "watermark",
+     "channel_logo",
+     "burned_subtitles",
+     "text_overlay"
+    ],
+    "via": "box-fetch"
+   },
+   {
+    "id": "FktnMutgijc",
+    "title": "LIONEL MESSI INTERVIEW | \"This was an unforgettable day\"",
+    "reasons": [
+     "burned-in text overlay 'unisportstore.com' visible at 20.0s",
+     "text_overlay"
+    ],
+    "via": "box-fetch"
+   },
+   {
+    "id": "QDikhiOkw1g",
+    "title": "A complete look at Messi’s MLS goals in 2025 ⭐️",
+    "reasons": [
+     "Persistent on-screen text overlay 'VS [Opponent]' throughout clips",
+     "text_overlay"
+    ],
+    "via": "box-fetch"
+   },
+   {
+    "id": "pm8Dz3Eey_Y",
+    "title": "Leo Messi Post-Game Interview | Leagues Cup Semifinal | Miami 3-1 Orlando",
+    "reasons": [
+     "burned_subtitles",
+     "burned_subtitles"
+    ],
+    "via": "box-fetch"
+   },
+   {
+    "id": "ytyncBOjAAE",
+    "title": "Michael Jordan's CAREER-HIGH 69-PT Performance | 35th Anniversary",
+    "reasons": [
+     "hud_overlay",
+     "text_overlay"
+    ],
+    "via": "box-fetch"
+   }
+  ],
+  "accepted": [
+   {
+    "id": "laWrOoGrte8",
+    "title": "10-Minute Match | Jordan v Algeria | 2026 World Cup Group Stage",
+    "reasons": [],
+    "via": "box-fetch"
+   }
+  ],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "gta",
+   "gaming",
+   "movie",
+   "series",
+   "marvel",
+   "dc",
+   "anime",
+   "sports",
+   "celebrity",
+   "comedy",
+   "music",
+   "podcast"
+  ],
+  "runner_skipped": 447,
+  "box_clips_used": 7,
+  "failed_ids": [
+   "VNbONMSObfs",
+   "1xlr3-hK5rY",
+   "H4rYVsJ4v9Y",
+   "kMCtod_2iQ0"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "celebrity",
+  "comedy",
+  "dc",
+  "gaming",
+  "gta",
+  "marvel",
+  "movie",
+  "music",
+  "podcast",
+  "series",
+  "sports"
+ ],
+ "quota_blocked": true,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-11-29 13:30 IST"
+ }
+}
