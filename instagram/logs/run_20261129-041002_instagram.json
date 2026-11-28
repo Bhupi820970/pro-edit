@@ -1,0 +1,304 @@
+{
+ "platform": "instagram",
+ "made": [],
+ "failures": [
+  "CategoryUnavailable: only 0 clean sources for gta",
+  "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2",
+  "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player",
+  "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2",
+  "CategoryUnavailable: only 0 clean sources for podcast",
+  "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2",
+  "CategoryUnavailable: no clips of a single title for series",
+  "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2",
+  "CategoryUnavailable: only 0 clean sources for music",
+  "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "gta",
+   "ok": false,
+   "timings": {
+    "gather": 368.0,
+    "total": 368.0
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 97.3,
+    "total": 97.3
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "sports",
+   "ok": false,
+   "timings": {
+    "gather": 218.4,
+    "total": 218.4
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "romance",
+   "ok": false,
+   "timings": {
+    "gather": 127.1,
+    "total": 127.1
+   }
+  },
+  {
+   "attempt": 5,
+   "category": "podcast",
+   "ok": false,
+   "timings": {
+    "gather": 9.9,
+    "total": 9.9
+   }
+  },
+  {
+   "attempt": 6,
+   "category": "comedy",
+   "ok": false,
+   "timings": {
+    "gather": 40.9,
+    "total": 40.9
+   }
+  },
+  {
+   "attempt": 7,
+   "category": "marvel",
+   "ok": false,
+   "timings": {
+    "gather": 43.0,
+    "total": 43.0
+   }
+  },
+  {
+   "attempt": 8,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 49.0,
+    "total": 49.0
+   }
+  },
+  {
+   "attempt": 9,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 42.6,
+    "total": 42.6
+   }
+  },
+  {
+   "attempt": 10,
+   "category": "celebrity",
+   "ok": false,
+   "timings": {
+    "gather": 43.6,
+    "total": 43.6
+   }
+  },
+  {
+   "attempt": 11,
+   "category": "music",
+   "ok": false,
+   "timings": {
+    "gather": 11.4,
+    "total": 11.4
+   }
+  },
+  {
+   "attempt": 12,
+   "category": "dc",
+   "ok": false,
+   "timings": {
+    "gather": 42.2,
+    "total": 42.2
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 1093.4
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 2,
+  "rejected": [
+   {
+    "id": "QDikhiOkw1g",
+    "title": "A complete look at Messi’s MLS goals in 2025 ⭐️",
+    "reasons": [
+     "text overlay present in multiple frames (e.g., 'VS PHILADELPHIA UNION', 'VS CF MONTREAL', 'VS NEW YORK RED BULLS', 'VS NEW YORK CITY FC', 'VS NASHVILLE SC')",
+     "flag:hud_overlay",
+     "flag:text_overlay"
+    ],
+    "via": "box-fetch"
+   }
+  ],
+  "accepted": [
+   {
+    "id": "GQvo6P0squA",
+    "title": "Hardin and Tessa Lake Scene | After (2019) | Movie Clip 4K",
+    "reasons": [],
+    "via": "youtube-search"
+   }
+  ],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "gta",
+   "movie",
+   "sports",
+   "romance",
+   "podcast",
+   "comedy",
+   "marvel",
+   "series",
+   "anime",
+   "celebrity",
+   "music",
+   "dc"
+  ],
+  "runner_skipped": 457,
+  "box_clips_used": 7,
+  "failed_ids": [
+   "aLUGHQq2aek",
+   "sPLD6LS_TIk",
+   "kMCtod_2iQ0",
+   "8-DRGbQ1IXc"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "celebrity",
+  "comedy",
+  "dc",
+  "gta",
+  "marvel",
+  "movie",
+  "music",
+  "podcast",
+  "romance",
+  "series",
+  "sports"
+ ],
+ "quota_blocked": true,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-11-29 13:30 IST"
+ }
+}
