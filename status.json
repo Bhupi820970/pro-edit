@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:27:37.359936+05:30",
+ "updated": "2026-11-29T01:33:37.321827+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -15,14 +15,14 @@
   },
   "instagram": {
    "ready": 4,
-   "target": 7,
-   "warning": false,
-   "produced_today": 11,
+   "target": 20,
+   "warning": true,
+   "produced_today": 0,
    "per_day": [
     6,
     7
    ],
-   "message": "4/7 ready"
+   "message": "BACKUP LOW: refill instagram (4/20 ready)"
   }
  },
  "ready": [
@@ -1415,78 +1415,6 @@
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
   },
   {
-   "at": "2026-11-28T21:07:13.473349+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-28T21:11:36.469741+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-28T21:12:48.739466+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-28T21:13:28.874693+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-28T21:30:17.411174+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-28T22:40:52.218376+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-11-28T22:42:21.284527+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-28T22:42:46.861485+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-28T22:43:42.857837+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-28T22:44:26.604899+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-28T22:45:05.189254+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-28T22:45:47.043529+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
    "at": "2026-11-28T22:46:47.357519+05:30",
    "platform": "instagram",
    "category": "movie",
@@ -1503,6 +1431,78 @@
    "platform": "instagram",
    "category": "series",
    "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-11-29T01:05:46.453940+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T01:13:03.022377+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-11-29T01:18:08.607689+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T01:20:27.423955+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T01:25:38.564401+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-11-29T01:28:17.857549+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T01:28:59.578475+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T01:29:40.496098+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T01:31:18.512832+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T01:32:00.492534+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T01:32:13.275149+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-11-29T01:33:13.083264+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
   }
  ],
  "box_fetcher": {
@@ -1526,5 +1526,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (2/20 ready)"
+ "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (4/20 ready)"
 }
