@@ -14057,6 +14057,43 @@
    "duration": 205.728,
    "category": "sports",
    "at": "2026-11-29 11:10"
+  },
+  "TAyDe4Jepog": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "serious media day press conference",
+   "summary": "LeBron James speaks into a microphone at the Lakers 2025 Media Day press conference, wearing a yellow #23 jersey against a branded backdrop.",
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    43.41,
+    151.31,
+    259.21,
+    367.11,
+    475.01,
+    582.91,
+    690.81,
+    798.71,
+    475.01
+   ],
+   "title": "LeBron Speaks On Preparation Ahead of Year 23 & More at Lakers 2025 Media Day",
+   "channel": "NBA",
+   "credit": "NBA",
+   "url": "https://www.youtube.com/watch?v=TAyDe4Jepog",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 868.168,
+   "category": "sports",
+   "at": "2026-11-29 14:25"
   }
  },
  "videos": [
@@ -57991,6 +58028,54 @@
    "platform": "youtube",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T19:44:41.987129+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T19:49:51.156952+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-29T19:50:48.989759+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T19:51:38.087215+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T19:52:18.674993+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T19:52:58.703296+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T19:53:39.270806+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T20:00:01.917448+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
   }
  ],
  "vet_rules": "no-text-v2"
