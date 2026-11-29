@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:00:19.490516+05:30",
+ "updated": "2026-11-29T20:49:37.184546+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -559,54 +559,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T16:37:58.904404+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T16:38:42.387985+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-29T16:40:46.649648+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
-   "at": "2026-11-29T16:41:28.323486+05:30",
-   "platform": "youtube",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-29T16:42:07.038440+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-29T16:42:18.628263+05:30",
-   "platform": "youtube",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-29T16:42:27.461975+05:30",
-   "platform": "youtube",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T19:44:41.987129+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-11-29T19:49:51.156952+05:30",
    "platform": "youtube",
    "category": "gaming",
@@ -647,6 +599,54 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-29T20:34:22.399281+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T20:36:33.754330+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-29T20:37:34.902330+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T20:38:27.050761+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T20:39:08.686255+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T20:39:51.582761+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T20:40:35.355495+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T20:49:20.448916+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.0s, outside 28-50s -> skipped before render"
   },
   {
    "at": "2026-11-29T16:41:42.458675+05:30",
@@ -741,7 +741,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 19.7,
+  "age_hours": 20.5,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -757,7 +757,7 @@
    "comedy": 9
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 20h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 21h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (0/20 ready)"
