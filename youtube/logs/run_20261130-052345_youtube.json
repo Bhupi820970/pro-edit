@@ -1,0 +1,221 @@
+{
+ "platform": "youtube",
+ "made": [],
+ "failures": [
+  "CategoryUnavailable: only 0 clean sources for gta",
+  "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for series, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2",
+  "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "gta",
+   "ok": false,
+   "timings": {
+    "gather": 373.4,
+    "total": 373.4
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 27.6,
+    "total": 27.6
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 31.8,
+    "total": 31.8
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 22.7,
+    "total": 22.7
+   }
+  },
+  {
+   "attempt": 5,
+   "category": "marvel",
+   "ok": false,
+   "timings": {
+    "gather": 15.2,
+    "total": 15.2
+   }
+  },
+  {
+   "attempt": 6,
+   "category": "dc",
+   "ok": false,
+   "timings": {
+    "gather": 14.5,
+    "total": 14.5
+   }
+  },
+  {
+   "attempt": 7,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 15.7,
+    "total": 15.7
+   }
+  },
+  {
+   "attempt": 8,
+   "category": "sports",
+   "ok": false,
+   "timings": {
+    "gather": 51.9,
+    "song": 35.6,
+    "beats": 7.9,
+    "scan_plan": 193.0,
+    "more_clips": 49.4,
+    "total": 337.8
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 552.8,
+  "song": 35.6,
+  "beats": 7.9,
+  "scan_plan": 193.0,
+  "more_clips": 49.4
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 0,
+  "rejected": [],
+  "accepted": [],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "gta",
+   "gaming",
+   "movie",
+   "series",
+   "marvel",
+   "dc",
+   "anime",
+   "sports"
+  ],
+  "runner_skipped": 53,
+  "box_clips_used": 8,
+  "failed_ids": [
+   "DyQ5MNkl6SA",
+   "6E2cBXFCDyQ",
+   "kMCtod_2iQ0",
+   "foUaOCzfIRU"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "dc",
+  "gaming",
+  "gta",
+  "marvel",
+  "movie",
+  "series"
+ ],
+ "quota_blocked": true,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-11-30 13:30 IST"
+ }
+}
