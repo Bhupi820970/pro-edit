@@ -16868,6 +16868,25 @@
    "via": "youtube-search",
    "category": "sports",
    "at": "2026-11-29 05:05"
+  },
+  "pYh4ClNscP0": {
+   "accept": false,
+   "reject_reasons": [
+    "Top-right corner contains a Lakers logo.",
+    "Bottom section contains a large text overlay/title card with logos.",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Lakers Postgame: LeBron James (12/1/19)",
+   "channel": "Los Angeles Lakers",
+   "credit": "Los Angeles Lakers",
+   "url": "https://www.youtube.com/watch?v=pYh4ClNscP0",
+   "via": "youtube-search",
+   "category": "sports",
+   "at": "2026-11-29 07:02"
   }
  },
  "videos": [
@@ -55136,6 +55155,25 @@
    ],
    "vet_via": "preview",
    "at": "2026-11-29 05:05"
+  },
+  "pYh4ClNscP0": {
+   "accept": false,
+   "reject_reasons": [
+    "Top-right corner contains a Lakers logo.",
+    "Bottom section contains a large text overlay/title card with logos.",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-11-29 07:02"
+  },
+  "slEa8z743ls": {
+   "accept": true,
+   "reject_reasons": [
+    ""
+   ],
+   "vet_via": "preview",
+   "at": "2026-11-29 07:03"
   }
  },
  "failures": [
@@ -60472,6 +60510,48 @@
    "platform": "instagram",
    "category": "dc",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T12:30:27.294513+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T12:39:08.569499+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-29T12:41:47.458006+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T12:46:20.616387+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T12:50:05.097184+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T12:51:53.505192+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T12:54:11.855676+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
   }
  ],
  "vet_rules": "no-text-v2"
