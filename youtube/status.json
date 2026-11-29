@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T08:54:43.204131+05:30",
+ "updated": "2026-11-29T08:58:28.154522+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -292,66 +292,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T04:59:02.561368+05:30",
-   "platform": "youtube",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T08:11:46.783897+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-29T08:13:55.692006+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-11-29T08:15:25.674732+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:09.960564+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:27.306614+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:58.563002+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T08:18:10.048966+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-29T08:20:30.292856+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
-   "at": "2026-11-29T08:21:28.877277+05:30",
-   "platform": "youtube",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
    "at": "2026-11-29T08:22:23.094180+05:30",
    "platform": "youtube",
    "category": "comedy",
@@ -380,6 +320,66 @@
    "platform": "youtube",
    "category": "gaming",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-29T08:55:18.307015+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T08:55:55.308002+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:09.904490+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:25.195047+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:41.177808+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T08:57:33.371850+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-11-29T08:57:48.080707+05:30",
+   "platform": "youtube",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T08:58:00.897903+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T08:58:12.316395+05:30",
+   "platform": "youtube",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-11-29T08:58:21.031418+05:30",
+   "platform": "youtube",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
   }
  ],
  "pattern_history": [
@@ -474,22 +474,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261129-083748"
-  ],
-  "last_video": {
-   "id": "yo-movie-20261129-083748",
-   "category": "movie",
-   "title": "Movie Scene Edit | Seven Nation Army Edit",
-   "at": "2026-11-29T08:54:42.983928+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 8.6,
+  "age_hours": 8.7,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -506,36 +493,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-11-29T08:54:45.243405+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 3,
-    "posted_still_in_stock": 0,
-    "unposted": 3,
-    "unposted_ids": [
-     "in-anime-20261128-211330",
-     "in-movie-20261128-191301",
-     "in-romance-20261128-224855"
-    ],
-    "posted_total": 12
-   },
-   "youtube": {
-    "in_stock": 6,
-    "posted_still_in_stock": 0,
-    "unposted": 6,
-    "unposted_ids": [
-     "yo-anime-20261128-211330",
-     "yo-dc-20261128-185757",
-     "yo-dc-20261128-224523",
-     "yo-movie-20261128-191301",
-     "yo-movie-20261129-083748",
-     "yo-romance-20261128-224855"
-    ],
-    "posted_total": 13
-   }
-  }
  }
 }
