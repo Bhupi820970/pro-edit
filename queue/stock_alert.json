@@ -1,14 +1,15 @@
 {
- "alert": false,
+ "alert": true,
  "stock": {
-  "instagram": 4,
+  "instagram": 2,
   "youtube": 6
  },
  "target": 20,
  "refill_below": 8,
  "alert_at": 2,
  "problems": [
+  "Ready stock is 2 on instagram (<= 2): backup nearly empty, manual pick/produce needed",
   "The last 2 produce runs failed"
  ],
- "at": "2026-11-29 04:18 IST"
+ "at": "2026-11-29 13:28 IST"
 }
