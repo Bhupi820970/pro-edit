@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-29T05:04:36.965692+05:30",
+ "updated": "2026-11-29T08:31:35.477663+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (4/20 ready) | BACKUP LOW: refill instagram (4/20 ready)",
+ "message": "BACKUP LOW: refill youtube (4/20 ready) | BACKUP LOW: refill instagram (3/20 ready)",
  "platforms": {
   "youtube": {
    "ready": 4,
@@ -16,7 +16,7 @@
    "message": "BACKUP LOW: refill youtube (4/20 ready)"
   },
   "instagram": {
-   "ready": 4,
+   "ready": 3,
    "target": 20,
    "warning": true,
    "produced_today": 0,
@@ -24,139 +24,10 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (4/20 ready)"
+   "message": "BACKUP LOW: refill instagram (3/20 ready)"
   }
  },
  "ready": [
-  {
-   "id": "in-dc-20261128-185757",
-   "platform": "instagram",
-   "category": "dc",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-11-28T19:12:27.082175+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-dc-20261128-185757.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-dc-20261128-185757.mp4",
-   "preview_mb": 22.0,
-   "size_mb": 85.2,
-   "title": "The Batman Edit | Sucker for Pain Edit",
-   "hook": "THE BATMAN EDIT",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Sucker for Pain\" – Lil Wayne, Wiz Khalifa & Imagine Dragons (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=MpQ-Xd_1KWQ\n🎧 Spotify: https://open.spotify.com/search/Lil%20Wayne%2C%20Wiz%20Khalifa%20%26%20Imagine%20Dragons%20Sucker%20for%20Pain\n🎬 Footage: ClipZone: Heroes & Villains – \"The Batman | Bomb Collar | ClipZone: Villains & Heroes\"; Warner Bros. – \"The Batman – Funeral Scene – In Theaters March 4\"; DC – \"The Batman - Ending Monologue from “The Batman” | Super Scenes | DC\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#DC #DCEdit #Batman #Superman",
-   "hashtags": [
-    "DC",
-    "DCEdit",
-    "Batman",
-    "Superman"
-   ],
-   "song": {
-    "title": "Sucker for Pain",
-    "artist": "Lil Wayne, Wiz Khalifa & Imagine Dragons",
-    "url": "https://www.youtube.com/watch?v=MpQ-Xd_1KWQ",
-    "official_channel": "Lil Wayne",
-    "spotify_search": "https://open.spotify.com/search/Lil%20Wayne%2C%20Wiz%20Khalifa%20%26%20Imagine%20Dragons%20Sucker%20for%20Pain"
-   },
-   "song_credit": "\"Sucker for Pain\" – Lil Wayne, Wiz Khalifa & Imagine Dragons",
-   "pattern": {
-    "id": "P11",
-    "name": "Even mix"
-   },
-   "captions": [
-    "YOU GOT PEOPLE",
-    "LOOKING FOR HER",
-    "IN JAIL?",
-    "SEND A COUPLE",
-    "GUYS TO HIS",
-    "HOUSE",
-    "NOTHING",
-    "WHAT IS WHAT",
-    "SHE?",
-    "SHE HAD A",
-    "HARD"
-   ],
-   "duration": 38.27,
-   "sources": [
-    {
-     "id": "zUMK56vuNOc_c00",
-     "src_id": "zUMK56vuNOc",
-     "path": "/mnt/ph/instagram/sources/chunks/zUMK56vuNOc_c00.mkv",
-     "title": "The Batman | Bomb Collar | ClipZone: Villains & Heroes",
-     "credit": "ClipZone: Heroes & Villains",
-     "url": "https://www.youtube.com/watch?v=zUMK56vuNOc"
-    },
-    {
-     "id": "Jtdh0Tkqfdw",
-     "src_id": "Jtdh0Tkqfdw",
-     "path": "/mnt/ph/instagram/sources/Jtdh0Tkqfdw.mkv",
-     "title": "The Batman – Funeral Scene – In Theaters March 4",
-     "credit": "Warner Bros.",
-     "url": "https://www.youtube.com/watch?v=Jtdh0Tkqfdw"
-    },
-    {
-     "id": "6f7vxgOmbPQ",
-     "src_id": "6f7vxgOmbPQ",
-     "path": "/mnt/ph/instagram/sources/6f7vxgOmbPQ.mkv",
-     "title": "The Batman - Ending Monologue from “The Batman” | Super Scenes | DC",
-     "credit": "DC",
-     "url": "https://www.youtube.com/watch?v=6f7vxgOmbPQ"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.27
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -11.2
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 11
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 102.3,
-    "song": 31.8,
-    "beats": 9.1,
-    "scan_plan": 134.6,
-    "render": 387.8,
-    "gemini_meta": 0.0,
-    "shorts_9x16": 150.4,
-    "qa": 8.5,
-    "preview": 45.3
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-dc-20261128-185757.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-dc-20261128-185757.preview.mp4"
-  },
   {
    "id": "yo-dc-20261128-185757",
    "platform": "youtube",
@@ -1092,78 +963,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T04:09:04.305553+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-29T04:09:16.672928+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-29T04:09:57.896225+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T04:49:15.023392+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
-   "at": "2026-11-29T04:53:47.944279+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-29T04:55:16.240055+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-29T04:57:26.454480+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-11-29T05:00:38.922951+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-29T05:01:19.463766+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-29T05:02:00.842485+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T05:02:39.376660+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-29T05:02:51.206780+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
    "at": "2026-11-29T05:03:00.091023+05:30",
    "platform": "instagram",
    "category": "podcast",
@@ -1180,6 +979,78 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T08:13:34.660339+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-11-29T08:16:31.478271+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T08:19:51.946164+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T08:22:04.089506+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T08:25:00.318810+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-11-29T08:25:49.276384+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T08:26:33.053561+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T08:27:29.148897+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T08:28:26.831752+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T08:29:33.429295+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-11-29T08:30:14.294500+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T08:31:25.273649+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
   }
  ],
  "pattern_history": [
@@ -1276,7 +1147,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 4.8,
+  "age_hours": 8.2,
   "healthy": true,
   "pool": {
    "gta": 1,
