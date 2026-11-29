@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T21:07:05.261073+05:30",
+ "updated": "2026-11-29T21:07:24.994345+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (1/20 ready)",
@@ -620,19 +620,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-music-20261129-204218"
-  ],
-  "last_video": {
-   "id": "in-music-20261129-204218",
-   "category": "music",
-   "title": "Singer Moment Edit | Savage Remix Edit",
-   "at": "2026-11-29T21:07:04.618445+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
   "age_hours": 20.8,
@@ -652,33 +639,5 @@
   },
   "errors": [],
   "message": "BOX FETCHER DOWN for 21h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-11-29T21:07:11.983762+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 1,
-    "posted_still_in_stock": 0,
-    "unposted": 1,
-    "unposted_ids": [
-     "in-music-20261129-204218"
-    ],
-    "posted_total": 15
-   },
-   "youtube": {
-    "in_stock": 5,
-    "posted_still_in_stock": 0,
-    "unposted": 5,
-    "unposted_ids": [
-     "yo-dc-20261128-224523",
-     "yo-dc-20261129-095719",
-     "yo-movie-20261129-083748",
-     "yo-music-20261129-204218",
-     "yo-romance-20261128-224855"
-    ],
-    "posted_total": 16
-   }
-  }
  }
 }
