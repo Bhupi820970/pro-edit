@@ -16724,6 +16724,96 @@
    "duration": 187.228,
    "category": "sports",
    "at": "2026-11-28 22:31"
+  },
+  "ZkOim2mwFbg": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "dramatic promo announcement",
+   "summary": "Official Netflix date announcement trailer for Blue Eye Samurai Season 2 featuring title cards, review quotes, and channel logos.",
+   "reject_reasons": [
+    "Content is a trailer/promo",
+    "Persistent Netflix channel logo",
+    "Burned-in text overlays",
+    "watermark",
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 3.6,
+     "end": 3.6,
+     "reason": "Title card text 'RETURNS'"
+    },
+    {
+     "start": 12.6,
+     "end": 12.6,
+     "reason": "Netflix logo in top right"
+    },
+    {
+     "start": 21.7,
+     "end": 21.7,
+     "reason": "Review quote text overlay"
+    },
+    {
+     "start": 30.7,
+     "end": 30.7,
+     "reason": "Netflix logo in top right"
+    },
+    {
+     "start": 39.7,
+     "end": 39.7,
+     "reason": "Netflix logo in top right"
+    },
+    {
+     "start": 48.7,
+     "end": 48.7,
+     "reason": "Text overlay 'IS'"
+    },
+    {
+     "start": 57.7,
+     "end": 57.7,
+     "reason": "Netflix logo animation"
+    },
+    {
+     "start": 66.7,
+     "end": 66.7,
+     "reason": "End slate with Subscribe text and logo"
+    },
+    {
+     "start": 39.7,
+     "end": 39.7,
+     "reason": "Netflix logo in corner sheet"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    3.63,
+    12.64,
+    21.65,
+    30.67,
+    39.68,
+    48.7,
+    57.71,
+    66.73,
+    39.68
+   ],
+   "title": "Blue Eye Samurai: Season 2 | Date Announcement | Netflix",
+   "channel": "Netflix",
+   "credit": "Netflix",
+   "url": "https://www.youtube.com/watch?v=ZkOim2mwFbg",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 72.528,
+   "category": "series",
+   "at": "2026-11-29 03:19"
   }
  },
  "videos": [
@@ -60103,6 +60193,78 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T08:44:34.010842+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T08:45:26.270026+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T08:46:47.095520+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-29T08:47:47.529422+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T08:48:30.627443+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T08:49:39.672494+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T08:49:50.567948+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T08:50:32.206952+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T08:51:15.867846+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T08:51:58.162482+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T08:52:38.173083+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T08:52:50.896617+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "vet_rules": "no-text-v2"
