@@ -16887,6 +16887,57 @@
    "via": "youtube-search",
    "category": "sports",
    "at": "2026-11-29 07:02"
+  },
+  "PwAwlWtN5_4": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": true,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "stadium concert excitement",
+   "summary": "Official Oasis clip at River Plate Stadium featuring crowd and band performance, but contains burned-in subtitles.",
+   "reject_reasons": [
+    "burned_subtitles",
+    "burned_subtitles"
+   ],
+   "bad_ranges": [
+    {
+     "start": 4.2,
+     "end": 4.2,
+     "reason": "burned subtitles"
+    },
+    {
+     "start": 25.4,
+     "end": 25.4,
+     "reason": "burned subtitles"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    4.25,
+    14.81,
+    25.37,
+    35.94,
+    46.5,
+    57.06,
+    67.63,
+    78.19,
+    46.5
+   ],
+   "title": "Oasis: Don't Look Back In Anger | Official Clip",
+   "channel": "Disney",
+   "credit": "Disney",
+   "url": "https://www.youtube.com/watch?v=PwAwlWtN5_4",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 84.988,
+   "category": "anime",
+   "at": "2026-11-29 11:13"
   }
  },
  "videos": [
@@ -60552,6 +60603,78 @@
    "platform": "instagram",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T16:27:55.771762+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-29T16:30:01.670110+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T16:34:19.885761+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T16:38:22.862896+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T16:39:03.729639+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T16:39:47.366475+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T16:40:00.090534+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-11-29T16:40:09.381611+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T16:40:50.554710+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T16:41:42.458675+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T16:42:23.551730+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T16:43:24.729772+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
   }
  ],
  "vet_rules": "no-text-v2"
