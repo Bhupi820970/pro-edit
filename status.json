@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-29T10:01:57.821551+05:30",
+ "updated": "2026-11-29T10:18:23.546017+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 2,
+   "ready": 3,
    "target": 20,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (2/20 ready)"
+   "message": "BACKUP LOW: refill youtube (3/20 ready)"
   },
   "instagram": {
    "ready": 3,
@@ -285,6 +285,138 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261129-083748.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261129-083748.preview.mp4"
+  },
+  {
+   "id": "yo-dc-20261129-095719",
+   "platform": "youtube",
+   "category": "dc",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-11-29T10:17:35.116421+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-dc-20261129-095719.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-dc-20261129-095719.mp4",
+   "preview_mb": 21.9,
+   "size_mb": 242.6,
+   "title": "DC Scene Edit | Sucker for Pain Edit",
+   "hook": "THEY WERE NOT READY",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Sucker for Pain\" – Lil Wayne, Wiz Khalifa & Imagine Dragons (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=MpQ-Xd_1KWQ\n🎧 Spotify: https://open.spotify.com/search/Lil%20Wayne%2C%20Wiz%20Khalifa%20%26%20Imagine%20Dragons%20Sucker%20for%20Pain\n🎬 Footage: DC – \"Superman - Mr. Terrific has fun, fun, FUN 🙂‍↕️ | DC\"; DC – \"Superman - HAMMER of Boravia 🔨💪 | DC\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#DC #DCEdit #Batman #Superman",
+   "hashtags": [
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
+   ],
+   "song": {
+    "title": "Sucker for Pain",
+    "artist": "Lil Wayne, Wiz Khalifa & Imagine Dragons",
+    "url": "https://www.youtube.com/watch?v=MpQ-Xd_1KWQ",
+    "official_channel": "Lil Wayne",
+    "spotify_search": "https://open.spotify.com/search/Lil%20Wayne%2C%20Wiz%20Khalifa%20%26%20Imagine%20Dragons%20Sucker%20for%20Pain"
+   },
+   "song_credit": "\"Sucker for Pain\" – Lil Wayne, Wiz Khalifa & Imagine Dragons",
+   "pattern": {
+    "id": "P01",
+    "name": "Original beside-mid (approved)"
+   },
+   "captions": [
+    "WHEN YOU SAVE",
+    "THE WOMEN FROM",
+    "BEING HIT BY",
+    "A TAX",
+    "ARE YOU ALRIGHT",
+    "SUPERMAN?",
+    "NO",
+    "YOU GOTTA GET",
+    "OUT OF HERE",
+    "IT'S NOTHING",
+    "YOU'VE SAVED US",
+    "SO MANY TIMES",
+    "NOW IT'S OUR",
+    "TURN",
+    "YOUR PRIDE WON'T",
+    "BE MAKING OUR",
+    "CHOICES TODAY",
+    "ANGELA",
+    "THANK YOU",
+    "WE'LL NEED MORE",
+    "THAN YOU WHEN",
+    "WE ENTER"
+   ],
+   "duration": 38.27,
+   "sources": [
+    {
+     "id": "NGlxnEvQBdw",
+     "src_id": "NGlxnEvQBdw",
+     "path": "/mnt/ph/youtube/sources/NGlxnEvQBdw.mkv",
+     "title": "Superman - Mr. Terrific has fun, fun, FUN 🙂‍↕️ | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=NGlxnEvQBdw"
+    },
+    {
+     "id": "o-udC65BUFI_c00",
+     "src_id": "o-udC65BUFI",
+     "path": "/mnt/ph/youtube/sources/chunks/o-udC65BUFI_c00.mkv",
+     "title": "Superman - HAMMER of Boravia 🔨💪 | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=o-udC65BUFI"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.27
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -12.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 22
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 75.2,
+    "song": 34.4,
+    "beats": 0.0,
+    "scan_plan": 221.8,
+    "render": 501.5,
+    "gemini_meta": 26.5,
+    "wide_4k": 272.2,
+    "qa": 18.9,
+    "preview": 64.8
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261129-095719.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261129-095719.preview.mp4"
   },
   {
    "id": "yo-dc-20261128-185757",
@@ -1221,42 +1353,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T08:22:23.094180+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-29T08:22:51.097649+05:30",
-   "platform": "youtube",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-29T08:23:34.141457+05:30",
-   "platform": "youtube",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T08:35:48.093093+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-29T08:37:47.072872+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-11-29T08:55:18.307015+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
    "at": "2026-11-29T08:55:55.308002+05:30",
    "platform": "youtube",
    "category": "series",
@@ -1309,6 +1405,42 @@
    "platform": "youtube",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T09:51:28.873153+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-11-29T09:53:37.516656+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T09:54:34.126597+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-29T09:55:36.110839+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T09:56:36.335726+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T09:57:18.121120+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
   },
   {
    "at": "2026-11-29T08:51:58.162482+05:30",
@@ -1403,8 +1535,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 8.7,
-  "healthy": true,
+  "age_hours": 10.0,
+  "healthy": false,
   "pool": {
    "gta": 1,
    "gaming": 7,
@@ -1419,8 +1551,8 @@
    "comedy": 9
   },
   "errors": [],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 10h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (3/20 ready)"
+ "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (3/20 ready)"
 }
