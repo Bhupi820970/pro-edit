@@ -1,17 +1,17 @@
 {
- "updated": "2026-11-29T08:53:10.910674+05:30",
+ "updated": "2026-11-29T08:58:38.705291+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 1,
+   "ready": 2,
    "target": 20,
    "warning": true,
-   "produced_today": 0,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (1/20 ready)"
+   "message": "BACKUP LOW: refill youtube (2/20 ready)"
   },
   "instagram": {
    "ready": 3,
@@ -160,6 +160,131 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261128-224523.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261128-224523.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261129-083748",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-11-29T08:54:07.461736+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261129-083748.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261129-083748.mp4",
+   "preview_mb": 21.3,
+   "size_mb": 246.0,
+   "title": "Movie Scene Edit | Seven Nation Army Edit",
+   "hook": "THIS SCENE STILL HITS DIFFERENT",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Seven Nation Army\" – The White Stripes (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=0J2QdDbelmY\n🎧 Spotify: https://open.spotify.com/search/The%20White%20Stripes%20Seven%20Nation%20Army\n🎬 Footage: Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Marshall Fights a VOLCANO?! (9/9) | Movieclips\"; Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Marshall to the Rescue! (1/9) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Seven Nation Army",
+    "artist": "The White Stripes",
+    "url": "https://www.youtube.com/watch?v=0J2QdDbelmY",
+    "official_channel": "The White Stripes",
+    "spotify_search": "https://open.spotify.com/search/The%20White%20Stripes%20Seven%20Nation%20Army"
+   },
+   "song_credit": "\"Seven Nation Army\" – The White Stripes",
+   "pattern": {
+    "id": "P03",
+    "name": "Beside-lower"
+   },
+   "captions": [
+    "DUSTIN",
+    "GET OFF YOUR",
+    "PHONE AND EVACUATE",
+    "OH",
+    "GOTTA GO",
+    "LIKE AND SUBSCRIBE",
+    "HA!",
+    "WOO HOO!",
+    "THE CAT!",
+    "HEY",
+    "WHERE'S MR",
+    "FLUFFY BUTT?",
+    "HE MUST STILL",
+    "BE ON BOARD!",
+    "AH!"
+   ],
+   "duration": 38.8,
+   "sources": [
+    {
+     "id": "FDQdx-NEFlI_c00",
+     "src_id": "FDQdx-NEFlI",
+     "path": "/mnt/ph/youtube/sources/chunks/FDQdx-NEFlI_c00.mkv",
+     "title": "PAW Patrol: The Dino Movie (2026) 4K - Marshall Fights a VOLCANO?! (9/9) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=FDQdx-NEFlI"
+    },
+    {
+     "id": "uPpbQjHlrA4",
+     "src_id": "uPpbQjHlrA4",
+     "path": "/mnt/ph/youtube/sources/uPpbQjHlrA4.mkv",
+     "title": "PAW Patrol: The Dino Movie (2026) 4K - Marshall to the Rescue! (1/9) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=uPpbQjHlrA4"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.8
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.6
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 15
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 76.4,
+    "song": 90.5,
+    "beats": 7.2,
+    "scan_plan": 113.3,
+    "render": 403.1,
+    "gemini_meta": 16.6,
+    "wide_4k": 209.2,
+    "qa": 13.9,
+    "preview": 49.0
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261129-083748.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261129-083748.preview.mp4"
   },
   {
    "id": "yo-dc-20261128-185757",
@@ -1096,78 +1221,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T04:58:41.148068+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-29T04:58:53.626438+05:30",
-   "platform": "youtube",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-29T04:59:02.561368+05:30",
-   "platform": "youtube",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T08:11:46.783897+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-29T08:13:55.692006+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-11-29T08:15:25.674732+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:09.960564+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:27.306614+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-29T08:16:58.563002+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T08:18:10.048966+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-29T08:20:30.292856+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
-   "at": "2026-11-29T08:21:28.877277+05:30",
-   "platform": "youtube",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
    "at": "2026-11-29T08:22:23.094180+05:30",
    "platform": "youtube",
    "category": "comedy",
@@ -1181,6 +1234,78 @@
   },
   {
    "at": "2026-11-29T08:23:34.141457+05:30",
+   "platform": "youtube",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T08:35:48.093093+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T08:37:47.072872+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-29T08:55:18.307015+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T08:55:55.308002+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:09.904490+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:25.195047+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T08:56:41.177808+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T08:57:33.371850+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-11-29T08:57:48.080707+05:30",
+   "platform": "youtube",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T08:58:00.897903+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T08:58:12.316395+05:30",
+   "platform": "youtube",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-11-29T08:58:21.031418+05:30",
    "platform": "youtube",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
@@ -1278,7 +1403,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 8.1,
+  "age_hours": 8.7,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -1297,5 +1422,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (3/20 ready)"
+ "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (3/20 ready)"
 }
