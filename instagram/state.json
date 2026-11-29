@@ -16938,6 +16938,136 @@
    "duration": 84.988,
    "category": "anime",
    "at": "2026-11-29 11:13"
+  },
+  "TAyDe4Jepog": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "professional sports press conference",
+   "summary": "LeBron James speaking at a Lakers media day press conference with a branded backdrop.",
+   "reject_reasons": [
+    "Persistent text overlay in the form of a branded backdrop with 'Los Angeles Lakers' and 'UCLA Health' logos throughout the entire scene.",
+    "flag:text_overlay"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    43.41,
+    151.31,
+    259.21,
+    367.11,
+    475.01,
+    582.91,
+    690.81,
+    798.71,
+    475.01
+   ],
+   "title": "LeBron Speaks On Preparation Ahead of Year 23 & More at Lakers 2025 Media Day",
+   "channel": "NBA",
+   "credit": "NBA",
+   "url": "https://www.youtube.com/watch?v=TAyDe4Jepog",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 868.168,
+   "category": "sports",
+   "at": "2026-11-29 14:09"
+  },
+  "Du_in2IbOYc": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "glamorous backstage preparation",
+   "summary": "Tyla gets ready for the Met Gala with her glam team, including manicurist Cocoa Michelle, in Vogue's Last Looks series.",
+   "reject_reasons": [
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 265.1,
+     "end": 265.1,
+     "reason": "text overlay: Cocoa Michelle Manicurist lower third"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    24.22,
+    84.44,
+    144.65,
+    204.86,
+    265.07,
+    325.29,
+    385.5,
+    445.71,
+    265.07
+   ],
+   "title": "Tyla Gets Ready for the Met Gala | Last Looks | Vogue",
+   "channel": "Vogue",
+   "credit": "Vogue",
+   "url": "https://www.youtube.com/watch?v=Du_in2IbOYc",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 484.468,
+   "category": "celebrity",
+   "at": "2026-11-29 14:24"
+  },
+  "L22G4EU81Gw": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "glamorous backstage prep",
+   "summary": "Tyla gets ready for the Met Gala, showing jewelry, dresses, and chatting with her team.",
+   "reject_reasons": [
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 19.7,
+     "end": 20.5,
+     "reason": "opening title card with text overlay"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    19.68,
+    68.58,
+    117.49,
+    166.4,
+    215.31,
+    264.21,
+    313.12,
+    362.03,
+    215.31
+   ],
+   "title": "Tyla Gets Ready for the Met Gala | Vogue",
+   "channel": "Vogue",
+   "credit": "Vogue",
+   "url": "https://www.youtube.com/watch?v=L22G4EU81Gw",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 393.508,
+   "category": "celebrity",
+   "at": "2026-11-29 14:25"
   }
  },
  "videos": [
@@ -60675,6 +60805,78 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T19:42:39.128921+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-29T19:47:03.950534+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T19:49:10.001232+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T19:50:12.682654+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T19:50:54.584483+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T19:51:46.715144+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T19:52:27.505495+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T19:53:09.960378+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T19:53:51.890313+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T19:54:02.636578+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T19:55:12.871915+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T19:55:25.091783+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "vet_rules": "no-text-v2"

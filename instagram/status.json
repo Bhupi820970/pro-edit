@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-29T16:43:36.392487+05:30",
+ "updated": "2026-11-29T19:55:36.422336+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (1/20 ready)",
+ "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 2,
+   "ready": 1,
    "target": 20,
    "warning": true,
    "produced_today": 0,
@@ -13,10 +13,10 @@
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (2/20 ready)"
+   "message": "BACKUP LOW: refill youtube (1/20 ready)"
   },
   "instagram": {
-   "ready": 1,
+   "ready": 0,
    "target": 20,
    "warning": true,
    "produced_today": 0,
@@ -24,275 +24,10 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (1/20 ready)"
+   "message": "BACKUP LOW: refill instagram (0/20 ready)"
   }
  },
  "ready": [
-  {
-   "id": "yo-anime-20261128-211330",
-   "platform": "youtube",
-   "category": "anime",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-11-28T21:28:53.811774+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-anime-20261128-211330.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-anime-20261128-211330.mp4",
-   "preview_mb": 22.3,
-   "size_mb": 131.7,
-   "title": "Anime Scene Edit | KICK BACK Edit",
-   "hook": "MAIN CHARACTER ENERGY",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"KICK BACK\" – Kenshi Yonezu (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=M2cckDmNLMI\n🎧 Spotify: https://open.spotify.com/search/Kenshi%20Yonezu%20KICK%20BACK\n🎬 Footage: DisneyMusicVEVO – \"Awhimai Fraser - Get Lost (From \"Moana 2\") (Official Video)\"; Walt Disney Animation Studios – \"Moana 2 | Call to Motufetu - Deleted Scene\"; DisneyMusicVEVO – \"Moana 2 - Cast - What Could Be Better Than This? (From \"Moana 2\") (Official Video)\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Anime #AnimeEdit #Crunchyroll #Cartoon",
-   "hashtags": [
-    "Anime",
-    "AnimeEdit",
-    "Crunchyroll",
-    "Cartoon"
-   ],
-   "song": {
-    "title": "KICK BACK",
-    "artist": "Kenshi Yonezu",
-    "url": "https://www.youtube.com/watch?v=M2cckDmNLMI",
-    "official_channel": "Kenshi Yonezu  米津玄師",
-    "spotify_search": "https://open.spotify.com/search/Kenshi%20Yonezu%20KICK%20BACK"
-   },
-   "song_credit": "\"KICK BACK\" – Kenshi Yonezu",
-   "pattern": {
-    "id": "P10",
-    "name": "Big keys, tiny fillers"
-   },
-   "captions": [
-    "THROUGH A",
-    "VISION",
-    "BUT EARLIER VERSION",
-    "OF THE FILM",
-    "DIDN'T GIVE HER",
-    "MANY ANSWERS OR",
-    "THE DIRECT CALL",
-    "FROM TAO TAI",
-    "VASA IN",
-    "THIS"
-   ],
-   "duration": 38.57,
-   "sources": [
-    {
-     "id": "Pk6ijWVFOtk",
-     "src_id": "Pk6ijWVFOtk",
-     "path": "/mnt/ph/instagram/sources/Pk6ijWVFOtk.mkv",
-     "title": "Awhimai Fraser - Get Lost (From \"Moana 2\") (Official Video)",
-     "credit": "DisneyMusicVEVO",
-     "url": "https://www.youtube.com/watch?v=Pk6ijWVFOtk"
-    },
-    {
-     "id": "ZhCf8cZTK3w",
-     "src_id": "ZhCf8cZTK3w",
-     "path": "/mnt/ph/instagram/sources/ZhCf8cZTK3w.mkv",
-     "title": "Moana 2 | Call to Motufetu - Deleted Scene",
-     "credit": "Walt Disney Animation Studios",
-     "url": "https://www.youtube.com/watch?v=ZhCf8cZTK3w"
-    },
-    {
-     "id": "KNg04Ew6Rh4",
-     "src_id": "KNg04Ew6Rh4",
-     "path": "/mnt/ph/instagram/sources/KNg04Ew6Rh4.mkv",
-     "title": "Moana 2 - Cast - What Could Be Better Than This? (From \"Moana 2\") (Official Video)",
-     "credit": "DisneyMusicVEVO",
-     "url": "https://www.youtube.com/watch?v=KNg04Ew6Rh4"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.57
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -12.1
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 10
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 41.9,
-    "song": 34.7,
-    "beats": 0.0,
-    "scan_plan": 205.7,
-    "render": 390.6,
-    "gemini_meta": 26.8,
-    "shorts_9x16": 169.9,
-    "qa": 9.4,
-    "preview": 44.8
-   },
-   "twin_of": "in-anime-20261128-211330",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-anime-20261128-211330.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-anime-20261128-211330.preview.mp4"
-  },
-  {
-   "id": "in-romance-20261128-224855",
-   "platform": "instagram",
-   "category": "romance",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-11-28T23:04:17.410900+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-romance-20261128-224855.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-romance-20261128-224855.mp4",
-   "preview_mb": 21.3,
-   "size_mb": 108.0,
-   "title": "Hail, Caesar! Edit | Until I Found You Edit",
-   "hook": "HE DIDN'T COME TO TALK",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Until I Found You\" – Stephen Sanchez (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=MlThQTo6D8A\n🎧 Spotify: https://open.spotify.com/search/Stephen%20Sanchez%20Until%20I%20Found%20You\n🎬 Footage: Universal Pictures – \"Hail, Caesar! | Channing Tatum Tap Dances to \"No Dames\"\"; Universal Pictures – \"Hail, Caesar! | Director Lorentz Has the Western Actor Confused for his Extravagant Scene\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#RomanceEdit #LoveStory #MovieEdit",
-   "hashtags": [
-    "RomanceEdit",
-    "LoveStory",
-    "MovieEdit"
-   ],
-   "song": {
-    "title": "Until I Found You",
-    "artist": "Stephen Sanchez",
-    "url": "https://www.youtube.com/watch?v=MlThQTo6D8A",
-    "official_channel": "Stephen Sanchez",
-    "spotify_search": "https://open.spotify.com/search/Stephen%20Sanchez%20Until%20I%20Found%20You"
-   },
-   "song_credit": "\"Until I Found You\" – Stephen Sanchez",
-   "pattern": {
-    "id": "P14",
-    "name": "Upper + nudge, bold keys"
-   },
-   "captions": [
-    "AND BUDDY FLYNN",
-    "WAS A BAND",
-    "LEADER WITH A",
-    "LONG HISTORY OF",
-    "NARCOTICS",
-    "YEAH",
-    "YEAH",
-    "THAT'S WHAT I'M",
-    "SAYING",
-    "THEY WERE BOTH",
-    "LOUSES",
-    "MARRYING A THIRD",
-    "LOUSE AIN'T GONNA",
-    "DO ME NO",
-    "GOOD",
-    "WELL",
-    "I COULD DO",
-    "SOME",
-    "THE PICTURES DO",
-    "WELL FOR ALL",
-    "OF US AND",
-    "IT'S A TRIBUTE",
-    "TO YOU",
-    "THE PUBLIC LOVES",
-    "YOU BECAUSE THEY",
-    "KNOW HOW INNOCENT",
-    "YOU ARE"
-   ],
-   "duration": 38.63,
-   "sources": [
-    {
-     "id": "f3PQBHAZ3Rg",
-     "src_id": "f3PQBHAZ3Rg",
-     "path": "/mnt/ph/instagram/sources/f3PQBHAZ3Rg.mkv",
-     "title": "Hail, Caesar! | Channing Tatum Tap Dances to \"No Dames\"",
-     "credit": "Universal Pictures",
-     "url": "https://www.youtube.com/watch?v=f3PQBHAZ3Rg"
-    },
-    {
-     "id": "HA9c9sVvmYk_c00",
-     "src_id": "HA9c9sVvmYk",
-     "path": "/mnt/ph/instagram/sources/chunks/HA9c9sVvmYk_c00.mkv",
-     "title": "Hail, Caesar! | Director Lorentz Has the Western Actor Confused for his Extravagant Scene",
-     "credit": "Universal Pictures",
-     "url": "https://www.youtube.com/watch?v=HA9c9sVvmYk"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.63
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -15.7
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 27
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 89.2,
-    "song": 38.4,
-    "beats": 8.4,
-    "scan_plan": 151.5,
-    "render": 385.0,
-    "gemini_meta": 31.6,
-    "shorts_9x16": 164.1,
-    "qa": 9.2,
-    "preview": 44.9
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261128-224855.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261128-224855.preview.mp4"
-  },
   {
    "id": "yo-romance-20261128-224855",
    "platform": "youtube",
@@ -434,78 +169,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-29T12:50:05.097184+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-29T12:51:53.505192+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-29T12:54:11.855676+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T16:27:55.771762+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: no clips of a single star player for sports"
-  },
-  {
-   "at": "2026-11-29T16:30:01.670110+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
-   "at": "2026-11-29T16:34:19.885761+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-29T16:38:22.862896+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-29T16:39:03.729639+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-29T16:39:47.366475+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-29T16:40:00.090534+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-29T16:40:09.381611+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-29T16:40:50.554710+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
    "at": "2026-11-29T16:41:42.458675+05:30",
    "platform": "instagram",
    "category": "series",
@@ -522,6 +185,78 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T19:42:39.128921+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-29T19:47:03.950534+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-29T19:49:10.001232+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-29T19:50:12.682654+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-29T19:50:54.584483+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-29T19:51:46.715144+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-29T19:52:27.505495+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-29T19:53:09.960378+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-29T19:53:51.890313+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-29T19:54:02.636578+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-29T19:55:12.871915+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-29T19:55:25.091783+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "pattern_history": [
@@ -618,7 +353,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 16.4,
+  "age_hours": 19.6,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -634,6 +369,6 @@
    "comedy": 9
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 16h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 20h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
