@@ -1,0 +1,404 @@
+{
+ "platform": "instagram",
+ "made": [],
+ "failures": [
+  "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2",
+  "CategoryUnavailable: no clips of a single star player for sports",
+  "CategoryUnavailable: only 0 clean sources for gta",
+  "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2",
+  "CategoryUnavailable: only 0 clean sources for podcast",
+  "CategoryUnavailable: only 1 distinct source video(s) for series, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2",
+  "CategoryUnavailable: only 0 clean sources for music",
+  "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "romance",
+   "ok": false,
+   "timings": {
+    "gather": 157.6,
+    "total": 157.6
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 171.9,
+    "total": 171.9
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "sports",
+   "ok": false,
+   "timings": {
+    "gather": 422.2,
+    "total": 422.2
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "gta",
+   "ok": false,
+   "timings": {
+    "gather": 261.6,
+    "total": 261.6
+   }
+  },
+  {
+   "attempt": 5,
+   "category": "comedy",
+   "ok": false,
+   "timings": {
+    "gather": 14.0,
+    "total": 14.0
+   }
+  },
+  {
+   "attempt": 6,
+   "category": "marvel",
+   "ok": false,
+   "timings": {
+    "gather": 15.4,
+    "total": 15.4
+   }
+  },
+  {
+   "attempt": 7,
+   "category": "celebrity",
+   "ok": false,
+   "timings": {
+    "gather": 15.8,
+    "total": 15.8
+   }
+  },
+  {
+   "attempt": 8,
+   "category": "podcast",
+   "ok": false,
+   "timings": {
+    "gather": 8.8,
+    "total": 8.8
+   }
+  },
+  {
+   "attempt": 9,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 24.0,
+    "total": 24.0
+   }
+  },
+  {
+   "attempt": 10,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 14.9,
+    "total": 14.9
+   }
+  },
+  {
+   "attempt": 11,
+   "category": "music",
+   "ok": false,
+   "timings": {
+    "gather": 10.6,
+    "total": 10.6
+   }
+  },
+  {
+   "attempt": 12,
+   "category": "dc",
+   "ok": false,
+   "timings": {
+    "gather": 15.5,
+    "total": 15.5
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 1132.3
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 1,
+  "rejected": [
+   {
+    "id": "h8dQrQvTKoI",
+    "title": "Lebron James Triple Double In His First Playoff Game | April 22, 2006",
+    "reasons": [
+     "On-screen text overlay (scoreboards, arena signage) and potential channel bug in bottom-left corner.",
+     "flag:watermark"
+    ],
+    "via": "youtube-search"
+   }
+  ],
+  "accepted": [],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "romance",
+   "movie",
+   "sports",
+   "gta",
+   "comedy",
+   "marvel",
+   "celebrity",
+   "podcast",
+   "series",
+   "anime",
+   "music",
+   "dc"
+  ],
+  "runner_skipped": 476,
+  "box_clips_used": 6,
+  "failed_ids": [
+   "Z67MBZTUQ2w",
+   "-9lP95Qo-I0",
+   "0G10fR6EGwY",
+   "VlhU9OrikSA"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key9",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key13",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key9",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key13",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key9",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key13",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "celebrity",
+  "comedy",
+  "dc",
+  "gta",
+  "marvel",
+  "movie",
+  "music",
+  "podcast",
+  "romance",
+  "series",
+  "sports"
+ ],
+ "quota_blocked": true,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-11-29 13:30 IST"
+ }
+}
