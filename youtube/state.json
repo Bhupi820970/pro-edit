@@ -14094,6 +14094,89 @@
    "duration": 868.168,
    "category": "sports",
    "at": "2026-11-29 14:25"
+  },
+  "RPVVkL8jieM": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "crime heist night",
+   "summary": "The footage is a gameplay recording of GTA 6, featuring a character robbing a mansion. However, it is heavily cluttered with game HUD elements, including a minimap, health/stamina bars, weapon icons, and detailed vehicle information overlays, making it unsuitable for a clean edit.",
+   "reject_reasons": [
+    "game HUD / minimap / scoreboard / score bug / live-broadcast graphics",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 47.7,
+     "end": 47.7,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 166.2,
+     "end": 166.2,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 284.7,
+     "end": 284.7,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 403.3,
+     "end": 403.3,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 521.8,
+     "end": 521.8,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 640.3,
+     "end": 640.3,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 758.9,
+     "end": 758.9,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 877.4,
+     "end": 877.4,
+     "reason": "HUD overlay"
+    }
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    47.68,
+    166.21,
+    284.74,
+    403.27,
+    521.8,
+    640.33,
+    758.86,
+    877.39,
+    521.8
+   ],
+   "title": "BREAKING INTO MILLIONAIRE MANSIONS & ROBBING RICH PEOPLE! | GTA 6 THUG LIFE #8",
+   "channel": "XpertThief",
+   "credit": "XpertThief",
+   "url": "https://www.youtube.com/watch?v=RPVVkL8jieM",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 953.689977,
+   "category": "gta",
+   "at": "2026-11-30 05:06"
   }
  },
  "videos": [
@@ -51038,6 +51121,54 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T10:44:17.348215+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T10:45:11.069775+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-30T10:46:10.144825+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T10:46:58.729263+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T10:47:39.137146+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T10:48:20.888608+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T10:49:02.348718+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T10:56:27.700973+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 9.2s, outside 28-50s -> skipped before render"
   }
  ],
  "vet_rules": "no-text-v2"

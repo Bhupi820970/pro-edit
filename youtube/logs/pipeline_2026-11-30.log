@@ -1,125 +1,127 @@
-[2026-11-30 07:08:29 IST] pull-sources: +127 clips, 26 accepted / 101 unvetted listed, 8.7 GB local
-[2026-11-30 07:09:08 IST] === yo-gta-20261130-070908: platform=youtube category=gta format=wide seed=507567132
-[2026-11-30 07:09:29 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] 8-DRGbQ1IXc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:09:39 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] 8-DRGbQ1IXc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:09:39 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 07:09:41 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] kMCtod_2iQ0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:09:50 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] kMCtod_2iQ0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:09:50 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 07:09:55 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
-[2026-11-30 07:09:58 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] StEaAZ_Ywj4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:10:07 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] StEaAZ_Ywj4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:10:07 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 07:10:09 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] VNbONMSObfs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:10:19 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] VNbONMSObfs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 07:10:19 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 07:10:19 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
-[2026-11-30 07:11:34 IST] gemini key1/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-11-30 07:11:34 IST] gemini key1/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-11-30 07:12:49 IST] gemini key2/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-11-30 07:12:49 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
-[2026-11-30 07:12:49 IST] gemini key2/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-11-30 07:12:50 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 07:12:50 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 07:14:00 IST] content thin for gta (0/6) -> fallback search (14 candidates)
-[2026-11-30 07:14:00 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
-[2026-11-30 07:14:00 IST] category gta: no usable sources -> fallback to gaming
-[2026-11-30 07:14:00 IST] attempt 1 FAIL in 292s: gather=292s
-[2026-11-30 07:14:00 IST] === yo-gaming-20261130-071400: platform=youtube category=gaming format=wide seed=257254729
-[2026-11-30 07:14:57 IST] x search failed: Red Dead Redemption 2 official trailer Rockstar Games full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:15:13 IST] x search failed: Cyberpunk 2077 official gameplay trailer CD PROJEKT RED full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:15:15 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 07:15:16 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 07:16:31 IST] gemini key6/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-11-30 07:16:31 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-11-30 07:17:46 IST] gemini key7/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-11-30 07:17:46 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
-[2026-11-30 07:17:46 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-11-30 07:17:46 IST] gemini discovery failed: all Gemini keys/models failed: key4/gemma-4-26b-a4b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key5/gemma-4-26b-a4b-it: 503 This mod
-[2026-11-30 07:17:46 IST] content thin for gaming (1/3) -> fallback search (12 candidates)
-[2026-11-30 07:17:46 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2
-[2026-11-30 07:17:47 IST] category gaming: no usable sources -> fallback to movie
-[2026-11-30 07:17:47 IST] attempt 2 FAIL in 227s: gather=227s
-[2026-11-30 07:17:47 IST] === yo-movie-20261130-071747: platform=youtube category=movie format=wide seed=1009944251
-[2026-11-30 07:18:28 IST] channel listing failed: https://www.youtube.com/@WarnerBrosPictures/videos ERROR: [youtube:tab] @WarnerBrosPictures/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
-[2026-11-30 07:18:36 IST] channel listing failed: https://www.youtube.com/@WaltDisneyStudios/videos ERROR: [youtube:tab] @WaltDisneyStudios/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
-[2026-11-30 07:19:17 IST] x search failed: official action movie clip Sony Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:19:31 IST] x search failed: official car chase scene clip Universal Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:19:33 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:19:33 IST] content thin for movie (1/4) -> fallback search (12 candidates)
-[2026-11-30 07:19:33 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
-[2026-11-30 07:19:34 IST] category movie: no usable sources -> fallback to series
-[2026-11-30 07:19:34 IST] attempt 3 FAIL in 107s: gather=107s
-[2026-11-30 07:19:34 IST] === yo-series-20261130-071934: platform=youtube category=series format=wide seed=853030779
-[2026-11-30 07:20:24 IST] x search failed: official series clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:20:39 IST] x search failed: official scene clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:20:40 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:20:40 IST] content thin for series (1/3) -> fallback search (2 candidates)
-[2026-11-30 07:20:40 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
-[2026-11-30 07:20:42 IST] category series: no usable sources -> fallback to marvel
-[2026-11-30 07:20:42 IST] attempt 4 FAIL in 68s: gather=68s
-[2026-11-30 07:20:42 IST] === yo-marvel-20261130-072042: platform=youtube category=marvel format=wide seed=1001427355
-[2026-11-30 07:21:07 IST] x search failed: Marvel Studios official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:21:21 IST] x search failed: Marvel Entertainment official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:21:23 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:21:23 IST] content thin for marvel (1/3) -> fallback search (7 candidates)
-[2026-11-30 07:21:23 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2
-[2026-11-30 07:21:24 IST] category marvel: no usable sources -> fallback to dc
-[2026-11-30 07:21:24 IST] attempt 5 FAIL in 42s: gather=42s
-[2026-11-30 07:21:24 IST] === yo-dc-20261130-072124: platform=youtube category=dc format=wide seed=214813779
-[2026-11-30 07:21:38 IST] channel listing failed: https://www.youtube.com/@DC/videos ERROR: [youtube:tab] @DC: This channel does not have a videos tab
-[2026-11-30 07:22:02 IST] x search failed: DC official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:22:17 IST] x search failed: The Batman official clip Warner Bros full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:22:18 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:22:18 IST] content thin for dc (1/3) -> fallback search (11 candidates)
-[2026-11-30 07:22:18 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for dc, need 2
-[2026-11-30 07:22:20 IST] category dc: no usable sources -> fallback to anime
-[2026-11-30 07:22:20 IST] attempt 6 FAIL in 56s: gather=56s
-[2026-11-30 07:22:20 IST] === yo-anime-20261130-072220: platform=youtube category=anime format=wide seed=40896709
-[2026-11-30 07:22:38 IST] channel listing failed: https://www.youtube.com/@ToeiAnimation/videos ERROR: [youtube:tab] @ToeiAnimation: This channel does not have a videos tab
-[2026-11-30 07:23:12 IST] x search failed: Crunchyroll official clip anime scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:23:27 IST] x search failed: Toei Animation official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:23:29 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:23:29 IST] content thin for anime (2/3) -> fallback search (11 candidates)
-[2026-11-30 07:23:29 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
-[2026-11-30 07:23:30 IST] category anime: no usable sources -> fallback to sports
-[2026-11-30 07:23:30 IST] attempt 7 FAIL in 70s: gather=70s
-[2026-11-30 07:23:30 IST] === yo-sports-20261130-072330: platform=youtube category=sports format=wide seed=927692924
-[2026-11-30 07:24:09 IST] channel listing failed: https://www.youtube.com/@CristianoRonaldo/videos ERROR: [youtube:tab] @CristianoRonaldo/videos: Unable to download API page: HTTP Error 404: Not Found (caused by <HTTPError 404: Not Found>)
-[2026-11-30 07:24:23 IST] channel listing failed: https://www.youtube.com/@AlNassr/videos ERROR: [youtube:tab] @AlNassr: This channel does not have a videos tab
-[2026-11-30 07:25:24 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:25:40 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:25:43 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
-[2026-11-30 07:25:43 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
-[2026-11-30 07:25:43 IST] song stock for sports: 22 tagged songs with audio
-[2026-11-30 07:25:43 IST] gemini song pick failed/timed out, rotating the genre stock: GeminiError all Gemini keys/models (backup models included) are quota-exhausted until the Pacific midnight reset; skipping retries
-[2026-11-30 07:26:44 IST] backup song brain: nvidia/nemotron-3.5-super-vl:free (key 1) gave 6 options
-[2026-11-30 07:26:45 IST] using stock song (backup AI pick): Till I Collapse - Eminem
-[2026-11-30 07:26:45 IST] song: Till I Collapse – Eminem ()
-[2026-11-30 07:26:45 IST] caption pattern: P06 Close + nudge to centre
-[2026-11-30 07:30:37 IST] plan only 10.4s (< 29.5s): adding more vetted box clips before render
-[2026-11-30 07:31:39 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:31:54 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-11-30 07:31:54 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 07:31:54 IST] content thin for sports (3/6) -> fallback search (6 candidates)
-[2026-11-30 07:31:56 IST] attempt failed, retrying with different sources/song: ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render
-[2026-11-30 07:31:58 IST] attempt 8 FAIL in 508s: gather=133s, song=62s, beats=9s, scan_plan=226s, more_clips=77s
-[2026-11-30 07:31:58 IST] Gemini quota ran out on every key and backup model mid-run -> stop (watchdog waits for the reset)
-[2026-11-30 07:31:58 IST] step totals over 8 attempts: gather=16.6min, scan_plan=3.8min, more_clips=1.3min, song=1.0min, beats=0.2min -> slowest step: gather
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-gta
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-gaming
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-movie
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-series
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-marvel
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-dc
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-anime
-[2026-11-30 07:31:58 IST] queued box fetch request youtube-202611300731-sports
-[2026-11-30 07:32:04 IST] cleanup sweep: freed 0.0 MB (1 files)
-[2026-11-30 07:32:04 IST] done: 0 made, 8 failed attempts; youtube buffer 2/20 — BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
-[2026-11-30 07:32:07 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
-[2026-11-30 07:32:10 IST] vc-ready manifest: 6 videos
+[2026-11-30 10:34:40 IST] pull-sources: +128 clips, 26 accepted / 102 unvetted listed, 9.4 GB local
+[2026-11-30 10:35:00 IST] === yo-gta-20261130-103500: platform=youtube category=gta format=wide seed=294088547
+[2026-11-30 10:35:19 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:36:07 IST] vet REJECT [RPVVkL8jieM] BREAKING INTO MILLIONAIRE MANSIONS & ROBBING RICH PEOPLE! | GTA 6 THUG — game HUD / minimap / scoreboard / score bug / live-broadcast graphics; flag:hud_overlay; flag:text_overlay; not editable
+[2026-11-30 10:36:09 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] UUmKwJD76GY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:18 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] UUmKwJD76GY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:18 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 10:36:20 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] kMCtod_2iQ0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:30 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] kMCtod_2iQ0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:30 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 10:36:32 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:42 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:42 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 10:36:44 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] lEQ4XD8KuUs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:54 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] lEQ4XD8KuUs: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 10:36:54 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 10:36:54 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
+[2026-11-30 10:36:54 IST] gemini key3/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:36:54 IST] gemini key4/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:38:10 IST] gemini key5/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-11-30 10:38:10 IST] gemini key5/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-11-30 10:38:35 IST] gemini key6/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:38:36 IST] gemini key7/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:38:57 IST] gemini key8/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:38:58 IST] gemini key9/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:39:33 IST] gemini key10/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:40:31 IST] gemini key12/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:40:31 IST] gemini key13/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:41:46 IST] gemini key1/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-11-30 10:41:46 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
+[2026-11-30 10:41:46 IST] gemini key1/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-11-30 10:43:02 IST] gemini key3/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-11-30 10:43:02 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-11-30 10:43:02 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 10:44:17 IST] gemini key5/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-11-30 10:44:17 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
+[2026-11-30 10:44:17 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-11-30 10:44:17 IST] gemini discovery failed: all Gemini keys/models failed: key12/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key13/gemma-4-31b-it: 503 This model is 
+[2026-11-30 10:44:17 IST] content thin for gta (0/6) -> fallback search (14 candidates)
+[2026-11-30 10:44:17 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
+[2026-11-30 10:44:17 IST] category gta: no usable sources -> fallback to gaming
+[2026-11-30 10:44:17 IST] attempt 1 FAIL in 557s: gather=557s
+[2026-11-30 10:44:17 IST] === yo-gaming-20261130-104417: platform=youtube category=gaming format=wide seed=385501481
+[2026-11-30 10:44:54 IST] x search failed: Red Dead Redemption 2 official trailer Rockstar Games full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:45:09 IST] x search failed: Cyberpunk 2077 official gameplay trailer CD PROJEKT RED full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:45:11 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:45:11 IST] content thin for gaming (1/3) -> fallback search (12 candidates)
+[2026-11-30 10:45:11 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2
+[2026-11-30 10:45:12 IST] category gaming: no usable sources -> fallback to movie
+[2026-11-30 10:45:12 IST] attempt 2 FAIL in 55s: gather=55s
+[2026-11-30 10:45:12 IST] === yo-movie-20261130-104512: platform=youtube category=movie format=wide seed=671781548
+[2026-11-30 10:45:54 IST] x search failed: official action movie clip Sony Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:46:08 IST] x search failed: official car chase scene clip Universal Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:46:10 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:46:10 IST] content thin for movie (1/4) -> fallback search (12 candidates)
+[2026-11-30 10:46:10 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
+[2026-11-30 10:46:11 IST] category movie: no usable sources -> fallback to series
+[2026-11-30 10:46:11 IST] attempt 3 FAIL in 59s: gather=59s
+[2026-11-30 10:46:11 IST] === yo-series-20261130-104611: platform=youtube category=series format=wide seed=150722367
+[2026-11-30 10:46:42 IST] x search failed: official series clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:46:57 IST] x search failed: official scene clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:46:58 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:46:58 IST] content thin for series (1/3) -> fallback search (2 candidates)
+[2026-11-30 10:46:58 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
+[2026-11-30 10:47:00 IST] category series: no usable sources -> fallback to marvel
+[2026-11-30 10:47:00 IST] attempt 4 FAIL in 49s: gather=49s
+[2026-11-30 10:47:00 IST] === yo-marvel-20261130-104700: platform=youtube category=marvel format=wide seed=1023486105
+[2026-11-30 10:47:23 IST] x search failed: Marvel Studios official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:47:38 IST] x search failed: Marvel Entertainment official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:47:39 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:47:39 IST] content thin for marvel (1/3) -> fallback search (7 candidates)
+[2026-11-30 10:47:39 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2
+[2026-11-30 10:47:40 IST] category marvel: no usable sources -> fallback to dc
+[2026-11-30 10:47:40 IST] attempt 5 FAIL in 40s: gather=40s
+[2026-11-30 10:47:40 IST] === yo-dc-20261130-104740: platform=youtube category=dc format=wide seed=658171130
+[2026-11-30 10:48:02 IST] x search failed: DC official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:48:17 IST] x search failed: The Batman official clip Warner Bros full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:48:20 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:48:20 IST] content thin for dc (1/3) -> fallback search (11 candidates)
+[2026-11-30 10:48:20 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for dc, need 2
+[2026-11-30 10:48:22 IST] category dc: no usable sources -> fallback to anime
+[2026-11-30 10:48:22 IST] attempt 6 FAIL in 42s: gather=42s
+[2026-11-30 10:48:22 IST] === yo-anime-20261130-104822: platform=youtube category=anime format=wide seed=861678733
+[2026-11-30 10:48:45 IST] x search failed: Crunchyroll official clip anime scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:49:00 IST] x search failed: Toei Animation official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:49:02 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:49:02 IST] content thin for anime (2/3) -> fallback search (11 candidates)
+[2026-11-30 10:49:02 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
+[2026-11-30 10:49:03 IST] category anime: no usable sources -> fallback to sports
+[2026-11-30 10:49:03 IST] attempt 7 FAIL in 41s: gather=41s
+[2026-11-30 10:49:03 IST] === yo-sports-20261130-104903: platform=youtube category=sports format=wide seed=720992169
+[2026-11-30 10:50:02 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:50:17 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:50:20 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
+[2026-11-30 10:50:20 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
+[2026-11-30 10:50:20 IST] song stock for sports: 22 tagged songs with audio
+[2026-11-30 10:50:20 IST] gemini song pick failed/timed out, rotating the genre stock: GeminiError all Gemini keys/models (backup models included) are quota-exhausted until the Pacific midnight reset; skipping retries
+[2026-11-30 10:50:54 IST] backup song brain: nvidia/nemotron-3.5-super-vl:free (key 1) gave 6 options
+[2026-11-30 10:50:55 IST] using stock song (backup AI pick): Power - Kanye West
+[2026-11-30 10:50:55 IST] song: Power – Kanye West (https://www.youtube.com/watch?v=L53gjP-TtGE)
+[2026-11-30 10:50:55 IST] caption pattern: P09 2-word upper
+[2026-11-30 10:55:11 IST] plan only 9.2s (< 29.5s): adding more vetted box clips before render
+[2026-11-30 10:56:10 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:56:25 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 10:56:25 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-11-30 10:56:25 IST] content thin for sports (3/6) -> fallback search (6 candidates)
+[2026-11-30 10:56:27 IST] attempt failed, retrying with different sources/song: ShortPlan: plan is 9.2s, outside 28-50s -> skipped before render
+[2026-11-30 10:56:28 IST] attempt 8 FAIL in 445s: gather=77s, song=34s, beats=7s, scan_plan=253s, more_clips=74s
+[2026-11-30 10:56:28 IST] Gemini quota ran out on every key and backup model mid-run -> stop (watchdog waits for the reset)
+[2026-11-30 10:56:28 IST] step totals over 8 attempts: gather=15.3min, scan_plan=4.2min, more_clips=1.2min, song=0.6min, beats=0.1min -> slowest step: gather
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-gta
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-gaming
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-movie
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-series
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-marvel
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-dc
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-anime
+[2026-11-30 10:56:28 IST] queued box fetch request youtube-202611301056-sports
+[2026-11-30 10:56:34 IST] cleanup sweep: freed 0.0 MB (2 files)
+[2026-11-30 10:56:34 IST] done: 0 made, 8 failed attempts; youtube buffer 2/20 — BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
+[2026-11-30 10:56:35 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
+[2026-11-30 10:56:38 IST] vc-ready manifest: 6 videos
