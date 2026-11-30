@@ -1,25 +1,25 @@
 {
- "updated": "2026-11-30T23:46:41.844221+05:30",
+ "updated": "2026-12-01T00:32:42.358361+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 2,
+   "ready": 1,
    "target": 20,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (2/20 ready)"
+   "message": "BACKUP LOW: refill youtube (1/20 ready)"
   },
   "instagram": {
    "ready": 0,
    "target": 20,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     6,
     7
@@ -28,138 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-music-20261129-204218",
-   "platform": "youtube",
-   "category": "music",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-11-29T21:05:05.284711+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-music-20261129-204218.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-music-20261129-204218.mp4",
-   "preview_mb": 22.3,
-   "size_mb": 127.2,
-   "title": "Singer Moment Edit | Savage Remix Edit",
-   "hook": "ZERO HESITATION",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Savage Remix\" – Megan Thee Stallion ft. Beyoncé (original recording)\n🔗 Official audio: https://soundcloud.com/megan-thee-stallion/savageremix-feat-beyonce\n🎧 Spotify: https://open.spotify.com/search/Megan%20Thee%20Stallion%20ft.%20Beyonc%C3%A9%20Savage%20Remix\n🎬 Footage: BBC Radio 1 – \"Vince Staples in the Radio 1 Live Lounge - White Flag, Cotton & Mind Playing Tricks On Me\"; MTV – \"Madonna Wins Artist of the Year | 2026 VMAs\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Music #Singer #LivePerformance #Artist",
-   "hashtags": [
-    "Music",
-    "Singer",
-    "LivePerformance",
-    "Artist"
-   ],
-   "song": {
-    "title": "Savage Remix",
-    "artist": "Megan Thee Stallion ft. Beyoncé",
-    "url": "https://soundcloud.com/megan-thee-stallion/savageremix-feat-beyonce",
-    "official_channel": "Megan Thee Stallion",
-    "spotify_search": "https://open.spotify.com/search/Megan%20Thee%20Stallion%20ft.%20Beyonc%C3%A9%20Savage%20Remix"
-   },
-   "song_credit": "\"Savage Remix\" – Megan Thee Stallion ft. Beyoncé",
-   "pattern": {
-    "id": "P08",
-    "name": "2-word punch, mid"
-   },
-   "captions": [
-    "OF YOU",
-    "HERE TONIGHT",
-    "IS THAT",
-    "YOU SPEND",
-    "THE NEXT",
-    "YEAR",
-    "OR",
-    "THE NEXT",
-    "10 YEARS",
-    "OR WHAT",
-    "THE REST",
-    "OF YOUR",
-    "LIFE DOING"
-   ],
-   "duration": 38.93,
-   "sources": [
-    {
-     "id": "xTe9kqayr54_c01",
-     "src_id": "xTe9kqayr54",
-     "path": "/mnt/ph/instagram/sources/chunks/xTe9kqayr54_c01.mkv",
-     "title": "Vince Staples in the Radio 1 Live Lounge - White Flag, Cotton & Mind Playing Tricks On Me",
-     "credit": "BBC Radio 1",
-     "url": "https://www.youtube.com/watch?v=xTe9kqayr54"
-    },
-    {
-     "id": "xTe9kqayr54_c00",
-     "src_id": "xTe9kqayr54",
-     "path": "/mnt/ph/instagram/sources/chunks/xTe9kqayr54_c00.mkv",
-     "title": "Vince Staples in the Radio 1 Live Lounge - White Flag, Cotton & Mind Playing Tricks On Me",
-     "credit": "BBC Radio 1",
-     "url": "https://www.youtube.com/watch?v=xTe9kqayr54"
-    },
-    {
-     "id": "TWzJ2gSNuos",
-     "src_id": "TWzJ2gSNuos",
-     "path": "/mnt/ph/instagram/sources/TWzJ2gSNuos.mkv",
-     "title": "Madonna Wins Artist of the Year | 2026 VMAs",
-     "credit": "MTV",
-     "url": "https://www.youtube.com/watch?v=TWzJ2gSNuos"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.93
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -10.5
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 13
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 60.5,
-    "song": 76.4,
-    "beats": 10.9,
-    "scan_plan": 365.4,
-    "render": 517.6,
-    "gemini_meta": 44.5,
-    "shorts_9x16": 222.0,
-    "qa": 12.5,
-    "preview": 56.7
-   },
-   "twin_of": "in-music-20261129-204218",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261129-204218.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261129-204218.preview.mp4"
-  },
   {
    "id": "yo-music-20261130-141610",
    "platform": "youtube",
@@ -301,66 +169,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-30T19:29:37.362353+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-30T19:30:20.287667+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-30T19:30:33.311568+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-11-30T23:33:53.046851+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
-   "at": "2026-11-30T23:42:15.485271+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: no clips of a single star player for sports"
-  },
-  {
-   "at": "2026-11-30T23:43:55.437140+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-30T23:44:27.610348+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-30T23:44:52.227515+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-30T23:45:08.177040+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-30T23:45:23.656804+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
    "at": "2026-11-30T23:45:39.433636+05:30",
    "platform": "instagram",
    "category": "anime",
@@ -389,6 +197,66 @@
    "platform": "instagram",
    "category": "music",
    "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-01T00:12:19.532472+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T00:22:19.571755+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T00:23:38.272291+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-12-01T00:30:16.455622+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T00:30:48.140402+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T00:31:39.552792+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-12-01T00:31:50.045787+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-01T00:31:58.858220+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-12-01T00:32:13.378271+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-01T00:32:29.205303+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
   }
  ],
  "pattern_history": [
@@ -497,7 +365,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
-  "age_hours": 11.5,
+  "age_hours": 12.3,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -515,6 +383,6 @@
    "podcast": 1
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 11h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
