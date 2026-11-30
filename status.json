@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:25:58.322887+05:30",
+ "updated": "2026-11-30T07:32:19.826586+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -556,54 +556,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-30T02:56:41.797934+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-11-30T02:57:43.050257+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-30T02:58:35.860991+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-30T02:59:17.586127+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-30T02:59:59.402852+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-30T03:00:42.545172+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-30T03:09:01.690505+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-11-30T05:15:55.466283+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-11-30T05:16:22.149141+05:30",
    "platform": "youtube",
    "category": "gaming",
@@ -641,6 +593,54 @@
   },
   {
    "at": "2026-11-30T05:23:40.900112+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T07:14:00.360609+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T07:17:46.185753+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-30T07:19:33.140583+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T07:20:40.951445+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T07:21:23.102421+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T07:22:18.978593+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T07:23:29.239150+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T07:31:56.700519+05:30",
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
@@ -738,7 +738,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-29T00:18:03.675906+05:30",
-  "age_hours": 29.1,
+  "age_hours": 31.2,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -754,7 +754,7 @@
    "comedy": 9
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 29h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 31h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)"
