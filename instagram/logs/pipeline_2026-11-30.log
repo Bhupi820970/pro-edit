@@ -1,82 +1,149 @@
-[2026-11-30 09:29:12 IST] pull-sources: +108 clips, 39 accepted / 69 unvetted listed, 7.2 GB local
-[2026-11-30 09:29:15 IST] === in-dc-20261130-092915: platform=instagram category=dc format=shorts seed=209311816
-[2026-11-30 09:29:26 IST] x search failed: DC official clip scene full scene ROR: Unsupported URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DDC%2Bofficial%2Bclip%2Bscene%2Bfull%2Bscene&mode=login
-[2026-11-30 09:29:28 IST] x search failed: The Batman official clip Warner Bros full scene RL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DThe%2BBatman%2Bofficial%2Bclip%2BWarner%2BBros%2Bfull%2Bscene&mode=login
-[2026-11-30 09:30:44 IST] gemini key1/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-11-30 09:30:44 IST] gemini key1/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-11-30 09:30:45 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 09:32:00 IST] gemini key3/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-11-30 09:32:00 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
-[2026-11-30 09:32:00 IST] gemini key3/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-11-30 09:33:13 IST] content thin for dc (1/3) -> fallback search (13 candidates)
-[2026-11-30 09:33:13 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for dc, need 2
-[2026-11-30 09:33:15 IST] category dc: no usable sources -> fallback to gta
-[2026-11-30 09:33:15 IST] attempt 1 FAIL in 240s: gather=240s
-[2026-11-30 09:33:15 IST] === in-romance-20261130-093315: platform=instagram category=romance format=shorts seed=135944002
-[2026-11-30 09:33:34 IST] x search failed: official romance movie clip scene full scene ted URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Bromance%2Bmovie%2Bclip%2Bscene%2Bfull%2Bscene&mode=login
-[2026-11-30 09:33:36 IST] x search failed: official romantic scene clip studio full scene d URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Bromantic%2Bscene%2Bclip%2Bstudio%2Bfull%2Bscene&mode=login
-[2026-11-30 09:34:50 IST] content thin for romance (1/4) -> fallback search (15 candidates)
-[2026-11-30 09:34:50 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for romance, need 2
-[2026-11-30 09:34:51 IST] category romance: no usable sources -> fallback to movie
-[2026-11-30 09:34:51 IST] attempt 2 FAIL in 97s: gather=97s
-[2026-11-30 09:34:51 IST] === in-gta-20261130-093451: platform=instagram category=gta format=shorts seed=961049078
-[2026-11-30 09:35:08 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-[2026-11-30 09:35:20 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 09:35:20 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 09:35:23 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-[2026-11-30 09:35:34 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 09:35:34 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 09:35:37 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-[2026-11-30 09:35:48 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 09:35:48 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 09:35:52 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] Cm8CkXhPcrE: Sign in to confirm you’re not a bot. Use --cookies-from-browser or --cookies for the authentication. See  https://github.com/yt-dl
-[2026-11-30 09:36:03 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] Cm8CkXhPcrE: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-11-30 09:36:03 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-11-30 09:36:03 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
-[2026-11-30 09:36:36 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-11-30 09:37:51 IST] gemini key4/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-11-30 09:37:51 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-11-30 09:39:06 IST] gemini key5/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-11-30 09:39:06 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
-[2026-11-30 09:39:06 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-11-30 09:39:06 IST] gemini discovery failed: all Gemini keys/models failed: key3/gemma-4-26b-a4b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key4/gemma-4-26b-a4b-it: 599 The read
-[2026-11-30 09:39:06 IST] content thin for gta (0/6) -> fallback search (10 candidates)
-[2026-11-30 09:39:06 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
-[2026-11-30 09:39:06 IST] category gta: no usable sources -> fallback to sports
-[2026-11-30 09:39:06 IST] attempt 3 FAIL in 255s: gather=255s
-[2026-11-30 09:39:06 IST] === in-movie-20261130-093906: platform=instagram category=movie format=shorts seed=778680922
-[2026-11-30 09:39:34 IST] x search failed: official action movie clip Sony Pictures full scene https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Baction%2Bmovie%2Bclip%2BSony%2BPictures%2Bfull%2Bscene&mode=login
-[2026-11-30 09:39:36 IST] x search failed: official car chase scene clip Universal Pictures full scene com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Bcar%2Bchase%2Bscene%2Bclip%2BUniversal%2BPictures%2Bfull%2Bscene&mode=login
-[2026-11-30 09:39:38 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 09:39:38 IST] content thin for movie (1/4) -> fallback search (10 candidates)
-[2026-11-30 09:39:38 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
-[2026-11-30 09:39:39 IST] category movie: no usable sources -> fallback to sports
-[2026-11-30 09:39:39 IST] attempt 4 FAIL in 32s: gather=32s
-[2026-11-30 09:39:39 IST] === in-sports-20261130-093939: platform=instagram category=sports format=shorts seed=908895280
-[2026-11-30 09:40:26 IST] x search failed: LeBron James official interview NBA Lakers full scene tps://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DLeBron%2BJames%2Bofficial%2Binterview%2BNBA%2BLakers%2Bfull%2Bscene&mode=login
-[2026-11-30 09:40:29 IST] x search failed: LeBron James official highlights NBA no commentary full scene m/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DLeBron%2BJames%2Bofficial%2Bhighlights%2BNBA%2Bno%2Bcommentary%2Bfull%2Bscene&mode=login
-[2026-11-30 09:40:29 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 09:40:29 IST] content thin for sports (0/3) -> fallback search (2 candidates)
-[2026-11-30 09:40:29 IST] sports: no candidate names a star player (fallback)
-[2026-11-30 09:40:29 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single star player for sports
-[2026-11-30 09:40:29 IST] category sports: no usable sources -> fallback to celebrity
-[2026-11-30 09:40:29 IST] attempt 5 FAIL in 50s: gather=50s
-[2026-11-30 09:40:29 IST] === in-anime-20261130-094029: platform=instagram category=anime format=shorts seed=51806611
-[2026-11-30 09:40:40 IST] x search failed: Crunchyroll official clip anime scene full scene URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DCrunchyroll%2Bofficial%2Bclip%2Banime%2Bscene%2Bfull%2Bscene&mode=login
-[2026-11-30 09:40:42 IST] x search failed: Toei Animation official clip full scene nsupported URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DToei%2BAnimation%2Bofficial%2Bclip%2Bfull%2Bscene&mode=login
-[2026-11-30 09:40:43 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-11-30 09:40:43 IST] content thin for anime (1/3) -> fallback search (11 candidates)
-[2026-11-30 09:40:43 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
-[2026-11-30 09:40:45 IST] category anime: no usable sources -> fallback to music
-[2026-11-30 09:40:45 IST] attempt 6 FAIL in 16s: gather=16s
-[2026-11-30 09:40:45 IST] step totals over 6 attempts: gather=11.5min -> slowest step: gather
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-dc
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-romance
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-gta
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-movie
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-sports
-[2026-11-30 09:40:45 IST] queued box fetch request instagram-202611300940-anime
-[2026-11-30 09:40:50 IST] cleanup sweep: freed 0.0 MB (1 files)
-[2026-11-30 09:40:50 IST] done: 0 made, 6 failed attempts; instagram buffer 0/20 — BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
-[2026-11-30 09:40:54 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 1
-[2026-11-30 09:40:57 IST] vc-ready manifest: 6 videos
+[2026-11-30 09:26:32 IST] pull-sources: +108 clips, 39 accepted / 69 unvetted listed, 7.2 GB local
+[2026-11-30 09:26:34 IST] === in-celebrity-20261130-092634: platform=instagram category=celebrity format=shorts seed=454072078
+[2026-11-30 09:26:58 IST] x search failed: Oscars official acceptance speech moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:27:14 IST] x search failed: GRAMMYs official performance moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:28:20 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:28:21 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:29:00 IST] gemini key3/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:29:15 IST] gemini key4/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:29:16 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:29:16 IST] gemini key6/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:30:16 IST] content thin for celebrity (1/3) -> fallback search (11 candidates)
+[2026-11-30 09:30:16 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2
+[2026-11-30 09:30:17 IST] category celebrity: no usable sources -> fallback to movie
+[2026-11-30 09:30:17 IST] attempt 1 FAIL in 224s: gather=224s
+[2026-11-30 09:30:17 IST] === in-sports-20261130-093017: platform=instagram category=sports format=shorts seed=654978142
+[2026-11-30 09:31:07 IST] x search failed: LeBron James official interview NBA Lakers full scene tps://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DLeBron%2BJames%2Bofficial%2Binterview%2BNBA%2BLakers%2Bfull%2Bscene&mode=login
+[2026-11-30 09:31:10 IST] x search failed: LeBron James official highlights NBA no commentary full scene m/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3DLeBron%2BJames%2Bofficial%2Bhighlights%2BNBA%2Bno%2Bcommentary%2Bfull%2Bscene&mode=login
+[2026-11-30 09:31:13 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] fmYSljB4cmQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:22 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] fmYSljB4cmQ: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:22 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 09:31:25 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] zz_zC7xbhkA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:34 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] zz_zC7xbhkA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:34 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 09:31:37 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] 2mh_ZICm-EU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:46 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] 2mh_ZICm-EU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:46 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 09:31:49 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] IDXnBYDxG1M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:58 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] IDXnBYDxG1M: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:31:58 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 09:32:20 IST] pre-vet REJECT [IDXnBYDxG1M] Lionel Messi speaks to reporters — on-screen text overlay over the footage (titles, handles, hashtags, tickers)
+[2026-11-30 09:32:22 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] AL3d7PMQZ0g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:32:32 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] AL3d7PMQZ0g: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-11-30 09:32:32 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-11-30 09:32:32 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
+[2026-11-30 09:33:47 IST] gemini key9/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-11-30 09:33:47 IST] gemini key9/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-11-30 09:34:15 IST] gemini key10/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:35:20 IST] content thin for sports (0/3) -> fallback search (10 candidates)
+[2026-11-30 09:35:20 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single star player for sports
+[2026-11-30 09:35:20 IST] category sports: no usable sources -> fallback to movie
+[2026-11-30 09:35:20 IST] attempt 2 FAIL in 303s: gather=303s
+[2026-11-30 09:35:20 IST] === in-romance-20261130-093520: platform=instagram category=romance format=shorts seed=966227725
+[2026-11-30 09:35:40 IST] x search failed: official romance movie clip scene full scene ted URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Bromance%2Bmovie%2Bclip%2Bscene%2Bfull%2Bscene&mode=login
+[2026-11-30 09:35:43 IST] x search failed: official romantic scene clip studio full scene d URL: https://x.com/i/jf/onboarding/web?redirect_after_login=%2Fsearch%3Fsrc%3Dtyped_query%26f%3Dvideo%26q%3Dofficial%2Bromantic%2Bscene%2Bclip%2Bstudio%2Bfull%2Bscene&mode=login
+[2026-11-30 09:35:56 IST] gemini key13/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:35:56 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:36:49 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:37:51 IST] content thin for romance (1/4) -> fallback search (20 candidates)
+[2026-11-30 09:37:51 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for romance, need 2
+[2026-11-30 09:37:52 IST] category romance: no usable sources -> fallback to movie
+[2026-11-30 09:37:52 IST] attempt 3 FAIL in 152s: gather=152s
+[2026-11-30 09:37:52 IST] === in-movie-20261130-093752: platform=instagram category=movie format=shorts seed=547096914
+[2026-11-30 09:38:34 IST] x search failed: official action movie clip Sony Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:38:49 IST] x search failed: official car chase scene clip Universal Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:40:05 IST] gemini key4/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-11-30 09:40:05 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
+[2026-11-30 09:40:05 IST] gemini key4/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-11-30 09:40:05 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:40:06 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:40:21 IST] gemini discovery failed: Expecting value: line 1 column 1 (char 0)
+[2026-11-30 09:40:21 IST] content thin for movie (1/4) -> fallback search (10 candidates)
+[2026-11-30 09:40:21 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
+[2026-11-30 09:40:22 IST] category movie: no usable sources -> fallback to gta
+[2026-11-30 09:40:22 IST] attempt 4 FAIL in 151s: gather=151s
+[2026-11-30 09:40:22 IST] === in-gta-20261130-094022: platform=instagram category=gta format=shorts seed=113888033
+[2026-11-30 09:40:37 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:41:52 IST] gemini key8/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-11-30 09:41:52 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-11-30 09:42:46 IST] content thin for gta (0/6) -> fallback search (12 candidates)
+[2026-11-30 09:42:46 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
+[2026-11-30 09:42:47 IST] category gta: no usable sources -> fallback to music
+[2026-11-30 09:42:47 IST] attempt 5 FAIL in 144s: gather=144s
+[2026-11-30 09:42:47 IST] === in-anime-20261130-094247: platform=instagram category=anime format=shorts seed=767783476
+[2026-11-30 09:43:10 IST] x search failed: Crunchyroll official clip anime scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:43:26 IST] x search failed: Toei Animation official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-11-30 09:43:27 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:43:27 IST] gemini key12/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:44:08 IST] gemini key13/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:44:08 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:44:08 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:44:40 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:44:40 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini key9/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:10 IST] gemini discovery failed: all Gemini keys/models failed: key4/gemma-4-26b-a4b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key5/gemma-4-26b-a4b-it: 503 This mod
+[2026-11-30 09:45:10 IST] content thin for anime (1/3) -> fallback search (11 candidates)
+[2026-11-30 09:45:10 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
+[2026-11-30 09:45:11 IST] category anime: no usable sources -> fallback to podcast
+[2026-11-30 09:45:11 IST] attempt 6 FAIL in 145s: gather=145s
+[2026-11-30 09:45:11 IST] step totals over 6 attempts: gather=18.6min -> slowest step: gather
+[2026-11-30 09:45:12 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:12 IST] gemini key12/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:12 IST] gemini key13/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:12 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:13 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:13 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:13 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:13 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:13 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:14 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key7)
+[2026-11-30 09:45:14 IST] queued box fetch request instagram-202611300945-celebrity
+[2026-11-30 09:45:14 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:14 IST] gemini key9/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:15 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key10)
+[2026-11-30 09:45:15 IST] queued box fetch request instagram-202611300945-sports
+[2026-11-30 09:45:15 IST] gemini key12/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:15 IST] gemini key13/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:15 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:16 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key2)
+[2026-11-30 09:45:16 IST] queued box fetch request instagram-202611300945-romance
+[2026-11-30 09:45:16 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:16 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:17 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key5)
+[2026-11-30 09:45:17 IST] queued box fetch request instagram-202611300945-movie
+[2026-11-30 09:45:17 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:17 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-11-30 09:45:17 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:17 IST] gemini: key8|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:17 IST] gemini key9/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:17 IST] gemini: key9|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:17 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:17 IST] gemini: key10|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:17 IST] gemini key12/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:17 IST] gemini: key12|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key13/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key13|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key1|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key2|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key3|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key4|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key5|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] queued box fetch request instagram-202611300945-gta
+[2026-11-30 09:45:18 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key6|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 429 Resource has been exhausted (e.g. check quota).
+[2026-11-30 09:45:18 IST] gemini: key7|gemma-4-26b-a4b-it daily quota hit -> parked until 2026-11-30 13:30 IST
+[2026-11-30 09:45:18 IST] queued box fetch request instagram-202611300945-anime
+[2026-11-30 09:45:24 IST] cleanup sweep: freed 0.0 MB (2 files)
+[2026-11-30 09:45:24 IST] done: 0 made, 6 failed attempts; instagram buffer 0/20 — BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
+[2026-11-30 09:45:25 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
+[2026-11-30 09:45:27 IST] vc-ready manifest: 6 videos
