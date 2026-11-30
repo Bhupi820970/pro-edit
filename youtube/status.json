@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:23:46.935319+05:30",
+ "updated": "2026-11-30T16:24:00.575647+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -367,19 +367,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261130-160000"
-  ],
-  "last_video": {
-   "id": "yo-movie-20261130-160000",
-   "category": "movie",
-   "title": "Club Kid Edit | Gangsta Edit",
-   "at": "2026-11-30T16:23:46.652637+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
   "age_hours": 4.1,
@@ -401,29 +388,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-11-30T16:23:49.927767+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "youtube": {
-    "in_stock": 3,
-    "posted_still_in_stock": 0,
-    "unposted": 3,
-    "unposted_ids": [
-     "yo-movie-20261130-160000",
-     "yo-music-20261129-204218",
-     "yo-music-20261130-141610"
-    ],
-    "posted_total": 20
-   },
-   "instagram": {
-    "in_stock": 0,
-    "posted_still_in_stock": 0,
-    "unposted": 0,
-    "unposted_ids": [],
-    "posted_total": 17
-   }
-  }
  }
 }
