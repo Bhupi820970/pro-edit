@@ -14880,6 +14880,43 @@
    "duration": 43.142676,
    "category": "movie",
    "at": "2026-11-30 10:32"
+  },
+  "X3ndPpS7a2M": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "epic superhero city battle",
+   "summary": "Superman and Lois observe a monster rampaging through the city; the monster fights and steps on civilians; Hawkman and Hawkgirl stand together; a billboard displays a message about Superman.",
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    23.81,
+    82.98,
+    142.16,
+    201.33,
+    260.51,
+    319.68,
+    378.86,
+    438.04,
+    260.51
+   ],
+   "title": "Superman - Clark meets the Justice Gang 🌟 | DC",
+   "channel": "DC",
+   "credit": "DC",
+   "url": "https://www.youtube.com/watch?v=X3ndPpS7a2M",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 476.12517,
+   "category": "dc",
+   "at": "2026-11-30 13:56"
   }
  },
  "videos": [
@@ -52145,6 +52182,54 @@
    "platform": "youtube",
    "category": "gaming",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-30T19:21:39.025573+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T19:22:34.548282+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-30T19:23:36.449646+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T19:24:30.489889+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T19:25:13.598270+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T19:26:37.771162+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T19:27:23.007490+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T19:35:39.049356+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 9.0s, outside 28-50s -> skipped before render"
   }
  ],
  "vet_rules": "no-text-v2"
