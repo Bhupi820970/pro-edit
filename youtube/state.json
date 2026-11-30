@@ -14177,6 +14177,129 @@
    "duration": 953.689977,
    "category": "gta",
    "at": "2026-11-30 05:06"
+  },
+  "-9lP95Qo-I0": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "intense basketball highlights",
+   "summary": "Official NBA highlight reel featuring LeBron James, but contains persistent broadcast score bugs, network logos (TNT, ESPN), and on-screen text overlays throughout most clips.",
+   "reject_reasons": [
+    "Persistent game HUD/score bugs visible in multiple frames",
+    "Network channel logos (TNT, ESPN, NBA) burned into footage",
+    "On-screen text overlays (scores, time, game info) present",
+    "channel_logo",
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 246.5,
+     "end": 246.5,
+     "reason": "Broadcast score bug and TNT logo"
+    },
+    {
+     "start": 349.1,
+     "end": 349.1,
+     "reason": "Broadcast score bug and TNT logo"
+    },
+    {
+     "start": 451.8,
+     "end": 451.8,
+     "reason": "NBA TNT logo overlay"
+    },
+    {
+     "start": 554.4,
+     "end": 554.4,
+     "reason": "Broadcast score bug and TNT logo"
+    },
+    {
+     "start": 759.6,
+     "end": 759.6,
+     "reason": "Broadcast score bug and ESPN logo"
+    },
+    {
+     "start": 451.8,
+     "end": 451.8,
+     "reason": "NBA TNT logo overlay (corner detail sheet)"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    41.28,
+    143.9,
+    246.52,
+    349.13,
+    451.75,
+    554.37,
+    656.99,
+    759.6,
+    451.75
+   ],
+   "title": "LeBron James' Top 40 Career Plays",
+   "channel": "NBA",
+   "credit": "NBA",
+   "url": "https://www.youtube.com/watch?v=-9lP95Qo-I0",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 825.655147,
+   "category": "sports",
+   "at": "2026-11-30 08:47"
+  },
+  "kxlO9wu7LLc": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "serious press conference",
+   "summary": "LeBron James speaks into a microphone at a Lakers media day event against a branded backdrop.",
+   "reject_reasons": [
+    "Persistent channel logo bug in top right corner",
+    "Text overlay '#LAKESHOW' in top left corner",
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 37.3,
+     "end": 685.8,
+     "reason": "Persistent channel logo and text overlay throughout clip"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    37.27,
+    129.93,
+    222.58,
+    315.23,
+    407.88,
+    500.53,
+    593.19,
+    685.84,
+    407.88
+   ],
+   "title": "Media Day: LeBron James",
+   "channel": "Los Angeles Lakers",
+   "credit": "Los Angeles Lakers",
+   "url": "https://www.youtube.com/watch?v=kxlO9wu7LLc",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 745.476644,
+   "category": "sports",
+   "at": "2026-11-30 08:47"
   }
  },
  "videos": [
@@ -51217,6 +51340,72 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 9.6s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T14:04:50.911746+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T14:05:44.194618+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-11-30T14:06:42.202050+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T14:07:30.939395+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T14:08:12.130887+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T14:08:53.662735+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T14:09:35.541926+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T14:17:49.863403+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.0s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T14:22:11.179366+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T14:25:26.681019+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-11-30T14:28:38.815886+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
   }
  ],
  "vet_rules": "no-text-v2"
