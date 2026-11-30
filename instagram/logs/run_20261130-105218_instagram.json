@@ -1,0 +1,293 @@
+{
+ "platform": "instagram",
+ "made": [],
+ "failures": [
+  "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2",
+  "CategoryUnavailable: no clips of a single star player for sports",
+  "CategoryUnavailable: only 0 clean sources for gta",
+  "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for series, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2",
+  "CategoryUnavailable: only 1 clean sources for music",
+  "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2",
+  "CategoryUnavailable: only 0 clean sources for podcast",
+  "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2",
+  "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "romance",
+   "ok": false,
+   "timings": {
+    "gather": 116.5,
+    "total": 116.5
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "sports",
+   "ok": false,
+   "timings": {
+    "gather": 244.9,
+    "total": 244.9
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "gta",
+   "ok": false,
+   "timings": {
+    "gather": 223.5,
+    "total": 223.5
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 61.6,
+    "total": 61.6
+   }
+  },
+  {
+   "attempt": 5,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 43.6,
+    "total": 43.6
+   }
+  },
+  {
+   "attempt": 6,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 52.5,
+    "total": 52.5
+   }
+  },
+  {
+   "attempt": 7,
+   "category": "comedy",
+   "ok": false,
+   "timings": {
+    "gather": 41.6,
+    "total": 41.6
+   }
+  },
+  {
+   "attempt": 8,
+   "category": "music",
+   "ok": false,
+   "timings": {
+    "gather": 14.2,
+    "total": 14.2
+   }
+  },
+  {
+   "attempt": 9,
+   "category": "marvel",
+   "ok": false,
+   "timings": {
+    "gather": 43.3,
+    "total": 43.3
+   }
+  },
+  {
+   "attempt": 10,
+   "category": "podcast",
+   "ok": false,
+   "timings": {
+    "gather": 45.0,
+    "total": 45.0
+   }
+  },
+  {
+   "attempt": 11,
+   "category": "dc",
+   "ok": false,
+   "timings": {
+    "gather": 43.5,
+    "total": 43.5
+   }
+  },
+  {
+   "attempt": 12,
+   "category": "celebrity",
+   "ok": false,
+   "timings": {
+    "gather": 42.5,
+    "total": 42.5
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 972.7
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 2,
+  "rejected": [
+   {
+    "id": "RPVVkL8jieM",
+    "title": "BREAKING INTO MILLIONAIRE MANSIONS & ROBBING RICH PEOPLE! | GTA 6 THUG LIFE #8",
+    "reasons": [
+     "game HUD / minimap / scoreboard / score bug / live-broadcast graphics",
+     "flag:hud_overlay",
+     "flag:text_overlay",
+     "not editable"
+    ],
+    "via": "box-fetch"
+   },
+   {
+    "id": "l4YIH5BfqhY",
+    "title": "Jackass Plays Hot Ones Wing Pong",
+    "reasons": [
+     "text_overlay",
+     "hud_overlay",
+     "burned_subtitles",
+     "hud_overlay",
+     "text_overlay"
+    ],
+    "via": "box-fetch"
+   }
+  ],
+  "accepted": [],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "romance",
+   "sports",
+   "gta",
+   "movie",
+   "anime",
+   "series",
+   "comedy",
+   "music",
+   "marvel",
+   "podcast",
+   "dc",
+   "celebrity"
+  ],
+  "runner_skipped": 440,
+  "box_clips_used": 8,
+  "failed_ids": [
+   "tlo6BREg53M",
+   "2mh_ZICm-EU",
+   "AL3d7PMQZ0g",
+   "rzhd04I4s2Q"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key1",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key2",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key3",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key4",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key5",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key6",
+   "model": "gemma-4-31b-it",
+   "ok": true,
+   "note": ""
+  },
+  {
+   "key": "key7",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key8",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key9",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key10",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  },
+  {
+   "key": "key12",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "503 This model is currently experiencing high demand. Spikes in demand are usually t"
+  },
+  {
+   "key": "key13",
+   "model": "gemma-4-31b-it",
+   "ok": false,
+   "note": "599 The read operation timed out"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "celebrity",
+  "comedy",
+  "dc",
+  "gta",
+  "marvel",
+  "movie",
+  "music",
+  "podcast",
+  "romance",
+  "series",
+  "sports"
+ ],
+ "quota_blocked": true,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0,
+   "gemma-4-26b-a4b-it": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-11-30 13:30 IST"
+ }
+}

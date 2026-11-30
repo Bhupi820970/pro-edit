@@ -17343,6 +17343,143 @@
    "via": "youtube-search",
    "category": "sports",
    "at": "2026-11-30 04:02"
+  },
+  "RPVVkL8jieM": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "crime heist night",
+   "summary": "The footage is a gameplay recording of GTA 6, featuring a character robbing a mansion. However, it is heavily cluttered with game HUD elements, including a minimap, health/stamina bars, weapon icons, ammo counts, and detailed vehicle information overlays, making it unsuitable for a clean edit.",
+   "reject_reasons": [
+    "game HUD / minimap / scoreboard / score bug / live-broadcast graphics",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 47.7,
+     "end": 47.7,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 166.2,
+     "end": 166.2,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 284.7,
+     "end": 284.7,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 403.3,
+     "end": 403.3,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 521.8,
+     "end": 521.8,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 640.3,
+     "end": 640.3,
+     "reason": "end card/HUD"
+    },
+    {
+     "start": 758.9,
+     "end": 758.9,
+     "reason": "HUD overlay"
+    },
+    {
+     "start": 877.4,
+     "end": 877.4,
+     "reason": "HUD overlay"
+    }
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    47.68,
+    166.21,
+    284.74,
+    403.27,
+    521.8,
+    640.33,
+    758.86,
+    877.39,
+    521.8
+   ],
+   "title": "BREAKING INTO MILLIONAIRE MANSIONS & ROBBING RICH PEOPLE! | GTA 6 THUG LIFE #8",
+   "channel": "XpertThief",
+   "credit": "XpertThief",
+   "url": "https://www.youtube.com/watch?v=RPVVkL8jieM",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 953.689977,
+   "category": "gta",
+   "at": "2026-11-30 05:12"
+  },
+  "l4YIH5BfqhY": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": true,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "chaotic wing pong game",
+   "summary": "Jackass cast members play Hot Ones Wing Pong, eating wings and reacting to the heat.",
+   "reject_reasons": [
+    "text_overlay",
+    "hud_overlay",
+    "burned_subtitles",
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 38.8,
+     "end": 39.5,
+     "reason": "score bug graphic 10/10"
+    },
+    {
+     "start": 327.0,
+     "end": 328.5,
+     "reason": "burned text overlay RUPTURED TESTICLE"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    38.77,
+    135.14,
+    231.51,
+    327.88,
+    424.25,
+    520.61,
+    616.98,
+    713.35,
+    424.25
+   ],
+   "title": "Jackass Plays Hot Ones Wing Pong",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=l4YIH5BfqhY",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 775.383946,
+   "category": "podcast",
+   "at": "2026-11-30 05:20"
   }
  },
  "videos": [
@@ -62133,6 +62270,78 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T10:37:51.569859+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-30T10:41:57.829767+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-30T10:45:41.318271+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T10:46:41.402706+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T10:47:25.094462+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T10:48:17.661087+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T10:48:59.168646+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-30T10:49:13.416824+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 1 clean sources for music"
+  },
+  {
+   "at": "2026-11-30T10:49:56.751789+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T10:50:43.114783+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-30T10:51:25.088537+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T10:52:07.892334+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
   }
  ],
  "vet_rules": "no-text-v2"
