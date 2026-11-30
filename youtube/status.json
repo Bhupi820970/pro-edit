@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:50:29.231854+05:30",
+ "updated": "2026-12-01T00:20:55.235751+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -8,7 +8,7 @@
    "ready": 1,
    "target": 20,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     5,
     6
@@ -173,54 +173,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-11-30T19:22:34.548282+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-11-30T19:23:36.449646+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-30T19:24:30.489889+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-11-30T19:25:13.598270+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-11-30T19:26:37.771162+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-30T19:27:23.007490+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-30T19:35:39.049356+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 9.0s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-11-30T23:39:27.964094+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-11-30T23:40:21.499026+05:30",
    "platform": "youtube",
    "category": "gaming",
@@ -261,6 +213,54 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.0s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-01T00:08:56.923852+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T00:09:50.415485+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-01T00:10:50.428236+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T00:11:38.940120+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-01T00:12:20.654614+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T00:13:02.592385+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-01T00:13:45.384481+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T00:20:45.011210+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 9.7s, outside 28-50s -> skipped before render"
   }
  ],
  "pattern_history": [
@@ -369,7 +369,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
-  "age_hours": 11.6,
+  "age_hours": 12.1,
   "healthy": false,
   "pool": {
    "gta": 1,
