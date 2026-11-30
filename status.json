@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T14:41:28.680070+05:30",
+ "updated": "2026-11-30T16:05:55.820908+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,7 +14,7 @@
    "message": "BACKUP LOW: refill youtube (1/20 ready)"
   },
   "instagram": {
-   "ready": 1,
+   "ready": 0,
    "target": 20,
    "warning": true,
    "produced_today": 1,
@@ -22,7 +22,7 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (1/20 ready)"
+   "message": "BACKUP LOW: refill instagram (0/20 ready)"
   }
  },
  "ready": [
@@ -291,142 +291,6 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261129-204218.preview.mp4"
   },
   {
-   "id": "in-music-20261130-141610",
-   "platform": "instagram",
-   "category": "music",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-11-30T14:38:58.333529+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-music-20261130-141610.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-music-20261130-141610.mp4",
-   "preview_mb": 22.0,
-   "size_mb": 148.6,
-   "title": "2026 VMAs Edit | Break My Soul Edit",
-   "hook": "WRONG PERSON TO TEST",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Break My Soul\" – Beyoncé (original recording)\n🔗 Official audio: https://soundcloud.com/beyonce/break_my_soul\n🎧 Spotify: https://open.spotify.com/search/Beyonc%C3%A9%20Break%20My%20Soul\n🎬 Footage: MTV – \"Raye Performs \"I Will Overcome.\" / \"WHERE IS MY HUSBAND!\" | 2026 VMAs\"; MTV – \"Sienna Spiro Performs \"Great Expectation\" | 2026 VMAs\"; BBC Radio 1 – \"WILLOW in the Radio 1 Live Lounge - Circles, Unconditional and 1 Thing (Amerie cover)\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Music #Singer #LivePerformance #Artist",
-   "hashtags": [
-    "Music",
-    "Singer",
-    "LivePerformance",
-    "Artist"
-   ],
-   "song": {
-    "title": "Break My Soul",
-    "artist": "Beyoncé",
-    "url": "https://soundcloud.com/beyonce/break_my_soul",
-    "official_channel": "Beyoncé",
-    "spotify_search": "https://open.spotify.com/search/Beyonc%C3%A9%20Break%20My%20Soul"
-   },
-   "song_credit": "\"Break My Soul\" – Beyoncé",
-   "pattern": {
-    "id": "P06",
-    "name": "Close + nudge to centre"
-   },
-   "captions": [
-    "WHEN THIS WICKED",
-    "WORLD WANTS TO",
-    "WHISPER YOU",
-    "CANNOT",
-    "YOU WON'T BE",
-    "YOU WILL NOT",
-    "THAT TELLS YOU",
-    "TO SHUT UP",
-    "AND GO SLEEP",
-    "THIS IS MY"
-   ],
-   "duration": 38.7,
-   "sources": [
-    {
-     "id": "iOpesuAYbcw",
-     "src_id": "iOpesuAYbcw",
-     "path": "/mnt/ph/instagram/sources/iOpesuAYbcw.mkv",
-     "title": "Raye Performs \"I Will Overcome.\" / \"WHERE IS MY HUSBAND!\" | 2026 VMAs",
-     "credit": "MTV",
-     "url": "https://www.youtube.com/watch?v=iOpesuAYbcw"
-    },
-    {
-     "id": "X-t25t35x9s",
-     "src_id": "X-t25t35x9s",
-     "path": "/mnt/ph/instagram/sources/X-t25t35x9s.mp4",
-     "title": "Sienna Spiro Performs \"Great Expectation\" | 2026 VMAs",
-     "credit": "MTV",
-     "url": "https://www.youtube.com/watch?v=X-t25t35x9s"
-    },
-    {
-     "id": "Ji7g_Bks7Xc_c01",
-     "src_id": "Ji7g_Bks7Xc",
-     "path": "/mnt/ph/instagram/sources/chunks/Ji7g_Bks7Xc_c01.mkv",
-     "title": "WILLOW in the Radio 1 Live Lounge - Circles, Unconditional and 1 Thing (Amerie cover)",
-     "credit": "BBC Radio 1",
-     "url": "https://www.youtube.com/watch?v=Ji7g_Bks7Xc"
-    },
-    {
-     "id": "Ji7g_Bks7Xc_c02",
-     "src_id": "Ji7g_Bks7Xc",
-     "path": "/mnt/ph/instagram/sources/chunks/Ji7g_Bks7Xc_c02.mkv",
-     "title": "WILLOW in the Radio 1 Live Lounge - Circles, Unconditional and 1 Thing (Amerie cover)",
-     "credit": "BBC Radio 1",
-     "url": "https://www.youtube.com/watch?v=Ji7g_Bks7Xc"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.7
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -10.1
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 10
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 63.6,
-    "song": 49.6,
-    "beats": 12.1,
-    "scan_plan": 369.5,
-    "render": 536.7,
-    "gemini_meta": 28.4,
-    "shorts_9x16": 236.0,
-    "qa": 12.7,
-    "preview": 59.4
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261130-141610.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261130-141610.preview.mp4"
-  },
-  {
    "id": "yo-music-20261130-141610",
    "platform": "youtube",
    "category": "music",
@@ -657,78 +521,6 @@
    "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
   },
   {
-   "at": "2026-11-30T11:12:27.588512+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-11-30T11:13:08.229789+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-30T11:13:18.590336+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-11-30T11:13:59.164187+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-11-30T11:14:12.447402+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 1 clean sources for music"
-  },
-  {
-   "at": "2026-11-30T14:01:00.185639+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-11-30T14:04:39.503063+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
-   "at": "2026-11-30T14:09:28.147544+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-11-30T14:11:48.294970+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: no clips of a single star player for sports"
-  },
-  {
-   "at": "2026-11-30T14:12:29.895820+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-11-30T14:13:11.115276+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-11-30T14:14:03.512731+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
    "at": "2026-11-30T14:14:45.895542+05:30",
    "platform": "instagram",
    "category": "marvel",
@@ -745,6 +537,78 @@
    "platform": "instagram",
    "category": "celebrity",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-30T15:53:42.508797+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-11-30T15:58:36.238175+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-11-30T15:59:54.278671+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-11-30T16:00:53.395652+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-11-30T16:01:34.054701+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-11-30T16:01:44.519208+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-11-30T16:02:34.732867+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-11-30T16:03:17.316699+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-11-30T16:03:59.449382+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-11-30T16:04:41.769212+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-11-30T16:05:24.821772+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-11-30T16:05:36.856000+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "box_fetcher": {
@@ -770,5 +634,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (1/20 ready)"
+ "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)"
 }
