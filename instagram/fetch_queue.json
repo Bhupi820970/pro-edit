@@ -1,23 +1,11 @@
 {
  "requests": [
   {
-   "id": "instagram-202612011214-movie",
-   "category": "movie",
-   "limit": 3,
-   "at": "2026-12-01T12:14:01.421943+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "official action movie clip Sony Pictures",
-    "official car chase scene clip Universal Pictures"
-   ],
-   "links": []
-  },
-  {
-   "id": "instagram-202612011214-gta",
+   "id": "instagram-202612011410-gta",
    "category": "gta",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.422100+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.034499+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "Grand Theft Auto V Official Gameplay Video Rockstar Games",
     "GTA Online official gameplay Rockstar Games"
@@ -25,11 +13,23 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-romance",
+   "id": "instagram-202612011410-movie",
+   "category": "movie",
+   "limit": 3,
+   "at": "2026-12-01T14:10:44.034590+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
+   "queries": [
+    "official action movie clip Sony Pictures",
+    "official car chase scene clip Universal Pictures"
+   ],
+   "links": []
+  },
+  {
+   "id": "instagram-202612011410-romance",
    "category": "romance",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.422245+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.034688+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "official romance movie clip scene",
     "official romantic scene clip studio"
@@ -37,11 +37,11 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-sports",
+   "id": "instagram-202612011410-sports",
    "category": "sports",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.422374+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.034776+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "LeBron James official interview NBA Lakers",
     "LeBron James official highlights NBA no commentary"
@@ -49,47 +49,11 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-series",
-   "category": "series",
-   "limit": 3,
-   "at": "2026-12-01T12:14:01.422493+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "official series clip Netflix",
-    "official scene clip Netflix"
-   ],
-   "links": []
-  },
-  {
-   "id": "instagram-202612011214-anime",
-   "category": "anime",
-   "limit": 3,
-   "at": "2026-12-01T12:14:01.422595+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "Crunchyroll official clip anime scene",
-    "Toei Animation official clip"
-   ],
-   "links": []
-  },
-  {
-   "id": "instagram-202612011214-celebrity",
-   "category": "celebrity",
-   "limit": 3,
-   "at": "2026-12-01T12:14:01.422732+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "Oscars official acceptance speech moment",
-    "GRAMMYs official performance moment"
-   ],
-   "links": []
-  },
-  {
-   "id": "instagram-202612011214-marvel",
+   "id": "instagram-202612011410-marvel",
    "category": "marvel",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.422834+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.034863+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "Marvel Studios official clip scene",
     "Marvel Entertainment official clip"
@@ -97,11 +61,11 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-comedy",
+   "id": "instagram-202612011410-comedy",
    "category": "comedy",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.422940+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.034948+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "Tonight Show Jimmy Fallon official funny moment",
     "Jimmy Kimmel Live official funny clip"
@@ -109,11 +73,47 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-music",
+   "id": "instagram-202612011410-series",
+   "category": "series",
+   "limit": 3,
+   "at": "2026-12-01T14:10:44.035032+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
+   "queries": [
+    "official series clip Netflix",
+    "official scene clip Netflix"
+   ],
+   "links": []
+  },
+  {
+   "id": "instagram-202612011410-dc",
+   "category": "dc",
+   "limit": 3,
+   "at": "2026-12-01T14:10:44.035115+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
+   "queries": [
+    "DC official clip scene",
+    "The Batman official clip Warner Bros"
+   ],
+   "links": []
+  },
+  {
+   "id": "instagram-202612011410-celebrity",
+   "category": "celebrity",
+   "limit": 3,
+   "at": "2026-12-01T14:10:44.035199+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
+   "queries": [
+    "Oscars official acceptance speech moment",
+    "GRAMMYs official performance moment"
+   ],
+   "links": []
+  },
+  {
+   "id": "instagram-202612011410-music",
    "category": "music",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.423038+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.035306+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "NPR Tiny Desk concert official",
     "BBC Radio 1 Live Lounge official performance"
@@ -121,11 +121,11 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-podcast",
+   "id": "instagram-202612011410-podcast",
    "category": "podcast",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.423132+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.035392+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
     "JRE clips official podcast",
     "Hot Ones official celebrity interview"
@@ -133,17 +133,17 @@
    "links": []
   },
   {
-   "id": "instagram-202612011214-dc",
-   "category": "dc",
+   "id": "instagram-202612011410-anime",
+   "category": "anime",
    "limit": 3,
-   "at": "2026-12-01T12:14:01.423226+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-01T14:10:44.035475+05:30",
+   "reason": "thin=True download_failed=5 bot_checks=4",
    "queries": [
-    "DC official clip scene",
-    "The Batman official clip Warner Bros"
+    "Crunchyroll official clip anime scene",
+    "Toei Animation official clip"
    ],
    "links": []
   }
  ],
- "updated": "2026-12-01T12:14:01.423314+05:30"
+ "updated": "2026-12-01T14:10:44.035553+05:30"
 }
