@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:11:00.615467+05:30",
+ "updated": "2026-12-01T18:35:27.759188+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -30,24 +30,6 @@
  "ready": [],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-01T12:13:09.878487+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 1 clean sources for music"
-  },
-  {
-   "at": "2026-12-01T12:13:19.991760+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-12-01T12:13:59.896604+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
   {
    "at": "2026-12-01T14:02:40.642077+05:30",
    "platform": "instagram",
@@ -119,6 +101,24 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T18:12:20.573221+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:22:20.614022+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:32:20.657011+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -227,7 +227,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
-  "age_hours": 25.9,
+  "age_hours": 30.3,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -245,6 +245,6 @@
    "podcast": 1
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 26h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 30h: check the box crontab entry for box/fetch_sources.sh"
  }
 }

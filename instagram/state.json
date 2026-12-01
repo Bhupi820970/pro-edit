@@ -18154,6 +18154,24 @@
    "duration": 145.668,
    "category": "music",
    "at": "2026-12-01 06:43"
+  },
+  "9idTiJFgIuk": {
+   "accept": false,
+   "reject_reasons": [
+    "FIFA logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "10-Minute Match | Messi Meets Vozinha | Argentina v Cabo Verde | 2026 World Cup",
+   "channel": "FIFA",
+   "credit": "FIFA",
+   "url": "https://www.youtube.com/watch?v=9idTiJFgIuk",
+   "via": "official-channel",
+   "category": "sports",
+   "at": "2026-12-01 12:41"
   }
  },
  "videos": [
@@ -56999,6 +57017,16 @@
    ],
    "vet_via": "preview",
    "at": "2026-11-30 23:03"
+  },
+  "9idTiJFgIuk": {
+   "accept": false,
+   "reject_reasons": [
+    "FIFA logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-01 12:41"
   }
  },
  "failures": [
@@ -63673,6 +63701,24 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T18:12:20.573221+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:22:20.614022+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:32:20.657011+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2"
