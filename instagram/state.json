@@ -17869,6 +17869,291 @@
    "via": "youtube-search",
    "category": "sports",
    "at": "2026-11-30 23:03"
+  },
+  "U9wGWnT_nbY": {
+   "accept": false,
+   "official_quality": false,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": true,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "competitive youth soccer",
+   "summary": "Al Nassr U-17 vs Al Ittihad match highlights featuring persistent broadcast scoreboard graphics, a channel watermark, and burned-in text overlays.",
+   "reject_reasons": [
+    "Persistent live-broadcast scoreboard/HUD in top-left corner",
+    "Channel watermark 'KNARTY' visible on pitch",
+    "Burned-in text overlays ('LIKE FATHER, LIKE SON!', 'WE SO LUCKY! (NO FAUL)')",
+    "watermark",
+    "channel_logo",
+    "burned_subtitles",
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 35.3,
+     "end": 35.3,
+     "reason": "scoreboard HUD and watermark"
+    },
+    {
+     "start": 122.9,
+     "end": 122.9,
+     "reason": "scoreboard HUD and watermark"
+    },
+    {
+     "start": 210.5,
+     "end": 210.5,
+     "reason": "scoreboard HUD and watermark"
+    },
+    {
+     "start": 298.2,
+     "end": 298.2,
+     "reason": "burned-in text overlay and watermark"
+    },
+    {
+     "start": 385.8,
+     "end": 385.8,
+     "reason": "scoreboard HUD and watermark"
+    },
+    {
+     "start": 473.5,
+     "end": 473.5,
+     "reason": "burned-in text overlay and watermark"
+    },
+    {
+     "start": 561.1,
+     "end": 561.1,
+     "reason": "scoreboard HUD and watermark"
+    },
+    {
+     "start": 648.8,
+     "end": 648.8,
+     "reason": "scoreboard HUD and watermark"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    35.26,
+    122.9,
+    210.55,
+    298.19,
+    385.84,
+    473.48,
+    561.13,
+    648.77,
+    385.84
+   ],
+   "title": "Cristiano Ronaldo Jr. 2 AMAZING Goals for Al Nassr U-17 vs Al Ittihad | All Goals & Highlights 🤯💛",
+   "channel": "knarty",
+   "credit": "knarty",
+   "url": "https://www.youtube.com/watch?v=U9wGWnT_nbY",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 705.188,
+   "category": "sports",
+   "at": "2026-12-01 06:37"
+  },
+  "kBV3PvdHrDw": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": true,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "energetic anime opening",
+   "summary": "Digimon Adventure opening theme sequence featuring title cards, Digimon battles, and character shots.",
+   "reject_reasons": [
+    "Content is an opening theme/promo sequence",
+    "Burned-in title text overlays",
+    "burned_subtitles",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 4.5,
+     "end": 5.1,
+     "reason": "burned-in title text 'adventure'"
+    },
+    {
+     "start": 16.3,
+     "end": 16.9,
+     "reason": "title logo card"
+    },
+    {
+     "start": 51.7,
+     "end": 52.3,
+     "reason": "digital text effects overlay"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    4.75,
+    16.57,
+    28.39,
+    40.21,
+    52.03,
+    63.84,
+    75.66,
+    87.48,
+    52.03
+   ],
+   "title": "Digimon Adventure (1999) | OP Theme | Toei Animation",
+   "channel": "Toei Animation",
+   "credit": "Toei Animation",
+   "url": "https://www.youtube.com/watch?v=kBV3PvdHrDw",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 95.085714,
+   "category": "anime",
+   "at": "2026-12-01 06:39"
+  },
+  "F-SqkRHdumU": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": false,
+   "mood": "intense live performance",
+   "summary": "Royal Blood performs 'Ten Over Ten' in the BBC Radio 1 Live Lounge, with shots of bass guitar, vocals, and drums.",
+   "reject_reasons": [
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 61.1,
+     "end": 62.1,
+     "reason": "background graphic/text on set"
+    },
+    {
+     "start": 137.5,
+     "end": 138.5,
+     "reason": "channel logo on drum shield"
+    },
+    {
+     "start": 188.4,
+     "end": 189.4,
+     "reason": "channel logo on drum shield"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    10.24,
+    35.7,
+    61.15,
+    86.6,
+    112.06,
+    137.51,
+    162.97,
+    188.42,
+    112.06
+   ],
+   "title": "Royal Blood - Ten Over Ten in the Live Lounge",
+   "channel": "BBC Radio 1",
+   "credit": "BBC Radio 1",
+   "url": "https://www.youtube.com/watch?v=F-SqkRHdumU",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 204.808,
+   "category": "music",
+   "at": "2026-12-01 06:42"
+  },
+  "scb7b1jqlXk": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": false,
+   "mood": "emotional stage tribute",
+   "summary": "Kacey Musgraves performs Dolly Parton's 'I Will Always Love You' at the 2026 VMAs, with a large screen displaying Dolly Parton beside her.",
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    10.22,
+    35.64,
+    61.05,
+    86.47,
+    111.88,
+    137.3,
+    162.71,
+    188.13,
+    111.88
+   ],
+   "title": "Kacey Musgraves Performs Dolly Parton Tribute: \"I Will Always Love You\" | 2026 VMAs",
+   "channel": "MTV",
+   "credit": "MTV",
+   "url": "https://www.youtube.com/watch?v=scb7b1jqlXk",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 204.488,
+   "category": "music",
+   "at": "2026-12-01 06:42"
+  },
+  "KTUYmlg3WVU": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "intense red-lit performance",
+   "summary": "Royal Blood performs Dark Red in the Radio 1 Live Lounge, featuring close-ups of the singer and drummer.",
+   "reject_reasons": [
+    "Persistent channel logo/text 'RADIO 1 LIVE LOUNGE' visible on screen in multiple frames.",
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 97.8,
+     "end": 115.9,
+     "reason": "Radio 1 Live Lounge logo visible on screen"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    7.28,
+    25.39,
+    43.49,
+    61.6,
+    79.7,
+    97.81,
+    115.91,
+    134.01,
+    79.7
+   ],
+   "title": "Royal Blood cover Dark Red by Steve Lacy in the Radio 1 Live Lounge",
+   "channel": "BBC Radio 1",
+   "credit": "BBC Radio 1",
+   "url": "https://www.youtube.com/watch?v=KTUYmlg3WVU",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 145.668,
+   "category": "music",
+   "at": "2026-12-01 06:43"
   }
  },
  "videos": [
@@ -63244,6 +63529,78 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T11:54:56.850776+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T12:04:32.175619+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T12:05:21.630545+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-12-01T12:07:13.614535+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-12-01T12:08:05.222927+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-01T12:09:11.972301+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T12:09:54.054962+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-01T12:10:36.916409+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T12:11:16.365038+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-12-01T12:13:09.878487+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 1 clean sources for music"
+  },
+  {
+   "at": "2026-12-01T12:13:19.991760+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-12-01T12:13:59.896604+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
   }
  ],
  "vet_rules": "no-text-v2"
