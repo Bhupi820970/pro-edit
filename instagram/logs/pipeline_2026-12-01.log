@@ -1,161 +1,353 @@
-[2026-12-01 11:51:07 IST] pull-sources: +126 clips, 42 accepted / 84 unvetted listed, 9.2 GB local
-[2026-12-01 11:51:23 IST] === in-movie-20261201-115123: platform=instagram category=movie format=shorts seed=271034443
-[2026-12-01 11:52:06 IST] x search failed: official action movie clip Sony Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 11:52:22 IST] x search failed: official car chase scene clip Universal Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 11:52:28 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:52:38 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:52:56 IST] gemini key3/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:53:49 IST] gemini key4/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:54:21 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:54:56 IST] gemini discovery failed: Expecting value: line 1 column 1 (char 0)
-[2026-12-01 11:54:56 IST] content thin for movie (1/4) -> fallback search (10 candidates)
-[2026-12-01 11:54:56 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
-[2026-12-01 11:54:57 IST] category movie: no usable sources -> fallback to gta
-[2026-12-01 11:54:57 IST] attempt 1 FAIL in 214s: gather=214s
-[2026-12-01 11:54:57 IST] === in-gta-20261201-115457: platform=instagram category=gta format=shorts seed=92274397
-[2026-12-01 11:55:13 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:23 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:23 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-01 11:55:25 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:34 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:34 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-01 11:55:36 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] QYAMp13Yi04: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:46 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] QYAMp13Yi04: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:46 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-01 11:55:48 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] UUmKwJD76GY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:58 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] UUmKwJD76GY: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-01 11:55:58 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-01 11:55:58 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
-[2026-12-01 11:57:13 IST] gemini key7/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-12-01 11:57:13 IST] gemini key7/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-12-01 11:57:32 IST] gemini key8/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:58:11 IST] gemini key9/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:58:43 IST] gemini key10/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:58:57 IST] gemini key12/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 11:59:22 IST] gemini key13/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:00:13 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:00:13 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:01:28 IST] gemini key3/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-12-01 12:01:28 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
-[2026-12-01 12:01:28 IST] gemini key3/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-12-01 12:01:29 IST] gemini key7/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:01:29 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:02:01 IST] gemini key9/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:02:01 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:02:02 IST] gemini key12/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-01 12:03:17 IST] gemini key13/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-12-01 12:03:17 IST] gemini key13/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-12-01 12:04:32 IST] gemini key1/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-12-01 12:04:32 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
-[2026-12-01 12:04:32 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-12-01 12:04:32 IST] gemini discovery failed: all Gemini keys/models failed: key8/gemma-4-26b-a4b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key9/gemma-4-26b-a4b-it: 503 This mod
-[2026-12-01 12:04:32 IST] content thin for gta (0/6) -> fallback search (10 candidates)
-[2026-12-01 12:04:32 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
-[2026-12-01 12:04:32 IST] category gta: no usable sources -> fallback to sports
-[2026-12-01 12:04:32 IST] attempt 2 FAIL in 574s: gather=574s
-[2026-12-01 12:04:32 IST] === in-romance-20261201-120432: platform=instagram category=romance format=shorts seed=19322977
-[2026-12-01 12:05:04 IST] x search failed: official romance movie clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:05:20 IST] x search failed: official romantic scene clip studio full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:05:21 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:05:21 IST] content thin for romance (1/4) -> fallback search (12 candidates)
-[2026-12-01 12:05:21 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for romance, need 2
-[2026-12-01 12:05:22 IST] category romance: no usable sources -> fallback to sports
-[2026-12-01 12:05:22 IST] attempt 3 FAIL in 50s: gather=50s
-[2026-12-01 12:05:22 IST] === in-sports-20261201-120522: platform=instagram category=sports format=shorts seed=872415628
-[2026-12-01 12:06:24 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:06:39 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:07:13 IST] vet U9wGWnT_nbY: backup vision check -> reject
-[2026-12-01 12:07:13 IST] vet REJECT [U9wGWnT_nbY] Cristiano Ronaldo Jr. 2 AMAZING Goals for Al Nassr U-17 vs Al Ittihad  — Persistent live-broadcast scoreboard/HUD in top-left corner; Channel watermark 'KNARTY' visible on pitch; Burned-in text overlays ('LIKE FATHER, LIKE SON!', 'WE SO LUCKY! (NO FAUL)'); watermark; channel_logo; burned_subtitles; hud_overlay; text_overlay
-[2026-12-01 12:07:13 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:07:13 IST] content thin for sports (0/3) -> fallback search (3 candidates)
-[2026-12-01 12:07:13 IST] sports: no candidate names a star player (fallback)
-[2026-12-01 12:07:13 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single star player for sports
-[2026-12-01 12:07:13 IST] category sports: no usable sources -> fallback to comedy
-[2026-12-01 12:07:13 IST] attempt 4 FAIL in 111s: gather=111s
-[2026-12-01 12:07:13 IST] === in-series-20261201-120713: platform=instagram category=series format=shorts seed=387307127
-[2026-12-01 12:07:47 IST] x search failed: official series clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:08:02 IST] x search failed: official scene clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:08:05 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:08:05 IST] content thin for series (1/3) -> fallback search (5 candidates)
-[2026-12-01 12:08:05 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
-[2026-12-01 12:08:06 IST] category series: no usable sources -> fallback to anime
-[2026-12-01 12:08:06 IST] attempt 5 FAIL in 52s: gather=52s
-[2026-12-01 12:08:06 IST] === in-anime-20261201-120806: platform=instagram category=anime format=shorts seed=478393316
-[2026-12-01 12:08:30 IST] x search failed: Crunchyroll official clip anime scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:08:46 IST] x search failed: Toei Animation official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:09:10 IST] vet kBV3PvdHrDw: backup vision check -> reject
-[2026-12-01 12:09:10 IST] vet REJECT [kBV3PvdHrDw] Digimon Adventure (1999) | OP Theme | Toei Animation — Content is an opening theme/promo sequence; Burned-in title text overlays; burned_subtitles; text_overlay
-[2026-12-01 12:09:11 IST] anime: top group had no usable clips -> fell back to 'Oasis: Don't Look Back In Anger'
-[2026-12-01 12:09:11 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:09:11 IST] content thin for anime (1/3) -> fallback search (14 candidates)
-[2026-12-01 12:09:11 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
-[2026-12-01 12:09:13 IST] category anime: no usable sources -> fallback to comedy
-[2026-12-01 12:09:13 IST] attempt 6 FAIL in 67s: gather=67s
-[2026-12-01 12:09:13 IST] === in-celebrity-20261201-120913: platform=instagram category=celebrity format=shorts seed=598241815
-[2026-12-01 12:09:37 IST] x search failed: Oscars official acceptance speech moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:09:52 IST] x search failed: GRAMMYs official performance moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:09:54 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:09:54 IST] content thin for celebrity (1/3) -> fallback search (5 candidates)
-[2026-12-01 12:09:54 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2
-[2026-12-01 12:09:55 IST] category celebrity: no usable sources -> fallback to comedy
-[2026-12-01 12:09:55 IST] attempt 7 FAIL in 42s: gather=42s
-[2026-12-01 12:09:55 IST] === in-marvel-20261201-120955: platform=instagram category=marvel format=shorts seed=925421304
-[2026-12-01 12:10:20 IST] x search failed: Marvel Studios official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:10:35 IST] x search failed: Marvel Entertainment official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:10:36 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:10:36 IST] content thin for marvel (1/3) -> fallback search (10 candidates)
-[2026-12-01 12:10:36 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2
-[2026-12-01 12:10:38 IST] category marvel: no usable sources -> fallback to comedy
-[2026-12-01 12:10:38 IST] attempt 8 FAIL in 43s: gather=43s
-[2026-12-01 12:10:38 IST] === in-comedy-20261201-121038: platform=instagram category=comedy format=shorts seed=56619799
-[2026-12-01 12:10:59 IST] x search failed: Tonight Show Jimmy Fallon official funny moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:11:14 IST] x search failed: Jimmy Kimmel Live official funny clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:11:16 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:11:16 IST] content thin for comedy (2/3) -> fallback search (12 candidates)
-[2026-12-01 12:11:16 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2
-[2026-12-01 12:11:17 IST] category comedy: no usable sources -> fallback to podcast
-[2026-12-01 12:11:17 IST] attempt 9 FAIL in 40s: gather=40s
-[2026-12-01 12:11:17 IST] === in-music-20261201-121117: platform=instagram category=music format=shorts seed=312978212
-[2026-12-01 12:12:14 IST] vet F-SqkRHdumU: backup vision check -> reject
-[2026-12-01 12:12:14 IST] vet REJECT [F-SqkRHdumU] Royal Blood - Ten Over Ten in the Live Lounge — channel_logo; text_overlay
-[2026-12-01 12:12:28 IST] vet scb7b1jqlXk: backup vision check -> accept
-[2026-12-01 12:12:28 IST] vet ACCEPT [scb7b1jqlXk] Kacey Musgraves Performs Dolly Parton Tribute: "I Will Always Love You — emotional stage tribute
-[2026-12-01 12:13:09 IST] vet KTUYmlg3WVU: backup vision check -> reject
-[2026-12-01 12:13:09 IST] vet REJECT [KTUYmlg3WVU] Royal Blood cover Dark Red by Steve Lacy in the Radio 1 Live Lounge — Persistent channel logo/text 'RADIO 1 LIVE LOUNGE' visible on screen in multiple frames.; channel_logo; text_overlay
-[2026-12-01 12:13:09 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:13:09 IST] content thin for music (1/3) -> fallback search (8 candidates)
-[2026-12-01 12:13:09 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 clean sources for music
-[2026-12-01 12:13:10 IST] category music: no usable sources -> fallback to podcast
-[2026-12-01 12:13:10 IST] attempt 10 FAIL in 113s: gather=113s
-[2026-12-01 12:13:10 IST] === in-podcast-20261201-121310: platform=instagram category=podcast format=shorts seed=573980803
-[2026-12-01 12:13:19 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:13:19 IST] content thin for podcast (0/3) -> fallback search (0 candidates)
-[2026-12-01 12:13:19 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for podcast
-[2026-12-01 12:13:20 IST] category podcast: no usable sources -> fallback to dc
-[2026-12-01 12:13:20 IST] attempt 11 FAIL in 9s: gather=9s
-[2026-12-01 12:13:20 IST] === in-dc-20261201-121320: platform=instagram category=dc format=shorts seed=997173728
-[2026-12-01 12:13:43 IST] x search failed: DC official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:13:58 IST] x search failed: The Batman official clip Warner Bros full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
-[2026-12-01 12:13:59 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-01 12:13:59 IST] content thin for dc (1/3) -> fallback search (14 candidates)
-[2026-12-01 12:13:59 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for dc, need 2
-[2026-12-01 12:14:01 IST] category dc: no usable sources -> fallback to nothing (all skipped)
-[2026-12-01 12:14:01 IST] attempt 12 FAIL in 41s: gather=41s
-[2026-12-01 12:14:01 IST] Gemini quota ran out on every key and backup model mid-run -> stop (watchdog waits for the reset)
-[2026-12-01 12:14:01 IST] step totals over 12 attempts: gather=22.6min -> slowest step: gather
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-movie
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-gta
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-romance
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-sports
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-series
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-anime
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-celebrity
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-marvel
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-comedy
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-music
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-podcast
-[2026-12-01 12:14:01 IST] queued box fetch request instagram-202612011214-dc
-[2026-12-01 12:14:06 IST] cleanup sweep: freed 0.0 MB (2 files)
-[2026-12-01 12:14:06 IST] done: 0 made, 12 failed attempts; instagram buffer 0/20 — BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
-[2026-12-01 12:14:15 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 6
-[2026-12-01 12:14:17 IST] vc-ready manifest: 3 videos
+[2026-12-01 13:54:13 IST] pull-sources: +122 clips, 43 accepted / 79 unvetted listed, 8.8 GB local
+[2026-12-01 13:54:48 IST] === in-gta-20261201-135448: platform=instagram category=gta format=shorts seed=992169478
+[2026-12-01 13:55:05 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:15 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] sPLD6LS_TIk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:15 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-01 13:55:17 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:26 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] aLUGHQq2aek: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:26 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-01 13:55:32 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
+[2026-12-01 13:55:34 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:43 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] DyQ5MNkl6SA: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:43 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-01 13:55:46 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] 8-DRGbQ1IXc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:55 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] 8-DRGbQ1IXc: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-01 13:55:55 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-01 13:55:55 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
+[2026-12-01 13:55:55 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:55 IST] gemini: key1|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key2|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key3|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key4|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key5|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key6|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key7|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key8|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:56 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:56 IST] gemini: key9|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key10|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key12|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key13|gemini-3.5-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key1|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key2|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key3|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key4|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:57 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:57 IST] gemini: key5|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key6|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key7|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key8|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key9|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key10|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key12|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key13|gemini-3.1-flash-lite daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:58 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:58 IST] gemini: key1|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key2|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key3|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key4|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key5|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key6|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key7|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key8|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key9|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key10|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:55:59 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:55:59 IST] gemini: key12|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key13|gemini-flash-lite-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key1|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key2|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key3|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key4|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key5|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key6|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:00 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:00 IST] gemini: key7|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key8|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key9|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key10|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key12|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key13|gemini-3-flash-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key1|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key2|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key3|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:01 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:01 IST] gemini: key4|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key5|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key6|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key7|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key8|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key9|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key10|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key12|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key13|gemini-3.8-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:02 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:02 IST] gemini: key1|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key2|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key3|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key4|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key5|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key6|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key7|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key8|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key9|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:03 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:03 IST] gemini: key10|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key12|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key13|gemini-flash-latest daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key1|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key2|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key3|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key4|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key5|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key6|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key7|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key8|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:04 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:04 IST] gemini: key9|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key10|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key12|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key13|gemini-3.1-flash-lite-preview daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key1|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key2|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key3|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key4|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key5|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:05 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:05 IST] gemini: key6|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key7|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key8|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key9|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key10|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key12|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key13|gemini-3.5-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key1|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key2|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:06 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:06 IST] gemini: key3|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key4|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key5|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key6|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key7|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key8|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key9|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key10|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key12|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:07 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-01 13:56:07 IST] gemini: key13|gemini-3.6-flash daily quota hit -> parked until 2026-12-02 13:30 IST
+[2026-12-01 13:56:08 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-01 13:57:23 IST] gemini key2/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-12-01 13:57:23 IST] gemini key2/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-12-01 13:57:58 IST] gemini key3/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-01 13:59:13 IST] gemini key4/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-12-01 13:59:13 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
+[2026-12-01 13:59:13 IST] gemini key4/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-12-01 14:00:28 IST] gemini key1/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-12-01 14:00:28 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-12-01 14:01:25 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-01 14:02:40 IST] gemini key3/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-12-01 14:02:40 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
+[2026-12-01 14:02:40 IST] gemini key3/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-12-01 14:02:40 IST] gemini discovery failed: all Gemini keys/models failed: key2/gemma-4-31b-it: 599 The read operation timed out | key3/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary
+[2026-12-01 14:02:40 IST] content thin for gta (0/6) -> fallback search (10 candidates)
+[2026-12-01 14:02:40 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
+[2026-12-01 14:02:40 IST] category gta: no usable sources -> fallback to romance
+[2026-12-01 14:02:40 IST] attempt 1 FAIL in 472s: gather=472s
+[2026-12-01 14:02:41 IST] === in-movie-20261201-140241: platform=instagram category=movie format=shorts seed=785265381
+[2026-12-01 14:03:21 IST] x search failed: official action movie clip Sony Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:03:37 IST] x search failed: official car chase scene clip Universal Pictures full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:03:41 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:03:41 IST] content thin for movie (1/4) -> fallback search (10 candidates)
+[2026-12-01 14:03:41 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for movie, need 2
+[2026-12-01 14:03:43 IST] category movie: no usable sources -> fallback to sports
+[2026-12-01 14:03:43 IST] attempt 2 FAIL in 62s: gather=62s
+[2026-12-01 14:03:44 IST] === in-romance-20261201-140344: platform=instagram category=romance format=shorts seed=673307663
+[2026-12-01 14:04:16 IST] x search failed: official romance movie clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:04:32 IST] x search failed: official romantic scene clip studio full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:04:33 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:04:33 IST] content thin for romance (1/4) -> fallback search (12 candidates)
+[2026-12-01 14:04:33 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for romance, need 2
+[2026-12-01 14:04:35 IST] category romance: no usable sources -> fallback to sports
+[2026-12-01 14:04:35 IST] attempt 3 FAIL in 51s: gather=51s
+[2026-12-01 14:04:35 IST] === in-sports-20261201-140435: platform=instagram category=sports format=shorts seed=200522136
+[2026-12-01 14:05:36 IST] x search failed: LeBron James official interview NBA Lakers full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:05:51 IST] x search failed: LeBron James official highlights NBA no commentary full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:05:51 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:05:51 IST] content thin for sports (0/3) -> fallback search (2 candidates)
+[2026-12-01 14:05:51 IST] sports: no candidate names a star player (fallback)
+[2026-12-01 14:05:51 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single star player for sports
+[2026-12-01 14:05:51 IST] category sports: no usable sources -> fallback to music
+[2026-12-01 14:05:51 IST] attempt 4 FAIL in 76s: gather=76s
+[2026-12-01 14:05:51 IST] === in-marvel-20261201-140551: platform=instagram category=marvel format=shorts seed=345341359
+[2026-12-01 14:06:16 IST] x search failed: Marvel Studios official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:06:30 IST] x search failed: Marvel Entertainment official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:06:32 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:06:32 IST] content thin for marvel (1/3) -> fallback search (10 candidates)
+[2026-12-01 14:06:32 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2
+[2026-12-01 14:06:34 IST] category marvel: no usable sources -> fallback to celebrity
+[2026-12-01 14:06:34 IST] attempt 5 FAIL in 42s: gather=42s
+[2026-12-01 14:06:34 IST] === in-comedy-20261201-140634: platform=instagram category=comedy format=shorts seed=596109923
+[2026-12-01 14:06:56 IST] x search failed: Tonight Show Jimmy Fallon official funny moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:07:10 IST] x search failed: Jimmy Kimmel Live official funny clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:07:13 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:07:13 IST] content thin for comedy (2/3) -> fallback search (12 candidates)
+[2026-12-01 14:07:13 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2
+[2026-12-01 14:07:18 IST] category comedy: no usable sources -> fallback to series
+[2026-12-01 14:07:18 IST] attempt 6 FAIL in 44s: gather=44s
+[2026-12-01 14:07:19 IST] === in-series-20261201-140719: platform=instagram category=series format=shorts seed=1035954423
+[2026-12-01 14:07:52 IST] x search failed: official series clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:08:06 IST] x search failed: official scene clip Netflix full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:08:08 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:08:08 IST] content thin for series (1/3) -> fallback search (5 candidates)
+[2026-12-01 14:08:08 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
+[2026-12-01 14:08:09 IST] category series: no usable sources -> fallback to celebrity
+[2026-12-01 14:08:09 IST] attempt 7 FAIL in 51s: gather=51s
+[2026-12-01 14:08:10 IST] === in-dc-20261201-140810: platform=instagram category=dc format=shorts seed=457807906
+[2026-12-01 14:08:34 IST] x search failed: DC official clip scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:08:49 IST] x search failed: The Batman official clip Warner Bros full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:08:50 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:08:50 IST] content thin for dc (1/3) -> fallback search (14 candidates)
+[2026-12-01 14:08:50 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for dc, need 2
+[2026-12-01 14:08:52 IST] category dc: no usable sources -> fallback to music
+[2026-12-01 14:08:52 IST] attempt 8 FAIL in 42s: gather=42s
+[2026-12-01 14:08:52 IST] === in-celebrity-20261201-140852: platform=instagram category=celebrity format=shorts seed=353373861
+[2026-12-01 14:09:17 IST] x search failed: Oscars official acceptance speech moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:09:32 IST] x search failed: GRAMMYs official performance moment full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:09:34 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:09:34 IST] content thin for celebrity (1/3) -> fallback search (5 candidates)
+[2026-12-01 14:09:34 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2
+[2026-12-01 14:09:36 IST] category celebrity: no usable sources -> fallback to music
+[2026-12-01 14:09:36 IST] attempt 9 FAIL in 43s: gather=43s
+[2026-12-01 14:09:36 IST] === in-music-20261201-140936: platform=instagram category=music format=shorts seed=653678327
+[2026-12-01 14:09:48 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:09:48 IST] content thin for music (1/3) -> fallback search (6 candidates)
+[2026-12-01 14:09:48 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 clean sources for music
+[2026-12-01 14:09:50 IST] category music: no usable sources -> fallback to anime
+[2026-12-01 14:09:50 IST] attempt 10 FAIL in 14s: gather=14s
+[2026-12-01 14:09:50 IST] === in-podcast-20261201-140950: platform=instagram category=podcast format=shorts seed=884519874
+[2026-12-01 14:09:59 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:09:59 IST] content thin for podcast (0/3) -> fallback search (0 candidates)
+[2026-12-01 14:09:59 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for podcast
+[2026-12-01 14:09:59 IST] category podcast: no usable sources -> fallback to anime
+[2026-12-01 14:09:59 IST] attempt 11 FAIL in 9s: gather=9s
+[2026-12-01 14:09:59 IST] === in-anime-20261201-140959: platform=instagram category=anime format=shorts seed=680323648
+[2026-12-01 14:10:23 IST] x search failed: Crunchyroll official clip anime scene full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:10:38 IST] x search failed: Toei Animation official clip full scene hallenge; see  https://github.com/yt-dlp/yt-dlp#impersonation  for how to install the required impersonation dependency, and try again with  --extractor-args "generic:impersonate"
+[2026-12-01 14:10:40 IST] gemini discovery skipped: all keys quota-exhausted
+[2026-12-01 14:10:40 IST] content thin for anime (1/3) -> fallback search (13 candidates)
+[2026-12-01 14:10:40 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for anime, need 2
+[2026-12-01 14:10:44 IST] category anime: no usable sources -> fallback to nothing (all skipped)
+[2026-12-01 14:10:44 IST] attempt 12 FAIL in 44s: gather=44s
+[2026-12-01 14:10:44 IST] Gemini quota ran out on every key and backup model mid-run -> stop (watchdog waits for the reset)
+[2026-12-01 14:10:44 IST] step totals over 12 attempts: gather=15.8min -> slowest step: gather
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-gta
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-movie
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-romance
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-sports
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-marvel
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-comedy
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-series
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-dc
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-celebrity
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-music
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-podcast
+[2026-12-01 14:10:44 IST] queued box fetch request instagram-202612011410-anime
+[2026-12-01 14:10:55 IST] cleanup sweep: freed 0.0 MB (1 files)
+[2026-12-01 14:10:55 IST] done: 0 made, 12 failed attempts; instagram buffer 0/20 — BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)
+[2026-12-01 14:10:56 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
+[2026-12-01 14:10:59 IST] vc-ready manifest: 3 videos
