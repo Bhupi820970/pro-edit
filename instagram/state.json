@@ -18172,6 +18172,140 @@
    "via": "official-channel",
    "category": "sports",
    "at": "2026-12-01 12:41"
+  },
+  "c4r05u4LqrM": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "serious podcast discussion",
+   "summary": "Joe Rogan speaking into a microphone on the Joe Rogan Experience set.",
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    44.84,
+    156.3,
+    267.77,
+    379.23,
+    490.69,
+    602.16,
+    713.62,
+    825.08,
+    490.69
+   ],
+   "title": "The Giants of Afghanistan and Why Government Officials Won't Talk About It",
+   "channel": "JRE Clips",
+   "credit": "JRE Clips",
+   "url": "https://www.youtube.com/watch?v=c4r05u4LqrM",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 896.828,
+   "category": "podcast",
+   "at": "2026-12-01 17:28"
+  },
+  "VdJIMCbbvzY": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "competitive spicy food challenge",
+   "summary": "Whitney and Conner Leavitt compete in Hot Ones Versus, eating spicy wings and reacting to the heat at a red table.",
+   "reject_reasons": [
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 148.1,
+     "end": 148.1,
+     "reason": "scoreboard graphic overlay with player names"
+    },
+    {
+     "start": 465.0,
+     "end": 465.0,
+     "reason": "round title card graphic"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    42.49,
+    148.12,
+    253.75,
+    359.37,
+    465.0,
+    570.63,
+    676.25,
+    781.88,
+    465.0
+   ],
+   "title": "Whitney Leavitt vs. Conner Leavitt | Hot Ones Versus",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=VdJIMCbbvzY",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 849.868,
+   "category": "podcast",
+   "at": "2026-12-01 17:29"
+  },
+  "kVJuKJgbfrg": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "spicy wing challenge",
+   "summary": "Ken doll participates in the Hot Ones spicy wing challenge interview.",
+   "reject_reasons": [
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 9.8,
+     "end": 15.0,
+     "reason": "opening title card logo"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    9.77,
+    34.05,
+    58.33,
+    82.6,
+    106.88,
+    131.16,
+    155.44,
+    179.72,
+    106.88
+   ],
+   "title": "Ken Thrives Under Pressure While Eating Spicy Wings | Hot Ones",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=kVJuKJgbfrg",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 195.348,
+   "category": "podcast",
+   "at": "2026-12-01 17:29"
   }
  },
  "videos": [
@@ -63719,6 +63853,78 @@
    "platform": "instagram",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T22:45:47.759252+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T22:51:56.068824+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: no clips of a single star player for sports"
+  },
+  {
+   "at": "2026-12-01T22:53:50.293715+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T22:54:43.197043+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-12-01T22:55:28.824267+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T22:56:12.948533+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-01T22:56:28.021466+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 1 clean sources for music"
+  },
+  {
+   "at": "2026-12-01T22:57:21.022991+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-01T22:58:04.744641+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-01T22:59:33.025514+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for podcast, need 2"
+  },
+  {
+   "at": "2026-12-01T23:00:18.746070+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T23:01:01.738073+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
   }
  ],
  "vet_rules": "no-text-v2"
