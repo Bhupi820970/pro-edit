@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:23:32.322606+05:30",
+ "updated": "2026-12-01T14:14:04.986287+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -30,54 +30,6 @@
  "ready": [],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-01T08:58:51.542755+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-01T09:00:39.597873+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-01T09:01:44.556266+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-01T09:02:25.221722+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-01T09:03:20.266879+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-12-01T09:04:29.103631+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-01T09:11:22.953927+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 8.3s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-01T11:59:52.617901+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
   {
    "at": "2026-12-01T12:02:22.334411+05:30",
    "platform": "youtube",
@@ -119,6 +71,54 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-01T13:56:18.988283+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T14:01:44.513506+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-01T14:02:45.827785+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T14:03:38.254231+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-01T14:04:21.366715+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T14:05:04.243284+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-01T14:05:48.344366+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T14:13:53.189549+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 9.2s, outside 28-50s -> skipped before render"
   }
  ],
  "pattern_history": [
@@ -227,7 +227,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
-  "age_hours": 24.1,
+  "age_hours": 25.9,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -245,6 +245,6 @@
    "podcast": 1
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 24h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 26h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
