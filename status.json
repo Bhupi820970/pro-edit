@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T12:14:22.868144+05:30",
+ "updated": "2026-12-01T12:23:38.429442+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 1,
+   "ready": 0,
    "target": 20,
    "warning": true,
    "produced_today": 0,
@@ -11,7 +11,7 @@
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (1/20 ready)"
+   "message": "BACKUP LOW: refill youtube (0/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -25,199 +25,9 @@
    "message": "BACKUP LOW: refill instagram (0/20 ready)"
   }
  },
- "ready": [
-  {
-   "id": "yo-movie-20261130-160000",
-   "platform": "youtube",
-   "category": "movie",
-   "format": "wide",
-   "state": "ready",
-   "created": "2026-11-30T16:23:07.916148+05:30",
-   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261130-160000.mp4",
-   "preview": "/mnt/ph/youtube/prev/yo-movie-20261130-160000.mp4",
-   "preview_mb": 22.3,
-   "size_mb": 244.9,
-   "title": "Club Kid Edit | Gangsta Edit",
-   "hook": "THEY WERE NOT READY",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Gangsta\" – Kehlani (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=LAYgZEMMWxo\n🎧 Spotify: https://open.spotify.com/search/Kehlani%20Gangsta\n🎬 Footage: A24 – \"Club Kid | Official Clip | A24\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#MovieEdit #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "MovieEdit",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Gangsta",
-    "artist": "Kehlani",
-    "url": "https://www.youtube.com/watch?v=LAYgZEMMWxo",
-    "official_channel": "Kehlani",
-    "spotify_search": "https://open.spotify.com/search/Kehlani%20Gangsta"
-   },
-   "song_credit": "\"Gangsta\" – Kehlani",
-   "pattern": {
-    "id": "P08",
-    "name": "2-word punch, mid"
-   },
-   "captions": [
-    "HE'S 10",
-    "YEARS OLD",
-    "HIS MOM",
-    "DIED",
-    "YOU CAN",
-    "COME IN",
-    "FOR A",
-    "SECOND",
-    "BUT DON'T",
-    "MENTION HIS",
-    "MOM AND",
-    "DON'T TALK",
-    "ABOUT DICKS",
-    "OR DRUGS",
-    "OR DO",
-    "THAT",
-    "PLEASE",
-    "PLEASE",
-    "PLEASE",
-    "LET'S BE",
-    "CHILL",
-    "IT",
-    "REALLY IS",
-    "WHAT IT'S",
-    "ALL ABOUT",
-    "IT'S REALLY",
-    "GOOD",
-    "YOU DID",
-    "A GOOD",
-    "JOB"
-   ],
-   "duration": 38.47,
-   "sources": [
-    {
-     "id": "YkQWPU1k-KQ",
-     "src_id": "YkQWPU1k-KQ",
-     "path": "/mnt/ph/youtube/sources/YkQWPU1k-KQ.mp4",
-     "title": "Club Kid | Official Clip | A24",
-     "credit": "A24",
-     "url": "https://www.youtube.com/watch?v=YkQWPU1k-KQ"
-    },
-    {
-     "id": "fy_4vEL2E3g",
-     "src_id": "fy_4vEL2E3g",
-     "path": "/mnt/ph/youtube/sources/fy_4vEL2E3g.mp4",
-     "title": "Club Kid | Official Clip | A24",
-     "credit": "A24",
-     "url": "https://www.youtube.com/watch?v=fy_4vEL2E3g"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.47
-     },
-     "resolution": {
-      "ok": true,
-      "value": "3840x2160",
-      "want": "3840x2160"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "3840x2160"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -11.2
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 30
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 152.6,
-    "song": 42.7,
-    "beats": 10.9,
-    "scan_plan": 59.4,
-    "more_clips": 58.8,
-    "render": 652.3,
-    "gemini_meta": 33.9,
-    "wide_4k": 286.9,
-    "qa": 17.1,
-    "preview": 72.9
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261130-160000.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261130-160000.preview.mp4"
-  }
- ],
+ "ready": [],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-01T04:38:57.403888+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-01T04:40:00.028918+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-01T04:40:48.996840+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-01T04:41:30.354390+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-01T04:42:10.285410+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-12-01T04:42:51.190879+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-01T04:48:50.467869+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 8.5s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-01T08:55:06.187440+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
   {
    "at": "2026-12-01T08:58:51.542755+05:30",
    "platform": "youtube",
@@ -259,6 +69,54 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 8.3s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-01T11:59:52.617901+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-01T12:02:22.334411+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-01T12:08:02.268487+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-01T12:10:44.196445+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-01T12:12:41.561893+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-01T12:13:23.078462+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-01T12:14:04.486897+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T12:23:20.899149+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
   },
   {
    "at": "2026-12-01T09:10:15.590059+05:30",
@@ -353,7 +211,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-11-30T12:17:32.013691+05:30",
-  "age_hours": 20.9,
+  "age_hours": 24.1,
   "healthy": false,
   "pool": {
    "gta": 1,
@@ -371,8 +229,8 @@
    "podcast": 1
   },
   "errors": [],
-  "message": "BOX FETCHER DOWN for 21h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 24h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)"
+ "message": "BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)"
 }
