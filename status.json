@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:18:23.743981+05:30",
+ "updated": "2026-12-01T18:35:37.663870+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -119,24 +119,6 @@
    "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
   },
   {
-   "at": "2026-12-01T12:13:09.878487+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 1 clean sources for music"
-  },
-  {
-   "at": "2026-12-01T12:13:19.991760+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-12-01T12:13:59.896604+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
    "at": "2026-12-01T14:02:40.642077+05:30",
    "platform": "instagram",
    "category": "gta",
@@ -207,6 +189,24 @@
    "platform": "instagram",
    "category": "anime",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-01T18:12:20.573221+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:22:20.614022+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-01T18:32:20.657011+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "box_fetcher": {
