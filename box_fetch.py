@@ -56,9 +56,11 @@ CFG = json.loads((HERE / "config" / "pipeline.json").read_text())
 TAG = "sources"
 OWNER = "Bhupi820970"
 # Queue commits: owner, or the workflow bot + a produce.yml run check (see pipeline_lib/queue_trust.py).
-# URL allowlist: plain https YouTube video links only (youtube.com watch/shorts, youtu.be).
+# URL allowlist: plain https YouTube video links (youtube.com watch/shorts, youtu.be) and public X posts
+# (x.com / twitter.com /<user>/status/<id>). yt-dlp downloads a single public X post without login.
 URL_RX = re.compile(r"^https://(www\.|m\.)?(youtube\.com/(watch\?v=[\w-]{11}|shorts/[\w-]{11})|"
                     r"youtu\.be/[\w-]{11})([?&][\w=&%.-]{0,60})?$")
+X_URL_RX = re.compile(r"^https://(www\.|mobile\.)?(x|twitter)\.com/(\w{1,15})/status/(\d{6,20})(/video/\d)?$")
 QUERY_RX = re.compile(r"^[\w '.,:!?()&-]{3,120}$")
 BAD_CHARS = set(";|`$<>\\\"{}[]*\n\r\t")
 
@@ -67,7 +69,7 @@ def safe_url(u) -> str | None:
     """Only plain https YouTube links; anything else (shell chars, other hosts, options) is dropped."""
     if not isinstance(u, str) or len(u) > 200 or u.startswith("-") or set(u) & BAD_CHARS:
         return None
-    return u if URL_RX.match(u) else None
+    return u if (URL_RX.match(u) or X_URL_RX.match(u)) else None
 
 
 def safe_query(q) -> str | None:
@@ -670,6 +672,11 @@ class Box:
         links = [u for u in (safe_url(x) for x in links) if u]
         queries = [q for q in (safe_query(x) for x in queries) if q]
         for u in links:
+            xm = X_URL_RX.match(u)
+            if xm:  # public X post: id "x<status id>", channel = the X account
+                cands.append({"id": "x" + xm.group(4), "url": f"https://x.com/{xm.group(3)}/status/{xm.group(4)}",
+                              "title": "", "channel": xm.group(3), "credit": "@" + xm.group(3), "via": "box-queue-x"})
+                continue
             m = re.search(r"(?:v=|youtu\.be/|shorts/)([\w-]{11})", u)
             sid = m.group(1) if m else None
             if sid:
