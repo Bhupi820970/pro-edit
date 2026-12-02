@@ -5,6 +5,8 @@ on:
   schedule:
     # IST 05:30, 11:30, 17:30, 23:30 — keep 7 ready videos per platform (buffer top-up)
     - cron: "0 0,6,12,18 * * *"
+    # IST 13:35: right after the 13:30 Gemini daily quota reset, fill the 2nd (backup stock) first
+    - cron: "5 8 * * *"
   workflow_dispatch:
     inputs:
       platform: {description: "youtube | instagram | both", default: "both", required: true}
