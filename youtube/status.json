@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T17:01:05.612022+05:30",
+ "updated": "2026-12-02T18:23:03.313564+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (4/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 3,
+   "ready": 4,
    "target": 20,
    "warning": true,
-   "produced_today": 4,
+   "produced_today": 5,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (3/20 ready)"
+   "message": "BACKUP LOW: refill youtube (4/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -445,22 +445,149 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-163849.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-163849.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261202-180154",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T18:22:46.696278+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261202-180154.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261202-180154.mp4",
+   "preview_mb": 22.8,
+   "size_mb": 244.0,
+   "title": "PAW Patrol: The Dino Movie - Rex & Timmy Edit (Unstoppable)",
+   "hook": "HE CHOSE TOTAL CHAOS",
+   "description": "Rex and Timmy pulling up to Dino Island like they own the place. Drop your favorite pup in the comments!\n\n🎵 Song: \"Unstoppable\" – Sia (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=cxjvTXo9WWM\n🎧 Spotify: https://open.spotify.com/search/Sia%20Unstoppable\n🎬 Footage: Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips\"; Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#PawPatrol #TheDinoMovie #RexAndTimmy #MovieClips #ViceCartel #SiaUnstoppable #AnimatonEdit #MovieEdit #DinoIsland #ActionScene #BadassEdit #TrendingEdits #PawPatrolEdit #KidsMovies #Cinematic #ViralEdits #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "PawPatrol",
+    "TheDinoMovie",
+    "RexAndTimmy",
+    "MovieClips",
+    "ViceCartel",
+    "SiaUnstoppable",
+    "AnimatonEdit",
+    "MovieEdit",
+    "DinoIsland",
+    "ActionScene",
+    "BadassEdit",
+    "TrendingEdits",
+    "PawPatrolEdit",
+    "KidsMovies",
+    "Cinematic",
+    "ViralEdits",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Unstoppable",
+    "artist": "Sia",
+    "url": "https://www.youtube.com/watch?v=cxjvTXo9WWM",
+    "official_channel": "Sia",
+    "spotify_search": "https://open.spotify.com/search/Sia%20Unstoppable"
+   },
+   "song_credit": "\"Unstoppable\" – Sia",
+   "pattern": {
+    "id": "P09",
+    "name": "2-word upper"
+   },
+   "captions": [
+    "HOW RUDE",
+    "OF ME",
+    "I'M REX",
+    "AND THIS",
+    "IS TIMMY",
+    "THE T",
+    "REX",
+    "YOU'RE A",
+    "GOOD BOY",
+    "AREN'T YOU",
+    "BUDDY?",
+    "YEAH",
+    "YOU'RE A",
+    "GOOD BOY"
+   ],
+   "duration": 38.67,
+   "sources": [
+    {
+     "id": "a0ABSxq3K-w",
+     "src_id": "a0ABSxq3K-w",
+     "path": "/mnt/ph/youtube/sources/a0ABSxq3K-w.mkv",
+     "title": "PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=a0ABSxq3K-w"
+    },
+    {
+     "id": "C9fdm2gI-Zg",
+     "src_id": "C9fdm2gI-Zg",
+     "path": "/mnt/ph/youtube/sources/C9fdm2gI-Zg.mkv",
+     "title": "PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=C9fdm2gI-Zg"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.67
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -13.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 14
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 267.8,
+    "song": 146.6,
+    "beats": 11.4,
+    "scan_plan": 95.4,
+    "render": 470.1,
+    "gemini_meta": 1.0,
+    "wide_4k": 196.7,
+    "qa": 14.6,
+    "preview": 48.3
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T14:29:40.285523+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 9.9s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-02T15:04:21.699271+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
   {
    "at": "2026-12-02T15:42:00.917284+05:30",
    "platform": "youtube",
@@ -538,15 +665,21 @@
    "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T17:58:37.019309+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-02T18:01:54.281939+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P02",
-   "at": "2026-11-25T22:27:49.758515+05:30",
-   "video": "yo-gta-20261125-220912",
-   "platform": "youtube"
-  },
   {
    "id": "P03",
    "at": "2026-11-26T13:50:42.690048+05:30",
@@ -660,11 +793,30 @@
    "at": "2026-12-02T17:00:07.367897+05:30",
    "video": "yo-gaming-20261202-163849",
    "platform": "youtube"
+  },
+  {
+   "id": "P09",
+   "at": "2026-12-02T18:22:46.697011+05:30",
+   "video": "yo-movie-20261202-180154",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-movie-20261202-180154"
+  ],
+  "last_video": {
+   "id": "yo-movie-20261202-180154",
+   "category": "movie",
+   "title": "PAW Patrol: The Dino Movie - Rex & Timmy Edit (Unstoppable)",
+   "at": "2026-12-02T18:23:03.029517+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 1.6,
+  "age_hours": 3.0,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -683,5 +835,40 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T18:23:08.114913+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 4,
+    "posted_still_in_stock": 0,
+    "unposted": 4,
+    "unposted_ids": [
+     "in-movie-20261202-164611",
+     "in-music-20261202-160136",
+     "in-podcast-20261202-151930",
+     "in-romance-20261202-162535"
+    ],
+    "posted_total": 19
+   },
+   "youtube": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gta-20261202-150423",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-130239",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535"
+    ],
+    "posted_total": 25
+   }
+  }
  }
 }
