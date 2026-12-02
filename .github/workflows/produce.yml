@@ -146,7 +146,7 @@ jobs:
       - name: Python deps (+ latest yt-dlp, PO-token provider plugin)
         run: |
           pip install -q -r requirements.txt
-          pip install -q -U "yt-dlp[default]" bgutil-ytdlp-pot-provider
+          pip install -q -U "yt-dlp[default,curl-cffi]" bgutil-ytdlp-pot-provider
           yt-dlp --version
 
       - name: PO-token server for YouTube bot checks (best effort)
