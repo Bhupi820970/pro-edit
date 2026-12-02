@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:08:54.822000+05:30",
+ "updated": "2026-12-02T16:15:10.656659+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,15 +14,15 @@
    "message": "BACKUP LOW: refill youtube (1/20 ready)"
   },
   "instagram": {
-   "ready": 1,
+   "ready": 2,
    "target": 20,
    "warning": true,
-   "produced_today": 3,
+   "produced_today": 4,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (1/20 ready)"
+   "message": "BACKUP LOW: refill instagram (2/20 ready)"
   }
  },
  "ready": [
@@ -694,6 +694,277 @@
    "twin_of": "in-podcast-20261202-151930",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-podcast-20261202-151930.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-podcast-20261202-151930.preview.mp4"
+  },
+  {
+   "id": "in-music-20261202-160136",
+   "platform": "instagram",
+   "category": "music",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T16:13:38.278337+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-music-20261202-160136.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-music-20261202-160136.mp4",
+   "preview_mb": 22.3,
+   "size_mb": 135.3,
+   "title": "Vice Cartel - Uptown Funk Live Mashup",
+   "hook": "THEY TURNED THE STAGE OUT",
+   "description": "Vocals on another level for real. Which live performance is your absolute favorite here?\n\n🎵 Song: \"Uptown Funk\" – Mark Ronson ft. Bruno Mars (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=OPf0YbXqDm0\n🎧 Spotify: https://open.spotify.com/search/Mark%20Ronson%20ft.%20Bruno%20Mars%20Uptown%20Funk\n🎬 Footage: MTV – \"Adam Lambert, Raye, Sombr, Teddy Swims & More Perform a George Michael Tribute | 2026 VMAs\"; BBC Radio 1 – \"Cordae feat. Anderson .Paak - Two Tens / So Fresh, So Clean in the Radio 1 Live Lounge\"; BBC Radio 1 – \"Rachel Chinouriri covers brand new chanel$ by Slayyyter in the Radio 1 Live Lounge\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #adamlambert #raye #teddyswims #andersonpaak #cordae #rachelchinouriri #markronson #brunomars #livelounge #vmas #musicedit #livevocals #mashup #vocals #performance #rnb #popmusic #Music #Singer #LivePerformance #Artist",
+   "hashtags": [
+    "vicecartel",
+    "adamlambert",
+    "raye",
+    "teddyswims",
+    "andersonpaak",
+    "cordae",
+    "rachelchinouriri",
+    "markronson",
+    "brunomars",
+    "livelounge",
+    "vmas",
+    "musicedit",
+    "livevocals",
+    "mashup",
+    "vocals",
+    "performance",
+    "rnb",
+    "popmusic",
+    "Music",
+    "Singer",
+    "LivePerformance",
+    "Artist"
+   ],
+   "song": {
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "url": "https://www.youtube.com/watch?v=OPf0YbXqDm0",
+    "official_channel": "Mark Ronson",
+    "spotify_search": "https://open.spotify.com/search/Mark%20Ronson%20ft.%20Bruno%20Mars%20Uptown%20Funk"
+   },
+   "song_credit": "\"Uptown Funk\" – Mark Ronson ft. Bruno Mars",
+   "pattern": {
+    "id": "P03",
+    "name": "Beside-lower"
+   },
+   "captions": [],
+   "duration": 38.7,
+   "sources": [
+    {
+     "id": "-TD_D9G3Nhc_c00",
+     "src_id": "-TD_D9G3Nhc",
+     "path": "/mnt/ph/instagram/sources/chunks/-TD_D9G3Nhc_c00.mkv",
+     "title": "Adam Lambert, Raye, Sombr, Teddy Swims & More Perform a George Michael Tribute | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=-TD_D9G3Nhc"
+    },
+    {
+     "id": "ZfUeqN46mvE",
+     "src_id": "ZfUeqN46mvE",
+     "path": "/mnt/ph/instagram/sources/ZfUeqN46mvE.mkv",
+     "title": "Cordae feat. Anderson .Paak - Two Tens / So Fresh, So Clean in the Radio 1 Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=ZfUeqN46mvE"
+    },
+    {
+     "id": "giAI4buQJms",
+     "src_id": "giAI4buQJms",
+     "path": "/mnt/ph/instagram/sources/giAI4buQJms.mkv",
+     "title": "Rachel Chinouriri covers brand new chanel$ by Slayyyter in the Radio 1 Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=giAI4buQJms"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.7
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.2
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 15.5,
+    "song": 30.9,
+    "beats": 7.7,
+    "scan_plan": 162.8,
+    "render": 308.2,
+    "gemini_meta": 1.3,
+    "shorts_9x16": 146.8,
+    "qa": 9.0,
+    "preview": 39.5
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261202-160136.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261202-160136.preview.mp4"
+  },
+  {
+   "id": "yo-music-20261202-160136",
+   "platform": "youtube",
+   "category": "music",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T16:13:38.278337+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-music-20261202-160136.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-music-20261202-160136.mp4",
+   "preview_mb": 22.3,
+   "size_mb": 135.3,
+   "title": "Vice Cartel - Uptown Funk Live Mashup",
+   "hook": "THEY TURNED THE STAGE OUT",
+   "description": "Vocals on another level for real. Which live performance is your absolute favorite here?\n\n🎵 Song: \"Uptown Funk\" – Mark Ronson ft. Bruno Mars (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=OPf0YbXqDm0\n🎧 Spotify: https://open.spotify.com/search/Mark%20Ronson%20ft.%20Bruno%20Mars%20Uptown%20Funk\n🎬 Footage: MTV – \"Adam Lambert, Raye, Sombr, Teddy Swims & More Perform a George Michael Tribute | 2026 VMAs\"; BBC Radio 1 – \"Cordae feat. Anderson .Paak - Two Tens / So Fresh, So Clean in the Radio 1 Live Lounge\"; BBC Radio 1 – \"Rachel Chinouriri covers brand new chanel$ by Slayyyter in the Radio 1 Live Lounge\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #adamlambert #raye #teddyswims #andersonpaak #cordae #rachelchinouriri #markronson #brunomars #livelounge #vmas #musicedit #livevocals #mashup #vocals #performance #rnb #popmusic #Music #Singer #LivePerformance #Artist",
+   "hashtags": [
+    "vicecartel",
+    "adamlambert",
+    "raye",
+    "teddyswims",
+    "andersonpaak",
+    "cordae",
+    "rachelchinouriri",
+    "markronson",
+    "brunomars",
+    "livelounge",
+    "vmas",
+    "musicedit",
+    "livevocals",
+    "mashup",
+    "vocals",
+    "performance",
+    "rnb",
+    "popmusic",
+    "Music",
+    "Singer",
+    "LivePerformance",
+    "Artist"
+   ],
+   "song": {
+    "title": "Uptown Funk",
+    "artist": "Mark Ronson ft. Bruno Mars",
+    "url": "https://www.youtube.com/watch?v=OPf0YbXqDm0",
+    "official_channel": "Mark Ronson",
+    "spotify_search": "https://open.spotify.com/search/Mark%20Ronson%20ft.%20Bruno%20Mars%20Uptown%20Funk"
+   },
+   "song_credit": "\"Uptown Funk\" – Mark Ronson ft. Bruno Mars",
+   "pattern": {
+    "id": "P03",
+    "name": "Beside-lower"
+   },
+   "captions": [],
+   "duration": 38.7,
+   "sources": [
+    {
+     "id": "-TD_D9G3Nhc_c00",
+     "src_id": "-TD_D9G3Nhc",
+     "path": "/mnt/ph/instagram/sources/chunks/-TD_D9G3Nhc_c00.mkv",
+     "title": "Adam Lambert, Raye, Sombr, Teddy Swims & More Perform a George Michael Tribute | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=-TD_D9G3Nhc"
+    },
+    {
+     "id": "ZfUeqN46mvE",
+     "src_id": "ZfUeqN46mvE",
+     "path": "/mnt/ph/instagram/sources/ZfUeqN46mvE.mkv",
+     "title": "Cordae feat. Anderson .Paak - Two Tens / So Fresh, So Clean in the Radio 1 Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=ZfUeqN46mvE"
+    },
+    {
+     "id": "giAI4buQJms",
+     "src_id": "giAI4buQJms",
+     "path": "/mnt/ph/instagram/sources/giAI4buQJms.mkv",
+     "title": "Rachel Chinouriri covers brand new chanel$ by Slayyyter in the Radio 1 Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=giAI4buQJms"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.7
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.2
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 15.5,
+    "song": 30.9,
+    "beats": 7.7,
+    "scan_plan": 162.8,
+    "render": 308.2,
+    "gemini_meta": 1.3,
+    "shorts_9x16": 146.8,
+    "qa": 9.0,
+    "preview": 39.5
+   },
+   "twin_of": "in-music-20261202-160136",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261202-160136.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261202-160136.preview.mp4"
   }
  ],
  "approved": [],
@@ -789,84 +1060,6 @@
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
   },
   {
-   "at": "2026-12-02T14:19:29.673187+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-02T14:20:09.550487+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-12-02T14:20:20.015328+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-12-02T14:20:31.310513+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-12-02T15:06:49.751090+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
-   "at": "2026-12-02T15:08:30.461363+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
-   "at": "2026-12-02T15:10:05.178709+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-02T15:12:55.255364+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-02T15:15:12.602414+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-02T15:15:54.378816+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-02T15:16:36.000485+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-12-02T15:17:18.948510+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-12-02T15:18:00.396473+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
    "at": "2026-12-02T15:18:38.892148+05:30",
    "platform": "instagram",
    "category": "comedy",
@@ -877,6 +1070,84 @@
    "platform": "instagram",
    "category": "series",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-02T15:48:39.930588+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
+  },
+  {
+   "at": "2026-12-02T15:52:26.179646+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T15:54:38.822498+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-02T15:56:10.126671+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-12-02T15:57:10.391437+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-02T15:57:51.988165+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-02T15:58:33.246234+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-02T15:59:13.844578+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-02T15:59:56.644480+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-02T16:00:47.392604+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-02T16:01:26.421618+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-12-02T16:01:36.294001+05:30",
+   "platform": "instagram",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-12-02T16:14:38.644126+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "box_fetcher": {
@@ -902,5 +1173,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (1/20 ready)"
+ "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (2/20 ready)"
 }

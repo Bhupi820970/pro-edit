@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:14:03.668928+05:30",
+ "updated": "2026-12-02T16:14:54.841259+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (2/20 ready)",
@@ -831,12 +831,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-02T15:18:00.396473+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
    "at": "2026-12-02T15:18:38.892148+05:30",
    "platform": "instagram",
    "category": "comedy",
@@ -919,6 +913,12 @@
    "platform": "instagram",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-12-02T16:14:38.644126+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
   }
  ],
  "pattern_history": [
@@ -1043,19 +1043,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-music-20261202-160136"
-  ],
-  "last_video": {
-   "id": "in-music-20261202-160136",
-   "category": "music",
-   "title": "Vice Cartel - Uptown Funk Live Mashup",
-   "at": "2026-12-02T16:14:03.174287+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 0.8,
@@ -1077,33 +1064,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T16:14:13.604608+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 2,
-    "posted_still_in_stock": 0,
-    "unposted": 2,
-    "unposted_ids": [
-     "in-music-20261202-160136",
-     "in-podcast-20261202-151930"
-    ],
-    "posted_total": 19
-   },
-   "youtube": {
-    "in_stock": 4,
-    "posted_still_in_stock": 0,
-    "unposted": 4,
-    "unposted_ids": [
-     "yo-gta-20261202-150423",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930"
-    ],
-    "posted_total": 25
-   }
-  }
  }
 }
