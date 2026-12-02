@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02T19:28:07.331307+05:30",
+ "updated": "2026-12-02T19:42:55.592587+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (6/20 ready) | BACKUP LOW: refill instagram (5/20 ready)",
+ "message": "BACKUP LOW: refill youtube (7/20 ready) | BACKUP LOW: refill instagram (6/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 6,
+   "ready": 7,
    "target": 20,
    "warning": true,
-   "produced_today": 8,
+   "produced_today": 9,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (6/20 ready)"
+   "message": "BACKUP LOW: refill youtube (7/20 ready)"
   },
   "instagram": {
-   "ready": 5,
+   "ready": 6,
    "target": 20,
    "warning": true,
-   "produced_today": 8,
+   "produced_today": 9,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (5/20 ready)"
+   "message": "BACKUP LOW: refill instagram (6/20 ready)"
   }
  },
  "ready": [
@@ -1597,6 +1597,305 @@
    "twin_of": "in-comedy-20261202-191308",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261202-191308.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261202-191308.preview.mp4"
+  },
+  {
+   "id": "in-marvel-20261202-192822",
+   "platform": "instagram",
+   "category": "marvel",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T19:42:32.481037+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-marvel-20261202-192822.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-marvel-20261202-192822.mp4",
+   "preview_mb": 21.3,
+   "size_mb": 100.0,
+   "title": "The Birth of Vision: Pure Power",
+   "hook": "THE UNIVERSE'S GREATEST POWER",
+   "description": "Vision entered the chat and changed everything. 💎 Who is your favorite Avenger? 👇\n\n🎵 Song: \"Immigrant Song\" – Led Zeppelin (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=y8OtzJtp-EM\n🎧 Spotify: https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song\n🎬 Footage: Marvel Entertainment – \"The Birth of Vision | Avengers: Age of Ultron | Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#marvel #avengers #vision #mindstone #infinitystones #marvelstudios #mcu #avengersageofultron #marvelcomics #marveledit #superhero #marveluniverse #visionedit #marvelshorts #marvelreels #marvelshorts #marvelcinematicuniverse #marvelclips #marvelworld #marvelfan #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "marvel",
+    "avengers",
+    "vision",
+    "mindstone",
+    "infinitystones",
+    "marvelstudios",
+    "mcu",
+    "avengersageofultron",
+    "marvelcomics",
+    "marveledit",
+    "superhero",
+    "marveluniverse",
+    "visionedit",
+    "marvelshorts",
+    "marvelreels",
+    "marvelshorts",
+    "marvelcinematicuniverse",
+    "marvelclips",
+    "marvelworld",
+    "marvelfan",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Immigrant Song",
+    "artist": "Led Zeppelin",
+    "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM",
+    "official_channel": "Led Zeppelin",
+    "spotify_search": "https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song"
+   },
+   "song_credit": "\"Immigrant Song\" – Led Zeppelin",
+   "pattern": {
+    "id": "P13",
+    "name": "Wave beside (up-mid-down-mid), 2 words"
+   },
+   "captions": [
+    "IT'S THE",
+    "MIND STONE",
+    "IT'S ONE",
+    "OF THE",
+    "SIX INFINITY",
+    "STONES",
+    "THE GREATEST",
+    "POWER IN",
+    "THE UNIVERSE",
+    "UNPARALLELED IN",
+    "ITS DESTRUCTIVE",
+    "CAPABILITIES",
+    "THEN WHY",
+    "WOULD YOU",
+    "BRING",
+    "THE STARK",
+    "IS RIGHT",
+    "OH",
+    "AND THERE'S",
+    "NOTHING COMPARED",
+    "TO WHAT",
+    "IT CAN",
+    "UNLEASH",
+    "BUT WITH",
+    "IT ON",
+    "OUR SIDE",
+    "IS IT?"
+   ],
+   "duration": 38.5,
+   "sources": [
+    {
+     "id": "T8eYicCBy1E",
+     "src_id": "T8eYicCBy1E",
+     "path": "/mnt/ph/instagram/sources/T8eYicCBy1E.mkv",
+     "title": "The Birth of Vision | Avengers: Age of Ultron | Official Clip",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=T8eYicCBy1E"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.5
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -18.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 27
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 167.5,
+    "song": 105.9,
+    "beats": 0.2,
+    "scan_plan": 70.7,
+    "render": 315.9,
+    "gemini_meta": 26.6,
+    "shorts_9x16": 120.6,
+    "qa": 7.8,
+    "preview": 34.9
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261202-192822.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261202-192822.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261202-192822",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T19:42:32.481037+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-marvel-20261202-192822.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-marvel-20261202-192822.mp4",
+   "preview_mb": 21.3,
+   "size_mb": 100.0,
+   "title": "The Birth of Vision: Pure Power",
+   "hook": "THE UNIVERSE'S GREATEST POWER",
+   "description": "Vision entered the chat and changed everything. 💎 Who is your favorite Avenger? 👇\n\n🎵 Song: \"Immigrant Song\" – Led Zeppelin (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=y8OtzJtp-EM\n🎧 Spotify: https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song\n🎬 Footage: Marvel Entertainment – \"The Birth of Vision | Avengers: Age of Ultron | Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#marvel #avengers #vision #mindstone #infinitystones #marvelstudios #mcu #avengersageofultron #marvelcomics #marveledit #superhero #marveluniverse #visionedit #marvelshorts #marvelreels #marvelshorts #marvelcinematicuniverse #marvelclips #marvelworld #marvelfan #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "marvel",
+    "avengers",
+    "vision",
+    "mindstone",
+    "infinitystones",
+    "marvelstudios",
+    "mcu",
+    "avengersageofultron",
+    "marvelcomics",
+    "marveledit",
+    "superhero",
+    "marveluniverse",
+    "visionedit",
+    "marvelshorts",
+    "marvelreels",
+    "marvelshorts",
+    "marvelcinematicuniverse",
+    "marvelclips",
+    "marvelworld",
+    "marvelfan",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Immigrant Song",
+    "artist": "Led Zeppelin",
+    "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM",
+    "official_channel": "Led Zeppelin",
+    "spotify_search": "https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song"
+   },
+   "song_credit": "\"Immigrant Song\" – Led Zeppelin",
+   "pattern": {
+    "id": "P13",
+    "name": "Wave beside (up-mid-down-mid), 2 words"
+   },
+   "captions": [
+    "IT'S THE",
+    "MIND STONE",
+    "IT'S ONE",
+    "OF THE",
+    "SIX INFINITY",
+    "STONES",
+    "THE GREATEST",
+    "POWER IN",
+    "THE UNIVERSE",
+    "UNPARALLELED IN",
+    "ITS DESTRUCTIVE",
+    "CAPABILITIES",
+    "THEN WHY",
+    "WOULD YOU",
+    "BRING",
+    "THE STARK",
+    "IS RIGHT",
+    "OH",
+    "AND THERE'S",
+    "NOTHING COMPARED",
+    "TO WHAT",
+    "IT CAN",
+    "UNLEASH",
+    "BUT WITH",
+    "IT ON",
+    "OUR SIDE",
+    "IS IT?"
+   ],
+   "duration": 38.5,
+   "sources": [
+    {
+     "id": "T8eYicCBy1E",
+     "src_id": "T8eYicCBy1E",
+     "path": "/mnt/ph/instagram/sources/T8eYicCBy1E.mkv",
+     "title": "The Birth of Vision | Avengers: Age of Ultron | Official Clip",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=T8eYicCBy1E"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.5
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -18.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 27
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 167.5,
+    "song": 105.9,
+    "beats": 0.2,
+    "scan_plan": 70.7,
+    "render": 315.9,
+    "gemini_meta": 26.6,
+    "shorts_9x16": 120.6,
+    "qa": 7.8,
+    "preview": 34.9
+   },
+   "twin_of": "in-marvel-20261202-192822",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261202-192822.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261202-192822.preview.mp4"
   }
  ],
  "approved": [],
@@ -1693,12 +1992,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P08",
-   "at": "2026-11-26T16:20:42.402846+05:30",
-   "video": "in-movie-20261126-160820",
-   "platform": "instagram"
-  },
   {
    "id": "P05",
    "at": "2026-11-28T01:10:02.473009+05:30",
@@ -1812,24 +2105,31 @@
    "at": "2026-12-02T19:27:16.774332+05:30",
    "video": "in-comedy-20261202-191308",
    "platform": "instagram"
+  },
+  {
+   "id": "P13",
+   "at": "2026-12-02T19:42:32.481673+05:30",
+   "video": "in-marvel-20261202-192822",
+   "platform": "instagram"
   }
  ],
  "last_run": {
   "platform": "instagram",
   "in_progress": true,
   "made": [
-   "in-comedy-20261202-191308"
+   "in-comedy-20261202-191308",
+   "in-marvel-20261202-192822"
   ],
   "last_video": {
-   "id": "in-comedy-20261202-191308",
-   "category": "comedy",
-   "title": "Nate Bargatze on Being the Class Clown Runner-Up",
-   "at": "2026-12-02T19:28:06.807232+05:30"
+   "id": "in-marvel-20261202-192822",
+   "category": "marvel",
+   "title": "The Birth of Vision: Pure Power",
+   "at": "2026-12-02T19:42:55.072996+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 4.0,
+  "age_hours": 4.3,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -1850,16 +2150,17 @@
   "message": "OK"
  },
  "stock": {
-  "updated": "2026-12-02T19:28:20.748135+05:30",
+  "updated": "2026-12-02T19:43:09.552164+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 5,
+    "in_stock": 6,
     "posted_still_in_stock": 0,
-    "unposted": 5,
+    "unposted": 6,
     "unposted_ids": [
      "in-comedy-20261202-191308",
      "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
      "in-movie-20261202-164611",
      "in-music-20261202-160136",
      "in-romance-20261202-162535"
@@ -1867,15 +2168,16 @@
     "posted_total": 20
    },
    "youtube": {
-    "in_stock": 11,
+    "in_stock": 12,
     "posted_still_in_stock": 0,
-    "unposted": 11,
+    "unposted": 12,
     "unposted_ids": [
      "yo-comedy-20261202-191308",
      "yo-gaming-20261202-162151",
      "yo-gaming-20261202-163849",
      "yo-gaming-20261202-180211",
      "yo-gta-20261202-150423",
+     "yo-marvel-20261202-192822",
      "yo-movie-20261202-164611",
      "yo-movie-20261202-180154",
      "yo-movie-20261202-182309",
