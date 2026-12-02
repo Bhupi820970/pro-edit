@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:42:55.592587+05:30",
+ "updated": "2026-12-02T19:43:36.094296+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (7/20 ready) | BACKUP LOW: refill instagram (6/20 ready)",
@@ -2113,20 +2113,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-comedy-20261202-191308",
-   "in-marvel-20261202-192822"
-  ],
-  "last_video": {
-   "id": "in-marvel-20261202-192822",
-   "category": "marvel",
-   "title": "The Birth of Vision: Pure Power",
-   "at": "2026-12-02T19:42:55.072996+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 4.3,
@@ -2148,45 +2134,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T19:43:09.552164+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 6,
-    "posted_still_in_stock": 0,
-    "unposted": 6,
-    "unposted_ids": [
-     "in-comedy-20261202-191308",
-     "in-gaming-20261202-180211",
-     "in-marvel-20261202-192822",
-     "in-movie-20261202-164611",
-     "in-music-20261202-160136",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 20
-   },
-   "youtube": {
-    "in_stock": 12,
-    "posted_still_in_stock": 0,
-    "unposted": 12,
-    "unposted_ids": [
-     "yo-comedy-20261202-191308",
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gta-20261202-150423",
-     "yo-marvel-20261202-192822",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535"
-    ],
-    "posted_total": 26
-   }
-  }
  }
 }
