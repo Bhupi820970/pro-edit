@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02T23:58:35.300910+05:30",
+ "updated": "2026-12-03T00:15:34.180119+05:30",
  "timezone": "Asia/Calcutta (IST)",
- "warning": true,
- "message": "BACKUP LOW: refill instagram (7/20 ready)",
+ "warning": false,
+ "message": "OK",
  "platforms": {
   "youtube": {
-   "ready": 9,
+   "ready": 10,
    "target": 20,
    "warning": false,
-   "produced_today": 11,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "9/20 ready"
+   "message": "10/20 ready"
   },
   "instagram": {
-   "ready": 7,
+   "ready": 8,
    "target": 20,
-   "warning": true,
-   "produced_today": 11,
+   "warning": false,
+   "produced_today": 1,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (7/20 ready)"
+   "message": "8/20 ready"
   }
  },
  "ready": [
@@ -2323,6 +2323,309 @@
    "twin_of": "in-series-20261202-234335",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.preview.mp4"
+  },
+  {
+   "id": "in-movie-20261202-235851",
+   "platform": "instagram",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-03T00:15:07.856498+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-movie-20261202-235851.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-movie-20261202-235851.mp4",
+   "preview_mb": 22.9,
+   "size_mb": 127.9,
+   "title": "Vice Cartel | Vision & Oasis Edit",
+   "hook": "THEY REALLY DID THIS",
+   "description": "When two completely different worlds collide and still make absolute sense. Which side are you taking in this edit? 🔥\n\n🎵 Song: \"Another One Bites the Dust\" – Queen (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=rY0WxgSXdEE\n🎧 Spotify: https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust\n🎬 Footage: Disney – \"Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters\"; Marvel Entertainment – \"Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #marvel #vision #wandamaximoff #oasis #dontlookbackinanger #queen #anotheronebitethedust #disneyplus #movieedit #fanedit #editing #aftereffects #capcut #trending #viral #cinematic #multiverse #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "vicecartel",
+    "marvel",
+    "vision",
+    "wandamaximoff",
+    "oasis",
+    "dontlookbackinanger",
+    "queen",
+    "anotheronebitethedust",
+    "disneyplus",
+    "movieedit",
+    "fanedit",
+    "editing",
+    "aftereffects",
+    "capcut",
+    "trending",
+    "viral",
+    "cinematic",
+    "multiverse",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+    "official_channel": "Queen Official",
+    "spotify_search": "https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust"
+   },
+   "song_credit": "\"Another One Bites the Dust\" – Queen",
+   "pattern": {
+    "id": "P12",
+    "name": "Upper/lower tick-tock beside"
+   },
+   "captions": [
+    "IT WOULD HAVE",
+    "NOTHING TO DO",
+    "WITH ME AND",
+    "EVERYTHING TO DO",
+    "WITH WANDA MAXIMOFF",
+    "IF I COULD",
+    "JUST JUMP IN",
+    "HERE",
+    "ONE OF PALADIN'S",
+    "DRONES IS HEADED",
+    "IN OUR DIRECTION",
+    "WE",
+    "LOOK",
+    "MY",
+    "LIFE WAS SHITE",
+    "YEAH",
+    "YEAH",
+    "BUT IT WAS",
+    "NORMAL ISH",
+    "OKAY",
+    "AND THEN AND",
+    "THEN SUDDENLY"
+   ],
+   "duration": 38.67,
+   "sources": [
+    {
+     "id": "ICQuSWAOS_g",
+     "src_id": "ICQuSWAOS_g",
+     "path": "/mnt/ph/instagram/sources/ICQuSWAOS_g.mkv",
+     "title": "Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters",
+     "credit": "Disney",
+     "url": "https://www.youtube.com/watch?v=ICQuSWAOS_g"
+    },
+    {
+     "id": "HAHYgmnlZuw",
+     "src_id": "HAHYgmnlZuw",
+     "path": "/mnt/ph/instagram/sources/HAHYgmnlZuw.mkv",
+     "title": "Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=HAHYgmnlZuw"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.67
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -18.2
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 22
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 77.4,
+    "song": 66.8,
+    "beats": 0.4,
+    "scan_plan": 43.3,
+    "more_clips": 120.7,
+    "render": 435.5,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 174.4,
+    "qa": 9.2,
+    "preview": 47.2
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-235851.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-235851.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261202-235851",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-03T00:15:07.856498+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-movie-20261202-235851.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-movie-20261202-235851.mp4",
+   "preview_mb": 22.9,
+   "size_mb": 127.9,
+   "title": "Vice Cartel | Vision & Oasis Edit",
+   "hook": "THEY REALLY DID THIS",
+   "description": "When two completely different worlds collide and still make absolute sense. Which side are you taking in this edit? 🔥\n\n🎵 Song: \"Another One Bites the Dust\" – Queen (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=rY0WxgSXdEE\n🎧 Spotify: https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust\n🎬 Footage: Disney – \"Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters\"; Marvel Entertainment – \"Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #marvel #vision #wandamaximoff #oasis #dontlookbackinanger #queen #anotheronebitethedust #disneyplus #movieedit #fanedit #editing #aftereffects #capcut #trending #viral #cinematic #multiverse #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "vicecartel",
+    "marvel",
+    "vision",
+    "wandamaximoff",
+    "oasis",
+    "dontlookbackinanger",
+    "queen",
+    "anotheronebitethedust",
+    "disneyplus",
+    "movieedit",
+    "fanedit",
+    "editing",
+    "aftereffects",
+    "capcut",
+    "trending",
+    "viral",
+    "cinematic",
+    "multiverse",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+    "official_channel": "Queen Official",
+    "spotify_search": "https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust"
+   },
+   "song_credit": "\"Another One Bites the Dust\" – Queen",
+   "pattern": {
+    "id": "P12",
+    "name": "Upper/lower tick-tock beside"
+   },
+   "captions": [
+    "IT WOULD HAVE",
+    "NOTHING TO DO",
+    "WITH ME AND",
+    "EVERYTHING TO DO",
+    "WITH WANDA MAXIMOFF",
+    "IF I COULD",
+    "JUST JUMP IN",
+    "HERE",
+    "ONE OF PALADIN'S",
+    "DRONES IS HEADED",
+    "IN OUR DIRECTION",
+    "WE",
+    "LOOK",
+    "MY",
+    "LIFE WAS SHITE",
+    "YEAH",
+    "YEAH",
+    "BUT IT WAS",
+    "NORMAL ISH",
+    "OKAY",
+    "AND THEN AND",
+    "THEN SUDDENLY"
+   ],
+   "duration": 38.67,
+   "sources": [
+    {
+     "id": "ICQuSWAOS_g",
+     "src_id": "ICQuSWAOS_g",
+     "path": "/mnt/ph/instagram/sources/ICQuSWAOS_g.mkv",
+     "title": "Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters",
+     "credit": "Disney",
+     "url": "https://www.youtube.com/watch?v=ICQuSWAOS_g"
+    },
+    {
+     "id": "HAHYgmnlZuw",
+     "src_id": "HAHYgmnlZuw",
+     "path": "/mnt/ph/instagram/sources/HAHYgmnlZuw.mkv",
+     "title": "Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=HAHYgmnlZuw"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.67
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -18.2
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 22
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 77.4,
+    "song": 66.8,
+    "beats": 0.4,
+    "scan_plan": 43.3,
+    "more_clips": 120.7,
+    "render": 435.5,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 174.4,
+    "qa": 9.2,
+    "preview": 47.2
+   },
+   "twin_of": "in-movie-20261202-235851",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-235851.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-235851.preview.mp4"
   }
  ],
  "approved": [],
@@ -2419,12 +2722,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P07",
-   "at": "2026-11-28T09:54:53.612026+05:30",
-   "video": "in-romance-20261128-093657",
-   "platform": "instagram"
-  },
   {
    "id": "P03",
    "at": "2026-11-28T16:23:21.907677+05:30",
@@ -2538,24 +2835,31 @@
    "at": "2026-12-02T23:58:10.678503+05:30",
    "video": "in-series-20261202-234335",
    "platform": "instagram"
+  },
+  {
+   "id": "P12",
+   "at": "2026-12-03T00:15:07.857256+05:30",
+   "video": "in-movie-20261202-235851",
+   "platform": "instagram"
   }
  ],
  "last_run": {
   "platform": "instagram",
   "in_progress": true,
   "made": [
-   "in-series-20261202-234335"
+   "in-series-20261202-234335",
+   "in-movie-20261202-235851"
   ],
   "last_video": {
-   "id": "in-series-20261202-234335",
-   "category": "series",
-   "title": "The Rings of Power Season 3 Rivendell Behind the Scenes",
-   "at": "2026-12-02T23:58:34.765211+05:30"
+   "id": "in-movie-20261202-235851",
+   "category": "movie",
+   "title": "Vice Cartel | Vision & Oasis Edit",
+   "at": "2026-12-03T00:15:33.637283+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 0.9,
+  "age_hours": 1.2,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -2575,39 +2879,42 @@
   "message": "OK"
  },
  "stock": {
-  "updated": "2026-12-02T23:58:50.207483+05:30",
+  "updated": "2026-12-03T00:15:49.408539+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 7,
+    "in_stock": 8,
     "posted_still_in_stock": 0,
-    "unposted": 7,
+    "unposted": 8,
     "unposted_ids": [
      "in-comedy-20261202-191308",
      "in-gaming-20261202-180211",
      "in-marvel-20261202-192822",
      "in-movie-20261202-164611",
      "in-movie-20261202-211119",
+     "in-movie-20261202-235851",
      "in-romance-20261202-162535",
      "in-series-20261202-234335"
     ],
     "posted_total": 21
    },
    "youtube": {
-    "in_stock": 15,
+    "in_stock": 17,
     "posted_still_in_stock": 0,
-    "unposted": 15,
+    "unposted": 17,
     "unposted_ids": [
      "yo-comedy-20261202-191308",
      "yo-gaming-20261202-162151",
      "yo-gaming-20261202-163849",
      "yo-gaming-20261202-180211",
+     "yo-gaming-20261202-234058",
      "yo-marvel-20261202-192822",
      "yo-movie-20261202-164611",
      "yo-movie-20261202-180154",
      "yo-movie-20261202-182309",
      "yo-movie-20261202-211119",
      "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
      "yo-music-20261202-160136",
      "yo-podcast-20261202-151930",
      "yo-romance-20261202-162535",
