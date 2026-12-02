@@ -42,7 +42,6 @@ HINTS = {
     "celebrity": "red-carpet glam: confident pop and R&B hits",
     "comedy": "fun bouncy beats: funk, upbeat pop, playful hits",
     "music": "the artist energy: confident pop and dance hits",
-    "podcast": "intense motivational / cinematic beats",
 }
 
 

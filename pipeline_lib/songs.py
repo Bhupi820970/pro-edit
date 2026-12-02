@@ -76,7 +76,7 @@ def catalogue(cfg: dict | None = None) -> list[dict]:
     return songs
 
 
-GENRES = ("gta", "gaming", "movie", "sports", "romance", "series", "marvel", "dc", "anime", "celebrity", "comedy", "music", "podcast")
+GENRES = ("gta", "gaming", "movie", "sports", "romance", "series", "marvel", "dc", "anime", "celebrity", "comedy", "music")
 
 
 def clean_genres(g) -> list[str]:
