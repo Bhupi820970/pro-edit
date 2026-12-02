@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:45:03.201698+05:30",
+ "updated": "2026-12-02T11:45:24.573761+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -341,22 +341,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-music-20261202-112314"
-  ],
-  "last_video": {
-   "id": "yo-music-20261202-112314",
-   "category": "music",
-   "title": "Singer Moment Edit | Break My Soul Edit",
-   "at": "2026-12-02T11:45:02.586720+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T09:24:11.783003+05:30",
-  "age_hours": 2.3,
+  "age_hours": 2.4,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -375,27 +362,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T11:45:07.774842+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "youtube": {
-    "in_stock": 1,
-    "posted_still_in_stock": 0,
-    "unposted": 1,
-    "unposted_ids": [
-     "yo-music-20261202-112314"
-    ],
-    "posted_total": 24
-   },
-   "instagram": {
-    "in_stock": 0,
-    "posted_still_in_stock": 0,
-    "unposted": 0,
-    "unposted_ids": [],
-    "posted_total": 18
-   }
-  }
  }
 }
