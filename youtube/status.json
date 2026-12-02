@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T16:08:50.284105+05:30",
+ "updated": "2026-12-02T16:38:41.695881+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 1,
+   "ready": 2,
    "target": 20,
    "warning": true,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (1/20 ready)"
+   "message": "BACKUP LOW: refill youtube (2/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -168,16 +168,154 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261202-150423.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261202-150423.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261202-162151",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T16:38:21.868759+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gaming-20261202-162151.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gaming-20261202-162151.mp4",
+   "preview_mb": 22.5,
+   "size_mb": 242.0,
+   "title": "Assassin's Creed Odyssey | Monster (Fan Edit)",
+   "hook": "THEY WOKE THE BEAST",
+   "description": "Alexios and Kassandra didn't come here to negotiate. Which composer's theme gave you chills the most?\n\n🎵 Song: \"Monster\" – Skillet (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=pzSfqgcghyQ\n🎧 Spotify: https://open.spotify.com/search/Skillet%20Monster\n🎬 Footage: Assassin's Creed – \"Assassin's Creed Odyssey: Composers Explain How They Wrote The Music\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#assassinscreed #assassinscreedodyssey #alexios #kassandra #ubisoft #gamingedits #gameedit #skillet #monster #vicecartel #gaming #rpg #videogames #amv #fanedit #epicmusic #gamers #GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "assassinscreed",
+    "assassinscreedodyssey",
+    "alexios",
+    "kassandra",
+    "ubisoft",
+    "gamingedits",
+    "gameedit",
+    "skillet",
+    "monster",
+    "vicecartel",
+    "gaming",
+    "rpg",
+    "videogames",
+    "amv",
+    "fanedit",
+    "epicmusic",
+    "gamers",
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Monster",
+    "artist": "Skillet",
+    "url": "https://www.youtube.com/watch?v=pzSfqgcghyQ",
+    "official_channel": "Skillet",
+    "spotify_search": "https://open.spotify.com/search/Skillet%20Monster"
+   },
+   "song_credit": "\"Monster\" – Skillet",
+   "pattern": {
+    "id": "P02",
+    "name": "Beside-upper"
+   },
+   "captions": [
+    "TO SHOW YOU",
+    "WHAT IT SOUNDS",
+    "LIKE",
+    "DO YOU REMEMBER",
+    "WHAT WE DID?",
+    "WE DID THE",
+    "PITCH",
+    "DIDN'T WE?",
+    "YEAH",
+    "THIS IS THE",
+    "FIRST PART OF",
+    "THE PITCH",
+    "I THINK IT",
+    "WAS THE THIRD",
+    "PIECE",
+    "THE THEMATIC PIECE",
+    "THE WAY WE",
+    "WANTED TO WRITE",
+    "A SCORE",
+    "AND IN THE",
+    "GAME",
+    "THERE IS DIEGETIC",
+    "MUSIC",
+    "THERE ARE SONGS",
+    "ON THE BOATS",
+    "AND THERE ARE"
+   ],
+   "duration": 38.37,
+   "sources": [
+    {
+     "id": "nDhOXAkhPSo_c00",
+     "src_id": "nDhOXAkhPSo",
+     "path": "/mnt/ph/youtube/sources/chunks/nDhOXAkhPSo_c00.mkv",
+     "title": "Assassin's Creed Odyssey: Composers Explain How They Wrote The Music",
+     "credit": "Assassin's Creed",
+     "url": "https://www.youtube.com/watch?v=nDhOXAkhPSo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.37
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.1
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 26
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 62.8,
+    "song": 56.6,
+    "beats": 10.9,
+    "scan_plan": 124.7,
+    "render": 478.2,
+    "gemini_meta": 1.0,
+    "wide_4k": 192.5,
+    "qa": 15.6,
+    "preview": 48.0
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-162151.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-162151.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T14:22:51.096802+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
   {
    "at": "2026-12-02T14:29:40.285523+05:30",
    "platform": "youtube",
@@ -261,6 +399,12 @@
    "platform": "youtube",
    "category": "podcast",
    "error": "CategoryUnavailable: only 0 clean sources for podcast"
+  },
+  {
+   "at": "2026-12-02T16:21:51.392816+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
   }
  ],
  "pattern_history": [
@@ -377,11 +521,30 @@
    "at": "2026-12-02T15:30:39.029001+05:30",
    "video": "yo-gta-20261202-150423",
    "platform": "youtube"
+  },
+  {
+   "id": "P02",
+   "at": "2026-12-02T16:38:21.869545+05:30",
+   "video": "yo-gaming-20261202-162151",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-gaming-20261202-162151"
+  ],
+  "last_video": {
+   "id": "yo-gaming-20261202-162151",
+   "category": "gaming",
+   "title": "Assassin's Creed Odyssey | Monster (Fan Edit)",
+   "at": "2026-12-02T16:38:41.203665+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 0.7,
+  "age_hours": 1.2,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -400,5 +563,34 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T16:38:47.167265+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 2,
+    "posted_still_in_stock": 0,
+    "unposted": 2,
+    "unposted_ids": [
+     "in-music-20261202-160136",
+     "in-podcast-20261202-151930"
+    ],
+    "posted_total": 19
+   },
+   "youtube": {
+    "in_stock": 5,
+    "posted_still_in_stock": 0,
+    "unposted": 5,
+    "unposted_ids": [
+     "yo-gaming-20261202-162151",
+     "yo-gta-20261202-150423",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-130239",
+     "yo-podcast-20261202-151930"
+    ],
+    "posted_total": 25
+   }
+  }
  }
 }
