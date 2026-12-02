@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T22:15:26.404949+05:30",
+ "updated": "2026-12-03T00:03:19.243996+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (6/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (7/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 6,
+   "ready": 7,
    "target": 20,
    "warning": true,
-   "produced_today": 8,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (6/20 ready)"
+   "message": "BACKUP LOW: refill youtube (7/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -839,6 +839,144 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-215239.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-215239.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261202-234058",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-03T00:02:54.589955+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gaming-20261202-234058.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gaming-20261202-234058.mp4",
+   "preview_mb": 21.7,
+   "size_mb": 243.8,
+   "title": "Vice Cartel - The Last of Us S2 Episode 6 Director Edit",
+   "hook": "HE CHOSE VIOLENCE",
+   "description": "Joel always chose the hard truth no matter the cost. Would you have done the same thing to protect the ones you love? Let us know below.\n\n🎵 Song: \"Natural\" – Imagine Dragons (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=0I647GU3Jsc\n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Natural\n🎬 Footage: Naughty Dog – \"The Last of Us Season 2, Episode 6 - Neil Druckmann on Directing\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#TheLastOfUs #TLOU #TLOU2 #JoelMiller #NeilDruckmann #NaughtyDog #PlayStation #GamingEdits #ViceCartel #HBO #TLOUHBO #PedroPascal #VideoGameEdits #GamingCommunity #EmotionalEdits #CharacterStudy #ActionEdits #StoryDriven #GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "TheLastOfUs",
+    "TLOU",
+    "TLOU2",
+    "JoelMiller",
+    "NeilDruckmann",
+    "NaughtyDog",
+    "PlayStation",
+    "GamingEdits",
+    "ViceCartel",
+    "HBO",
+    "TLOUHBO",
+    "PedroPascal",
+    "VideoGameEdits",
+    "GamingCommunity",
+    "EmotionalEdits",
+    "CharacterStudy",
+    "ActionEdits",
+    "StoryDriven",
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Natural",
+    "artist": "Imagine Dragons",
+    "url": "https://www.youtube.com/watch?v=0I647GU3Jsc",
+    "official_channel": "ImagineDragons",
+    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Natural"
+   },
+   "song_credit": "\"Natural\" – Imagine Dragons",
+   "pattern": {
+    "id": "P11",
+    "name": "Even mix"
+   },
+   "captions": [
+    "WE SEE IN",
+    "JOEL THE SAME",
+    "JOEL IN HIS",
+    "FIFTIES WE'RE SEEING",
+    "THIS MAN WHO'S",
+    "WILLING TO PUT",
+    "HIS BODY",
+    "IN BETWEEN",
+    "THE PEOPLE HE",
+    "LOVES AND",
+    "PAIN AND WE'RE",
+    "ALSO",
+    "HE FELT THAT",
+    "SOMETIMES THE BEST",
+    "WAY TO PROTECT",
+    "THEM WAS TO",
+    "HURT THEM",
+    "IT WOULD PROTECT",
+    "THEM LONG TERM"
+   ],
+   "duration": 38.4,
+   "sources": [
+    {
+     "id": "arcEUz_BiI4_c00",
+     "src_id": "arcEUz_BiI4",
+     "path": "/mnt/ph/youtube/sources/chunks/arcEUz_BiI4_c00.mkv",
+     "title": "The Last of Us Season 2, Episode 6 - Neil Druckmann on Directing",
+     "credit": "Naughty Dog",
+     "url": "https://www.youtube.com/watch?v=arcEUz_BiI4"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.4
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.7
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 19
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 185.7,
+    "song": 68.0,
+    "beats": 11.2,
+    "scan_plan": 201.0,
+    "render": 489.0,
+    "gemini_meta": 1.2,
+    "wide_4k": 271.9,
+    "qa": 17.9,
+    "preview": 69.9
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-234058.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-234058.preview.mp4"
   }
  ],
  "approved": [],
@@ -935,12 +1073,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P06",
-   "at": "2026-11-26T18:17:33.258933+05:30",
-   "video": "yo-gta-20261126-180400",
-   "platform": "youtube"
-  },
   {
    "id": "P10",
    "at": "2026-11-26T18:30:00.643515+05:30",
@@ -1054,28 +1186,91 @@
    "at": "2026-12-02T22:14:10.801561+05:30",
    "video": "yo-series-20261202-215239",
    "platform": "youtube"
+  },
+  {
+   "id": "P11",
+   "at": "2026-12-03T00:02:54.590548+05:30",
+   "video": "yo-gaming-20261202-234058",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-gaming-20261202-234058"
+  ],
+  "last_video": {
+   "id": "yo-gaming-20261202-234058",
+   "category": "gaming",
+   "title": "Vice Cartel - The Last of Us S2 Episode 6 Director Edit",
+   "at": "2026-12-03T00:03:18.583142+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 6.8,
+  "last_run": "2026-12-02T23:03:07.807493+05:30",
+  "age_hours": 1.0,
   "healthy": true,
   "pool": {
-   "gta": 1,
-   "gaming": 6,
+   "gta": 2,
+   "gaming": 4,
    "movie": 2,
    "sports": 3,
-   "romance": 6,
-   "series": 5,
-   "marvel": 10,
-   "dc": 7,
-   "anime": 9,
-   "celebrity": 5,
-   "comedy": 11,
-   "music": 3,
-   "podcast": 3
+   "romance": 7,
+   "series": 6,
+   "marvel": 12,
+   "dc": 9,
+   "anime": 12,
+   "celebrity": 11,
+   "comedy": 13,
+   "music": 2
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-03T00:03:28.426322+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 7,
+    "posted_still_in_stock": 0,
+    "unposted": 7,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-romance-20261202-162535",
+     "in-series-20261202-234335"
+    ],
+    "posted_total": 21
+   },
+   "youtube": {
+    "in_stock": 16,
+    "posted_still_in_stock": 0,
+    "unposted": 16,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-gaming-20261202-234058",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335"
+    ],
+    "posted_total": 27
+   }
+  }
  }
 }
