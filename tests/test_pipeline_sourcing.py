@@ -74,12 +74,12 @@ class QuotaTests(unittest.TestCase):
             env.update({"VICE_PIPELINE_HOME": td, "GEMINI_API_KEY_1": "k1", "GEMINI_API_KEY_2": "k2"})
             with patch.dict(os.environ, env, clear=True):
                 g = Gemini(log=lambda *a: None)
-                g._mark("key1", "You exceeded your current quota")
+                g._mark("key1", "You exceeded your current quota [limit per day]")
                 until = g.dead_until["key1"]
                 self.assertGreater(until, next_quota_reset().timestamp() - 2)
                 self.assertLessEqual(until, next_quota_reset().timestamp() + 2)
                 self.assertFalse(g.quota_exhausted())  # key2 still live
-                g._mark("key2", "429 RESOURCE_EXHAUSTED quota")
+                g._mark("key2", "429 RESOURCE_EXHAUSTED quota [limit per day]")
                 self.assertTrue(g.quota_exhausted())
                 # persisted across new client, even around IST midnight because we store timestamps
                 g2 = Gemini(log=lambda *a: None)

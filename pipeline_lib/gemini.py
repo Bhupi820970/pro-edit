@@ -65,7 +65,7 @@ def _keys() -> list[tuple[str, str]]:
 
 
 class Gemini:
-    def __init__(self, models: list[str] | None = None, log=print, cooldown_s: int = 120):
+    def __init__(self, models: list[str] | None = None, log=print, cooldown_s: int = 600):
         self.keys = _keys()
         if not self.keys:
             raise GeminiError("no GEMINI_API_KEY_1..20 in the environment")
@@ -173,6 +173,22 @@ class Gemini:
             if st in (400, 401, 403) and "api key not valid" in self._msg(raw).lower():
                 self._mark(label, self._msg(raw))
         return None
+
+    @staticmethod
+    def _quota_kind(raw: bytes) -> str:
+        """'day' / 'minute' / '' from a 429 body. Google sends the same text ("You exceeded your current
+        quota") for per-minute AND per-day limits; only error.details (QuotaFailure quotaId/metric,
+        RetryInfo) tells them apart. Treating every 429 as daily parked all keys for a whole day."""
+        try:
+            det = json.loads(raw)["error"].get("details") or []
+        except Exception:
+            return ""
+        blob = json.dumps(det).lower()
+        if "perday" in blob or "per_day" in blob or "per day" in blob:
+            return "day"
+        if "perminute" in blob or "per_minute" in blob or "per minute" in blob or "retrydelay" in blob:
+            return "minute"
+        return ""
 
     @staticmethod
     def _msg(raw: bytes) -> str:
@@ -322,7 +338,14 @@ class Gemini:
                             next_model = True
                             break
                         if st == 429 or "quota" in low or "exhausted" in low:
-                            self._mark(label, msg, model=model)   # only this key+model cools down
+                            kind = self._quota_kind(raw)
+                            if not kind:   # no details: cool down; park for the day only after 3 strikes
+                                hits = getattr(self, "_unknown_429", {})
+                                hits[(label, model)] = hits.get((label, model), 0) + 1
+                                self._unknown_429 = hits
+                                kind = "day" if hits[(label, model)] >= 3 else "minute"
+                            tag = " [limit per day]" if kind == "day" else " [limit per minute]"
+                            self._mark(label, msg + tag, model=model)   # only this key+model cools down
                             break
                         if st == 403:
                             self._mark(label, msg)
@@ -354,7 +377,12 @@ class Gemini:
             return
         if model:
             label = f"{label}|{model}"
-        daily = ("quota" in low) or ("per day" in low) or ("daily" in low) or ("exceeded your current" in low)
+        if "[limit per minute]" in low:
+            daily = False
+        elif "[limit per day]" in low:
+            daily = True
+        else:
+            daily = ("per day" in low) or ("daily" in low)
         if daily and not per_min:
             until = next_quota_reset().timestamp()  # ~1:30 PM IST (midnight Pacific)
             when = datetime.fromtimestamp(until, next_quota_reset().tzinfo).strftime("%Y-%m-%d %H:%M IST")

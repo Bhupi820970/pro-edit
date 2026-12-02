@@ -195,7 +195,13 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
     # one upload (e.g. a single bloopers reel) is not enough for a real edit: need 2+ different videos
     # (gta: only a few official Rockstar trailers exist, chunks of one trailer are fine)
     min_src = int(ccfg.get("min_distinct_sources", 1 if category == "gta" else CFG.get("min_distinct_sources", 2)))
-    if len({c.get("src_id") or c.get("id") for c in clips}) < min_src:
+    n_src = len({c.get("src_id") or c.get("id") for c in clips})
+    if n_src < min_src and category in SINGLE_WORK_CATEGORIES and n_src >= 1 \
+            and sum(float(c.get("duration") or 0) for c in clips) >= float(CFG.get("single_source_min_seconds", 60)):
+        # one long official video of a single title is still enough for a clean edit; don't starve the slot
+        log(f"note: only {n_src} source video for {category}; using single-source edit")
+        min_src = n_src
+    if n_src < min_src:
         raise CategoryUnavailable(f"only {len({c.get('src_id') or c.get('id') for c in clips})} distinct source "
                                   f"video(s) for {category}, need {min_src}", category)
     if not any(c.get("has_dialogue") for c in clips):
@@ -745,7 +751,7 @@ def cmd_produce(a, count: int | None = None, until_target: bool = False):
             reserv.release(reserv.mine - held_before)   # render / QA failed: its clips are free again
             state.save()
             # too little footage for a montage is the same as no sources: don't retry the same clip 6x
-            if isinstance(ex, CategoryUnavailable) or "not enough distinct montage shots" in str(ex):
+            if isinstance(ex, (CategoryUnavailable, ShortPlan)) or "not enough distinct montage shots" in str(ex):
                 cat_fails[cat] = cat_fails.get(cat, 0) + 1
                 # quota out: Gemini can't vet anything new, so one miss is enough; else allow one retry
                 # one miss is enough to move on (a second try at an empty topic only burns the time budget)
@@ -757,7 +763,8 @@ def cmd_produce(a, count: int | None = None, until_target: bool = False):
             # move on to the next one (gta -> other games -> movie/series...) even while Gemini is out;
             # the backup AI chain vets/picks. Stop on quota only when no fallback category is left.
             fallback_left = pick_category(state, a.platform, skip) is not None
-            no_src = isinstance(ex, CategoryUnavailable) or "not enough distinct montage shots" in str(ex)
+            # a too-short plan is also "not enough footage" for this topic: move on instead of stopping the run
+            no_src = isinstance(ex, (CategoryUnavailable, ShortPlan)) or "not enough distinct montage shots" in str(ex)
             if (gem.quota_exhausted() and not (no_src and fallback_left)
                     and os.environ.get("VICE_IGNORE_QUOTA_GATE", "").lower() not in ("1", "true", "yes")):
                 quota_stop = True

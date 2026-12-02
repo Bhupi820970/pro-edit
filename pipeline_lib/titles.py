@@ -223,7 +223,10 @@ def _clip_duration(c: dict) -> float:
 
 def _pick_largest_group(groups: dict[str, list[dict]], seed: int) -> list[dict]:
     def weight(cs: list[dict]) -> tuple:
-        return (len(cs), sum(_clip_duration(c) for c in cs))
+        # prefer the work with the most DIFFERENT source videos (a real edit needs 2+),
+        # then clip count, then total footage
+        distinct = len({c.get("src_id") or c.get("id") for c in cs})
+        return (distinct, len(cs), sum(_clip_duration(c) for c in cs))
     best_w = max(weight(cs) for cs in groups.values())
     tied = sorted(k for k, cs in groups.items() if weight(cs) == best_w)
     key = tied[seed % len(tied)]
