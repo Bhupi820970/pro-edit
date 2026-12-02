@@ -791,6 +791,20 @@ class Sourcer:
             log("backup vet failed:", (type(ex).__name__ + " " + str(ex))[:160])
             return None
 
+    @staticmethod
+    def _box_local_vet(e: dict) -> dict | None:
+        """The 1st (box_fetch) already ran the no-AI overlay check (watermark, logo, corner bug, burned
+        captions/subtitles, streamer facecam) and scene dedup before uploading. When Gemini cannot answer,
+        trust that check instead of throwing the clip away (Dec 2: every run died on 0-1 clean sources)."""
+        if e.get("via") != "box-fetch" or e.get("unusable"):
+            return None
+        if (e.get("box_checks") or {}).get("overlay") != "clean":
+            return None
+        return {"accept": True, "reject_reasons": [], "bad_ranges": [],
+                "has_dialogue": bool(e.get("has_dialogue")), "mood": "", "summary": "",
+                "official_quality": True, "editable": True,
+                "checked_by": "box-local", "vet_via": "box_checks.overlay=clean"}
+
     def vet(self, e: dict, path: Path, category: str) -> dict:
         key = e["id"]
         cached = (self.state.d.get("vet") or {}).get(key)
@@ -809,7 +823,7 @@ class Sourcer:
                    "bad_ranges": [], "has_dialogue": mp["has_dialogue"], "mood": "", "summary": "",
                    "checked_by": "manual", "vet_via": "queue/manual_picks.json"}
         elif self.gem.quota_exhausted():
-            res = self._backup_vet(e, path, key, dur, category)
+            res = self._backup_vet(e, path, key, dur, category) or self._box_local_vet(e)
             if res is None:
                 self.note_manual(e, category, local=True)
                 raise GeminiError(f"skip new vet for {key}: all Gemini keys quota-exhausted (use cached vet only)")
@@ -829,6 +843,11 @@ class Sourcer:
                 res["checked_by"] = "gemini"
                 res["vet_via"] = "keyframes"
                 res["keyframe_times"] = [round(ts, 2) for ts, _ in frames]
+            except GeminiError:
+                # Gemini overloaded / timed out: a clip the box (1st) already checked is still usable
+                res = self._box_local_vet(e)
+                if res is None:
+                    raise
             finally:
                 for _, fp in frames:
                     fp.unlink(missing_ok=True)
