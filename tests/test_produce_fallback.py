@@ -38,7 +38,7 @@ class PickCategoryTests(unittest.TestCase):
     def test_skip_falls_back_to_another_category(self):
         import pipeline as P
         vids = [{"category": "gta", "state": "ready"} for _ in range(2)] + \
-               [{"category": "movie", "state": "ready"} for _ in range(2)] + [{"category": "romance", "state": "ready"}]
+               [{"category": "movie", "state": "ready"} for _ in range(2)] + [{"category": "romance", "state": "ready"}, {"category": "gaming", "state": "ready"}]
         st = self._state(vids)
         self.assertEqual(P.pick_category(st, "instagram"), "sports")      # sports minimum unfilled
         for _ in range(20):
