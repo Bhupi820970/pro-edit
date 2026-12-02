@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02T21:42:22.411932+05:30",
+ "updated": "2026-12-02T23:58:35.300910+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill instagram (6/20 ready)",
+ "message": "BACKUP LOW: refill instagram (7/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 8,
+   "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 10,
+   "produced_today": 11,
    "per_day": [
     5,
     6
    ],
-   "message": "8/20 ready"
+   "message": "9/20 ready"
   },
   "instagram": {
-   "ready": 6,
+   "ready": 7,
    "target": 20,
    "warning": true,
-   "produced_today": 10,
+   "produced_today": 11,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (6/20 ready)"
+   "message": "BACKUP LOW: refill instagram (7/20 ready)"
   }
  },
  "ready": [
@@ -2050,22 +2050,283 @@
    "twin_of": "in-movie-20261202-211119",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-211119.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-211119.preview.mp4"
+  },
+  {
+   "id": "in-series-20261202-234335",
+   "platform": "instagram",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T23:58:10.677887+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-series-20261202-234335.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-series-20261202-234335.mp4",
+   "preview_mb": 21.7,
+   "size_mb": 113.7,
+   "title": "The Rings of Power Season 3 Rivendell Behind the Scenes",
+   "hook": "PURE FANTASY ROMANCE",
+   "description": "Stepping into full fantasy romance with Rivendell in Season 3. Are you ready for this? Let us know in the comments.\n\n🎵 Song: \"Red Right Hand\" – Nick Cave & The Bad Seeds (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=YUNFgN-Lh6c\n🎧 Spotify: https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand\n🎬 Footage: Prime Video – \"The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ViceCartel #TheRingsOfPower #RingsOfPower #PrimeVideo #Rivendell #LordOfTheRings #LOTR #FantasySeries #SeriesEdit #BehindTheScenes #NickCave #RedRightHand #FanEdit #Reels #InstaReels #TVEdit #EpicFantasy #WebSeries #OfficialClip",
+   "hashtags": [
+    "ViceCartel",
+    "TheRingsOfPower",
+    "RingsOfPower",
+    "PrimeVideo",
+    "Rivendell",
+    "LordOfTheRings",
+    "LOTR",
+    "FantasySeries",
+    "SeriesEdit",
+    "BehindTheScenes",
+    "NickCave",
+    "RedRightHand",
+    "FanEdit",
+    "Reels",
+    "InstaReels",
+    "TVEdit",
+    "EpicFantasy",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "Red Right Hand",
+    "artist": "Nick Cave & The Bad Seeds",
+    "url": "https://www.youtube.com/watch?v=YUNFgN-Lh6c",
+    "official_channel": "Nick Cave & The Bad Seeds",
+    "spotify_search": "https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand"
+   },
+   "song_credit": "\"Red Right Hand\" – Nick Cave & The Bad Seeds",
+   "pattern": {
+    "id": "P11",
+    "name": "Even mix"
+   },
+   "captions": [
+    "THIS SEASON I",
+    "KNEW WE WERE",
+    "GOING TO DO",
+    "RIVENDELL",
+    "WHICH IS A",
+    "REALLY IMPORTANT CHARACTER",
+    "BUT IT'S LIKE",
+    "SOMETHING THAT I",
+    "KNEW I WAS",
+    "JUST EXCITED TO",
+    "SEE",
+    "WE HAD ALL",
+    "THESE INCREDIBLE DANCES",
+    "KIND OF SPINNING",
+    "AROUND US AND",
+    "IT JUST FELT",
+    "LIKE FULL",
+    "FANTASY",
+    "ROMANCE"
+   ],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "C3no7dzJqzE",
+     "src_id": "C3no7dzJqzE",
+     "path": "/mnt/ph/instagram/sources/C3no7dzJqzE.mkv",
+     "title": "The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video",
+     "credit": "Prime Video",
+     "url": "https://www.youtube.com/watch?v=C3no7dzJqzE"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.3
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 19
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 66.3,
+    "song": 47.3,
+    "beats": 9.2,
+    "scan_plan": 152.4,
+    "render": 392.5,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 154.5,
+    "qa": 8.9,
+    "preview": 42.7
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261202-234335.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261202-234335.preview.mp4"
+  },
+  {
+   "id": "yo-series-20261202-234335",
+   "platform": "youtube",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T23:58:10.677887+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-series-20261202-234335.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-series-20261202-234335.mp4",
+   "preview_mb": 21.7,
+   "size_mb": 113.7,
+   "title": "The Rings of Power Season 3 Rivendell Behind the Scenes",
+   "hook": "PURE FANTASY ROMANCE",
+   "description": "Stepping into full fantasy romance with Rivendell in Season 3. Are you ready for this? Let us know in the comments.\n\n🎵 Song: \"Red Right Hand\" – Nick Cave & The Bad Seeds (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=YUNFgN-Lh6c\n🎧 Spotify: https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand\n🎬 Footage: Prime Video – \"The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ViceCartel #TheRingsOfPower #RingsOfPower #PrimeVideo #Rivendell #LordOfTheRings #LOTR #FantasySeries #SeriesEdit #BehindTheScenes #NickCave #RedRightHand #FanEdit #Reels #InstaReels #TVEdit #EpicFantasy #WebSeries #OfficialClip",
+   "hashtags": [
+    "ViceCartel",
+    "TheRingsOfPower",
+    "RingsOfPower",
+    "PrimeVideo",
+    "Rivendell",
+    "LordOfTheRings",
+    "LOTR",
+    "FantasySeries",
+    "SeriesEdit",
+    "BehindTheScenes",
+    "NickCave",
+    "RedRightHand",
+    "FanEdit",
+    "Reels",
+    "InstaReels",
+    "TVEdit",
+    "EpicFantasy",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "Red Right Hand",
+    "artist": "Nick Cave & The Bad Seeds",
+    "url": "https://www.youtube.com/watch?v=YUNFgN-Lh6c",
+    "official_channel": "Nick Cave & The Bad Seeds",
+    "spotify_search": "https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand"
+   },
+   "song_credit": "\"Red Right Hand\" – Nick Cave & The Bad Seeds",
+   "pattern": {
+    "id": "P11",
+    "name": "Even mix"
+   },
+   "captions": [
+    "THIS SEASON I",
+    "KNEW WE WERE",
+    "GOING TO DO",
+    "RIVENDELL",
+    "WHICH IS A",
+    "REALLY IMPORTANT CHARACTER",
+    "BUT IT'S LIKE",
+    "SOMETHING THAT I",
+    "KNEW I WAS",
+    "JUST EXCITED TO",
+    "SEE",
+    "WE HAD ALL",
+    "THESE INCREDIBLE DANCES",
+    "KIND OF SPINNING",
+    "AROUND US AND",
+    "IT JUST FELT",
+    "LIKE FULL",
+    "FANTASY",
+    "ROMANCE"
+   ],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "C3no7dzJqzE",
+     "src_id": "C3no7dzJqzE",
+     "path": "/mnt/ph/instagram/sources/C3no7dzJqzE.mkv",
+     "title": "The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video",
+     "credit": "Prime Video",
+     "url": "https://www.youtube.com/watch?v=C3no7dzJqzE"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.3
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 19
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 66.3,
+    "song": 47.3,
+    "beats": 9.2,
+    "scan_plan": 152.4,
+    "render": 392.5,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 154.5,
+    "qa": 8.9,
+    "preview": 42.7
+   },
+   "twin_of": "in-series-20261202-234335",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T15:59:13.844578+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-02T15:59:56.644480+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
   {
    "at": "2026-12-02T16:00:47.392604+05:30",
    "platform": "instagram",
@@ -2143,15 +2404,21 @@
    "platform": "instagram",
    "category": "sports",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-12-02T23:38:18.689491+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T23:43:34.273391+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P02",
-   "at": "2026-11-28T01:30:00.291729+05:30",
-   "video": "in-movie-20261128-011020",
-   "platform": "instagram"
-  },
   {
    "id": "P07",
    "at": "2026-11-28T09:54:53.612026+05:30",
@@ -2265,28 +2532,90 @@
    "at": "2026-12-02T21:35:01.104946+05:30",
    "video": "in-movie-20261202-211119",
    "platform": "instagram"
+  },
+  {
+   "id": "P11",
+   "at": "2026-12-02T23:58:10.678503+05:30",
+   "video": "in-series-20261202-234335",
+   "platform": "instagram"
   }
  ],
+ "last_run": {
+  "platform": "instagram",
+  "in_progress": true,
+  "made": [
+   "in-series-20261202-234335"
+  ],
+  "last_video": {
+   "id": "in-series-20261202-234335",
+   "category": "series",
+   "title": "The Rings of Power Season 3 Rivendell Behind the Scenes",
+   "at": "2026-12-02T23:58:34.765211+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 6.3,
+  "last_run": "2026-12-02T23:03:07.807493+05:30",
+  "age_hours": 0.9,
   "healthy": true,
   "pool": {
-   "gta": 1,
-   "gaming": 6,
+   "gta": 2,
+   "gaming": 4,
    "movie": 2,
    "sports": 3,
-   "romance": 6,
-   "series": 5,
-   "marvel": 10,
-   "dc": 7,
-   "anime": 9,
-   "celebrity": 5,
-   "comedy": 11,
-   "music": 3,
-   "podcast": 3
+   "romance": 7,
+   "series": 6,
+   "marvel": 12,
+   "dc": 9,
+   "anime": 12,
+   "celebrity": 11,
+   "comedy": 13,
+   "music": 2
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T23:58:50.207483+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 7,
+    "posted_still_in_stock": 0,
+    "unposted": 7,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-romance-20261202-162535",
+     "in-series-20261202-234335"
+    ],
+    "posted_total": 21
+   },
+   "youtube": {
+    "in_stock": 15,
+    "posted_still_in_stock": 0,
+    "unposted": 15,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335"
+    ],
+    "posted_total": 27
+   }
+  }
  }
 }
