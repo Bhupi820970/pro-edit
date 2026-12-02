@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T18:23:03.313564+05:30",
+ "updated": "2026-12-02T18:41:17.345096+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (4/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (5/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 4,
+   "ready": 5,
    "target": 20,
    "warning": true,
-   "produced_today": 5,
+   "produced_today": 6,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (4/20 ready)"
+   "message": "BACKUP LOW: refill youtube (5/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -584,6 +584,128 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261202-182309",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T18:41:00.540993+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261202-182309.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261202-182309.mp4",
+   "preview_mb": 21.0,
+   "size_mb": 245.4,
+   "title": "Chun-Li vs M. Bison | Street Fighter (2026)",
+   "hook": "SHE CHOSE VIOLENCE TODAY",
+   "description": "Pure cinema in 4K. Did Bison underestimate her?\n\n🎵 Song: \"Lux Aeterna\" – Clint Mansell (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=0-jVz7Dou4Y\n🎧 Spotify: https://open.spotify.com/search/Clint%20Mansell%20Lux%20Aeterna\n🎬 Footage: JoBlo Movie Clips – \"Chun-Li Vs M. Bison Fight Scene | STREET FIGHTER (2026) Movie CLIP 4K\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#StreetFighter #ChunLi #MBison #StreetFighter2026 #MovieEdits #ViceCartel #LuxAeterna #ClintMansell #FightScene #ActionMovies #MovieClips #4KEdits #EpicFights #MartialArts #Cinema #FilmEdits #MovieEdit #MovieScenes #FilmEdit",
+   "hashtags": [
+    "StreetFighter",
+    "ChunLi",
+    "MBison",
+    "StreetFighter2026",
+    "MovieEdits",
+    "ViceCartel",
+    "LuxAeterna",
+    "ClintMansell",
+    "FightScene",
+    "ActionMovies",
+    "MovieClips",
+    "4KEdits",
+    "EpicFights",
+    "MartialArts",
+    "Cinema",
+    "FilmEdits",
+    "MovieEdit",
+    "MovieScenes",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Lux Aeterna",
+    "artist": "Clint Mansell",
+    "url": "https://www.youtube.com/watch?v=0-jVz7Dou4Y",
+    "official_channel": "Clint Mansell",
+    "spotify_search": "https://open.spotify.com/search/Clint%20Mansell%20Lux%20Aeterna"
+   },
+   "song_credit": "\"Lux Aeterna\" – Clint Mansell",
+   "pattern": {
+    "id": "P10",
+    "name": "Big keys, tiny fillers"
+   },
+   "captions": [
+    "THE PURPOSE",
+    "OF THIS",
+    "ENDEAVOR",
+    "IS",
+    "TO RISE"
+   ],
+   "duration": 38.6,
+   "sources": [
+    {
+     "id": "w8GG_yRVw24",
+     "src_id": "w8GG_yRVw24",
+     "path": "/mnt/ph/youtube/sources/w8GG_yRVw24.mkv",
+     "title": "Chun-Li Vs M. Bison Fight Scene | STREET FIGHTER (2026) Movie CLIP 4K",
+     "credit": "JoBlo Movie Clips",
+     "url": "https://www.youtube.com/watch?v=w8GG_yRVw24"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.6
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 5
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 78.4,
+    "song": 81.5,
+    "beats": 0.4,
+    "scan_plan": 133.2,
+    "render": 474.1,
+    "gemini_meta": 1.0,
+    "wide_4k": 232.3,
+    "qa": 14.0,
+    "preview": 55.6
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-182309.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-182309.preview.mp4"
   }
  ],
  "approved": [],
@@ -680,12 +802,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P03",
-   "at": "2026-11-26T13:50:42.690048+05:30",
-   "video": "yo-gta-20261126-133632",
-   "platform": "youtube"
-  },
   {
    "id": "P01",
    "at": "2026-11-26T17:48:04.667839+05:30",
@@ -799,24 +915,31 @@
    "at": "2026-12-02T18:22:46.697011+05:30",
    "video": "yo-movie-20261202-180154",
    "platform": "youtube"
+  },
+  {
+   "id": "P10",
+   "at": "2026-12-02T18:41:00.541613+05:30",
+   "video": "yo-movie-20261202-182309",
+   "platform": "youtube"
   }
  ],
  "last_run": {
   "platform": "youtube",
   "in_progress": true,
   "made": [
-   "yo-movie-20261202-180154"
+   "yo-movie-20261202-180154",
+   "yo-movie-20261202-182309"
   ],
   "last_video": {
-   "id": "yo-movie-20261202-180154",
+   "id": "yo-movie-20261202-182309",
    "category": "movie",
-   "title": "PAW Patrol: The Dino Movie - Rex & Timmy Edit (Unstoppable)",
-   "at": "2026-12-02T18:23:03.029517+05:30"
+   "title": "Chun-Li vs M. Bison | Street Fighter (2026)",
+   "at": "2026-12-02T18:41:17.037163+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 3.0,
+  "age_hours": 3.3,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -837,14 +960,15 @@
   "message": "OK"
  },
  "stock": {
-  "updated": "2026-12-02T18:23:08.114913+05:30",
+  "updated": "2026-12-02T18:41:22.503372+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 4,
+    "in_stock": 5,
     "posted_still_in_stock": 0,
-    "unposted": 4,
+    "unposted": 5,
     "unposted_ids": [
+     "in-gaming-20261202-180211",
      "in-movie-20261202-164611",
      "in-music-20261202-160136",
      "in-podcast-20261202-151930",
@@ -853,15 +977,17 @@
     "posted_total": 19
    },
    "youtube": {
-    "in_stock": 9,
+    "in_stock": 11,
     "posted_still_in_stock": 0,
-    "unposted": 9,
+    "unposted": 11,
     "unposted_ids": [
      "yo-gaming-20261202-162151",
      "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
      "yo-gta-20261202-150423",
      "yo-movie-20261202-164611",
      "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
      "yo-music-20261202-160136",
      "yo-podcast-20261202-130239",
      "yo-podcast-20261202-151930",
