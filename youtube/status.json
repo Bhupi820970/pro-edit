@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T16:38:41.695881+05:30",
+ "updated": "2026-12-02T17:00:29.524374+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (2/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 2,
+   "ready": 3,
    "target": 20,
    "warning": true,
-   "produced_today": 3,
+   "produced_today": 4,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (2/20 ready)"
+   "message": "BACKUP LOW: refill youtube (3/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -312,6 +312,139 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-162151.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-162151.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261202-163849",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T17:00:07.367062+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gaming-20261202-163849.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gaming-20261202-163849.mp4",
+   "preview_mb": 22.0,
+   "size_mb": 247.4,
+   "title": "God of War | Blue Monday",
+   "hook": "THEY CHOPPED THE WHOLE THING DOWN",
+   "description": "Directing characters' lives into pure misery to build a legend. Did the franchise peak at the beginning or after? Let us know in the comments.\n\n🎵 Song: \"Blue Monday\" – New Order (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=c1GxjzHm5us\n🎧 Spotify: https://open.spotify.com/search/New%20Order%20Blue%20Monday\n🎬 Footage: Santa Monica Studio – \"God of War: Raising Kratos - Announce Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#GodOfWar #Kratos #SantaMonicaStudio #RaisingKratos #NewOrder #BlueMonday #PlayStation #GamingEdits #ViceCartel #PS4 #PS5 #GodOfWarRagnarok #GameDirector #GamingCommunity #ActionGames #BehindTheScenes #Gamer #GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "GodOfWar",
+    "Kratos",
+    "SantaMonicaStudio",
+    "RaisingKratos",
+    "NewOrder",
+    "BlueMonday",
+    "PlayStation",
+    "GamingEdits",
+    "ViceCartel",
+    "PS4",
+    "PS5",
+    "GodOfWarRagnarok",
+    "GameDirector",
+    "GamingCommunity",
+    "ActionGames",
+    "BehindTheScenes",
+    "Gamer",
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "url": "https://www.youtube.com/watch?v=c1GxjzHm5us",
+    "official_channel": "New Order",
+    "spotify_search": "https://open.spotify.com/search/New%20Order%20Blue%20Monday"
+   },
+   "song_credit": "\"Blue Monday\" – New Order",
+   "pattern": {
+    "id": "P05",
+    "name": "Stepping up beside"
+   },
+   "captions": [
+    "THIS TREE",
+    "IS A",
+    "METAPHOR FOR THE",
+    "FRANCHISE OF GOD",
+    "OF WAR",
+    "AND",
+    "AT THE VERY",
+    "BEGINNING OF THE",
+    "FRANCHISE WE CHOPPED",
+    "THAT FER DOWN",
+    "I'M THE",
+    "DIRECTOR OF THE",
+    "GAME AND I",
+    "MAKE THEIR LIVES",
+    "COMPLETELY MISERABLE"
+   ],
+   "duration": 38.83,
+   "sources": [
+    {
+     "id": "edbb0TPASqo",
+     "src_id": "edbb0TPASqo",
+     "path": "/mnt/ph/youtube/sources/edbb0TPASqo.mkv",
+     "title": "God of War: Raising Kratos - Announce Trailer",
+     "credit": "Santa Monica Studio",
+     "url": "https://www.youtube.com/watch?v=edbb0TPASqo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.83
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -13.3
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 15
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 232.1,
+    "song": 171.9,
+    "beats": 0.9,
+    "scan_plan": 95.6,
+    "render": 492.0,
+    "gemini_meta": 2.8,
+    "wide_4k": 214.4,
+    "qa": 14.5,
+    "preview": 54.1
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-163849.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-163849.preview.mp4"
   }
  ],
  "approved": [],
@@ -408,12 +541,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P04",
-   "at": "2026-11-25T08:02:17.663703+05:30",
-   "video": "yo-gta-20261125-070541",
-   "platform": "youtube"
-  },
   {
    "id": "P02",
    "at": "2026-11-25T22:27:49.758515+05:30",
@@ -527,24 +654,31 @@
    "at": "2026-12-02T16:38:21.869545+05:30",
    "video": "yo-gaming-20261202-162151",
    "platform": "youtube"
+  },
+  {
+   "id": "P05",
+   "at": "2026-12-02T17:00:07.367897+05:30",
+   "video": "yo-gaming-20261202-163849",
+   "platform": "youtube"
   }
  ],
  "last_run": {
   "platform": "youtube",
   "in_progress": true,
   "made": [
-   "yo-gaming-20261202-162151"
+   "yo-gaming-20261202-162151",
+   "yo-gaming-20261202-163849"
   ],
   "last_video": {
-   "id": "yo-gaming-20261202-162151",
+   "id": "yo-gaming-20261202-163849",
    "category": "gaming",
-   "title": "Assassin's Creed Odyssey | Monster (Fan Edit)",
-   "at": "2026-12-02T16:38:41.203665+05:30"
+   "title": "God of War | Blue Monday",
+   "at": "2026-12-02T17:00:29.006759+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 1.2,
+  "age_hours": 1.6,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -565,29 +699,32 @@
   "message": "OK"
  },
  "stock": {
-  "updated": "2026-12-02T16:38:47.167265+05:30",
+  "updated": "2026-12-02T17:00:35.068532+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 2,
+    "in_stock": 3,
     "posted_still_in_stock": 0,
-    "unposted": 2,
+    "unposted": 3,
     "unposted_ids": [
      "in-music-20261202-160136",
-     "in-podcast-20261202-151930"
+     "in-podcast-20261202-151930",
+     "in-romance-20261202-162535"
     ],
     "posted_total": 19
    },
    "youtube": {
-    "in_stock": 5,
+    "in_stock": 7,
     "posted_still_in_stock": 0,
-    "unposted": 5,
+    "unposted": 7,
     "unposted_ids": [
      "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
      "yo-gta-20261202-150423",
      "yo-music-20261202-160136",
      "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930"
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535"
     ],
     "posted_total": 25
    }
