@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:06:37.496883+05:30",
+ "updated": "2026-12-02T17:07:14.081540+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (5/20 ready) | BACKUP LOW: refill instagram (4/20 ready)",
@@ -1607,20 +1607,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-romance-20261202-162535",
-   "in-movie-20261202-164611"
-  ],
-  "last_video": {
-   "id": "in-movie-20261202-164611",
-   "category": "movie",
-   "title": "Hardin and Tessa Lake Scene | After Movie Clip",
-   "at": "2026-12-02T17:06:37.163173+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 1.7,
@@ -1642,39 +1628,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T17:06:45.476688+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 4,
-    "posted_still_in_stock": 0,
-    "unposted": 4,
-    "unposted_ids": [
-     "in-movie-20261202-164611",
-     "in-music-20261202-160136",
-     "in-podcast-20261202-151930",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 19
-   },
-   "youtube": {
-    "in_stock": 8,
-    "posted_still_in_stock": 0,
-    "unposted": 8,
-    "unposted_ids": [
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gta-20261202-150423",
-     "yo-movie-20261202-164611",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535"
-    ],
-    "posted_total": 25
-   }
-  }
  }
 }
