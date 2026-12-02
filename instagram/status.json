@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:28:21.722556+05:30",
+ "updated": "2026-12-02T18:32:33.574722+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (6/20 ready) | BACKUP LOW: refill instagram (5/20 ready)",
@@ -1630,12 +1630,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-02T15:48:39.930588+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
    "at": "2026-12-02T15:52:26.179646+05:30",
    "platform": "instagram",
    "category": "gta",
@@ -1718,6 +1712,12 @@
    "platform": "instagram",
    "category": "sports",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-12-02T18:29:59.033730+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
   }
  ],
  "pattern_history": [
@@ -1842,19 +1842,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-gaming-20261202-180211"
-  ],
-  "last_video": {
-   "id": "in-gaming-20261202-180211",
-   "category": "gaming",
-   "title": "Vice Cartel | DMZ Intelligence Briefing Cinematic Edit",
-   "at": "2026-12-02T18:28:21.057562+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 3.1,
@@ -1876,42 +1863,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T18:28:37.679356+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 5,
-    "posted_still_in_stock": 0,
-    "unposted": 5,
-    "unposted_ids": [
-     "in-gaming-20261202-180211",
-     "in-movie-20261202-164611",
-     "in-music-20261202-160136",
-     "in-podcast-20261202-151930",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 19
-   },
-   "youtube": {
-    "in_stock": 10,
-    "posted_still_in_stock": 0,
-    "unposted": 10,
-    "unposted_ids": [
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gta-20261202-150423",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535"
-    ],
-    "posted_total": 25
-   }
-  }
  }
 }
