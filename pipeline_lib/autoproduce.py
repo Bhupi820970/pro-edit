@@ -26,7 +26,7 @@ import os
 from .util import log, now_local, run
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Bhupi820970/pro-edit")
-TARGET, LOW, MIN_N, MAX_N = 20, 8, 3, 4   # keep 20 ready; start refilling below 8; 3-4 videos per run
+TARGET, LOW, MIN_N, MAX_N = 30, 8, 3, 4   # keep 30 ready (user 2 Dec); start refilling below 8; 3-4 videos per run
 CRIT, ALERT_AT = 3, 2                      # under 3: urgent cooldown; <= 2: alert BIBI
 AUTO_TITLE = "produce (auto buffer refill)"
 COOLDOWN_MIN, TOPUP_COOLDOWN_MIN, BACKOFF_MIN = 60, 120, 180

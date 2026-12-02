@@ -149,6 +149,11 @@ def check_clip(path: Path) -> tuple[bool, str, dict]:
     d = static_overlay_scores(Path(path), frames=frames)
     if not d.get("ok"):
         return False, f"overlay check failed: {d.get('reason')}", d
+    try:
+        from .scene_dedup import hashes
+        d["dhash"] = hashes(frames)
+    except Exception:
+        d["dhash"] = []
     cap = caption_scores(frames)
     d["captions"] = cap
     if cap["text_frames"] >= CAPTION_MIN_FRAMES and cap["share"] >= CAPTION_SHARE:
@@ -162,4 +167,58 @@ def check_clip(path: Path) -> tuple[bool, str, dict]:
             hits.append(f"{k}={v:.3f}")
     if hits:
         return False, "static overlay (logo/watermark/burned text): " + ", ".join(hits), d
+    cam = facecam_corner(frames)
+    d["facecam"] = cam
+    if cam.get("hit"):
+        return False, f"streamer facecam in {cam['corner']} corner ({cam['frames']}/{cam['n']} frames)", d
     return True, "clean", d
+
+
+def facecam_corner(frames: list | None, min_share: float = 0.35) -> dict:
+    """Streamer webcam box: a SMALL face that sits in the same corner across many frames.
+    Movie faces are big and move around, so they don't trip this. Skipped when OpenCV is missing."""
+    try:
+        import cv2
+    except Exception:
+        return {"hit": False, "skipped": "no cv2"}
+    import os
+    model = os.environ.get("BOX_FACE_MODEL") or "/workspace/gta6/box_fetch/models/face_detection_yunet_2023mar.onnx"
+    yunet = None
+    if hasattr(cv2, "FaceDetectorYN") and Path(model).exists():
+        yunet = cv2.FaceDetectorYN.create(model, "", (W, H), 0.8, 0.3, 50)
+    elif hasattr(cv2, "CascadeClassifier"):
+        casc = cv2.CascadeClassifier(cv2.data.haarcascades + "haarcascade_frontalface_default.xml")
+    else:
+        return {"hit": False, "skipped": "no face detector"}
+
+    def faces(g):
+        if yunet is not None:
+            hh, ww = g.shape[:2]
+            yunet.setInputSize((ww, hh))
+            _, res = yunet.detect(cv2.cvtColor(g, cv2.COLOR_GRAY2BGR))
+            return [tuple(int(v) for v in r[:4]) for r in (res if res is not None else [])]
+        return list(casc.detectMultiScale(g, 1.1, 6, minSize=(18, 18)))
+
+    counts: dict[str, int] = {}
+    n = 0
+    for f in frames or []:
+        g = np.clip(f, 0, 255).astype(np.uint8)
+        h, w = g.shape[:2]
+        n += 1
+        seen = set()
+        for (x, y, fw, fh) in faces(g):
+            # webcam face: 6-16 % of frame width (crowd faces in the back are smaller, movie close-ups bigger)
+            if not (0.06 * w <= fw <= 0.16 * w):
+                continue
+            cx, cy = (x + fw / 2) / w, (y + fh / 2) / h
+            if 0.3 <= cx <= 0.7 or 0.3 <= cy <= 0.7:
+                continue
+            # and it stays put: same ~5 % position bin across frames
+            seen.add(("top" if cy < 0.5 else "bottom") + "_" + ("left" if cx < 0.5 else "right")
+                     + f"@{round(cx * 20)},{round(cy * 20)}")
+        for c in seen:
+            counts[c] = counts.get(c, 0) + 1
+    if not n or not counts:
+        return {"hit": False, "n": n}
+    corner, k = max(counts.items(), key=lambda kv: kv[1])
+    return {"hit": k >= 4 and k / n >= min_share, "corner": corner.split("@")[0], "frames": k, "n": n}

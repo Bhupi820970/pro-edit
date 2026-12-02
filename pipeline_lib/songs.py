@@ -275,6 +275,8 @@ Rules:
   different well-known ORIGINAL studio recording (no remixes, covers, sped-up/slowed, live, mashups, AI songs)
   that has an official upload (artist channel / VEVO / "Artist - Topic") on YouTube.
 - Steady, punchy beat (roughly 90-135 BPM) with an energetic section.
+- NO rap / hip-hop / trap / drill songs (owner rule 2 Dec). Pick big, popular tracks that already work on
+  viral edits: rock and pop anthems, synthwave/80s, EDM, phonk, funk, cinematic/orchestral, Bollywood hits.
 - Do NOT pick any of these recently used songs: {recent}
 Return the 6 best options, best first, as JSON."""
 
@@ -335,6 +337,26 @@ def song_fit_score(rec: dict, category: str, cfg: dict, clip_moods: str = "") ->
     return score
 
 
+_RAP = re.compile(r"\b(rap|rapper|hip[ -]?hop|trap|drill|boom ?bap|grime|gangsta)\b", re.I)
+
+
+_RAP_ARTISTS: set | None = None
+
+
+def is_rap(rec: dict) -> bool:
+    """Owner rule (2 Dec 2026): no rap songs. Uses the stock's mood/genre/why tags."""
+    global _RAP_ARTISTS
+    if _RAP_ARTISTS is None:
+        try:
+            _RAP_ARTISTS = {_artist_key(a) for a in (load_songs_cfg().get("no_rap_artists") or [])}
+        except Exception:
+            _RAP_ARTISTS = set()
+    if _artist_key(str(rec.get("artist") or "")) in _RAP_ARTISTS:
+        return True
+    blob = " ".join(str(rec.get(k) or "") for k in ("mood", "music_genre", "style", "why", "tags"))
+    return bool(_RAP.search(blob))
+
+
 def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: set, rng=None) -> dict:
     """ONE song per video, from the songs tagged with this video's genre, rotated by song_cooldown_days.
     Gemini may rank the genre stock or ask for a specific song not in stock; that song is then fetched from
@@ -356,7 +378,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
         tag = f'{o["title"]} - {o["artist"]}'
         return _norm(tag) not in recent_l and tag not in banned
 
-    fresh = [r for r in pool if usable(r)]
+    fresh = [r for r in pool if usable(r) and not is_rap(r)]
     rng.shuffle(fresh)
     # best mood / genre / bpm fit first (shuffle above keeps ties varied)
     fresh.sort(key=lambda r: -song_fit_score(r, category, cfg, moods))
@@ -397,7 +419,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             log("backup song brain failed:", (type(ex).__name__ + " " + str(ex))[:160])
             opts = []
     opts = [o for o in (opts or []) if isinstance(o, dict) and safe_search_term(o.get("title") or "")
-            and safe_search_term(o.get("artist") or "")][:6]
+            and safe_search_term(o.get("artist") or "") and not is_rap(o)][:6]
 
     # 1) Gemini's choice when it is in the genre stock (or any cached song Gemini names for this genre)
     for o in opts:

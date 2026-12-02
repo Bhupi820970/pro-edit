@@ -30,19 +30,19 @@ VET_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "i": {"type": "INTEGER"}, "fits": {"type": "BOOLEAN"}}, "required": ["i", "fits"]}}
 
 HINTS = {
-    "gta": "GTA / Vice City crime swagger: hype hip-hop, synthwave, 80s retro, funk",
-    "gaming": "gaming montage hype: hip-hop, EDM, rock anthems, synthwave",
+    "gta": "GTA / Vice City crime swagger: synthwave, 80s retro, funk",
+    "gaming": "gaming montage hype: EDM, rock anthems, phonk, synthwave",
     "movie": "cinematic, dark, dramatic, tense or epic",
-    "sports": "pump-up sports anthems: hip-hop, rock, stadium hype",
+    "sports": "pump-up sports anthems: rock, stadium hype, EDM",
     "romance": "love songs: Hindi/Bollywood romantic and English romantic pop/R&B",
     "series": "TV-series edit: dark, moody, dramatic, cinematic",
-    "marvel": "superhero hype: epic rock, hip-hop and stadium anthems",
-    "dc": "dark heroes: heavy rock, dark synth, brooding hip-hop",
+    "marvel": "superhero hype: epic rock and stadium anthems",
+    "dc": "dark heroes: heavy rock, dark synth",
     "anime": "famous anime openings (official label audio) and upbeat J-rock / J-pop",
     "celebrity": "red-carpet glam: confident pop and R&B hits",
     "comedy": "fun bouncy beats: funk, upbeat pop, playful hits",
-    "music": "the artist energy: confident pop, hip-hop and R&B hits",
-    "podcast": "intense motivational or dark hip-hop / cinematic beats",
+    "music": "the artist energy: confident pop and dance hits",
+    "podcast": "intense motivational / cinematic beats",
 }
 
 

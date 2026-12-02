@@ -16,20 +16,20 @@ class Auto(unittest.TestCase):
         d = A.decide({"youtube": 12, "instagram": 7}, [], (False, ""), NOW)
         self.assertEqual((d["dispatch"], d["platform"]), (True, "instagram"))
 
-    def test_refill_continues_to_20_then_stops(self):
+    def test_refill_continues_to_target_then_stops(self):
         prev = [{"status": "completed", "conclusion": "success", "displayTitle": A.AUTO_TITLE,
                  "createdAt": "2026-11-26T11:30:00Z"}]   # 17:00 IST, 3 h ago: refill in progress
-        d = A.decide({"youtube": 20, "instagram": 12}, prev, (False, ""), NOW)
+        d = A.decide({"youtube": 30, "instagram": 12}, prev, (False, ""), NOW)
         self.assertEqual((d["dispatch"], d["platform"]), (True, "instagram"))
-        self.assertFalse(A.decide({"youtube": 20, "instagram": 20}, prev, (False, ""), NOW)["dispatch"])
+        self.assertFalse(A.decide({"youtube": 30, "instagram": 30}, prev, (False, ""), NOW)["dispatch"])
         old = [dict(prev[0], createdAt="2026-11-25T11:30:00Z")]   # a day ago: no refill in progress
         self.assertFalse(A.decide({"youtube": 12, "instagram": 12}, old, (False, ""), NOW)["dispatch"])
 
     def test_topup_cooldown_is_longer(self):
         prev = [{"status": "completed", "conclusion": "success", "displayTitle": A.AUTO_TITLE,
                  "createdAt": "2026-11-26T13:00:00Z"}]   # 18:30 IST, 90 min ago
-        self.assertIn("cooldown", A.decide({"youtube": 20, "instagram": 10}, prev, (False, ""), NOW)["reason"])
-        self.assertTrue(A.decide({"youtube": 20, "instagram": 1}, prev, (False, ""), NOW)["dispatch"])
+        self.assertIn("cooldown", A.decide({"youtube": 30, "instagram": 10}, prev, (False, ""), NOW)["reason"])
+        self.assertTrue(A.decide({"youtube": 30, "instagram": 1}, prev, (False, ""), NOW)["dispatch"])
 
     def test_instagram_low_dispatches_instagram(self):
         d = A.decide({"youtube": 12, "instagram": 0}, [], (False, ""), NOW)
@@ -54,9 +54,9 @@ class Auto(unittest.TestCase):
     def test_counts(self):
         self.assertEqual(A.count_for("instagram", {"instagram": 0, "youtube": 3}), 4)
         self.assertEqual(A.count_for("youtube", {"instagram": 0, "youtube": 3}), 3)
-        self.assertEqual(A.count_for("youtube", {"instagram": 20, "youtube": 20}), 0)
-        self.assertEqual(A.count_for("youtube", {"instagram": 20, "youtube": 7}), 4)   # max 4 per run
-        self.assertEqual(A.count_for("youtube", {"instagram": 20, "youtube": 19}), 3)
+        self.assertEqual(A.count_for("youtube", {"instagram": 30, "youtube": 30}), 0)
+        self.assertEqual(A.count_for("youtube", {"instagram": 30, "youtube": 7}), 4)   # max 4 per run
+        self.assertEqual(A.count_for("youtube", {"instagram": 30, "youtube": 29}), 3)
 
 
 class Health(unittest.TestCase):

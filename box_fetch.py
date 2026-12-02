@@ -751,10 +751,27 @@ class Box:
             # delete here so a bad source never reaches the release or wastes an edit attempt
             if os.environ.get("BOX_FETCH_OVERLAY_CHECK", "1") != "0":
                 from pipeline_lib.overlay_check import check_clip
+                _d = {}
                 try:
-                    clean, why, _ = check_clip(f)
+                    clean, why, _d = check_clip(f)
                 except Exception as ex:
                     clean, why = False, f"overlay check error: {str(ex)[:80]}"
+                if clean and os.environ.get("BOX_FETCH_SCENE_DEDUP", "1") != "0":
+                    # same scene re-uploaded by another channel (pool or already posted) -> reject;
+                    # other scenes of the same movie/series pass (owner rule 2 Dec 2026)
+                    from pipeline_lib import scene_dedup as SD
+                    _h = (_d or {}).get("dhash") or []
+                    _dbp = self.dir / "scene_hashes.json"
+                    _db = SD.load(_dbp)
+                    _dup = SD.find_duplicate(_h, _db, exclude=e["id"])
+                    if _dup:
+                        clean, why = False, f"same scene as {_dup[0]} ({_dup[1]:.0%} frames match)"
+                    elif _h:
+                        _db[e["id"]] = {"h": _h, "t": (e.get("title") or "")[:80], "at": now_local().isoformat()}
+                        try:
+                            SD.save(_dbp, _db)
+                        except OSError:
+                            pass
                 if not clean:
                     f.unlink(missing_ok=True)
                     self.box_rejects[e["id"]] = {"reason": why, "title": (e.get("title") or "")[:120],
