@@ -822,8 +822,11 @@ class Sourcer:
             res = {"accept": mp["accept"], "reject_reasons": mp["reasons"] if not mp["accept"] else [],
                    "bad_ranges": [], "has_dialogue": mp["has_dialogue"], "mood": "", "summary": "",
                    "checked_by": "manual", "vet_via": "queue/manual_picks.json"}
+        elif getattr(self, "_gem_down", False) and self._box_local_vet(e):
+            # Gemini already failed this run (overload/timeouts): don't burn minutes per clip on it
+            res = self._box_local_vet(e)
         elif self.gem.quota_exhausted():
-            res = self._backup_vet(e, path, key, dur, category) or self._box_local_vet(e)
+            res = self._box_local_vet(e) or self._backup_vet(e, path, key, dur, category)
             if res is None:
                 self.note_manual(e, category, local=True)
                 raise GeminiError(f"skip new vet for {key}: all Gemini keys quota-exhausted (use cached vet only)")
@@ -845,6 +848,7 @@ class Sourcer:
                 res["keyframe_times"] = [round(ts, 2) for ts, _ in frames]
             except GeminiError:
                 # Gemini overloaded / timed out: a clip the box (1st) already checked is still usable
+                self._gem_down = True
                 res = self._box_local_vet(e)
                 if res is None:
                     raise
