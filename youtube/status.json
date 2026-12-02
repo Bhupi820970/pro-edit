@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:14:33.148602+05:30",
+ "updated": "2026-12-02T22:15:26.404949+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (6/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -1056,20 +1056,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261202-213423",
-   "yo-series-20261202-215239"
-  ],
-  "last_video": {
-   "id": "yo-series-20261202-215239",
-   "category": "series",
-   "title": "Vice Cartel | Galadriel Drops The Sword (The Rings of Power Season 3)",
-   "at": "2026-12-02T22:14:32.713628+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 6.8,
@@ -1091,47 +1077,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T22:14:41.543664+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 6,
-    "posted_still_in_stock": 0,
-    "unposted": 6,
-    "unposted_ids": [
-     "in-comedy-20261202-191308",
-     "in-gaming-20261202-180211",
-     "in-marvel-20261202-192822",
-     "in-movie-20261202-164611",
-     "in-movie-20261202-211119",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 21
-   },
-   "youtube": {
-    "in_stock": 14,
-    "posted_still_in_stock": 0,
-    "unposted": 14,
-    "unposted_ids": [
-     "yo-comedy-20261202-191308",
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-marvel-20261202-192822",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535",
-     "yo-series-20261202-215239"
-    ],
-    "posted_total": 27
-   }
-  }
  }
 }
