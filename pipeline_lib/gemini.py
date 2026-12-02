@@ -294,7 +294,7 @@ class Gemini:
                     if search:
                         body["tools"] = [{"google_search": {}}]
                     next_model = False
-                    for attempt in range(max(1, tries_per_combo)):
+                    for attempt in range(max(2, tries_per_combo)):   # 2nd try only used after a 5xx/timeout
                         try:
                             st, _, raw = self._req(key, "POST", f"{API}/v1beta/models/{model}:generateContent",
                                                    json.dumps(body).encode(), {"Content-Type": "application/json"},
@@ -337,13 +337,12 @@ class Gemini:
                             self.bad_models.add(model)
                             next_model = True
                             break
-                        if st == 429 or "quota" in low or "exhausted" in low:
-                            kind = self._quota_kind(raw)
-                            if not kind:   # no details: cool down; park for the day only after 3 strikes
-                                hits = getattr(self, "_unknown_429", {})
-                                hits[(label, model)] = hits.get((label, model), 0) + 1
-                                self._unknown_429 = hits
-                                kind = "day" if hits[(label, model)] >= 3 else "minute"
+                        overloaded = st in (500, 502, 503, 504, 599)
+                        if st == 429 or (not overloaded and ("quota" in low or "exhausted" in low)):
+                            # Only a 429 whose details name a per-day quota parks till the reset. No details =
+                            # short cooldown: a "3 unknown 429s = day" rule parked every flash model on every
+                            # key for a whole day (Dec 2) while the real errors were per-minute / 503 load.
+                            kind = self._quota_kind(raw) or "minute"
                             tag = " [limit per day]" if kind == "day" else " [limit per minute]"
                             self._mark(label, msg + tag, model=model)   # only this key+model cools down
                             break
@@ -353,9 +352,15 @@ class Gemini:
                         if st == 400:                        # request shape this model can't take: next model
                             next_model = True
                             break
-                        if st in (500, 502, 503, 504) and attempt + 1 < tries_per_combo:
-                            time.sleep(2 + attempt * 3)
-                            continue
+                        if overloaded:
+                            # Google-side load / timeout is model-wide, not this key's limit: wait a little and
+                            # retry once, then move to the next model (same key first) instead of walking every
+                            # key on the overloaded model. Never counted as quota.
+                            if attempt + 1 < max(2, tries_per_combo) and not next_model:
+                                time.sleep(float(os.environ.get("VICE_GEMINI_5XX_WAIT_S", "4")) * (attempt + 1))
+                                continue
+                            next_model = True
+                            break
                         break
                     if next_model:
                         break
