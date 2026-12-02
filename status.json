@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:16:41.910015+05:30",
+ "updated": "2026-12-03T00:18:17.281770+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -3579,18 +3579,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-02T15:49:27.351554+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-02T15:52:07.133933+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
    "at": "2026-12-02T15:53:49.336679+05:30",
    "platform": "youtube",
    "category": "dc",
@@ -3667,6 +3655,18 @@
    "platform": "youtube",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-03T00:07:38.651755+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-03T00:17:40.128488+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   },
   {
    "at": "2026-12-02T16:00:47.392604+05:30",
@@ -3761,7 +3761,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 1.0,
+  "age_hours": 1.2,
   "healthy": true,
   "pool": {
    "gta": 2,
