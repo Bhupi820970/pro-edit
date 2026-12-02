@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02T19:43:36.094296+05:30",
+ "updated": "2026-12-02T21:35:32.593039+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (7/20 ready) | BACKUP LOW: refill instagram (6/20 ready)",
+ "message": "BACKUP LOW: refill instagram (7/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 7,
+   "ready": 8,
    "target": 20,
-   "warning": true,
-   "produced_today": 9,
+   "warning": false,
+   "produced_today": 10,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (7/20 ready)"
+   "message": "8/20 ready"
   },
   "instagram": {
-   "ready": 6,
+   "ready": 7,
    "target": 20,
    "warning": true,
-   "produced_today": 9,
+   "produced_today": 10,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (6/20 ready)"
+   "message": "BACKUP LOW: refill instagram (7/20 ready)"
   }
  },
  "ready": [
@@ -1896,6 +1896,295 @@
    "twin_of": "in-marvel-20261202-192822",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261202-192822.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261202-192822.preview.mp4"
+  },
+  {
+   "id": "in-movie-20261202-211119",
+   "platform": "instagram",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T21:35:01.104086+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-movie-20261202-211119.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-movie-20261202-211119.mp4",
+   "preview_mb": 22.3,
+   "size_mb": 130.8,
+   "title": "Vice Cartel - Superman | Mr. Terrific & Lois Lane Beach Fight",
+   "hook": "NOBODY CAME TO NEGOTIATE",
+   "description": "Pure disrespect on the beach. Who had the best line here? 🌊💥\n\n🎵 Song: \"Blue Monday\" – New Order (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=c1GxjzHm5us\n🎧 Spotify: https://open.spotify.com/search/New%20Order%20Blue%20Monday\n🎬 Footage: Warner Bros. Entertainment – \"Superman | Mr. Terrific & Lois Lane Beach Fight | Warner Bros. Entertainment\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#superman #mrrerrific #loislane #warnerbros #dcu #dcstudios #bluemonday #neworder #edit #movieedit #scenedit #viral #shorts #reels #action #badass #vicecartel #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "superman",
+    "mrrerrific",
+    "loislane",
+    "warnerbros",
+    "dcu",
+    "dcstudios",
+    "bluemonday",
+    "neworder",
+    "edit",
+    "movieedit",
+    "scenedit",
+    "viral",
+    "shorts",
+    "reels",
+    "action",
+    "badass",
+    "vicecartel",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "url": "https://www.youtube.com/watch?v=c1GxjzHm5us",
+    "official_channel": "New Order",
+    "spotify_search": "https://open.spotify.com/search/New%20Order%20Blue%20Monday"
+   },
+   "song_credit": "\"Blue Monday\" – New Order",
+   "pattern": {
+    "id": "P09",
+    "name": "2-word upper"
+   },
+   "captions": [
+    "YOU WILL",
+    "HAVE A",
+    "BLACK HOLE",
+    "WHERE EARTH",
+    "USED TO",
+    "BE",
+    "AND EVERY",
+    "TIME YOU",
+    "ENTER OR",
+    "EXIT",
+    "YOU ARE",
+    "STARING A",
+    "HOLE IN",
+    "THE FABRIC",
+    "OF REALITY",
+    "I AM",
+    "GIVING YOU",
+    "ONE LAST",
+    "CHANCE TO",
+    "START!",
+    "I WAS",
+    "JUST ABOUT",
+    "TO SAY",
+    "THE SAME",
+    "TO YOU"
+   ],
+   "duration": 38.83,
+   "sources": [
+    {
+     "id": "iTwfdbJFwdw",
+     "src_id": "iTwfdbJFwdw",
+     "path": "/mnt/ph/instagram/sources/iTwfdbJFwdw.mkv",
+     "title": "Superman | Mr. Terrific & Lois Lane Beach Fight | Warner Bros. Entertainment",
+     "credit": "Warner Bros. Entertainment",
+     "url": "https://www.youtube.com/watch?v=iTwfdbJFwdw"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.83
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 25
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 184.4,
+    "song": 220.0,
+    "beats": 11.2,
+    "scan_plan": 90.1,
+    "render": 613.8,
+    "gemini_meta": 1.4,
+    "shorts_9x16": 227.6,
+    "qa": 13.6,
+    "preview": 60.1
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-211119.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-211119.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261202-211119",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T21:35:01.104086+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-movie-20261202-211119.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-movie-20261202-211119.mp4",
+   "preview_mb": 22.3,
+   "size_mb": 130.8,
+   "title": "Vice Cartel - Superman | Mr. Terrific & Lois Lane Beach Fight",
+   "hook": "NOBODY CAME TO NEGOTIATE",
+   "description": "Pure disrespect on the beach. Who had the best line here? 🌊💥\n\n🎵 Song: \"Blue Monday\" – New Order (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=c1GxjzHm5us\n🎧 Spotify: https://open.spotify.com/search/New%20Order%20Blue%20Monday\n🎬 Footage: Warner Bros. Entertainment – \"Superman | Mr. Terrific & Lois Lane Beach Fight | Warner Bros. Entertainment\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#superman #mrrerrific #loislane #warnerbros #dcu #dcstudios #bluemonday #neworder #edit #movieedit #scenedit #viral #shorts #reels #action #badass #vicecartel #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "superman",
+    "mrrerrific",
+    "loislane",
+    "warnerbros",
+    "dcu",
+    "dcstudios",
+    "bluemonday",
+    "neworder",
+    "edit",
+    "movieedit",
+    "scenedit",
+    "viral",
+    "shorts",
+    "reels",
+    "action",
+    "badass",
+    "vicecartel",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Blue Monday",
+    "artist": "New Order",
+    "url": "https://www.youtube.com/watch?v=c1GxjzHm5us",
+    "official_channel": "New Order",
+    "spotify_search": "https://open.spotify.com/search/New%20Order%20Blue%20Monday"
+   },
+   "song_credit": "\"Blue Monday\" – New Order",
+   "pattern": {
+    "id": "P09",
+    "name": "2-word upper"
+   },
+   "captions": [
+    "YOU WILL",
+    "HAVE A",
+    "BLACK HOLE",
+    "WHERE EARTH",
+    "USED TO",
+    "BE",
+    "AND EVERY",
+    "TIME YOU",
+    "ENTER OR",
+    "EXIT",
+    "YOU ARE",
+    "STARING A",
+    "HOLE IN",
+    "THE FABRIC",
+    "OF REALITY",
+    "I AM",
+    "GIVING YOU",
+    "ONE LAST",
+    "CHANCE TO",
+    "START!",
+    "I WAS",
+    "JUST ABOUT",
+    "TO SAY",
+    "THE SAME",
+    "TO YOU"
+   ],
+   "duration": 38.83,
+   "sources": [
+    {
+     "id": "iTwfdbJFwdw",
+     "src_id": "iTwfdbJFwdw",
+     "path": "/mnt/ph/instagram/sources/iTwfdbJFwdw.mkv",
+     "title": "Superman | Mr. Terrific & Lois Lane Beach Fight | Warner Bros. Entertainment",
+     "credit": "Warner Bros. Entertainment",
+     "url": "https://www.youtube.com/watch?v=iTwfdbJFwdw"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.83
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 25
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 184.4,
+    "song": 220.0,
+    "beats": 11.2,
+    "scan_plan": 90.1,
+    "render": 613.8,
+    "gemini_meta": 1.4,
+    "shorts_9x16": 227.6,
+    "qa": 13.6,
+    "preview": 60.1
+   },
+   "twin_of": "in-movie-20261202-211119",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-211119.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-211119.preview.mp4"
   }
  ],
  "approved": [],
@@ -1992,12 +2281,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P05",
-   "at": "2026-11-28T01:10:02.473009+05:30",
-   "video": "in-movie-20261128-004759",
-   "platform": "instagram"
-  },
   {
    "id": "P02",
    "at": "2026-11-28T01:30:00.291729+05:30",
@@ -2111,11 +2394,30 @@
    "at": "2026-12-02T19:42:32.481673+05:30",
    "video": "in-marvel-20261202-192822",
    "platform": "instagram"
+  },
+  {
+   "id": "P09",
+   "at": "2026-12-02T21:35:01.104946+05:30",
+   "video": "in-movie-20261202-211119",
+   "platform": "instagram"
   }
  ],
+ "last_run": {
+  "platform": "instagram",
+  "in_progress": true,
+  "made": [
+   "in-movie-20261202-211119"
+  ],
+  "last_video": {
+   "id": "in-movie-20261202-211119",
+   "category": "movie",
+   "title": "Vice Cartel - Superman | Mr. Terrific & Lois Lane Beach Fight",
+   "at": "2026-12-02T21:35:31.875090+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 4.3,
+  "age_hours": 6.2,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -2134,5 +2436,47 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T21:35:51.798396+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 7,
+    "posted_still_in_stock": 0,
+    "unposted": 7,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-music-20261202-160136",
+     "in-romance-20261202-162535"
+    ],
+    "posted_total": 20
+   },
+   "youtube": {
+    "in_stock": 13,
+    "posted_still_in_stock": 0,
+    "unposted": 13,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-gta-20261202-150423",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535"
+    ],
+    "posted_total": 26
+   }
+  }
  }
 }
