@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:41:45.839565+05:30",
+ "updated": "2026-12-02T21:51:08.175115+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (5/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -8,7 +8,7 @@
    "ready": 5,
    "target": 20,
    "warning": true,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     5,
     6
@@ -28,147 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-gta-20261202-150423",
-   "platform": "youtube",
-   "category": "gta",
-   "format": "wide",
-   "state": "ready",
-   "created": "2026-12-02T15:30:39.028193+05:30",
-   "path": "/mnt/ph/youtube/ready/youtube/yo-gta-20261202-150423.mp4",
-   "preview": "/mnt/ph/youtube/prev/yo-gta-20261202-150423.mp4",
-   "preview_mb": 21.5,
-   "size_mb": 238.0,
-   "title": "GTA 6 Muddy Waters Edit | Nightcall (Kujees Remix)",
-   "hook": "NOBODY SURVIVES THIS MUD",
-   "description": "Vice City hits different at 120 FPS. Would you take this ride through the swamps?\n\n🎵 Song: \"Nightcall\" – Kavinsky (original recording)\n🔗 Official audio: https://soundcloud.com/recordmakers/11-kavinsky-nightcall-1\n🎧 Spotify: https://open.spotify.com/search/Kavinsky%20Nightcall\n🎬 Footage: Kujees – \"GTA 6 - Off-Road in MUDDY Water 120 FPS + DLSS 5\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#gta6 #gtavi #gtaedit #nightcall #kavinsky #vicecartel #gtavideo #gtaonline #gaming #pcgaming #dlss #120fps #offroad #muddy #gameredit #rockstargames #viral #GTA6 #GTAVI #GrandTheftAuto6 #ViceCity #GTA6Edit #RockstarGames",
-   "hashtags": [
-    "gta6",
-    "gtavi",
-    "gtaedit",
-    "nightcall",
-    "kavinsky",
-    "vicecartel",
-    "gtavideo",
-    "gtaonline",
-    "gaming",
-    "pcgaming",
-    "dlss",
-    "120fps",
-    "offroad",
-    "muddy",
-    "gameredit",
-    "rockstargames",
-    "viral",
-    "GTA6",
-    "GTAVI",
-    "GrandTheftAuto6",
-    "ViceCity",
-    "GTA6Edit",
-    "RockstarGames"
-   ],
-   "song": {
-    "title": "Nightcall",
-    "artist": "Kavinsky",
-    "url": "https://soundcloud.com/recordmakers/11-kavinsky-nightcall-1",
-    "official_channel": "Record Makers",
-    "spotify_search": "https://open.spotify.com/search/Kavinsky%20Nightcall"
-   },
-   "song_credit": "\"Nightcall\" – Kavinsky",
-   "pattern": {
-    "id": "P04",
-    "name": "Stepping down beside"
-   },
-   "captions": [
-    "I DON'T KNOW",
-    "WHAT I WAS",
-    "THINKING",
-    "LISTEN",
-    "TO THE SOUND",
-    "OF MY VOICE",
-    "I CAN CURE",
-    "YOU",
-    "I CAN MAKE",
-    "YOU CONSERVED",
-    "AGAIN"
-   ],
-   "duration": 38.73,
-   "sources": [
-    {
-     "id": "_40xIMAobEs_c01",
-     "src_id": "_40xIMAobEs",
-     "path": "/mnt/ph/youtube/sources/chunks/_40xIMAobEs_c01.mkv",
-     "title": "GTA 6 - Off-Road in MUDDY Water 120 FPS + DLSS 5",
-     "credit": "Kujees",
-     "url": "https://www.youtube.com/watch?v=_40xIMAobEs"
-    },
-    {
-     "id": "_40xIMAobEs_c00",
-     "src_id": "_40xIMAobEs",
-     "path": "/mnt/ph/youtube/sources/chunks/_40xIMAobEs_c00.mkv",
-     "title": "GTA 6 - Off-Road in MUDDY Water 120 FPS + DLSS 5",
-     "credit": "Kujees",
-     "url": "https://www.youtube.com/watch?v=_40xIMAobEs"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.73
-     },
-     "resolution": {
-      "ok": true,
-      "value": "3840x2160",
-      "want": "3840x2160"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "3840x2160"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -16.0
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 11
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 280.0,
-    "song": 53.6,
-    "beats": 10.5,
-    "scan_plan": 207.9,
-    "more_clips": 24.1,
-    "render": 683.0,
-    "gemini_meta": 1.2,
-    "wide_4k": 238.7,
-    "qa": 19.8,
-    "preview": 56.9
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261202-150423.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261202-150423.preview.mp4"
-  },
   {
    "id": "yo-gaming-20261202-162151",
    "platform": "youtube",
@@ -706,22 +565,145 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-182309.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-182309.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261202-213423",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T21:50:17.083505+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261202-213423.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261202-213423.mp4",
+   "preview_mb": 21.4,
+   "size_mb": 199.5,
+   "title": "PAW Patrol: The Dino Movie - Flying Over Dino Island (Vice Cartel)",
+   "hook": "THEY REALLY DROPPED DINOS",
+   "description": "Flying over Dino Island with M83 playing in the background hits different. Would you survive a day here? Let us know in the comments.\n\n🎵 Song: \"Midnight City\" – M83 (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/M83%20Midnight%20City\n🎬 Footage: Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Flying Over Dino Island! (4/9) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#PawPatrol #TheDinoMovie #ViceCartel #M83 #MidnightCity #MovieEdits #DinoIsland #AnimationEdits #CinematicEdits #FilmEdits #MovieClips #Animation #ActionEdits #Visuals #EditAudio #TrendingEdits #FanEdit #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "PawPatrol",
+    "TheDinoMovie",
+    "ViceCartel",
+    "M83",
+    "MidnightCity",
+    "MovieEdits",
+    "DinoIsland",
+    "AnimationEdits",
+    "CinematicEdits",
+    "FilmEdits",
+    "MovieClips",
+    "Animation",
+    "ActionEdits",
+    "Visuals",
+    "EditAudio",
+    "TrendingEdits",
+    "FanEdit",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Midnight City",
+    "artist": "M83",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/M83%20Midnight%20City"
+   },
+   "song_credit": "\"Midnight City\" – M83",
+   "pattern": {
+    "id": "P06",
+    "name": "Close + nudge to centre"
+   },
+   "captions": [
+    "IT NEVER",
+    "GETS OLD",
+    "THIS",
+    "ISLAND IS THE",
+    "GREATEST",
+    "SCIENTIFIC",
+    "DISCOVERY",
+    "IN THE",
+    "HISTORY OF THE",
+    "WORLD",
+    "IF YOU",
+    "REALLY WANT TO",
+    "SEE DINO ISLAND",
+    "THERE'S ONLY ONE",
+    "WAY TO DO",
+    "IT"
+   ],
+   "duration": 31.47,
+   "sources": [
+    {
+     "id": "1xUErMbrJqM",
+     "src_id": "1xUErMbrJqM",
+     "path": "/mnt/ph/youtube/sources/1xUErMbrJqM.mkv",
+     "title": "PAW Patrol: The Dino Movie (2026) 4K - Flying Over Dino Island! (4/9) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=1xUErMbrJqM"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 31.47
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 16
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 244.9,
+    "song": 83.9,
+    "beats": 8.8,
+    "scan_plan": 49.3,
+    "render": 354.3,
+    "gemini_meta": 1.2,
+    "wide_4k": 160.3,
+    "qa": 11.7,
+    "preview": 39.7
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-213423.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-213423.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T15:42:00.917284+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-02T15:44:26.842097+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
   {
    "at": "2026-12-02T15:47:05.585843+05:30",
    "platform": "youtube",
@@ -799,15 +781,21 @@
    "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T21:30:53.960587+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T21:34:21.658083+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P01",
-   "at": "2026-11-26T17:48:04.667839+05:30",
-   "video": "yo-gta-20261126-173604",
-   "platform": "youtube"
-  },
   {
    "id": "P08",
    "at": "2026-11-26T18:03:47.820979+05:30",
@@ -921,11 +909,30 @@
    "at": "2026-12-02T18:41:00.541613+05:30",
    "video": "yo-movie-20261202-182309",
    "platform": "youtube"
+  },
+  {
+   "id": "P06",
+   "at": "2026-12-02T21:50:17.084137+05:30",
+   "video": "yo-movie-20261202-213423",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-movie-20261202-213423"
+  ],
+  "last_video": {
+   "id": "yo-movie-20261202-213423",
+   "category": "movie",
+   "title": "PAW Patrol: The Dino Movie - Flying Over Dino Island (Vice Cartel)",
+   "at": "2026-12-02T21:51:07.703573+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 3.3,
+  "age_hours": 6.4,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -944,5 +951,46 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T21:51:15.592249+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 6,
+    "posted_still_in_stock": 0,
+    "unposted": 6,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-romance-20261202-162535"
+    ],
+    "posted_total": 21
+   },
+   "youtube": {
+    "in_stock": 13,
+    "posted_still_in_stock": 0,
+    "unposted": 13,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535"
+    ],
+    "posted_total": 27
+   }
+  }
  }
 }
