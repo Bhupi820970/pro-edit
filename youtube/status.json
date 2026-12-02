@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-02T10:04:38.486771+05:30",
+ "updated": "2026-12-02T11:45:03.201698+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (0/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill youtube (1/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 0,
+   "ready": 1,
    "target": 20,
    "warning": true,
-   "produced_today": 0,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (0/20 ready)"
+   "message": "BACKUP LOW: refill youtube (1/20 ready)"
   },
   "instagram": {
    "ready": 0,
@@ -27,69 +27,119 @@
    "message": "BACKUP LOW: refill instagram (0/20 ready)"
   }
  },
- "ready": [],
+ "ready": [
+  {
+   "id": "yo-music-20261202-112314",
+   "platform": "youtube",
+   "category": "music",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-02T11:44:10.399429+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-music-20261202-112314.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-music-20261202-112314.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 245.1,
+   "title": "Singer Moment Edit | Break My Soul Edit",
+   "hook": "THIS SCENE STILL HITS DIFFERENT",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Break My Soul\" – Beyoncé (original recording)\n🔗 Official audio: https://soundcloud.com/beyonce/break_my_soul\n🎧 Spotify: https://open.spotify.com/search/Beyonc%C3%A9%20Break%20My%20Soul\n🎬 Footage: BBC Radio 1 – \"Robyn covers Popstar/Punkrocker by Tinashe/Teddybears in the Radio 1 Live Lounge\"; BBC Radio 1 – \"Royal Blood - Ten Over Ten in the Live Lounge\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Music #Singer #LivePerformance #Artist",
+   "hashtags": [
+    "Music",
+    "Singer",
+    "LivePerformance",
+    "Artist"
+   ],
+   "song": {
+    "title": "Break My Soul",
+    "artist": "Beyoncé",
+    "url": "https://soundcloud.com/beyonce/break_my_soul",
+    "official_channel": "Beyoncé",
+    "spotify_search": "https://open.spotify.com/search/Beyonc%C3%A9%20Break%20My%20Soul"
+   },
+   "song_credit": "\"Break My Soul\" – Beyoncé",
+   "pattern": {
+    "id": "P01",
+    "name": "Original beside-mid (approved)"
+   },
+   "captions": [],
+   "duration": 38.7,
+   "sources": [
+    {
+     "id": "DiGcNMagVJw",
+     "src_id": "DiGcNMagVJw",
+     "path": "/mnt/ph/youtube/sources/DiGcNMagVJw.mkv",
+     "title": "Robyn covers Popstar/Punkrocker by Tinashe/Teddybears in the Radio 1 Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=DiGcNMagVJw"
+    },
+    {
+     "id": "F-SqkRHdumU",
+     "src_id": "F-SqkRHdumU",
+     "path": "/mnt/ph/youtube/sources/F-SqkRHdumU.mkv",
+     "title": "Royal Blood - Ten Over Ten in the Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=F-SqkRHdumU"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.7
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -7.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 382.5,
+    "song": 69.3,
+    "beats": 0.5,
+    "scan_plan": 117.4,
+    "render": 382.1,
+    "gemini_meta": 29.2,
+    "wide_4k": 210.1,
+    "qa": 14.3,
+    "preview": 50.1
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261202-112314.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261202-112314.preview.mp4"
+  }
+ ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T05:05:14.625049+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-02T05:06:15.144406+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-02T05:07:05.158246+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-02T05:07:47.679909+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-02T05:08:28.747557+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
-  {
-   "at": "2026-12-02T05:09:12.083603+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-02T05:16:13.358971+05:30",
-   "platform": "youtube",
-   "category": "sports",
-   "error": "ShortPlan: plan is 10.4s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-02T09:42:55.942505+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-02T09:46:23.011389+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-02T09:48:33.970182+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
   {
    "at": "2026-12-02T09:49:54.353594+05:30",
    "platform": "youtube",
@@ -119,6 +169,66 @@
    "platform": "youtube",
    "category": "sports",
    "error": "ShortPlan: plan is 10.1s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-02T11:06:40.969485+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T11:10:05.430263+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-02T11:11:13.465700+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-02T11:12:02.046974+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-02T11:12:43.906450+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-02T11:13:25.625963+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-02T11:14:08.374530+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-02T11:21:06.719367+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.0s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-02T11:22:23.781766+05:30",
+   "platform": "youtube",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-02T11:23:13.257518+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
   }
  ],
  "pattern_history": [
@@ -223,11 +333,30 @@
    "at": "2026-11-30T16:23:07.916989+05:30",
    "video": "yo-movie-20261130-160000",
    "platform": "youtube"
+  },
+  {
+   "id": "P01",
+   "at": "2026-12-02T11:44:10.400010+05:30",
+   "video": "yo-music-20261202-112314",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-music-20261202-112314"
+  ],
+  "last_video": {
+   "id": "yo-music-20261202-112314",
+   "category": "music",
+   "title": "Singer Moment Edit | Break My Soul Edit",
+   "at": "2026-12-02T11:45:02.586720+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T09:24:11.783003+05:30",
-  "age_hours": 0.7,
+  "age_hours": 2.3,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -246,5 +375,27 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T11:45:07.774842+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "youtube": {
+    "in_stock": 1,
+    "posted_still_in_stock": 0,
+    "unposted": 1,
+    "unposted_ids": [
+     "yo-music-20261202-112314"
+    ],
+    "posted_total": 24
+   },
+   "instagram": {
+    "in_stock": 0,
+    "posted_still_in_stock": 0,
+    "unposted": 0,
+    "unposted_ids": [],
+    "posted_total": 18
+   }
+  }
  }
 }
