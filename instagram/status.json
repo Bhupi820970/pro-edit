@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-02T17:07:14.081540+05:30",
+ "updated": "2026-12-02T18:28:21.722556+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (5/20 ready) | BACKUP LOW: refill instagram (4/20 ready)",
+ "message": "BACKUP LOW: refill youtube (6/20 ready) | BACKUP LOW: refill instagram (5/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 5,
+   "ready": 6,
    "target": 20,
    "warning": true,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (5/20 ready)"
+   "message": "BACKUP LOW: refill youtube (6/20 ready)"
   },
   "instagram": {
-   "ready": 4,
+   "ready": 5,
    "target": 20,
    "warning": true,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (4/20 ready)"
+   "message": "BACKUP LOW: refill instagram (5/20 ready)"
   }
  },
  "ready": [
@@ -1390,16 +1390,245 @@
    "twin_of": "in-movie-20261202-164611",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-164611.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-164611.preview.mp4"
+  },
+  {
+   "id": "in-gaming-20261202-180211",
+   "platform": "instagram",
+   "category": "gaming",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T18:27:52.108505+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-gaming-20261202-180211.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-gaming-20261202-180211.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 137.7,
+   "title": "Vice Cartel | DMZ Intelligence Briefing Cinematic Edit",
+   "hook": "THEY NEVER SAW IT COMING",
+   "description": "Pure tactical silence from the shadows. What is your go-to contraband weapon in DMZ?\n\n🎵 Song: \"Sail\" – AWOLNATION (original recording)\n🔗 Official audio: https://soundcloud.com/awolnation/10-sail\n🎧 Spotify: https://open.spotify.com/search/AWOLNATION%20Sail\n🎬 Footage: Call of Duty – \"Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#CallOfDuty #ModernWarfare #DMZ #CoDEdit #GamingEdit #AWOLNATION #Sail #ViceCartel #CallOfDutyEdits #MWII #GamingReels #SavageEdits #TacticalShooter #FPSGaming #CodCommunity #GamingClips #ReelsGaming #Gaming #GameEdit",
+   "hashtags": [
+    "CallOfDuty",
+    "ModernWarfare",
+    "DMZ",
+    "CoDEdit",
+    "GamingEdit",
+    "AWOLNATION",
+    "Sail",
+    "ViceCartel",
+    "CallOfDutyEdits",
+    "MWII",
+    "GamingReels",
+    "SavageEdits",
+    "TacticalShooter",
+    "FPSGaming",
+    "CodCommunity",
+    "GamingClips",
+    "ReelsGaming",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Sail",
+    "artist": "AWOLNATION",
+    "url": "https://soundcloud.com/awolnation/10-sail",
+    "official_channel": "AWOLNATION",
+    "spotify_search": "https://open.spotify.com/search/AWOLNATION%20Sail"
+   },
+   "song_credit": "\"Sail\" – AWOLNATION",
+   "pattern": {
+    "id": "P02",
+    "name": "Beside-upper"
+   },
+   "captions": [],
+   "duration": 38.4,
+   "sources": [
+    {
+     "id": "bIqyYMTN0aA",
+     "src_id": "bIqyYMTN0aA",
+     "path": "/mnt/ph/instagram/sources/bIqyYMTN0aA.mp4",
+     "title": "Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer",
+     "credit": "Call of Duty",
+     "url": "https://www.youtube.com/watch?v=bIqyYMTN0aA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.4
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -7.9
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 206.2,
+    "song": 75.0,
+    "beats": 11.4,
+    "scan_plan": 61.6,
+    "more_clips": 127.1,
+    "render": 744.5,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 240.0,
+    "qa": 12.1,
+    "preview": 61.9
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261202-180211.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261202-180211.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261202-180211",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-02T18:27:52.108505+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261202-180211.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261202-180211.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 137.7,
+   "title": "Vice Cartel | DMZ Intelligence Briefing Cinematic Edit",
+   "hook": "THEY NEVER SAW IT COMING",
+   "description": "Pure tactical silence from the shadows. What is your go-to contraband weapon in DMZ?\n\n🎵 Song: \"Sail\" – AWOLNATION (original recording)\n🔗 Official audio: https://soundcloud.com/awolnation/10-sail\n🎧 Spotify: https://open.spotify.com/search/AWOLNATION%20Sail\n🎬 Footage: Call of Duty – \"Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#CallOfDuty #ModernWarfare #DMZ #CoDEdit #GamingEdit #AWOLNATION #Sail #ViceCartel #CallOfDutyEdits #MWII #GamingReels #SavageEdits #TacticalShooter #FPSGaming #CodCommunity #GamingClips #ReelsGaming #Gaming #GameEdit",
+   "hashtags": [
+    "CallOfDuty",
+    "ModernWarfare",
+    "DMZ",
+    "CoDEdit",
+    "GamingEdit",
+    "AWOLNATION",
+    "Sail",
+    "ViceCartel",
+    "CallOfDutyEdits",
+    "MWII",
+    "GamingReels",
+    "SavageEdits",
+    "TacticalShooter",
+    "FPSGaming",
+    "CodCommunity",
+    "GamingClips",
+    "ReelsGaming",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Sail",
+    "artist": "AWOLNATION",
+    "url": "https://soundcloud.com/awolnation/10-sail",
+    "official_channel": "AWOLNATION",
+    "spotify_search": "https://open.spotify.com/search/AWOLNATION%20Sail"
+   },
+   "song_credit": "\"Sail\" – AWOLNATION",
+   "pattern": {
+    "id": "P02",
+    "name": "Beside-upper"
+   },
+   "captions": [],
+   "duration": 38.4,
+   "sources": [
+    {
+     "id": "bIqyYMTN0aA",
+     "src_id": "bIqyYMTN0aA",
+     "path": "/mnt/ph/instagram/sources/bIqyYMTN0aA.mp4",
+     "title": "Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer",
+     "credit": "Call of Duty",
+     "url": "https://www.youtube.com/watch?v=bIqyYMTN0aA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.4
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -7.9
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 206.2,
+    "song": 75.0,
+    "beats": 11.4,
+    "scan_plan": 61.6,
+    "more_clips": 127.1,
+    "render": 744.5,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 240.0,
+    "qa": 12.1,
+    "preview": 61.9
+   },
+   "twin_of": "in-gaming-20261202-180211",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-180211.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-180211.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T15:19:28.869939+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
   {
    "at": "2026-12-02T15:48:39.930588+05:30",
    "platform": "instagram",
@@ -1483,15 +1712,15 @@
    "platform": "instagram",
    "category": "sports",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-12-02T18:02:09.133438+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P03",
-   "at": "2026-11-26T01:14:04.438196+05:30",
-   "video": "in-movie-20261126-010121",
-   "platform": "instagram"
-  },
   {
    "id": "P01",
    "at": "2026-11-26T15:43:25.496577+05:30",
@@ -1605,11 +1834,30 @@
    "at": "2026-12-02T17:06:19.533449+05:30",
    "video": "in-movie-20261202-164611",
    "platform": "instagram"
+  },
+  {
+   "id": "P02",
+   "at": "2026-12-02T18:27:52.109506+05:30",
+   "video": "in-gaming-20261202-180211",
+   "platform": "instagram"
   }
  ],
+ "last_run": {
+  "platform": "instagram",
+  "in_progress": true,
+  "made": [
+   "in-gaming-20261202-180211"
+  ],
+  "last_video": {
+   "id": "in-gaming-20261202-180211",
+   "category": "gaming",
+   "title": "Vice Cartel | DMZ Intelligence Briefing Cinematic Edit",
+   "at": "2026-12-02T18:28:21.057562+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
-  "age_hours": 1.7,
+  "age_hours": 3.1,
   "healthy": true,
   "pool": {
    "gta": 1,
@@ -1628,5 +1876,42 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-02T18:28:37.679356+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 5,
+    "posted_still_in_stock": 0,
+    "unposted": 5,
+    "unposted_ids": [
+     "in-gaming-20261202-180211",
+     "in-movie-20261202-164611",
+     "in-music-20261202-160136",
+     "in-podcast-20261202-151930",
+     "in-romance-20261202-162535"
+    ],
+    "posted_total": 19
+   },
+   "youtube": {
+    "in_stock": 10,
+    "posted_still_in_stock": 0,
+    "unposted": 10,
+    "unposted_ids": [
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-gta-20261202-150423",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-130239",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535"
+    ],
+    "posted_total": 25
+   }
+  }
  }
 }
