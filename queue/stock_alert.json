@@ -1,17 +1,17 @@
 {
  "alert": true,
  "stock": {
-  "instagram": 1,
-  "youtube": 2
+  "instagram": 0,
+  "youtube": 1
  },
  "target": 30,
  "refill_below": 8,
  "alert_at": 2,
  "problems": [
   "Upload slot missed: 08:00 IST (youtube, instagram)",
-  "Ready stock is 1 on instagram (<= 2): backup nearly empty, manual pick/produce needed",
-  "Ready stock is 2 on youtube (<= 2): backup nearly empty, manual pick/produce needed",
+  "Ready stock is 0 on instagram (<= 2): backup nearly empty, manual pick/produce needed",
+  "Ready stock is 1 on youtube (<= 2): backup nearly empty, manual pick/produce needed",
   "The last 2 produce runs failed"
  ],
- "at": "2026-12-02 13:58 IST"
+ "at": "2026-12-02 15:28 IST"
 }
