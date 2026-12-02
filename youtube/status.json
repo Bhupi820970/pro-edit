@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:00:29.524374+05:30",
+ "updated": "2026-12-02T17:01:05.612022+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -662,20 +662,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-gaming-20261202-162151",
-   "yo-gaming-20261202-163849"
-  ],
-  "last_video": {
-   "id": "yo-gaming-20261202-163849",
-   "category": "gaming",
-   "title": "God of War | Blue Monday",
-   "at": "2026-12-02T17:00:29.006759+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 1.6,
@@ -697,37 +683,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T17:00:35.068532+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 3,
-    "posted_still_in_stock": 0,
-    "unposted": 3,
-    "unposted_ids": [
-     "in-music-20261202-160136",
-     "in-podcast-20261202-151930",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 19
-   },
-   "youtube": {
-    "in_stock": 7,
-    "posted_still_in_stock": 0,
-    "unposted": 7,
-    "unposted_ids": [
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gta-20261202-150423",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535"
-    ],
-    "posted_total": 25
-   }
-  }
  }
 }
