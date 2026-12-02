@@ -15823,6 +15823,258 @@
    "duration": 204.808,
    "category": "music",
    "at": "2026-12-02 05:59"
+  },
+  "WTXUOZE-8gQ": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "energetic sports documentary",
+   "summary": "The footage consists of a mix of cinematic B-roll of fans, close-ups of Lionel Messi, game action shots, and a talking-head interview. However, the game action shots contain persistent broadcast graphics (scoreboards, advertising boards, and stadium signage) which are considered HUD/text overlays.",
+   "reject_reasons": [
+    "game HUD / minimap / scoreboard / score bug / live-broadcast graphics",
+    "flag:hud_overlay",
+    "flag:text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 707.6,
+     "end": 715.0,
+     "reason": "broadcast graphics and advertising boards"
+    },
+    {
+     "start": 915.6,
+     "end": 925.0,
+     "reason": "advertising boards"
+    }
+   ],
+   "characters": [
+    "Lionel Messi"
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    83.67,
+    291.64,
+    499.62,
+    707.6,
+    915.57,
+    1123.55,
+    1331.52,
+    1539.5,
+    915.57
+   ],
+   "title": "MESSI MANIA | How Inter Miami CF Landed The GOAT",
+   "channel": "Major League Soccer",
+   "credit": "Major League Soccer",
+   "url": "https://www.youtube.com/watch?v=WTXUOZE-8gQ",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 1673.368,
+   "category": "sports",
+   "at": "2026-12-02 07:44"
+  },
+  "FnrOzg3a_Kg": {
+   "accept": false,
+   "official_quality": false,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "serious podcast discussion",
+   "summary": "Joe Rogan Experience podcast clip featuring a guest discussing ancient Hindu scriptures and super weapons.",
+   "reject_reasons": [
+    "text overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 741.4,
+     "end": 741.4,
+     "reason": "text overlay"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    46.59,
+    162.39,
+    278.2,
+    394.0,
+    509.81,
+    625.62,
+    741.42,
+    857.23,
+    509.81
+   ],
+   "title": "Ancient Hindu Scriptures Describe a Super Weapon Similar to a Nuclear Bomb",
+   "channel": "JRE Clips",
+   "credit": "JRE Clips",
+   "url": "https://www.youtube.com/watch?v=FnrOzg3a_Kg",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 931.768,
+   "category": "podcast",
+   "at": "2026-12-02 07:51"
+  },
+  "l4YIH5BfqhY": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": true,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "rowdy wing eating game",
+   "summary": "Cast members play wing pong, eat spicy wings, and react to prompts in a studio setting.",
+   "reject_reasons": [
+    "burned-in text overlay 'RUPTURED TESTICLE'",
+    "score bug graphic '10/10'",
+    "burned_subtitles",
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 38.8,
+     "end": 38.8,
+     "reason": "score bug graphic '10/10' in bottom left"
+    },
+    {
+     "start": 327.9,
+     "end": 327.9,
+     "reason": "burned-in text 'RUPTURED TESTICLE' at bottom center"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    38.77,
+    135.14,
+    231.51,
+    327.88,
+    424.25,
+    520.61,
+    616.98,
+    713.35,
+    424.25
+   ],
+   "title": "Jackass Plays Hot Ones Wing Pong",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=l4YIH5BfqhY",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 775.383946,
+   "category": "podcast",
+   "at": "2026-12-02 07:54"
+  },
+  "VdJIMCbbvzY": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "competitive spicy eating",
+   "summary": "Whitney and Conner Leavitt compete in a Hot Ones Versus challenge, eating spicy wings and drinking milkshakes at a red table.",
+   "reject_reasons": [
+    "hud_overlay",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 148.1,
+     "end": 148.1,
+     "reason": "scoreboard graphic with names"
+    },
+    {
+     "start": 465.0,
+     "end": 465.0,
+     "reason": "title card ROUND 4"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    42.49,
+    148.12,
+    253.75,
+    359.37,
+    465.0,
+    570.63,
+    676.25,
+    781.88,
+    465.0
+   ],
+   "title": "Whitney Leavitt vs. Conner Leavitt | Hot Ones Versus",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=VdJIMCbbvzY",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 849.868,
+   "category": "podcast",
+   "at": "2026-12-02 07:55"
+  },
+  "kVJuKJgbfrg": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": false,
+   "mood": "spicy wing challenge",
+   "summary": "Ken dolls sit at a table lined with hot sauce bottles for a Hot Ones style interview challenge.",
+   "reject_reasons": [
+    "channel_logo",
+    "text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 9.8,
+     "end": 15.0,
+     "reason": "Opening title card with channel logo"
+    }
+   ],
+   "checked_by": "backup:nvidia/nemotron-3.5-super-vl:free",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    9.77,
+    34.05,
+    58.33,
+    82.6,
+    106.88,
+    131.16,
+    155.44,
+    179.72,
+    106.88
+   ],
+   "title": "Ken Thrives Under Pressure While Eating Spicy Wings | Hot Ones",
+   "channel": "First We Feast",
+   "credit": "First We Feast (Hot Ones)",
+   "url": "https://www.youtube.com/watch?v=kVJuKJgbfrg",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 195.348,
+   "category": "podcast",
+   "at": "2026-12-02 07:55"
   }
  },
  "videos": [
@@ -54289,7 +54541,1935 @@
     "channel": "MTV",
     "verified": true
    }
-  ]
+  ],
+  "https://www.youtube.com/@JRE/videos|2026-12-02": [],
+  "https://www.youtube.com/@FirstWeFeast/videos|2026-12-02": [
+   {
+    "id": "to0TGO3L0wA",
+    "title": "Druski Prays For Mercy While Eating Spicy Wings | Hot Ones",
+    "duration": 1365,
+    "url": "https://www.youtube.com/watch?v=to0TGO3L0wA",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "-lgKoe0CMOM",
+    "title": "Kim Kardashian vs. Sarah Paulson | Hot Ones Versus",
+    "duration": 1134,
+    "url": "https://www.youtube.com/watch?v=-lgKoe0CMOM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "JCh25GiIm50",
+    "title": "Karl-Anthony Towns vs. Jordyn Woods-Towns | Hot Ones Versus",
+    "duration": 695,
+    "url": "https://www.youtube.com/watch?v=JCh25GiIm50",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "kNfy6S10Tfw",
+    "title": "Michelle Yeoh Gets Physical While Eating Spicy Wings | Hot Ones",
+    "duration": 1438,
+    "url": "https://www.youtube.com/watch?v=kNfy6S10Tfw",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "2-cTAQmF-uI",
+    "title": "WWE's The Miz | Hot Ones Game Night",
+    "duration": 1393,
+    "url": "https://www.youtube.com/watch?v=2-cTAQmF-uI",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "FWePyiVlfdM",
+    "title": "Janelle James Bombed So Hard Her Soul Left Her Body | Slice Joint",
+    "duration": 628,
+    "url": "https://www.youtube.com/watch?v=FWePyiVlfdM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "JN6TrB3Zfsk",
+    "title": "Julia Garner Enters a Flow State While Eating Spicy Wings | Hot Ones",
+    "duration": 1421,
+    "url": "https://www.youtube.com/watch?v=JN6TrB3Zfsk",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "rYXO3ahJPZA",
+    "title": "Nikki Glaser vs. Ali Wong | Hot Ones Versus",
+    "duration": 1010,
+    "url": "https://www.youtube.com/watch?v=rYXO3ahJPZA",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "erKYH3ixfkM",
+    "title": "Pete Davidson, Zoë Kravitz, Nicholas Hoult, and Anna Sawai Play Hot Ones Wing Pong",
+    "duration": 840,
+    "url": "https://www.youtube.com/watch?v=erKYH3ixfkM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Cv9ftqQTN0Y",
+    "title": "Mikey Day Breaks Character While Eating Spicy Wings | Hot Ones",
+    "duration": 1520,
+    "url": "https://www.youtube.com/watch?v=Cv9ftqQTN0Y",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "DJBkvbuNwNY",
+    "title": "Hearts2Hearts (하츠투하츠) Eat the Spiciest Meal of Their Lives | Heat Eaters",
+    "duration": 931,
+    "url": "https://www.youtube.com/watch?v=DJBkvbuNwNY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "k6aijonbOYs",
+    "title": "Sam Rockwell vs. Parker Posey | Hot Ones Versus",
+    "duration": 1145,
+    "url": "https://www.youtube.com/watch?v=k6aijonbOYs",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "uluD3sEgvBo",
+    "title": "Blake Griffin Blind Ranks Iconic Dunks | Slice Joint",
+    "duration": 817,
+    "url": "https://www.youtube.com/watch?v=uluD3sEgvBo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "i-DS4hrdmyQ",
+    "title": "Latto Is Resilient While Eating Spicy Wings | Hot Ones",
+    "duration": 1374,
+    "url": "https://www.youtube.com/watch?v=i-DS4hrdmyQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "LqMzkKPHcVM",
+    "title": "The Basement Yard's Frank Alvarez | Hot Ones Game Night",
+    "duration": 1866,
+    "url": "https://www.youtube.com/watch?v=LqMzkKPHcVM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "1zZzXg2hZ30",
+    "title": "SNL | Hot Ones Versus",
+    "duration": 1610,
+    "url": "https://www.youtube.com/watch?v=1zZzXg2hZ30",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "cU-Ook_YN-A",
+    "title": "The 'American Horror Story' Cast Plays Hot Ones Wing Pong",
+    "duration": 868,
+    "url": "https://www.youtube.com/watch?v=cU-Ook_YN-A",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "E_YbxmyVLCs",
+    "title": "John Turturro Does His Best Robert DeNiro Impression | Slice Joint",
+    "duration": 670,
+    "url": "https://www.youtube.com/watch?v=E_YbxmyVLCs",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "4p1yZgR4F9k",
+    "title": "Maya Hawke Is Proud of the Progress While Eating Spicy Wings | Hot Ones",
+    "duration": 1534,
+    "url": "https://www.youtube.com/watch?v=4p1yZgR4F9k",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Pepol0GPW2Y",
+    "title": "Karl-Anthony Towns Goes One on One Against Spicy Wings | Hot Ones",
+    "duration": 1321,
+    "url": "https://www.youtube.com/watch?v=Pepol0GPW2Y",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "feiF4mTzfsU",
+    "title": "Neil deGrasse Tyson | Hot Ones Game Night",
+    "duration": 1750,
+    "url": "https://www.youtube.com/watch?v=feiF4mTzfsU",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "ETgUu4oyK1Q",
+    "title": "Liv Morgan Cuts a Promo While Eating Spicy Wings | Hot Ones",
+    "duration": 1413,
+    "url": "https://www.youtube.com/watch?v=ETgUu4oyK1Q",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Jctn80QpQzM",
+    "title": "Anne Hathaway Hosts Dakota Johnson vs. Josh Hartnett | Hot Ones Versus",
+    "duration": 1093,
+    "url": "https://www.youtube.com/watch?v=Jctn80QpQzM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "UV9OzrlurNc",
+    "title": "Mikey Madison Reckons with Spicy Wings | Hot Ones",
+    "duration": 1145,
+    "url": "https://www.youtube.com/watch?v=UV9OzrlurNc",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Z5OX-o3ytWc",
+    "title": "Doctor Mike | Hot Ones Game Night",
+    "duration": 1794,
+    "url": "https://www.youtube.com/watch?v=Z5OX-o3ytWc",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Tp6KRTW4dXo",
+    "title": "Lili Reinhart vs. Tom Bateman | Hot Ones Versus",
+    "duration": 936,
+    "url": "https://www.youtube.com/watch?v=Tp6KRTW4dXo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "RfJWjJUg_zY",
+    "title": "Fuerza Regida Plays Hot Ones Wing Pong",
+    "duration": 849,
+    "url": "https://www.youtube.com/watch?v=RfJWjJUg_zY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "YqugY2zTIoI",
+    "title": "Willem Dafoe Comes Alive While Eating Spicy Wings | Hot Ones",
+    "duration": 1403,
+    "url": "https://www.youtube.com/watch?v=YqugY2zTIoI",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "XgYOJ-IeYrg",
+    "title": "Watch Celebrities Play a Hot Ones Board Game with Host Joe Santagato",
+    "duration": 158,
+    "url": "https://www.youtube.com/watch?v=XgYOJ-IeYrg",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "TiEn54pvsQo",
+    "title": "Leslie Mann vs. Anna Faris vs. Michelle Buteau vs. Isla Fisher | Hot Ones Versus",
+    "duration": 1402,
+    "url": "https://www.youtube.com/watch?v=TiEn54pvsQo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "pyzVB-QufCc",
+    "title": "Can Pro Chefs Turn Gas Station Food into Gourmet Late Night Snacks? | Fuel Stop Feast",
+    "duration": 662,
+    "url": "https://www.youtube.com/watch?v=pyzVB-QufCc",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "rnxMlUFLEu8",
+    "title": "Ryan Reynolds and Kenneth Branagh Buddy Up Against Spicy Wings | Hot Ones",
+    "duration": 1706,
+    "url": "https://www.youtube.com/watch?v=rnxMlUFLEu8",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "a-VnzQDPvFM",
+    "title": "Rob Gronkowski Breaks the Gronk-O-Meter While Eating Spicy Wings | Hot Ones",
+    "duration": 1497,
+    "url": "https://www.youtube.com/watch?v=a-VnzQDPvFM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "F3OwLl0giKQ",
+    "title": "Can Pro Chefs Turn Gas Station Snacks into Gourmet Burgers? | Fuel Stop Feast",
+    "duration": 559,
+    "url": "https://www.youtube.com/watch?v=F3OwLl0giKQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "mY8MoLqRoa4",
+    "title": "Sean Evans Answers Your Burning Fan Questions | Hot Ones AMA",
+    "duration": 566,
+    "url": "https://www.youtube.com/watch?v=mY8MoLqRoa4",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "tbncZXF7h1c",
+    "title": "The 'Outer Banks' Cast Plays Hot Ones Wing Pong",
+    "duration": 866,
+    "url": "https://www.youtube.com/watch?v=tbncZXF7h1c",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "mlwD5SdMM7I",
+    "title": "Inde Navarrette vs. Michael Johnston | Hot Ones Versus",
+    "duration": 1328,
+    "url": "https://www.youtube.com/watch?v=mlwD5SdMM7I",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "8qD39mbJcXI",
+    "title": "Adam Richman Eats Michelin Star Texas BBQ | Pro Moves",
+    "duration": 790,
+    "url": "https://www.youtube.com/watch?v=8qD39mbJcXI",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "AmgCB_KK9IQ",
+    "title": "Can Pro Chefs Make a Gourmet Gas Station Breakfast? | Fuel Stop Feast",
+    "duration": 700,
+    "url": "https://www.youtube.com/watch?v=AmgCB_KK9IQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "n69BsyEKV_0",
+    "title": "Caleb Williams Has Ice in His Veins While Eating Spicy Wings | Hot Ones",
+    "duration": 1309,
+    "url": "https://www.youtube.com/watch?v=n69BsyEKV_0",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "fEDRRQgykd8",
+    "title": "Aaron Pierre vs. Kyle Chandler | Hot Ones Versus",
+    "duration": 1147,
+    "url": "https://www.youtube.com/watch?v=fEDRRQgykd8",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "WbSp2lvnnx0",
+    "title": "The ‘Adults’ Cast Plays Hot Ones Wing Pong",
+    "duration": 887,
+    "url": "https://www.youtube.com/watch?v=WbSp2lvnnx0",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "PVHCHheFUhc",
+    "title": "Stavros Halkias Says Standup Comedy Has Destroyed His Body and Soul | Slice Joint",
+    "duration": 879,
+    "url": "https://www.youtube.com/watch?v=PVHCHheFUhc",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "CSMgWs662zg",
+    "title": "Dave Franco Throws Caution to the Wind While Eating Spicy Wings",
+    "duration": 1185,
+    "url": "https://www.youtube.com/watch?v=CSMgWs662zg",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "kBA-ChMQW2A",
+    "title": "Hot Ones Season 30 Marathon",
+    "duration": 16859,
+    "url": "https://www.youtube.com/watch?v=kBA-ChMQW2A",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "nfsri9gu31E",
+    "title": "Kristen Stewart vs. Alia Shawkat | Hot Ones Versus",
+    "duration": 919,
+    "url": "https://www.youtube.com/watch?v=nfsri9gu31E",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "nJwi2HpYMNU",
+    "title": "Callum Turner Keeps It Simple While Eating Spicy Wings | Hot Ones",
+    "duration": 1273,
+    "url": "https://www.youtube.com/watch?v=nJwi2HpYMNU",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "PawgQkptDVQ",
+    "title": "Leslie Jones Meets Her Future Husband While Eating Pizza | Slice Joint",
+    "duration": 859,
+    "url": "https://www.youtube.com/watch?v=PawgQkptDVQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "oNfOWkaAjVQ",
+    "title": "Jason Sudeikis vs. Juno Temple | Hot Ones Versus",
+    "duration": 1280,
+    "url": "https://www.youtube.com/watch?v=oNfOWkaAjVQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "VdJIMCbbvzY",
+    "title": "Whitney Leavitt vs. Conner Leavitt | Hot Ones Versus",
+    "duration": 850,
+    "url": "https://www.youtube.com/watch?v=VdJIMCbbvzY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "fd02Af2IUfo",
+    "title": "JISOO Is the Queen of Spice While Eating Spicy Wings | Hot Ones",
+    "duration": 1245,
+    "url": "https://www.youtube.com/watch?v=fd02Af2IUfo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "N_YT2V2GPAE",
+    "title": "Danhausen Curses Hot Ones Wing Pong (feat. The Miz & Kit Wilson vs. R-Truth & Damian Priest)",
+    "duration": 964,
+    "url": "https://www.youtube.com/watch?v=N_YT2V2GPAE",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "G0wUKeZ3kV4",
+    "title": "Charlotte Flair vs. Alexa Bliss | Hot Ones Versus",
+    "duration": 906,
+    "url": "https://www.youtube.com/watch?v=G0wUKeZ3kV4",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "mc9WVVAUQGE",
+    "title": "Tom Holland and Jon Bernthal Team Up While Eating Spicy Wings | Hot Ones",
+    "duration": 1761,
+    "url": "https://www.youtube.com/watch?v=mc9WVVAUQGE",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "PJAqi9qnf9k",
+    "title": "Jacob Batalon Taste Tests Spicy Fried Chicken | Heat Eaters",
+    "duration": 913,
+    "url": "https://www.youtube.com/watch?v=PJAqi9qnf9k",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "AKu70LxVNns",
+    "title": "5 Seconds of Summer | Hot Ones Versus",
+    "duration": 1280,
+    "url": "https://www.youtube.com/watch?v=AKu70LxVNns",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "Pv2txXubvRY",
+    "title": "Marcello Hernández Goes Into Fight or Flight While Eating Spicy Wings | Hot Ones",
+    "duration": 1458,
+    "url": "https://www.youtube.com/watch?v=Pv2txXubvRY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "wVEUae5TlQM",
+    "title": "91-Year-Old Pitmaster Serves Adam Richman the Best BBQ in Texas | Pro Moves",
+    "duration": 857,
+    "url": "https://www.youtube.com/watch?v=wVEUae5TlQM",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "qDy5B_LOhA8",
+    "title": "The Stokes Twins | Hot Ones Versus",
+    "duration": 924,
+    "url": "https://www.youtube.com/watch?v=qDy5B_LOhA8",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "c1gUqLSkhts",
+    "title": "Millie Bobby Brown Petitions Da Bomb While Eating Spicy Wings | Hot Ones",
+    "duration": 1508,
+    "url": "https://www.youtube.com/watch?v=c1gUqLSkhts",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "2jddCtjMfwA",
+    "title": "Can We Make The ULTIMATE Fish and Chips? (England vs. Portugal!) | Hot Kitchen",
+    "duration": 552,
+    "url": "https://www.youtube.com/watch?v=2jddCtjMfwA",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "mv1brPRyNtE",
+    "title": "Penélope Cruz Laughs With Abandon While Eating Spicy Wings | Hot Ones",
+    "duration": 1402,
+    "url": "https://www.youtube.com/watch?v=mv1brPRyNtE",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "jrhlRJGl9dc",
+    "title": "Kenan vs. Kel | Hot Ones Versus",
+    "duration": 1223,
+    "url": "https://www.youtube.com/watch?v=jrhlRJGl9dc",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "lQA4YymkJq8",
+    "title": "John Cena Isn't Sick of \"You Can't See Me\" | Slice Joint",
+    "duration": 873,
+    "url": "https://www.youtube.com/watch?v=lQA4YymkJq8",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "7qgIJVm5Fo4",
+    "title": "David Duchovny Lives the Technicolor Universe While Eating Spicy Wings | Hot Ones",
+    "duration": 1314,
+    "url": "https://www.youtube.com/watch?v=7qgIJVm5Fo4",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "59nl_GHZzRQ",
+    "title": "Adam Richman Eats 126-Year-Old Texas BBQ! | Pro Moves",
+    "duration": 863,
+    "url": "https://www.youtube.com/watch?v=59nl_GHZzRQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "l4YIH5BfqhY",
+    "title": "Jackass Plays Hot Ones Wing Pong",
+    "duration": 776,
+    "url": "https://www.youtube.com/watch?v=l4YIH5BfqhY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "XQDqy9wZlsw",
+    "title": "Jesse Eisenberg Defies Doctor's Orders While Eating Spicy Wings | Hot Ones",
+    "duration": 1380,
+    "url": "https://www.youtube.com/watch?v=XQDqy9wZlsw",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "x5euEIz3rkQ",
+    "title": "Can Mythical Chef Josh Create the ULTIMATE Spicy Burrito? | Heat Eaters",
+    "duration": 859,
+    "url": "https://www.youtube.com/watch?v=x5euEIz3rkQ",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "VTdK7DoFeuo",
+    "title": "Guy Fieri vs. Ryder Fieri | Hot Ones Versus",
+    "duration": 999,
+    "url": "https://www.youtube.com/watch?v=VTdK7DoFeuo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "lwbbtwE3XBY",
+    "title": "PinkPantheress Needs Ice While Eating Spicy Wings | Hot Ones",
+    "duration": 1491,
+    "url": "https://www.youtube.com/watch?v=lwbbtwE3XBY",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "9_jpF4SlvHE",
+    "title": "Carlos Sainz Rates Tokyo Drift, Talladega Nights, and F1 Movie Clips | Slice Joint",
+    "duration": 933,
+    "url": "https://www.youtube.com/watch?v=9_jpF4SlvHE",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "0Z4oW5V0Y7o",
+    "title": "Camila Mendes vs. Nicholas Galitzine | Hot Ones Versus",
+    "duration": 1017,
+    "url": "https://www.youtube.com/watch?v=0Z4oW5V0Y7o",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "kVJuKJgbfrg",
+    "title": "Ken Thrives Under Pressure While Eating Spicy Wings | Hot Ones",
+    "duration": 196,
+    "url": "https://www.youtube.com/watch?v=kVJuKJgbfrg",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "iTzc6nH5PDg",
+    "title": "Becky G Conquers the Heat While Eating Spicy Wings | Hot Ones",
+    "duration": 1360,
+    "url": "https://www.youtube.com/watch?v=iTzc6nH5PDg",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "iXIaBW1lPSw",
+    "title": "Chase Infiniti vs. Rowan Blanchard | Hot Ones Versus",
+    "duration": 987,
+    "url": "https://www.youtube.com/watch?v=iXIaBW1lPSw",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "uX7h7jBW1Fg",
+    "title": "J Balvin Rides A Heat Rollercoaster While Eating Spicy Wings | Hot Ones",
+    "duration": 1420,
+    "url": "https://www.youtube.com/watch?v=uX7h7jBW1Fg",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "6rXotBDLLyE",
+    "title": "Emily Blunt Is Up to the Challenge While Eating Spicy Wings | Hot Ones",
+    "duration": 1518,
+    "url": "https://www.youtube.com/watch?v=6rXotBDLLyE",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "AxOodSAs5wo",
+    "title": "Esteban Ocon vs. Ollie Bearman | Hot Ones Versus",
+    "duration": 811,
+    "url": "https://www.youtube.com/watch?v=AxOodSAs5wo",
+    "channel": "First We Feast",
+    "verified": true
+   },
+   {
+    "id": "L-uopNDYJ84",
+    "title": "Colin Jost Fights Fire With Fire While Eating Spicy Wings | Hot Ones",
+    "duration": 1597,
+    "url": "https://www.youtube.com/watch?v=L-uopNDYJ84",
+    "channel": "First We Feast",
+    "verified": true
+   }
+  ],
+  "https://www.youtube.com/@TheDiaryOfACEO/videos|2026-12-02": [
+   {
+    "id": "RYn8d5hmKgw",
+    "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
+    "duration": 7380,
+    "url": "https://www.youtube.com/watch?v=RYn8d5hmKgw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Uj81Qo15wBc",
+    "title": "The Hacker Who Hunts Predators: Anyone Can Hack You With This Gadget! | Ryan \"0day\" Montgomery",
+    "duration": 6313,
+    "url": "https://www.youtube.com/watch?v=Uj81Qo15wBc",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "4Unch--PmW0",
+    "title": "The Man Who Predicted The Last Crash WARNS A Recession Starts If These 2 Fail! | Steve Eisman",
+    "duration": 5639,
+    "url": "https://www.youtube.com/watch?v=4Unch--PmW0",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "eocM1C3HfQg",
+    "title": "Senator Bernie Sanders: Iran Wasn't Trump's Idea. Someone Else Pushed Him Into It!",
+    "duration": 5373,
+    "url": "https://www.youtube.com/watch?v=eocM1C3HfQg",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "1mDHHi398ig",
+    "title": "How I Seduce A Man In 5 Seconds!! | John Kiriakou & Aliia Roza",
+    "duration": 7452,
+    "url": "https://www.youtube.com/watch?v=1mDHHi398ig",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "FRoQOzZRcpw",
+    "title": "What Are The Five Lifestyle Habits Destroying Your Brain Right Now?",
+    "duration": 6946,
+    "url": "https://www.youtube.com/watch?v=FRoQOzZRcpw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "-6PuYw92m1c",
+    "title": "How Did A Homeless 13-Year-Old Become Comedy's Most Fearless Voice?",
+    "duration": 6592,
+    "url": "https://www.youtube.com/watch?v=-6PuYw92m1c",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "a1mI-ozLyYM",
+    "title": "Iran War Expert: \"The 8 Weeks After Midterms Could Be The Most Dangerous!\" | Prof Robert Pape",
+    "duration": 5362,
+    "url": "https://www.youtube.com/watch?v=a1mI-ozLyYM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "FpIN6tYC5XM",
+    "title": "James Talarico: Here Is How They Designed The System To Keep You Poor!",
+    "duration": 5808,
+    "url": "https://www.youtube.com/watch?v=FpIN6tYC5XM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "3kuNW8hRc2U",
+    "title": "WW3 Threat Expert: The Warning We Are Ignoring, The Only Way Out Is THIS! | Dr Sarah Paine",
+    "duration": 6102,
+    "url": "https://www.youtube.com/watch?v=3kuNW8hRc2U",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "6VTSAs4Rsck",
+    "title": "Mark Cuban: The Brutal Truth About The Next Market Crash!",
+    "duration": 5494,
+    "url": "https://www.youtube.com/watch?v=6VTSAs4Rsck",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "5x9dkYIRb58",
+    "title": "President Zelenskyy: It's Time To Tell You The Truth About The War! They Found 500 Bodies!",
+    "duration": 6598,
+    "url": "https://www.youtube.com/watch?v=5x9dkYIRb58",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "GlaSnROMqRY",
+    "title": "I Interviewed 1,500 People Before They Died, Here Is What I Found: Dr Christopher Kerr",
+    "duration": 5007,
+    "url": "https://www.youtube.com/watch?v=GlaSnROMqRY",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "yePLuwL3FbM",
+    "title": "Neuroscientist Dr Sahar Yousef: How to Break Phone Addiction and Focus",
+    "duration": 8095,
+    "url": "https://www.youtube.com/watch?v=yePLuwL3FbM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "IkhmdTqSvJw",
+    "title": "UFO Cover-Up Analyst: The Secret Alien Programs Nobody Is Talking About! | Eric Weinstein",
+    "duration": 6778,
+    "url": "https://www.youtube.com/watch?v=IkhmdTqSvJw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "qDzg-xvkeXw",
+    "title": "AI Whistleblower: \"They Are Hiding What Is Really Happening\" | Jeffrey Ladish",
+    "duration": 7412,
+    "url": "https://www.youtube.com/watch?v=qDzg-xvkeXw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Q-DFC0AnbY4",
+    "title": "Dana White: This Generation Thinks You Can Build A Business From Home, It's Impossible!",
+    "duration": 5292,
+    "url": "https://www.youtube.com/watch?v=Q-DFC0AnbY4",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "UQ3O04Wtqa4",
+    "title": "Shawn Ryan: There's A Battle For Your Soul, It's Happening Right Now",
+    "duration": 5982,
+    "url": "https://www.youtube.com/watch?v=UQ3O04Wtqa4",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "IQ4JVWdj4Q0",
+    "title": "Billionaire's WARNING: If You Grow Faster Than You Can Handle, You WILL Crash! | Adam Neumann",
+    "duration": 8032,
+    "url": "https://www.youtube.com/watch?v=IQ4JVWdj4Q0",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "UhzI1fg8rCA",
+    "title": "Druski: They're Lying To You About Overnight Success!",
+    "duration": 6522,
+    "url": "https://www.youtube.com/watch?v=UhzI1fg8rCA",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "a_GiFiHXJ6g",
+    "title": "How Do You Know When Your Art Is Actually Finished?",
+    "duration": 9990,
+    "url": "https://www.youtube.com/watch?v=a_GiFiHXJ6g",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "OhOmLqR5nN4",
+    "title": "AI Experts Debate: The AI Labs Are Lying To Everyone, Is There A 99% Chance Of Human Extinction?",
+    "duration": 8666,
+    "url": "https://www.youtube.com/watch?v=OhOmLqR5nN4",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "C5o3tgr-AgI",
+    "title": "The Man Who Predicted The Iran War: The Next 9/11 Will Target Your Bank Account! | Professor Jiang",
+    "duration": 6469,
+    "url": "https://www.youtube.com/watch?v=C5o3tgr-AgI",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "q2cg1gEYWJQ",
+    "title": "Vanessa Van Edwards: The Conversation Habit That Makes Smart People Unlikable",
+    "duration": 8786,
+    "url": "https://www.youtube.com/watch?v=q2cg1gEYWJQ",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "AcK_zgJjnoo",
+    "title": "Can You Spot A Psychopath In 5 Seconds? The Science Of Dark Personalities",
+    "duration": 6349,
+    "url": "https://www.youtube.com/watch?v=AcK_zgJjnoo",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "MGxcosNuC8k",
+    "title": "Andrew Huberman: The Real Reason You Can't Get Deep Sleep & Wake Up Exhausted",
+    "duration": 8208,
+    "url": "https://www.youtube.com/watch?v=MGxcosNuC8k",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "OYg6BTjb90E",
+    "title": "David Friedberg: The US Empire Is Declining And Socialism Is Coming Next!",
+    "duration": 7491,
+    "url": "https://www.youtube.com/watch?v=OYg6BTjb90E",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Lf5oqGOCRCM",
+    "title": "The Man Who Calls BS On AI: They’re LYING About AI, 2027 Is When It All Breaks! | Ed Zitron",
+    "duration": 8870,
+    "url": "https://www.youtube.com/watch?v=Lf5oqGOCRCM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Ppyt3MptX5k",
+    "title": "Testosterone Expert: The Truth About DAD BOD & Why Women Find Fathers More Attractive!",
+    "duration": 5339,
+    "url": "https://www.youtube.com/watch?v=Ppyt3MptX5k",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Y43T7VQGtOs",
+    "title": "Konstantin Kisin’s WARNING: Our Leaders Have Lost Control, We’re Headed For Conflict And Violence!",
+    "duration": 5640,
+    "url": "https://www.youtube.com/watch?v=Y43T7VQGtOs",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Qifsxitq_q4",
+    "title": "Are We Living In A Simulation? The Physics That Proves We Might Be",
+    "duration": 7904,
+    "url": "https://www.youtube.com/watch?v=Qifsxitq_q4",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "dmz--DQty8o",
+    "title": "Fat Loss Scientist: It’s Easy To Lose Weight, But Here’s Why You WON’T Do It! | Dr Andy Galpin",
+    "duration": 7939,
+    "url": "https://www.youtube.com/watch?v=dmz--DQty8o",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "g7AxxkywiFI",
+    "title": "Are You Stuck Because You're Afraid To Quit? The Truth About When To Walk Away",
+    "duration": 6786,
+    "url": "https://www.youtube.com/watch?v=g7AxxkywiFI",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "1aGpJQ8BMLI",
+    "title": "Top Bitcoin Holder: Ask AI To Do THIS, Stop Trying To Out-Work The Robots! | Michael Saylor",
+    "duration": 5995,
+    "url": "https://www.youtube.com/watch?v=1aGpJQ8BMLI",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "mF6uk7UOHBM",
+    "title": "Former US Secretary: America Is On The BRINK, And We're Running Out Of Time! | Pete Buttigieg",
+    "duration": 6894,
+    "url": "https://www.youtube.com/watch?v=mF6uk7UOHBM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Bu0xNDLNORU",
+    "title": "Ray Dalio: I Predicted 2008, Here's The Move I'd Make Right Now",
+    "duration": 5417,
+    "url": "https://www.youtube.com/watch?v=Bu0xNDLNORU",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "BbGv7GTbRN8",
+    "title": "Vitamin D Expert: The Supplement World Is Giving The WRONG Advice! | Dr Stasha Gominak",
+    "duration": 7220,
+    "url": "https://www.youtube.com/watch?v=BbGv7GTbRN8",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "cxJgLJGHsWc",
+    "title": "Iran War Expert: “I Worry They Will Attack Us On Home Soil!” | Robert Pape",
+    "duration": 6073,
+    "url": "https://www.youtube.com/watch?v=cxJgLJGHsWc",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "HwmwyBgzj8c",
+    "title": "Alex Hormozi’s Warning: Stop Chasing AI, Build This Instead!",
+    "duration": 8558,
+    "url": "https://www.youtube.com/watch?v=HwmwyBgzj8c",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "kBm8Ho-_RXM",
+    "title": "Cancer Researcher: The Overlooked Research Cancer Patients Should Know",
+    "duration": 6337,
+    "url": "https://www.youtube.com/watch?v=kBm8Ho-_RXM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "_g4l7YkDQwA",
+    "title": "ChatGPT Whistleblower: They Offered Me $2m To Keep Quiet, No One Is Ready For What's Coming!",
+    "duration": 7245,
+    "url": "https://www.youtube.com/watch?v=_g4l7YkDQwA",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "PHpsdIHpLUE",
+    "title": "Neil deGrasse Tyson: The Whistleblowers Were Right About Aliens",
+    "duration": 6530,
+    "url": "https://www.youtube.com/watch?v=PHpsdIHpLUE",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "DM2jRSgjy1o",
+    "title": "WORLD EXCLUSIVE: Dustin Poirier: \"I Deleted Social Media After The Incident",
+    "duration": 5603,
+    "url": "https://www.youtube.com/watch?v=DM2jRSgjy1o",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "6xlmaorRY0w",
+    "title": "The Mitochondria Doctor: This Reverses Gray Hair, Makes You Feel Young Again & Fixes Disease!",
+    "duration": 9518,
+    "url": "https://www.youtube.com/watch?v=6xlmaorRY0w",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "HwVn3WMv5oI",
+    "title": "Women's Fitness Expert: You're Going To End Up With Bone Disease If Pilates Is All You Do!",
+    "duration": 5708,
+    "url": "https://www.youtube.com/watch?v=HwVn3WMv5oI",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "32u5T6lO8qk",
+    "title": "Billionaire's WARNING: I'm SELLING. The Crash Is Already Here!",
+    "duration": 6352,
+    "url": "https://www.youtube.com/watch?v=32u5T6lO8qk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "MM-Qhlxf1pM",
+    "title": "Dr Rachel Rubin: \"I'm Filled With Rage!\" Your Doctor Was Never Taught About Women's Bodies!",
+    "duration": 6479,
+    "url": "https://www.youtube.com/watch?v=MM-Qhlxf1pM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "5cKDs7bIGPE",
+    "title": "Vice President JD Vance: They Tricked Me About Trump, I Was Wrong!",
+    "duration": 6465,
+    "url": "https://www.youtube.com/watch?v=5cKDs7bIGPE",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Jk7RAkFN4vk",
+    "title": "Creatine Expert: Creatine Is The Secret To Weight Loss",
+    "duration": 4533,
+    "url": "https://www.youtube.com/watch?v=Jk7RAkFN4vk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Xs94KBeIiAo",
+    "title": "Graham Hancock: They May Have Secretly Found Antarctica  300 Years Before Us!",
+    "duration": 7000,
+    "url": "https://www.youtube.com/watch?v=Xs94KBeIiAo",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "uLBsHXNEwAU",
+    "title": "DEBATE: The Death Of The Middle Class! Only The Top 1% Will Survive!",
+    "duration": 9146,
+    "url": "https://www.youtube.com/watch?v=uLBsHXNEwAU",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "dLrvJeSugkM",
+    "title": "No.1 Christianity Expert: If You DON'T Believe In a God You NEED to Hear This!",
+    "duration": 5175,
+    "url": "https://www.youtube.com/watch?v=dLrvJeSugkM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "RwlgFC6S-OE",
+    "title": "Ex-Google Officer: You Only Have 3 Years Left Before It Hits! - Mo Gawdat",
+    "duration": 7320,
+    "url": "https://www.youtube.com/watch?v=RwlgFC6S-OE",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "H-8NrKFQKhU",
+    "title": "Kevin O'Leary vs Cenk Uygur: The Fiery AI Debate On Your Job And Your Money",
+    "duration": 6212,
+    "url": "https://www.youtube.com/watch?v=H-8NrKFQKhU",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "qel8Fyt78fk",
+    "title": "Bruno Fernandes: Roy Keane Twisted My Words. They Offered Me £200M, I Said No.",
+    "duration": 5684,
+    "url": "https://www.youtube.com/watch?v=qel8Fyt78fk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "opB7_JXL0LA",
+    "title": "World-Renowned Physicist: They Are Lying To You About UFOs & Reality - Michio Kaku",
+    "duration": 5952,
+    "url": "https://www.youtube.com/watch?v=opB7_JXL0LA",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "zc8Nh4TMB1s",
+    "title": "Fatty Liver Expert: The Toxic Ingredient Silently Filling Your Liver With Fat - Dr David Unwin",
+    "duration": 7880,
+    "url": "https://www.youtube.com/watch?v=zc8Nh4TMB1s",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "V-z0k5xu1hM",
+    "title": "UFO Roundtable: Former CIA Scientist Proves Aliens Exist!",
+    "duration": 5227,
+    "url": "https://www.youtube.com/watch?v=V-z0k5xu1hM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "kwEtOyaFhCA",
+    "title": "Pulitzer Historian: The Next Stage Is Democracy Collapse - Anne Applebaum",
+    "duration": 6495,
+    "url": "https://www.youtube.com/watch?v=kwEtOyaFhCA",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "BTJGr78-zyw",
+    "title": "Professor Jiang: Is World War 3 About To Begin?",
+    "duration": 7870,
+    "url": "https://www.youtube.com/watch?v=BTJGr78-zyw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "NdU6UdUKaYc",
+    "title": "Scott Galloway: The Rich Are Quietly Preparing For The AI Collapse",
+    "duration": 7091,
+    "url": "https://www.youtube.com/watch?v=NdU6UdUKaYc",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "jLFG_FZKbks",
+    "title": "Stock Expert: Becoming Rich Is Simple, But You Won’t Do It!",
+    "duration": 6049,
+    "url": "https://www.youtube.com/watch?v=jLFG_FZKbks",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "PnpHwhTWw0c",
+    "title": "Sex Expert: What Women Actually Need To Enjoy Sex",
+    "duration": 7198,
+    "url": "https://www.youtube.com/watch?v=PnpHwhTWw0c",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "m-nnyNZ0TQ0",
+    "title": "Stanford Neuroscientist: Can’t Remember Your Dreams? Your Brain May Be Warning You!",
+    "duration": 5599,
+    "url": "https://www.youtube.com/watch?v=m-nnyNZ0TQ0",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "jt5hHb6kzYM",
+    "title": "Peptide Expert: What Do Peptides Actually Do? (EXPLAINED) - Dr Alex Tatem",
+    "duration": 5389,
+    "url": "https://www.youtube.com/watch?v=jt5hHb6kzYM",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "EVts3Ui_0AI",
+    "title": "Global Forecaster: The Brutal 2026 Shift (And The Crisis They Can’t Stop)",
+    "duration": 5982,
+    "url": "https://www.youtube.com/watch?v=EVts3Ui_0AI",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "pDKlaJM_vys",
+    "title": "The Iran War Expert: The Most Dangerous Stage Begins Now (STAGE 4)",
+    "duration": 5809,
+    "url": "https://www.youtube.com/watch?v=pDKlaJM_vys",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "7VxeyTfhBM8",
+    "title": "Ivanka Trump: Most People Can’t Tell Signal From Noise",
+    "duration": 5772,
+    "url": "https://www.youtube.com/watch?v=7VxeyTfhBM8",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "PUO51DoSEqk",
+    "title": "Economist Who Modelled The Iran War: The Food Price Shock Coming & How To Prepare | Steve Keen",
+    "duration": 5629,
+    "url": "https://www.youtube.com/watch?v=PUO51DoSEqk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "9JxaESJIGO0",
+    "title": "Pierre Poilievre: Why America Is Quietly Abandoning Its Allies (& What Comes Next)",
+    "duration": 6953,
+    "url": "https://www.youtube.com/watch?v=9JxaESJIGO0",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "PyhmvAL-iYw",
+    "title": "Anti-Aging Expert: Stop Touching Receipts Immediately! The Fast Way To Shrink Visceral Fat!",
+    "duration": 9590,
+    "url": "https://www.youtube.com/watch?v=PyhmvAL-iYw",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Cn8HBj8QAbk",
+    "title": "AI Whistleblower: AI Companies Want You Scared, Here's The Truth They're Hiding! - Karen Hao",
+    "duration": 7753,
+    "url": "https://www.youtube.com/watch?v=Cn8HBj8QAbk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "DnvWAP99r3Y",
+    "title": "Dr David Sinclair: Can Aging Be Reversed? After 8 Weeks, Cells Appeared 75% Younger In Tests!",
+    "duration": 8947,
+    "url": "https://www.youtube.com/watch?v=DnvWAP99r3Y",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "9uSXOr-AdAU",
+    "title": "Chase Hughes: The 3 \"Dark Psychology\" Tricks To Read Anyone's Mind!",
+    "duration": 6981,
+    "url": "https://www.youtube.com/watch?v=9uSXOr-AdAU",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "fpETS6q1Hww",
+    "title": "Daniel Priestley: AI Will Make Plumbers Earn More Than Lawyers! (2029 PREDICTION)",
+    "duration": 7357,
+    "url": "https://www.youtube.com/watch?v=fpETS6q1Hww",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "xcXfcXJvMXg",
+    "title": "The Iran War Expert: I Simulated The Iran War for 20 Years. Here’s What Happens Next",
+    "duration": 5338,
+    "url": "https://www.youtube.com/watch?v=xcXfcXJvMXg",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "nrwNSSyKuD4",
+    "title": "No.1 Christianity Expert: The Truth About Christianity! The Case For Jesus (Historian's Proof)",
+    "duration": 8814,
+    "url": "https://www.youtube.com/watch?v=nrwNSSyKuD4",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "e9dljIL4rBk",
+    "title": "CIA & Pentagon Insiders: What Really Happens After Trump's Iran Strike | Bustamante, Jacobsen & Radd",
+    "duration": 8212,
+    "url": "https://www.youtube.com/watch?v=e9dljIL4rBk",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "t38LbMVoPCs",
+    "title": "Top Intelligence Advisor: “Epstein Was A Front.” They Can See Everything, Even Your Messages!",
+    "duration": 6289,
+    "url": "https://www.youtube.com/watch?v=t38LbMVoPCs",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   },
+   {
+    "id": "Xm_PHZXGe-w",
+    "title": "They're Lying About 'Healthy' Foods & Sugar! Shocking New Research That's Harming You",
+    "duration": 5735,
+    "url": "https://www.youtube.com/watch?v=Xm_PHZXGe-w",
+    "channel": "The Diary Of A CEO",
+    "verified": true
+   }
+  ],
+  "https://www.youtube.com/@ClubShayShay/videos|2026-12-02": [
+   {
+    "id": "mdopf7dQUBA",
+    "title": "George Wallace on Jerry Seinfeld, Will Smith, Dave Chappelle, Mike Epps & 50 Years of Comedy",
+    "duration": 0,
+    "url": "https://www.youtube.com/watch?v=mdopf7dQUBA",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "yCx1L-v83es",
+    "title": "“Stephen A. Smith was using me for clicks.” - Joy Reid I CLUB SHAY SHAY",
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=yCx1L-v83es",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "68b-jCJ1tok",
+    "title": "White Children Are The Reason For Book Bans Says Joy Reid I CLUB SHAY SHAY",
+    "duration": 544,
+    "url": "https://www.youtube.com/watch?v=68b-jCJ1tok",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "rltSp1JbS2A",
+    "title": "Joy Reid EXPOSES How Trump Is Using Nicki Minaj Like Sarah Baartman (Hottentot Venus)",
+    "duration": 523,
+    "url": "https://www.youtube.com/watch?v=rltSp1JbS2A",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "g9UrGPSFRJ4",
+    "title": "Joy Reid on Nicki Minaj, Stephen A. Smith, Racism, President Of The United States, America and Obama",
+    "duration": 8709,
+    "url": "https://www.youtube.com/watch?v=g9UrGPSFRJ4",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Awi-AGBAP84",
+    "title": "Real Women Make Life Easier & Help You Elevate I CLUB SHAY SHAY",
+    "duration": 502,
+    "url": "https://www.youtube.com/watch?v=Awi-AGBAP84",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "GmBxwy57__s",
+    "title": "Devin Haney On Geronta Davis’ Mental Health & Beef I CLUB SHAY SHAY",
+    "duration": 508,
+    "url": "https://www.youtube.com/watch?v=GmBxwy57__s",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "zNYR8OiSFI8",
+    "title": "Shakur Stevenson REALLY Doesn’t Want Any Smoke With Devin Haney & Beef With Shannon Sharpe",
+    "duration": 680,
+    "url": "https://www.youtube.com/watch?v=zNYR8OiSFI8",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "IBx47M2HJTc",
+    "title": "Devin Haney Has a Rolls-Royce, Richard Mille, Patek Philippe & Millions Thanks to Dad",
+    "duration": 563,
+    "url": "https://www.youtube.com/watch?v=IBx47M2HJTc",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "sUgo0eQBDpc",
+    "title": "Devin Haney Would Fight Adrien Broner I CLUB SHAY SHAY",
+    "duration": 492,
+    "url": "https://www.youtube.com/watch?v=sUgo0eQBDpc",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "zElQ8Y1DTxk",
+    "title": "Ryan Garcia Dropping Devin Haney 3x: “PED Punches.” I CLUB SHAY SHAY",
+    "duration": 485,
+    "url": "https://www.youtube.com/watch?v=zElQ8Y1DTxk",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "cTWXWZTA8Xw",
+    "title": "Devin Haney On Ryan Garcia’s PED Punches, Gervonta Davis Beef, Floyd Mayweather & Shakur Stevenson",
+    "duration": 7886,
+    "url": "https://www.youtube.com/watch?v=cTWXWZTA8Xw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "pLl6e-TYsPI",
+    "title": "Ice Cube & Mike Epps Get REAL About Marriage, Arguments & Why Social Media Is Ruining Relationships",
+    "duration": 597,
+    "url": "https://www.youtube.com/watch?v=pLl6e-TYsPI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "T_z-gp-fUR4",
+    "title": "Ice Cube’s First Date With Wife Was At Red Lobster I CLUB SHAY SHAY",
+    "duration": 555,
+    "url": "https://www.youtube.com/watch?v=T_z-gp-fUR4",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "r-Qrx-BMQSE",
+    "title": "Terry Crews Went From Ice Cube’s Bodyguard To Hollywood Star I CLUB SHAY SHAY",
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=r-Qrx-BMQSE",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "0vGJb2fDd-M",
+    "title": "Ice Cube Introduced Katt Williams To The World I CLUB SHAY SHAY",
+    "duration": 561,
+    "url": "https://www.youtube.com/watch?v=0vGJb2fDd-M",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "nsIveztMdig",
+    "title": "Ice Cube & Mike Epps DEBATE LeBron’s Wife Flying First Class While Her Friend Flies Business",
+    "duration": 503,
+    "url": "https://www.youtube.com/watch?v=nsIveztMdig",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "PA6308yNozw",
+    "title": "Ice Cube & Mike Epps EXPOSE Why Men Are Only Loved When They Have Money I CLUB SHAY SHAY",
+    "duration": 549,
+    "url": "https://www.youtube.com/watch?v=PA6308yNozw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "cGD7K18ieKM",
+    "title": "Ice Cube Reveals Hollywood Wanted Tommy Davidson Instead of Chris Tucker as Smokey in Friday",
+    "duration": 571,
+    "url": "https://www.youtube.com/watch?v=cGD7K18ieKM",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "w-7XVKnHaeI",
+    "title": "Mike Epps Had A G*n When He Met Shannon Sharpe I CLUB SHAY SHAY",
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=w-7XVKnHaeI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Au-sS-KE_9I",
+    "title": "Mike Epps Reacts To Tobey Maguire Officiating Ex-Wife’s Wedding: White People Do Crazy Sh*t",
+    "duration": 703,
+    "url": "https://www.youtube.com/watch?v=Au-sS-KE_9I",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "uzBE1w8N_k4",
+    "title": "“Kevin Hart can turn into a White man.” - Mike Epps I CLUB SHAY SHAY",
+    "duration": 589,
+    "url": "https://www.youtube.com/watch?v=uzBE1w8N_k4",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "dgE7GzKlD8Y",
+    "title": "Mike Epps Still Owes Ice Cube $5,000! I CLUB SHAY SHAY",
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=dgE7GzKlD8Y",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "bX5MfthfCpU",
+    "title": "Mike Epps Reacts To Diddy’s Prison Fight I CLUB SHAY SHAY",
+    "duration": 645,
+    "url": "https://www.youtube.com/watch?v=bX5MfthfCpU",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Njb0Qi5FaIU",
+    "title": "Mike Epps Started Oprah’s Beef With Ice Cube? I CLUB SHAY SHAY",
+    "duration": 512,
+    "url": "https://www.youtube.com/watch?v=Njb0Qi5FaIU",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "7D6QEOsXvEM",
+    "title": "Ice Cube & Mike Epps on Last Friday, Chris Tucker, Katt Williams, Hollywood & Listen & Laugh Podcast",
+    "duration": 6026,
+    "url": "https://www.youtube.com/watch?v=7D6QEOsXvEM",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "ylbGI6S_KrE",
+    "title": "Michael Jackson’s Hair Braided & He Wasn’t A Punk: “He would fight.” I CLUB SHAY SHAY",
+    "duration": 534,
+    "url": "https://www.youtube.com/watch?v=ylbGI6S_KrE",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "396WbAmHxwc",
+    "title": "Michael Jackson Loved White Culture I CLUB SHAY SHAY",
+    "duration": 546,
+    "url": "https://www.youtube.com/watch?v=396WbAmHxwc",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "IK4a0MlMmC0",
+    "title": "Chris Brown Is Carrying Michael Jackson’s Legacy: “He's the closest thing to Michael Jackson.\"",
+    "duration": 514,
+    "url": "https://www.youtube.com/watch?v=IK4a0MlMmC0",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Cgce8nhkOmM",
+    "title": "Michael Jackson Was Murdered? I CLUB SHAY SHAY",
+    "duration": 964,
+    "url": "https://www.youtube.com/watch?v=Cgce8nhkOmM",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "aF-DZq9Dpyk",
+    "title": "Kobe & Vanessa Bryant: Women Shouldn’t Divorce Cheating Husbands, Says Stephanie Mills",
+    "duration": 539,
+    "url": "https://www.youtube.com/watch?v=aF-DZq9Dpyk",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "DyhzlQN_f3Y",
+    "title": "Oprah Turned On Michael Jackson & Whitney Houston I CLUB SHAY SHAY",
+    "duration": 495,
+    "url": "https://www.youtube.com/watch?v=DyhzlQN_f3Y",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "32e-5LwCNOQ",
+    "title": "Stephanie Mills on Michael Jackson, Oprah, Prince, R&B, Love, Chaka Khan, Diana Ross & Motherhood",
+    "duration": 6600,
+    "url": "https://www.youtube.com/watch?v=32e-5LwCNOQ",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "fOaBLfhErhM",
+    "title": "“Rap Is Dying!” - BigXthaPlug Speaks on Drill Rap & the State of Hip-Hop I CLUB SHAY SHAY",
+    "duration": 525,
+    "url": "https://www.youtube.com/watch?v=fOaBLfhErhM",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "PH9b0GtiTcs",
+    "title": "$80K Diamond Grill vs $80K White Teeth: “I’m closing deals now. I’m making more money.”",
+    "duration": 505,
+    "url": "https://www.youtube.com/watch?v=PH9b0GtiTcs",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "6UzVmDss9-M",
+    "title": "Lizzo Humbled BigXthaPlug At Walmart I CLUB SHAY SHAY",
+    "duration": 495,
+    "url": "https://www.youtube.com/watch?v=6UzVmDss9-M",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "cpQaoluGNLw",
+    "title": "Lil Wayne Stole BigXthaPlug’s Song? I CLUB SHAY SHAY",
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=cpQaoluGNLw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "AFaG_5SrP5k",
+    "title": "BigXthaPlug Was 479lbs Then He Lost 100lbs! I CLUB SHAY SHAY",
+    "duration": 521,
+    "url": "https://www.youtube.com/watch?v=AFaG_5SrP5k",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "eLiyF1s4-OI",
+    "title": "BigXthaPlug Made $1,000,000 From Streaming Last Quarter I CLUB SHAY SHAY",
+    "duration": 543,
+    "url": "https://www.youtube.com/watch?v=eLiyF1s4-OI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "vi7bXDQSVE0",
+    "title": "“WTF, God. You Gave Me This Gift & Gave My Curse To My Son.” - BigXthaPlug On Son Having Autism",
+    "duration": 544,
+    "url": "https://www.youtube.com/watch?v=vi7bXDQSVE0",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "C1suR1wSoN8",
+    "title": "BigXthaPlug Lives With Mom, Grandma, Sisters & Buying 150 Acres For Family I CLUB SHAY SHAY",
+    "duration": 554,
+    "url": "https://www.youtube.com/watch?v=C1suR1wSoN8",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "FMoQcQDIP6A",
+    "title": "BigXthaPlug On Losing 100 LBS, Fatherhood, Money, Family, Kevin Gates, Shaboozey & Texas Rap",
+    "duration": 7000,
+    "url": "https://www.youtube.com/watch?v=FMoQcQDIP6A",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Pbw8_CC390M",
+    "title": "Blacks Blame The White Man For 95% Of Their Problems And Still Spend 97% Of Their Money With Them",
+    "duration": 896,
+    "url": "https://www.youtube.com/watch?v=Pbw8_CC390M",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "105L23SYHJw",
+    "title": "Nuri Muhammad On 32 Years Of Marriage & Not Fighting With Wife I CLUB SHAY SHAY",
+    "duration": 572,
+    "url": "https://www.youtube.com/watch?v=105L23SYHJw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "XAL_rrG6vvY",
+    "title": "Women & Children Can’t Look Up To Dumb, Cowardly & Lazy Men I CLUB SHAY SHAY",
+    "duration": 616,
+    "url": "https://www.youtube.com/watch?v=XAL_rrG6vvY",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Nv00qJZLnOw",
+    "title": "Men & Women Are Turning Love Into A Transaction I CLUB SHAY SHAY",
+    "duration": 525,
+    "url": "https://www.youtube.com/watch?v=Nv00qJZLnOw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "jsTVdwnzEOI",
+    "title": "Nuri Muhammad On Love, Relationships, Money & Ownership",
+    "duration": 10151,
+    "url": "https://www.youtube.com/watch?v=jsTVdwnzEOI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "bnqzqPcnSYI",
+    "title": "Roman Reigns Finally Addresses \"Sufferin’ Succotash\" I CLUB SHAY SHAY",
+    "duration": 487,
+    "url": "https://www.youtube.com/watch?v=bnqzqPcnSYI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "2l4-_GCxPfo",
+    "title": "Roman Reigns Was Too Nervous To Facebook DM His Future Wife? I CLUB SHAY SHAY",
+    "duration": 590,
+    "url": "https://www.youtube.com/watch?v=2l4-_GCxPfo",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "dsJ2LIUFJfU",
+    "title": "Roman Reigns Shares Crazy Calvin Johnson Stories From Georgia Tech: \"Mossing Everybody!",
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=dsJ2LIUFJfU",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "QuX7E_NK1MA",
+    "title": "Roman Reigns Explains His Samoan Tattoos I CLUB SHAY SHAY",
+    "duration": 578,
+    "url": "https://www.youtube.com/watch?v=QuX7E_NK1MA",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "1rXKS0yFzH0",
+    "title": "Roman Reigns On Kardashians, Mayo & “Samoan Steroids” I CLUB SHAY SHAY",
+    "duration": 509,
+    "url": "https://www.youtube.com/watch?v=1rXKS0yFzH0",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "aRxeKg8MSTw",
+    "title": "Roman Reigns On Wife’s Sacrifice & Delivering 2 Sets Of Twins I CLUB SHAY SHAY",
+    "duration": 578,
+    "url": "https://www.youtube.com/watch?v=aRxeKg8MSTw",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "96nXF50WS2M",
+    "title": "Roman Reigns Fires Back At Being Called \"Overrated\" I CLUB SHAY SHAY",
+    "duration": 523,
+    "url": "https://www.youtube.com/watch?v=96nXF50WS2M",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "_oMbG95t2u0",
+    "title": "Roman Reigns Reveals His Top 4 Wrestlers Of All Time: Hulk Hogan, Stone Cold, The Rock, John Cena",
+    "duration": 561,
+    "url": "https://www.youtube.com/watch?v=_oMbG95t2u0",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "_wd3fgexHpk",
+    "title": "Roman Reigns Fires Back at “Overrated” Claims & Talks The Rock, John Cena, Logan Paul, WWE & Wife",
+    "duration": 6036,
+    "url": "https://www.youtube.com/watch?v=_wd3fgexHpk",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "sPEyyOt-U2g",
+    "title": "Gil’s Arena Breaking Up & Gilbert Arenas Fighting For Rashad McCants Over Skip Bayless",
+    "duration": 529,
+    "url": "https://www.youtube.com/watch?v=sPEyyOt-U2g",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "-C63XaQt0bY",
+    "title": "“Gilbert Arenas Ruined My Life.” - Nick \"Swaggy P\" Young On $20K Fine For G*n Celebration",
+    "duration": 494,
+    "url": "https://www.youtube.com/watch?v=-C63XaQt0bY",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "i7CT6pDftns",
+    "title": "Nick “Swaggy P” Young: “Trump Lakers. It’s Too White.” I CLUB SHAY SHAY",
+    "duration": 590,
+    "url": "https://www.youtube.com/watch?v=i7CT6pDftns",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "7KFTEIVCcPc",
+    "title": "Gilbert Arenas Wrecked Swaggy P’s Range Rover, So Swaggy Stole Gil’s Black Card & Spent $40K",
+    "duration": 482,
+    "url": "https://www.youtube.com/watch?v=7KFTEIVCcPc",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "64vAfPGhF8M",
+    "title": "Kendrick Lamar Is Nick \"Swaggy P\" Young’s Cousin & He Needs To Get Drake Again For Barking At Woman",
+    "duration": 512,
+    "url": "https://www.youtube.com/watch?v=64vAfPGhF8M",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "baB_7LycY9Y",
+    "title": "Nick \"Swaggy P\" Young’s Friends Beat Up D’Angelo Russell’s Brother At Lakers Game I CLUB SHAY SHAY",
+    "duration": 583,
+    "url": "https://www.youtube.com/watch?v=baB_7LycY9Y",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Ix5BhuvzbLk",
+    "title": "Michael Jordan Is 3rd In The GOAT Debate Behind Kobe & LeBron says Nick \"Swaggy P\" Young",
+    "duration": 549,
+    "url": "https://www.youtube.com/watch?v=Ix5BhuvzbLk",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Ie-iDtP_NjI",
+    "title": "Kobe Threw A Wild Stripper Party For Lakers I CLUB SHAY SHAY",
+    "duration": 673,
+    "url": "https://www.youtube.com/watch?v=Ie-iDtP_NjI",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "2i3tLbO0LYA",
+    "title": "Nick \"Swaggy P\" Young On Kobe Bryant, LeBron James, Lakers, Warriors, Dating, Cheating & NBA Today",
+    "duration": 8418,
+    "url": "https://www.youtube.com/watch?v=2i3tLbO0LYA",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "X2zUCxZMn8A",
+    "title": "Skip Bayless Gets Emotional: “I missed sitting across from you.” I CLUB SHAY SHAY",
+    "duration": 1220,
+    "url": "https://www.youtube.com/watch?v=X2zUCxZMn8A",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "u8Iozt7moiQ",
+    "title": "Skip Bayless Reveals Why He Never Had Kids I CLUB SHAY SHAY",
+    "duration": 623,
+    "url": "https://www.youtube.com/watch?v=u8Iozt7moiQ",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "6nc2aTO-w2w",
+    "title": "Skip Bayless Called The N-Word I CLUB SHAY SHAY",
+    "duration": 537,
+    "url": "https://www.youtube.com/watch?v=6nc2aTO-w2w",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "74xymNcdZ3E",
+    "title": "Black Woman Raised Skip Bayless I CLUB SHAY SHAY",
+    "duration": 587,
+    "url": "https://www.youtube.com/watch?v=74xymNcdZ3E",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "BmqFbT0xzWY",
+    "title": "LeBron CUT, Kobe BENCHED & Jordan START?! Skip Bayless Plays Start, Bench, Cut & His Picks Are Wild!",
+    "duration": 619,
+    "url": "https://www.youtube.com/watch?v=BmqFbT0xzWY",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "po5J-t1czv0",
+    "title": "“Aaron Rodgers Is Washed. He’s Done.” - Skip Bayless I CLUB SHAY SHAY",
+    "duration": 607,
+    "url": "https://www.youtube.com/watch?v=po5J-t1czv0",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "diPKQu6DeHg",
+    "title": "RUSSELL WESTBROOK ISN’T A HALL OF FAMER?! Skip Bayless & Shannon Sharpe Go OFF! I CLUB SHAY SHAY",
+    "duration": 485,
+    "url": "https://www.youtube.com/watch?v=diPKQu6DeHg",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "yFOC8j1mH8o",
+    "title": "LeBron vs. Jordan Gets HEATED | Classic Skip Bayless & Shannon Sharpe Debate I CLUB SHAY SHAY",
+    "duration": 900,
+    "url": "https://www.youtube.com/watch?v=yFOC8j1mH8o",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "Rv-zQhOFrRU",
+    "title": "Skip Bayless & Shannon Sharpe FINALLY Reveal Why “Undisputed” Really Ended I CLUB SHAY SHAY",
+    "duration": 638,
+    "url": "https://www.youtube.com/watch?v=Rv-zQhOFrRU",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "pEWVuow0G64",
+    "title": "Skip Bayless & Shannon Sharpe REACT to the Viral “Put Your Glasses Back On!” I CLUB SHAY SHAY",
+    "duration": 493,
+    "url": "https://www.youtube.com/watch?v=pEWVuow0G64",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "_SGnR-o7K-I",
+    "title": "Skip Bayless & Shannon Sharpe FINALLY REUNITE!!!",
+    "duration": 8525,
+    "url": "https://www.youtube.com/watch?v=_SGnR-o7K-I",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "3qM8UMSJS-8",
+    "title": "Black + Filipino Couples Are Everywhere: Dave Chappelle is a loving guy because his wife is Filipino",
+    "duration": 586,
+    "url": "https://www.youtube.com/watch?v=3qM8UMSJS-8",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "a-f7eBzDzO8",
+    "title": "Joseline Hernandez Turned Down $50K Per Episode To Join The Real I CLUB SHAY SHAY",
+    "duration": 545,
+    "url": "https://www.youtube.com/watch?v=a-f7eBzDzO8",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "A0Er0qAIbhg",
+    "title": "Katt Williams Fed Jo Koy & Let Him Ride In His Limo I CLUB SHAY SHAY",
+    "duration": 506,
+    "url": "https://www.youtube.com/watch?v=A0Er0qAIbhg",
+    "channel": "Club Shay Shay",
+    "verified": true
+   },
+   {
+    "id": "_JHbcjYS93I",
+    "title": "Jo Koy Bought His Ex-Wife A House: “She’s my best friend.” I CLUB SHAY SHAY",
+    "duration": 566,
+    "url": "https://www.youtube.com/watch?v=_JHbcjYS93I",
+    "channel": "Club Shay Shay",
+    "verified": true
+   }
+  ],
+  "https://www.youtube.com/@flagrant/videos|2026-12-02": []
  },
  "song_fail": {},
  "pre_vet": {
@@ -59790,6 +61970,84 @@
    "platform": "youtube",
    "category": "comedy",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-12-02T12:54:00.521543+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-02T12:56:14.138071+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-02T12:57:17.429410+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-02T12:58:41.424369+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-02T12:59:51.704350+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-02T13:00:59.326138+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
+  },
+  {
+   "at": "2026-12-02T13:01:47.462594+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-02T13:11:49.443347+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-02T13:17:12.011039+05:30",
+   "platform": "youtube",
+   "category": "sports",
+   "error": "ShortPlan: plan is 10.0s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-02T13:19:07.796072+05:30",
+   "platform": "youtube",
+   "category": "celebrity",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
+  },
+  {
+   "at": "2026-12-02T13:19:46.912620+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
+  },
+  {
+   "at": "2026-12-02T13:19:58.636207+05:30",
+   "platform": "youtube",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-02T13:25:59.800306+05:30",
+   "platform": "youtube",
+   "category": "podcast",
+   "error": "CategoryUnavailable: only 0 clean sources for podcast"
   }
  ],
  "vet_rules": "no-text-v2"

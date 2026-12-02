@@ -1,12 +1,23 @@
 {
- "updated": "2026-12-02T13:23:07.084411+05:30",
+ "updated": "2026-12-02T13:26:19.093061+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
-   "updated": "2026-12-02T06:15:09+0000",
+   "updated": "2026-12-02T07:55:59+0000",
    "reason": "all Gemini keys quota-exhausted: these clips were not watch-checked (logo/watermark)",
    "gemini_quota_resets": "2026-12-02 13:30 IST",
-   "categories": {},
+   "categories": {
+    "podcast": [
+     {
+      "id": "kVJuKJgbfrg",
+      "url": "https://www.youtube.com/watch?v=kVJuKJgbfrg",
+      "title": "Ken Thrives Under Pressure While Eating Spicy Wings | Hot Ones",
+      "channel": "First We Feast",
+      "via": "box-fetch",
+      "on_runner": true
+     }
+    ]
+   },
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   },
   "instagram": {
@@ -18,5 +29,5 @@
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   }
  },
- "waiting": 0
+ "waiting": 1
 }
