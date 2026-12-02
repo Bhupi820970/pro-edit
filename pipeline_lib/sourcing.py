@@ -1008,7 +1008,10 @@ class Sourcer:
                     picked.append({"id": cid, "src_id": e["id"], "path": str(cpath), "credit": v.get("credit"),
                                    "title": v.get("title"), "url": v.get("url"), "mood": v.get("mood"),
                                    "summary": v.get("summary"), "bad_ranges": bad,
-                                   "has_dialogue": v.get("has_dialogue"), "work": e.get("work")})
+                                   "has_dialogue": v.get("has_dialogue"), "work": e.get("work"),
+                                   # chunk length: produce_one's single-source rule (one long official video
+                                   # of one title is enough) sums this; it was missing, so it was always 0
+                                   "duration": round(max(0.0, min(300.0, float(v.get("duration") or 0) - off)), 2)})
                     state["dialogue"] += 1 if v.get("has_dialogue") else 0
 
         for fallback in (False, True):
