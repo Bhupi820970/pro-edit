@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:41:17.345096+05:30",
+ "updated": "2026-12-02T18:41:45.839565+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (5/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
@@ -923,20 +923,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261202-180154",
-   "yo-movie-20261202-182309"
-  ],
-  "last_video": {
-   "id": "yo-movie-20261202-182309",
-   "category": "movie",
-   "title": "Chun-Li vs M. Bison | Street Fighter (2026)",
-   "at": "2026-12-02T18:41:17.037163+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T15:25:24.753338+05:30",
   "age_hours": 3.3,
@@ -958,43 +944,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-02T18:41:22.503372+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 5,
-    "posted_still_in_stock": 0,
-    "unposted": 5,
-    "unposted_ids": [
-     "in-gaming-20261202-180211",
-     "in-movie-20261202-164611",
-     "in-music-20261202-160136",
-     "in-podcast-20261202-151930",
-     "in-romance-20261202-162535"
-    ],
-    "posted_total": 19
-   },
-   "youtube": {
-    "in_stock": 11,
-    "posted_still_in_stock": 0,
-    "unposted": 11,
-    "unposted_ids": [
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gta-20261202-150423",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-130239",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535"
-    ],
-    "posted_total": 25
-   }
-  }
  }
 }
