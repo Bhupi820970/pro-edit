@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:25:34.339843+05:30",
+ "updated": "2026-12-03T20:45:05.024181+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
@@ -19,7 +19,7 @@
    "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     6,
     7
@@ -3018,12 +3018,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-03T10:48:36.544919+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
    "at": "2026-12-03T10:50:46.458531+05:30",
    "platform": "instagram",
    "category": "music",
@@ -3106,6 +3100,12 @@
    "platform": "instagram",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-03T20:43:28.085319+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "QAFail: QA failed: {\"captions_clear_of_faces\": {\"ok\": false, \"covering\": [\"GET IT SOMEPLACE\", \"COME ON MAN\"]}}"
   }
  ],
  "pattern_history": [
@@ -3230,79 +3230,12 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-celebrity-20261203-200617"
-  ],
-  "last_video": {
-   "id": "in-celebrity-20261203-200617",
-   "category": "celebrity",
-   "title": "Hudson Williams Serves Iconic First Met Gala Debut With Vogue",
-   "at": "2026-12-03T20:25:33.740117+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-03T12:03:20.153448+05:30",
-  "age_hours": 8.4,
+  "age_hours": 8.7,
   "healthy": false,
   "pool": null,
   "errors": [],
-  "message": "BOX FETCHER DOWN for 8h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-12-03T20:25:50.102495+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-celebrity-20261203-200617",
-     "in-marvel-20261202-192822",
-     "in-marvel-20261203-105047",
-     "in-movie-20261202-211119",
-     "in-movie-20261202-235851",
-     "in-music-20261203-155146",
-     "in-romance-20261203-053619",
-     "in-series-20261202-234335",
-     "in-series-20261203-153558"
-    ],
-    "posted_total": 25
-   },
-   "youtube": {
-    "in_stock": 23,
-    "posted_still_in_stock": 0,
-    "unposted": 23,
-    "unposted_ids": [
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261202-191308",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gaming-20261202-234058",
-     "yo-gta-20261203-054655",
-     "yo-marvel-20261202-192822",
-     "yo-marvel-20261203-104745",
-     "yo-marvel-20261203-105047",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-movie-20261202-235851",
-     "yo-music-20261203-155146",
-     "yo-romance-20261203-053619",
-     "yo-series-20261202-215239",
-     "yo-series-20261202-234335",
-     "yo-series-20261203-125014",
-     "yo-series-20261203-130812",
-     "yo-series-20261203-153558",
-     "yo-series-20261203-200251"
-    ],
-    "posted_total": 31
-   }
-  }
+  "message": "BOX FETCHER DOWN for 9h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
