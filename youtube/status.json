@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-03T00:17:57.494904+05:30",
+ "updated": "2026-12-03T06:04:18.424265+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (7/20 ready) | BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 7,
+   "ready": 8,
    "target": 20,
-   "warning": true,
-   "produced_today": 1,
+   "warning": false,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (7/20 ready)"
+   "message": "8/20 ready"
   },
   "instagram": {
    "ready": 0,
@@ -977,16 +977,179 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-234058.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-234058.preview.mp4"
+  },
+  {
+   "id": "yo-gta-20261203-054655",
+   "platform": "youtube",
+   "category": "gta",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-03T06:04:00.903338+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gta-20261203-054655.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gta-20261203-054655.mp4",
+   "preview_mb": 23.0,
+   "size_mb": 244.8,
+   "title": "GTA 6 Mechanics Changed Everything",
+   "hook": "NOBODY TESTED THIS YET",
+   "description": "Vice Cartel dropping the truth about what happens to your cash in GTA 6. Would you roll with a 30 person crew?\n\n🎵 Song: \"Blinding Lights\" – The Weeknd (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/The%20Weeknd%20Blinding%20Lights\n🎬 Footage: TGG – \"GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#gta6 #gtavi #vicecartel #gtaedit #gaming #tgg #blindinglights #gtagameplay #rockstargames #gtanews #gtaonline #openworld #ps5 #xboxseriesx #gamer #videogames #edits #GTA6 #GTAVI #GrandTheftAuto6 #ViceCity #GTA6Edit #RockstarGames",
+   "hashtags": [
+    "gta6",
+    "gtavi",
+    "vicecartel",
+    "gtaedit",
+    "gaming",
+    "tgg",
+    "blindinglights",
+    "gtagameplay",
+    "rockstargames",
+    "gtanews",
+    "gtaonline",
+    "openworld",
+    "ps5",
+    "xboxseriesx",
+    "gamer",
+    "videogames",
+    "edits",
+    "GTA6",
+    "GTAVI",
+    "GrandTheftAuto6",
+    "ViceCity",
+    "GTA6Edit",
+    "RockstarGames"
+   ],
+   "song": {
+    "title": "Blinding Lights",
+    "artist": "The Weeknd",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/The%20Weeknd%20Blinding%20Lights"
+   },
+   "song_credit": "\"Blinding Lights\" – The Weeknd",
+   "pattern": {
+    "id": "P08",
+    "name": "2-word punch, mid"
+   },
+   "captions": [
+    "AND I'VE",
+    "JUST PUT",
+    "ALL OF",
+    "THIS TOGETHER",
+    "WITHOUT HIRING",
+    "A DEVELOPER",
+    "NOW",
+    "DON'T WORRY",
+    "ABOUT IT",
+    "I'M GONNA",
+    "MAKE A",
+    "BOOKING FOR",
+    "ALL OF",
+    "US",
+    "OKAY",
+    "WE CAN",
+    "FIT 30",
+    "PEOPLE IN",
+    "A CREW",
+    "NAME",
+    "TGG WE'RE",
+    "GOING ON",
+    "A FRIDAY",
+    "NIGHT",
+    "ALL",
+    "THAT CAN",
+    "HAPPEN IN",
+    "GTA 6",
+    "IS DYING",
+    "WITH A",
+    "LOT OF",
+    "CASH",
+    "IT'S OBVIOUSLY",
+    "YOU LOSE",
+    "ALL OF",
+    "THE CASH",
+    "THAT'S ON",
+    "YOU IN",
+    "THE GAME",
+    "WE"
+   ],
+   "duration": 38.5,
+   "sources": [
+    {
+     "id": "FX7_uHFsslM_c00",
+     "src_id": "FX7_uHFsslM",
+     "path": "/mnt/ph/youtube/sources/chunks/FX7_uHFsslM_c00.mkv",
+     "title": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
+     "credit": "TGG",
+     "url": "https://www.youtube.com/watch?v=FX7_uHFsslM"
+    },
+    {
+     "id": "FX7_uHFsslM_c01",
+     "src_id": "FX7_uHFsslM",
+     "path": "/mnt/ph/youtube/sources/chunks/FX7_uHFsslM_c01.mkv",
+     "title": "GTA 6: 30 Hidden Gameplay Mechanics I Wish I Knew Sooner",
+     "credit": "TGG",
+     "url": "https://www.youtube.com/watch?v=FX7_uHFsslM"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.5
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.7
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 40
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 81.4,
+    "song": 2.1,
+    "beats": 8.9,
+    "scan_plan": 72.9,
+    "render": 570.9,
+    "gemini_meta": 1.1,
+    "wide_4k": 219.1,
+    "qa": 14.5,
+    "preview": 55.0
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261203-054655.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261203-054655.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-02T15:53:49.336679+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for dc, need 2"
-  },
   {
    "at": "2026-12-02T15:55:47.505242+05:30",
    "platform": "youtube",
@@ -1070,15 +1233,15 @@
    "platform": "youtube",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-03T05:46:54.102077+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P10",
-   "at": "2026-11-26T18:30:00.643515+05:30",
-   "video": "yo-gta-20261126-181743",
-   "platform": "youtube"
-  },
   {
    "id": "P05",
    "at": "2026-11-26T18:42:03.898584+05:30",
@@ -1192,11 +1355,30 @@
    "at": "2026-12-03T00:02:54.590548+05:30",
    "video": "yo-gaming-20261202-234058",
    "platform": "youtube"
+  },
+  {
+   "id": "P08",
+   "at": "2026-12-03T06:04:00.903901+05:30",
+   "video": "yo-gta-20261203-054655",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-gta-20261203-054655"
+  ],
+  "last_video": {
+   "id": "yo-gta-20261203-054655",
+   "category": "gta",
+   "title": "GTA 6 Mechanics Changed Everything",
+   "at": "2026-12-03T06:04:18.141283+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 1.2,
+  "age_hours": 7.0,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -1214,5 +1396,55 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-03T06:04:23.699337+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-movie-20261202-235851",
+     "in-romance-20261202-162535",
+     "in-romance-20261203-053619",
+     "in-series-20261202-234335"
+    ],
+    "posted_total": 21
+   },
+   "youtube": {
+    "in_stock": 19,
+    "posted_still_in_stock": 0,
+    "unposted": 19,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-gaming-20261202-234058",
+     "yo-gta-20261203-054655",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535",
+     "yo-romance-20261203-053619",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335"
+    ],
+    "posted_total": 27
+   }
+  }
  }
 }
