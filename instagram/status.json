@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:57:26.635608+05:30",
+ "updated": "2026-12-03T06:09:53.361108+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
@@ -2902,30 +2902,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-02T16:00:47.392604+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-02T16:01:26.421618+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-12-02T16:01:36.294001+05:30",
-   "platform": "instagram",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
-   "at": "2026-12-02T16:14:38.644126+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
    "at": "2026-12-02T16:25:34.019088+05:30",
    "platform": "instagram",
    "category": "sports",
@@ -2987,6 +2963,30 @@
   },
   {
    "at": "2026-12-02T23:43:34.273391+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
+  },
+  {
+   "at": "2026-12-03T05:59:20.192888+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-03T06:00:43.078583+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-03T06:06:01.354863+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-03T06:09:33.771291+05:30",
    "platform": "instagram",
    "category": "sports",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
@@ -3114,22 +3114,9 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-romance-20261203-053619"
-  ],
-  "last_video": {
-   "id": "in-romance-20261203-053619",
-   "category": "romance",
-   "title": "Vice Cartel | The Breadwinner Romance Edit",
-   "at": "2026-12-03T05:57:26.356555+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 6.9,
+  "age_hours": 7.1,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -3147,54 +3134,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-03T05:57:36.064487+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-comedy-20261202-191308",
-     "in-gaming-20261202-180211",
-     "in-marvel-20261202-192822",
-     "in-movie-20261202-164611",
-     "in-movie-20261202-211119",
-     "in-movie-20261202-235851",
-     "in-romance-20261202-162535",
-     "in-romance-20261203-053619",
-     "in-series-20261202-234335"
-    ],
-    "posted_total": 21
-   },
-   "youtube": {
-    "in_stock": 18,
-    "posted_still_in_stock": 0,
-    "unposted": 18,
-    "unposted_ids": [
-     "yo-comedy-20261202-191308",
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gaming-20261202-234058",
-     "yo-marvel-20261202-192822",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-movie-20261202-235851",
-     "yo-music-20261202-160136",
-     "yo-podcast-20261202-151930",
-     "yo-romance-20261202-162535",
-     "yo-romance-20261203-053619",
-     "yo-series-20261202-215239",
-     "yo-series-20261202-234335"
-    ],
-    "posted_total": 27
-   }
-  }
  }
 }
