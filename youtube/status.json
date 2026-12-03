@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:07:36.299158+05:30",
+ "updated": "2026-12-03T11:08:14.379873+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/20 ready)",
@@ -1482,19 +1482,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-marvel-20261203-104745"
-  ],
-  "last_video": {
-   "id": "yo-marvel-20261203-104745",
-   "category": "marvel",
-   "title": "Avengers: Doomsday - Immigrant Song Edit",
-   "at": "2026-12-03T11:07:36.039337+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
   "age_hours": 12.1,
@@ -1515,54 +1502,5 @@
   },
   "errors": [],
   "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-12-03T11:07:45.789103+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 8,
-    "posted_still_in_stock": 0,
-    "unposted": 8,
-    "unposted_ids": [
-     "in-comedy-20261202-191308",
-     "in-gaming-20261202-180211",
-     "in-marvel-20261202-192822",
-     "in-movie-20261202-164611",
-     "in-movie-20261202-211119",
-     "in-movie-20261202-235851",
-     "in-romance-20261203-053619",
-     "in-series-20261202-234335"
-    ],
-    "posted_total": 22
-   },
-   "youtube": {
-    "in_stock": 19,
-    "posted_still_in_stock": 0,
-    "unposted": 19,
-    "unposted_ids": [
-     "yo-comedy-20261202-191308",
-     "yo-gaming-20261202-162151",
-     "yo-gaming-20261202-163849",
-     "yo-gaming-20261202-180211",
-     "yo-gaming-20261202-234058",
-     "yo-gta-20261203-054655",
-     "yo-marvel-20261202-192822",
-     "yo-marvel-20261203-104745",
-     "yo-movie-20261202-164611",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-movie-20261202-235851",
-     "yo-music-20261202-160136",
-     "yo-romance-20261202-162535",
-     "yo-romance-20261203-053619",
-     "yo-series-20261202-215239",
-     "yo-series-20261202-234335"
-    ],
-    "posted_total": 28
-   }
-  }
  }
 }

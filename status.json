@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-03T06:10:09.902254+05:30",
+ "updated": "2026-12-03T11:08:33.643869+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 8,
+   "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
    ],
-   "message": "8/20 ready"
+   "message": "9/20 ready"
   },
   "instagram": {
    "ready": 9,
@@ -1144,6 +1144,125 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261203-054655.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261203-054655.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261203-104745",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-03T11:06:43.461847+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-marvel-20261203-104745.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-marvel-20261203-104745.mp4",
+   "preview_mb": 22.4,
+   "size_mb": 240.5,
+   "title": "Avengers: Doomsday - Immigrant Song Edit",
+   "hook": "THEY BROUGHT A WAR",
+   "description": "Nothing can prepare you for what is coming. Which hero survives this onslaught?\n\n🎵 Song: \"Immigrant Song\" – Led Zeppelin (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=y8OtzJtp-EM\n🎧 Spotify: https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song\n🎬 Footage: Marvel Entertainment – \"Avengers: Doomsday | Special Look | In Theaters December 18\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#avengersdoomsday #marvel #mcu #avengers #immigrantsong #marvelstudios #doomsday #robertdowneyjr #doctordoom #thor #multiversesaga #edit #fanedit #marvelentertainment #epic #action #cinema #trending #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "avengersdoomsday",
+    "marvel",
+    "mcu",
+    "avengers",
+    "immigrantsong",
+    "marvelstudios",
+    "doomsday",
+    "robertdowneyjr",
+    "doctordoom",
+    "thor",
+    "multiversesaga",
+    "edit",
+    "fanedit",
+    "marvelentertainment",
+    "epic",
+    "action",
+    "cinema",
+    "trending",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Immigrant Song",
+    "artist": "Led Zeppelin",
+    "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM",
+    "official_channel": "Led Zeppelin",
+    "spotify_search": "https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song"
+   },
+   "song_credit": "\"Immigrant Song\" – Led Zeppelin",
+   "pattern": {
+    "id": "P13",
+    "name": "Wave beside (up-mid-down-mid), 2 words"
+   },
+   "captions": [],
+   "duration": 37.43,
+   "sources": [
+    {
+     "id": "X1aFkAkFASk",
+     "src_id": "X1aFkAkFASk",
+     "path": "/mnt/ph/youtube/sources/X1aFkAkFASk.mkv",
+     "title": "Avengers: Doomsday | Special Look | In Theaters December 18",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=X1aFkAkFASk"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 37.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.4
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 126.4,
+    "song": 37.7,
+    "beats": 11.4,
+    "scan_plan": 44.4,
+    "render": 573.4,
+    "gemini_meta": 0.9,
+    "wide_4k": 259.1,
+    "qa": 16.8,
+    "preview": 68.1
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261203-104745.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261203-104745.preview.mp4"
   },
   {
    "id": "yo-podcast-20261202-151930",
@@ -4019,30 +4138,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-02T16:06:07.278711+05:30",
-   "platform": "youtube",
-   "category": "celebrity",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for celebrity, need 2"
-  },
-  {
-   "at": "2026-12-02T16:07:00.921094+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for comedy, need 2"
-  },
-  {
-   "at": "2026-12-02T16:08:32.389139+05:30",
-   "platform": "youtube",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-12-02T16:08:41.156373+05:30",
-   "platform": "youtube",
-   "category": "podcast",
-   "error": "CategoryUnavailable: only 0 clean sources for podcast"
-  },
-  {
    "at": "2026-12-02T16:21:51.392816+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -4107,6 +4202,30 @@
    "platform": "youtube",
    "category": "gaming",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-03T10:38:20.082444+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-03T10:42:34.160031+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-03T10:45:43.514930+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-03T10:47:45.040056+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
   },
   {
    "at": "2026-12-02T16:25:34.019088+05:30",
@@ -4201,8 +4320,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 7.1,
-  "healthy": true,
+  "age_hours": 12.1,
+  "healthy": false,
   "pool": {
    "gta": 2,
    "gaming": 4,
@@ -4218,7 +4337,7 @@
    "music": 2
   },
   "errors": [],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": false,
  "message": "OK"
