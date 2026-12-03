@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:27:15.451048+05:30",
+ "updated": "2026-12-03T20:45:35.055661+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -17,7 +17,7 @@
    "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     6,
     7
@@ -4576,12 +4576,6 @@
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
   },
   {
-   "at": "2026-12-03T10:48:36.544919+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for sports, need 2"
-  },
-  {
    "at": "2026-12-03T10:50:46.458531+05:30",
    "platform": "instagram",
    "category": "music",
@@ -4664,6 +4658,12 @@
    "platform": "instagram",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-03T20:43:28.085319+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "QAFail: QA failed: {\"captions_clear_of_faces\": {\"ok\": false, \"covering\": [\"GET IT SOMEPLACE\", \"COME ON MAN\"]}}"
   }
  ],
  "box_fetcher": {
