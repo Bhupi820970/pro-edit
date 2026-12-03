@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-03T00:16:15.376024+05:30",
+ "updated": "2026-12-03T05:57:26.635608+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
  "platforms": {
   "youtube": {
-   "ready": 10,
+   "ready": 11,
    "target": 20,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "10/20 ready"
+   "message": "11/20 ready"
   },
   "instagram": {
-   "ready": 8,
+   "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     6,
     7
    ],
-   "message": "8/20 ready"
+   "message": "9/20 ready"
   }
  },
  "ready": [
@@ -2626,6 +2626,277 @@
    "twin_of": "in-movie-20261202-235851",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-235851.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-235851.preview.mp4"
+  },
+  {
+   "id": "in-romance-20261203-053619",
+   "platform": "instagram",
+   "category": "romance",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-03T05:57:05.602575+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-romance-20261203-053619.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-romance-20261203-053619.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 131.2,
+   "title": "Vice Cartel | The Breadwinner Romance Edit",
+   "hook": "SHE CHOSE VIOLENCE TODAY",
+   "description": "Caught in 4k with zero survival skills. Would you fold this fast? 👇\n\n🎵 Song: \"In Your Eyes\" – The Weeknd (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/The%20Weeknd%20In%20Your%20Eyes\n🎬 Footage: Sony Pictures – \"THE BREADWINNER - Exclusive Scene Featuring Taylor Swift's \"Opalite\"\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#TheBreadwinner #TaylorSwift #Opalite #TheWeeknd #InYourEyes #ViceCartel #RomanceEdit #MovieEdits #Cinema #FilmEdits #Editing #AfterEffects #VSP #CapCut #Trending #ExplorePage #LoveStory #MovieEdit",
+   "hashtags": [
+    "TheBreadwinner",
+    "TaylorSwift",
+    "Opalite",
+    "TheWeeknd",
+    "InYourEyes",
+    "ViceCartel",
+    "RomanceEdit",
+    "MovieEdits",
+    "Cinema",
+    "FilmEdits",
+    "Editing",
+    "AfterEffects",
+    "VSP",
+    "CapCut",
+    "Trending",
+    "ExplorePage",
+    "LoveStory",
+    "MovieEdit"
+   ],
+   "song": {
+    "title": "In Your Eyes",
+    "artist": "The Weeknd",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/The%20Weeknd%20In%20Your%20Eyes"
+   },
+   "song_credit": "\"In Your Eyes\" – The Weeknd",
+   "pattern": {
+    "id": "P06",
+    "name": "Close + nudge to centre"
+   },
+   "captions": [
+    "OR I'MA CALL",
+    "MOM AT THE",
+    "AIRPORT",
+    "SO YOU'RE GONNA",
+    "CALL MOM AND",
+    "ADMIT YOU DON'T",
+    "KNOW THE LOCATIONS",
+    "OR NAMES",
+    "OF ANY OF",
+    "OUR SCHOOLS?",
+    "YEAH",
+    "I WILL",
+    "I WAS JUST",
+    "YOU WERE JUST",
+    "WHAT NO I",
+    "WOULD KNOW I",
+    "WAS JUST SAY",
+    "A MINUTE"
+   ],
+   "duration": 38.4,
+   "sources": [
+    {
+     "id": "FOG4fN0h9pA",
+     "src_id": "FOG4fN0h9pA",
+     "path": "/mnt/ph/instagram/sources/FOG4fN0h9pA.mkv",
+     "title": "THE BREADWINNER - Exclusive Scene Featuring Taylor Swift's \"Opalite\"",
+     "credit": "Sony Pictures",
+     "url": "https://www.youtube.com/watch?v=FOG4fN0h9pA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.4
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.4
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 18
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 241.3,
+    "song": 65.1,
+    "beats": 11.2,
+    "scan_plan": 34.4,
+    "more_clips": 88.6,
+    "render": 514.7,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 220.5,
+    "qa": 11.7,
+    "preview": 57.7
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261203-053619.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261203-053619.preview.mp4"
+  },
+  {
+   "id": "yo-romance-20261203-053619",
+   "platform": "youtube",
+   "category": "romance",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-03T05:57:05.602575+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-romance-20261203-053619.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-romance-20261203-053619.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 131.2,
+   "title": "Vice Cartel | The Breadwinner Romance Edit",
+   "hook": "SHE CHOSE VIOLENCE TODAY",
+   "description": "Caught in 4k with zero survival skills. Would you fold this fast? 👇\n\n🎵 Song: \"In Your Eyes\" – The Weeknd (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/The%20Weeknd%20In%20Your%20Eyes\n🎬 Footage: Sony Pictures – \"THE BREADWINNER - Exclusive Scene Featuring Taylor Swift's \"Opalite\"\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#TheBreadwinner #TaylorSwift #Opalite #TheWeeknd #InYourEyes #ViceCartel #RomanceEdit #MovieEdits #Cinema #FilmEdits #Editing #AfterEffects #VSP #CapCut #Trending #ExplorePage #LoveStory #MovieEdit",
+   "hashtags": [
+    "TheBreadwinner",
+    "TaylorSwift",
+    "Opalite",
+    "TheWeeknd",
+    "InYourEyes",
+    "ViceCartel",
+    "RomanceEdit",
+    "MovieEdits",
+    "Cinema",
+    "FilmEdits",
+    "Editing",
+    "AfterEffects",
+    "VSP",
+    "CapCut",
+    "Trending",
+    "ExplorePage",
+    "LoveStory",
+    "MovieEdit"
+   ],
+   "song": {
+    "title": "In Your Eyes",
+    "artist": "The Weeknd",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/The%20Weeknd%20In%20Your%20Eyes"
+   },
+   "song_credit": "\"In Your Eyes\" – The Weeknd",
+   "pattern": {
+    "id": "P06",
+    "name": "Close + nudge to centre"
+   },
+   "captions": [
+    "OR I'MA CALL",
+    "MOM AT THE",
+    "AIRPORT",
+    "SO YOU'RE GONNA",
+    "CALL MOM AND",
+    "ADMIT YOU DON'T",
+    "KNOW THE LOCATIONS",
+    "OR NAMES",
+    "OF ANY OF",
+    "OUR SCHOOLS?",
+    "YEAH",
+    "I WILL",
+    "I WAS JUST",
+    "YOU WERE JUST",
+    "WHAT NO I",
+    "WOULD KNOW I",
+    "WAS JUST SAY",
+    "A MINUTE"
+   ],
+   "duration": 38.4,
+   "sources": [
+    {
+     "id": "FOG4fN0h9pA",
+     "src_id": "FOG4fN0h9pA",
+     "path": "/mnt/ph/instagram/sources/FOG4fN0h9pA.mkv",
+     "title": "THE BREADWINNER - Exclusive Scene Featuring Taylor Swift's \"Opalite\"",
+     "credit": "Sony Pictures",
+     "url": "https://www.youtube.com/watch?v=FOG4fN0h9pA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.4
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.4
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 18
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 241.3,
+    "song": 65.1,
+    "beats": 11.2,
+    "scan_plan": 34.4,
+    "more_clips": 88.6,
+    "render": 514.7,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 220.5,
+    "qa": 11.7,
+    "preview": 57.7
+   },
+   "twin_of": "in-romance-20261203-053619",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261203-053619.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261203-053619.preview.mp4"
   }
  ],
  "approved": [],
@@ -2722,12 +2993,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P03",
-   "at": "2026-11-28T16:23:21.907677+05:30",
-   "video": "in-sports-20261128-160547",
-   "platform": "instagram"
-  },
   {
    "id": "P04",
    "at": "2026-11-28T16:43:38.636940+05:30",
@@ -2841,11 +3106,30 @@
    "at": "2026-12-03T00:15:07.857256+05:30",
    "video": "in-movie-20261202-235851",
    "platform": "instagram"
+  },
+  {
+   "id": "P06",
+   "at": "2026-12-03T05:57:05.603346+05:30",
+   "video": "in-romance-20261203-053619",
+   "platform": "instagram"
   }
  ],
+ "last_run": {
+  "platform": "instagram",
+  "in_progress": true,
+  "made": [
+   "in-romance-20261203-053619"
+  ],
+  "last_video": {
+   "id": "in-romance-20261203-053619",
+   "category": "romance",
+   "title": "Vice Cartel | The Breadwinner Romance Edit",
+   "at": "2026-12-03T05:57:26.356555+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-02T23:03:07.807493+05:30",
-  "age_hours": 1.2,
+  "age_hours": 6.9,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -2863,5 +3147,54 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-03T05:57:36.064487+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-comedy-20261202-191308",
+     "in-gaming-20261202-180211",
+     "in-marvel-20261202-192822",
+     "in-movie-20261202-164611",
+     "in-movie-20261202-211119",
+     "in-movie-20261202-235851",
+     "in-romance-20261202-162535",
+     "in-romance-20261203-053619",
+     "in-series-20261202-234335"
+    ],
+    "posted_total": 21
+   },
+   "youtube": {
+    "in_stock": 18,
+    "posted_still_in_stock": 0,
+    "unposted": 18,
+    "unposted_ids": [
+     "yo-comedy-20261202-191308",
+     "yo-gaming-20261202-162151",
+     "yo-gaming-20261202-163849",
+     "yo-gaming-20261202-180211",
+     "yo-gaming-20261202-234058",
+     "yo-marvel-20261202-192822",
+     "yo-movie-20261202-164611",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
+     "yo-music-20261202-160136",
+     "yo-podcast-20261202-151930",
+     "yo-romance-20261202-162535",
+     "yo-romance-20261203-053619",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335"
+    ],
+    "posted_total": 27
+   }
+  }
  }
 }
