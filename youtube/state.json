@@ -56366,6 +56366,18 @@
    "platform": "youtube",
    "category": "gta",
    "error": "AttemptTimeout: render + QA took longer than 20 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-04T22:34:21.874390+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-04T22:44:23.379579+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -56381,6 +56393,10 @@
   "starboy the weeknd": {
    "ringtone": false,
    "score": 0.0
+  },
+  "sunglasses at night corey hart": {
+   "ringtone": false,
+   "score": 0.05
   }
  },
  "pattern_cycle": {
