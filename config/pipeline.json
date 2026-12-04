@@ -1211,30 +1211,30 @@
     }
   },
   "pool_target": {
-    "anime": 15,
-    "gaming": 16,
-    "series": 11,
-    "romance": 11,
-    "movie": 13,
-    "marvel": 9,
-    "dc": 7,
-    "gta": 6,
-    "sports": 4,
-    "celebrity": 4,
-    "comedy": 4,
-    "music": 4
+    "anime": 10,
+    "gaming": 10,
+    "series": 10,
+    "romance": 10,
+    "movie": 10,
+    "marvel": 10,
+    "dc": 10,
+    "gta": 10,
+    "sports": 10,
+    "celebrity": 10,
+    "comedy": 10,
+    "music": 10
   },
   "attempt_max_min": 10,
   "render_max_min": 20,
   "source_cache_gb": 24,
   "pool_total": {
     "target": 100,
-    "refill_at": 50,
+    "refill_at": 28,
     "release_asset_limit": 1000,
-    "asset_cleanup_at": 800
+    "asset_cleanup_at": 0
   },
   "render_res": "2160x3840",
-  "pool_priority_note": "BiBi 26 Nov: priority anime/cartoon, games (top 10), best web series, love/romance, action movies, superheroes (Marvel/DC). Refill starts when usable clips <= 50, runs to ~100.",
+  "pool_priority_note": "BiBi Dec 4 (t113u): every genre keeps 10 clean unused clips, total capped at ~100; refill starts when usable clips <= 28; used/rejected clips are deleted from the release every cycle (never re-downloaded: used ids stay in the used ledger); a title can make more videos from other scenes/characters, never the same scene again.",
   "banned_categories": [
     "podcast"
   ]

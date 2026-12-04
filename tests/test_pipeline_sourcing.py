@@ -114,15 +114,13 @@ class SeedAndPoolTests(unittest.TestCase):
                 self.assertIn("QdBZY2fkU-0", keys)
 
     def test_pool_target_40_and_queries_safe(self):
-        # ~100 clean clips (26 Nov priorities): anime/cartoon, games, web series, romance, action movies and
-        # Marvel/DC get the most; every other genre still keeps a small stock (>= 4); refill starts at <= 50
-        prio = ("anime", "gaming", "series", "romance", "movie", "marvel")
-        rest = [k for k in POOL_TARGET if k not in prio + ("dc", "gta")]
-        self.assertTrue(all(POOL_TARGET[p] > POOL_TARGET[r] for p in prio for r in rest))
-        self.assertTrue(all(v >= 4 for v in POOL_TARGET.values()) and POOL_TARGET["gaming"] > POOL_TARGET["gta"])
+        # BiBi Dec 4 (t113u): 10 clean clips per genre, total ~100, refill starts at <= 28, used clips cleaned
+        self.assertTrue(all(v == 10 for v in POOL_TARGET.values()))
         self.assertGreaterEqual(sum(POOL_TARGET.values()), 100)
         cfg = json.loads((HERE / "config" / "pipeline.json").read_text())
-        self.assertEqual(cfg["pool_total"]["refill_at"], 50)
+        self.assertEqual(cfg["pool_total"]["refill_at"], 28)
+        self.assertEqual(cfg["pool_total"]["target"], 100)
+        self.assertEqual(cfg["pool_total"]["asset_cleanup_at"], 0)
         # GTA title filter includes V / Online, not only VI trailers
         tre = cfg["categories"]["gta"]["channels"][0]["title_re"]
         self.assertIn("GTA Online", tre)
