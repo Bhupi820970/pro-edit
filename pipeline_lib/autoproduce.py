@@ -26,7 +26,7 @@ import os
 from .util import log, now_local, run
 
 REPO = os.environ.get("GITHUB_REPOSITORY", "Bhupi820970/pro-edit")
-TARGET, LOW, MIN_N, MAX_N = 30, 8, 3, 4   # keep 30 ready (user 2 Dec); start refilling below 8; 3-4 videos per run
+TARGET, LOW, MIN_N, MAX_N = 30, 8, 3, 4   # keep 30 ready (user 2 Dec); start refilling at 8 (BiBi Dec 4); 3-4 videos per run
 CRIT, ALERT_AT = 3, 2                      # under 3: urgent cooldown; <= 2: alert BIBI
 AUTO_TITLE = "produce (auto buffer refill)"
 COOLDOWN_MIN, TOPUP_COOLDOWN_MIN, BACKOFF_MIN = 60, 120, 180
@@ -99,9 +99,9 @@ def decide(counts: dict[str, int], runs: list[dict], quota_out: tuple[bool, str]
     now = now or now_local()
     chain = _refilling(runs, now)
     low = [p for p in ("instagram", "youtube")                             # Instagram first
-           if counts.get(p, 0) < LOW or (chain and counts.get(p, 0) < TARGET)]
+           if counts.get(p, 0) <= LOW or (chain and counts.get(p, 0) < TARGET)]
     if not low:
-        return {"dispatch": False, "reason": f"stock ok {counts} (refill below {LOW}, target {TARGET})"}
+        return {"dispatch": False, "reason": f"stock ok {counts} (refill at {LOW}, target {TARGET})"}
     if any(r.get("status") in ("queued", "in_progress", "waiting", "pending", "requested") for r in runs):
         return {"dispatch": False, "reason": "a produce run is already queued/running"}
     if quota_out[0]:
@@ -120,7 +120,7 @@ def decide(counts: dict[str, int], runs: list[dict], quota_out: tuple[bool, str]
     # smaller batch, see count_for). Only one low -> just that platform.
     platform = "both" if len(low) == 2 else low[0]
     return {"dispatch": True, "platform": platform, "low": low, "counts": counts,
-            "reason": f"stock refill toward {TARGET} (starts below {LOW}): {counts}"}
+            "reason": f"stock refill toward {TARGET} (starts at {LOW}): {counts}"}
 
 
 def count_for(platform: str, counts: dict[str, int] | None = None) -> int:
