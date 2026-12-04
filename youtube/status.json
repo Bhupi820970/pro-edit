@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:01:37.260327+05:30",
+ "updated": "2026-12-04T15:45:17.603241+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/20 ready)",
@@ -8,7 +8,7 @@
    "ready": 13,
    "target": 20,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
@@ -28,145 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-movie-20261202-180154",
-   "platform": "youtube",
-   "category": "movie",
-   "format": "wide",
-   "state": "ready",
-   "created": "2026-12-02T18:22:46.696278+05:30",
-   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261202-180154.mp4",
-   "preview": "/mnt/ph/youtube/prev/yo-movie-20261202-180154.mp4",
-   "preview_mb": 22.8,
-   "size_mb": 244.0,
-   "title": "PAW Patrol: The Dino Movie - Rex & Timmy Edit (Unstoppable)",
-   "hook": "HE CHOSE TOTAL CHAOS",
-   "description": "Rex and Timmy pulling up to Dino Island like they own the place. Drop your favorite pup in the comments!\n\n🎵 Song: \"Unstoppable\" – Sia (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=cxjvTXo9WWM\n🎧 Spotify: https://open.spotify.com/search/Sia%20Unstoppable\n🎬 Footage: Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips\"; Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#PawPatrol #TheDinoMovie #RexAndTimmy #MovieClips #ViceCartel #SiaUnstoppable #AnimatonEdit #MovieEdit #DinoIsland #ActionScene #BadassEdit #TrendingEdits #PawPatrolEdit #KidsMovies #Cinematic #ViralEdits #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "PawPatrol",
-    "TheDinoMovie",
-    "RexAndTimmy",
-    "MovieClips",
-    "ViceCartel",
-    "SiaUnstoppable",
-    "AnimatonEdit",
-    "MovieEdit",
-    "DinoIsland",
-    "ActionScene",
-    "BadassEdit",
-    "TrendingEdits",
-    "PawPatrolEdit",
-    "KidsMovies",
-    "Cinematic",
-    "ViralEdits",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Unstoppable",
-    "artist": "Sia",
-    "url": "https://www.youtube.com/watch?v=cxjvTXo9WWM",
-    "official_channel": "Sia",
-    "spotify_search": "https://open.spotify.com/search/Sia%20Unstoppable"
-   },
-   "song_credit": "\"Unstoppable\" – Sia",
-   "pattern": {
-    "id": "P09",
-    "name": "2-word upper"
-   },
-   "captions": [
-    "HOW RUDE",
-    "OF ME",
-    "I'M REX",
-    "AND THIS",
-    "IS TIMMY",
-    "THE T",
-    "REX",
-    "YOU'RE A",
-    "GOOD BOY",
-    "AREN'T YOU",
-    "BUDDY?",
-    "YEAH",
-    "YOU'RE A",
-    "GOOD BOY"
-   ],
-   "duration": 38.67,
-   "sources": [
-    {
-     "id": "a0ABSxq3K-w",
-     "src_id": "a0ABSxq3K-w",
-     "path": "/mnt/ph/youtube/sources/a0ABSxq3K-w.mkv",
-     "title": "PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=a0ABSxq3K-w"
-    },
-    {
-     "id": "C9fdm2gI-Zg",
-     "src_id": "C9fdm2gI-Zg",
-     "path": "/mnt/ph/youtube/sources/C9fdm2gI-Zg.mkv",
-     "title": "PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=C9fdm2gI-Zg"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.67
-     },
-     "resolution": {
-      "ok": true,
-      "value": "3840x2160",
-      "want": "3840x2160"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "3840x2160"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -13.0
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 14
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 267.8,
-    "song": 146.6,
-    "beats": 11.4,
-    "scan_plan": 95.4,
-    "render": 470.1,
-    "gemini_meta": 1.0,
-    "wide_4k": 196.7,
-    "qa": 14.6,
-    "preview": 48.3
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.preview.mp4"
-  },
   {
    "id": "yo-movie-20261202-182309",
    "platform": "youtube",
@@ -1800,40 +1661,156 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-123746.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-123746.preview.mp4"
+  },
+  {
+   "id": "yo-dc-20261204-152157",
+   "platform": "youtube",
+   "category": "dc",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-04T15:44:55.374079+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-dc-20261204-152157.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-dc-20261204-152157.mp4",
+   "preview_mb": 21.6,
+   "size_mb": 244.7,
+   "title": "Vice Cartel - Zatanna & Superman Lose Control",
+   "hook": "NOBODY SAW THIS COMING",
+   "description": "When power goes completely unchecked. Who wins this fight?\n\n🎵 Song: \"Take Me to Church\" – Hozier (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=PVjiKRfKpPI\n🎧 Spotify: https://open.spotify.com/search/Hozier%20Take%20Me%20to%20Church\n🎬 Footage: DC – \"Justice League Dark - Zatanna LOSES CONTROL 😤 | DC\"; DC – \"Justice League Dark: Apokolips War - Superman Gets POSSESSED | Super Scenes | DC\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#dc #dcedit #zatanna #superman #justiceleaguedark #apokolipswar #dccomics #superheroes #badassmoments #animeedit #videograph #takemetochurch #hozier #editing #multiverse #darkdc #DC #DCEdit #Batman #Superman",
+   "hashtags": [
+    "dc",
+    "dcedit",
+    "zatanna",
+    "superman",
+    "justiceleaguedark",
+    "apokolipswar",
+    "dccomics",
+    "superheroes",
+    "badassmoments",
+    "animeedit",
+    "videograph",
+    "takemetochurch",
+    "hozier",
+    "editing",
+    "multiverse",
+    "darkdc",
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
+   ],
+   "song": {
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "url": "https://www.youtube.com/watch?v=PVjiKRfKpPI",
+    "official_channel": "Hozier",
+    "spotify_search": "https://open.spotify.com/search/Hozier%20Take%20Me%20to%20Church"
+   },
+   "song_credit": "\"Take Me to Church\" – Hozier",
+   "pattern": {
+    "id": "P02",
+    "name": "Beside-upper"
+   },
+   "captions": [
+    "NO WOMAN",
+    "CAN SPEAK IN",
+    "MY SANCTUM",
+    "SANCTORIUM",
+    "I CONJURED IT",
+    "JUST FOR YOU",
+    "AND OF",
+    "WHAT HAVE YOU",
+    "DONE",
+    "KRYPTONIAN",
+    "NOT THE",
+    "KRYPTONIAN"
+   ],
+   "duration": 38.77,
+   "sources": [
+    {
+     "id": "DJrPFw_ZPMo_c00",
+     "src_id": "DJrPFw_ZPMo",
+     "path": "/mnt/ph/youtube/sources/chunks/DJrPFw_ZPMo_c00.mkv",
+     "title": "Justice League Dark - Zatanna LOSES CONTROL 😤 | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=DJrPFw_ZPMo"
+    },
+    {
+     "id": "H0daRo6WjyI",
+     "src_id": "H0daRo6WjyI",
+     "path": "/mnt/ph/youtube/sources/H0daRo6WjyI.mkv",
+     "title": "Justice League Dark: Apokolips War - Superman Gets POSSESSED | Super Scenes | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=H0daRo6WjyI"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.77
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.9
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 12
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 57.8,
+    "song": 60.2,
+    "beats": 11.5,
+    "scan_plan": 401.2,
+    "render": 498.8,
+    "gemini_meta": 1.1,
+    "wide_4k": 263.5,
+    "qa": 17.0,
+    "preview": 67.1
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-03T20:02:49.850168+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T22:57:29.959780+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-03T22:59:56.698782+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-03T23:02:00.420325+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T23:02:57.558474+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: no clips of a single title for series"
-  },
   {
    "at": "2026-12-03T23:07:04.606142+05:30",
    "platform": "youtube",
@@ -1893,15 +1870,39 @@
    "platform": "youtube",
    "category": "series",
    "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-12-04T15:13:50.327356+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-04T15:15:15.607281+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-04T15:15:58.443259+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T15:16:52.914173+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-12-04T15:21:55.101645+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P03",
-   "at": "2026-11-29T08:54:07.462275+05:30",
-   "video": "yo-movie-20261129-083748",
-   "platform": "youtube"
-  },
   {
    "id": "P01",
    "at": "2026-11-29T10:17:35.117012+05:30",
@@ -2015,18 +2016,37 @@
    "at": "2026-12-04T12:57:06.042194+05:30",
    "video": "yo-series-20261204-123746",
    "platform": "youtube"
+  },
+  {
+   "id": "P02",
+   "at": "2026-12-04T15:44:55.374800+05:30",
+   "video": "yo-dc-20261204-152157",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-dc-20261204-152157"
+  ],
+  "last_video": {
+   "id": "yo-dc-20261204-152157",
+   "category": "dc",
+   "title": "Vice Cartel - Zatanna & Superman Lose Control",
+   "at": "2026-12-04T15:45:16.887779+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-04T12:14:21.099436+05:30",
+  "last_run": "2026-12-04T14:58:55.240615+05:30",
   "age_hours": 0.8,
   "healthy": true,
   "pool": {
-   "gta": 2,
-   "gaming": 4,
+   "gta": 1,
+   "gaming": 5,
    "movie": 4,
    "sports": 5,
-   "romance": 6,
+   "romance": 8,
    "series": 3,
    "marvel": 12,
    "dc": 6,
@@ -2037,5 +2057,63 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-04T15:45:32.925636+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-celebrity-20261203-200617",
+     "in-comedy-20261203-225623",
+     "in-gaming-20261204-014735",
+     "in-marvel-20261203-105047",
+     "in-music-20261203-155146",
+     "in-music-20261204-151719",
+     "in-romance-20261203-053619",
+     "in-romance-20261204-124210",
+     "in-series-20261203-153558"
+    ],
+    "posted_total": 29
+   },
+   "youtube": {
+    "in_stock": 27,
+    "posted_still_in_stock": 0,
+    "unposted": 27,
+    "unposted_ids": [
+     "yo-celebrity-20261203-200617",
+     "yo-comedy-20261202-191308",
+     "yo-comedy-20261203-225623",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-gaming-20261202-234058",
+     "yo-gaming-20261204-014735",
+     "yo-gta-20261203-054655",
+     "yo-marvel-20261202-192822",
+     "yo-marvel-20261203-104745",
+     "yo-marvel-20261203-105047",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
+     "yo-music-20261203-155146",
+     "yo-music-20261204-151719",
+     "yo-romance-20261203-053619",
+     "yo-romance-20261204-124210",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335",
+     "yo-series-20261203-125014",
+     "yo-series-20261203-130812",
+     "yo-series-20261203-153558",
+     "yo-series-20261203-200251",
+     "yo-series-20261204-123746"
+    ],
+    "posted_total": 35
+   }
+  }
  }
 }
