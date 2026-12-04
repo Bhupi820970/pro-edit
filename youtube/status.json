@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-04T02:17:10.667228+05:30",
+ "updated": "2026-12-04T12:57:51.474160+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/20 ready)",
  "platforms": {
   "youtube": {
-   "ready": 12,
+   "ready": 13,
    "target": 20,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "12/20 ready"
+   "message": "13/20 ready"
   },
   "instagram": {
    "ready": 0,
@@ -1683,28 +1683,127 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-015721.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-015721.preview.mp4"
+  },
+  {
+   "id": "yo-series-20261204-123746",
+   "platform": "youtube",
+   "category": "series",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-04T12:57:06.041277+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-series-20261204-123746.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-series-20261204-123746.mp4",
+   "preview_mb": 22.4,
+   "size_mb": 246.1,
+   "title": "RRR | Bheem's Wrath vs Tiger",
+   "hook": "HE BROUGHT A FOREST TO A FIGHT",
+   "description": "Jr NTR enters with absolute pure chaos. Can any other action sequence top this moment?\n\n🎵 Song: \"Thunderstruck\" – AC/DC (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=v2AC41dglnM\n🎧 Spotify: https://open.spotify.com/search/AC/DC%20Thunderstruck\n🎬 Footage: Still Watching Netflix – \"RRR | Tiger Fight Scene - Jr NTR Entry | Netflix\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#RRR #JrNTR #TigerFight #Bheem #ACDC #Thunderstruck #Netflix #ActionScene #ViceCartel #SeriesEdit #EpicEdit #MovieEdits #Bollywood #Tollywood #BadassScene #ViralEdit #Cinematic #TVEdit #WebSeries #OfficialClip",
+   "hashtags": [
+    "RRR",
+    "JrNTR",
+    "TigerFight",
+    "Bheem",
+    "ACDC",
+    "Thunderstruck",
+    "Netflix",
+    "ActionScene",
+    "ViceCartel",
+    "SeriesEdit",
+    "EpicEdit",
+    "MovieEdits",
+    "Bollywood",
+    "Tollywood",
+    "BadassScene",
+    "ViralEdit",
+    "Cinematic",
+    "TVEdit",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "Thunderstruck",
+    "artist": "AC/DC",
+    "url": "https://www.youtube.com/watch?v=v2AC41dglnM",
+    "official_channel": "AC/DC",
+    "spotify_search": "https://open.spotify.com/search/AC/DC%20Thunderstruck"
+   },
+   "song_credit": "\"Thunderstruck\" – AC/DC",
+   "pattern": {
+    "id": "P04",
+    "name": "Stepping down beside"
+   },
+   "captions": [],
+   "duration": 38.67,
+   "sources": [
+    {
+     "id": "DDAHHPGcLzo",
+     "src_id": "DDAHHPGcLzo",
+     "path": "/mnt/ph/youtube/sources/DDAHHPGcLzo.mkv",
+     "title": "RRR | Tiger Fight Scene - Jr NTR Entry | Netflix",
+     "credit": "Still Watching Netflix",
+     "url": "https://www.youtube.com/watch?v=DDAHHPGcLzo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.67
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -8.9
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     }
+    }
+   },
+   "timings": {
+    "gather": 197.3,
+    "song": 106.2,
+    "beats": 9.4,
+    "scan_plan": 38.6,
+    "render": 531.0,
+    "gemini_meta": 1.2,
+    "wide_4k": 210.2,
+    "qa": 14.3,
+    "preview": 51.2
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-123746.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-123746.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-03T12:47:57.103333+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-03T12:50:12.571324+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T19:56:46.819150+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
   {
    "at": "2026-12-03T20:01:08.421441+05:30",
    "platform": "youtube",
@@ -1776,15 +1875,27 @@
    "platform": "youtube",
    "category": "marvel",
    "error": "ShortPlan: plan is 17.6s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-04T12:31:28.536287+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-04T12:35:19.231701+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-04T12:37:44.931097+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P04",
-   "at": "2026-11-28T23:02:54.698546+05:30",
-   "video": "yo-dc-20261128-224523",
-   "platform": "youtube"
-  },
   {
    "id": "P03",
    "at": "2026-11-29T08:54:07.462275+05:30",
@@ -1898,21 +2009,40 @@
    "at": "2026-12-04T02:16:09.067342+05:30",
    "video": "yo-dc-20261204-015721",
    "platform": "youtube"
+  },
+  {
+   "id": "P04",
+   "at": "2026-12-04T12:57:06.042194+05:30",
+   "video": "yo-series-20261204-123746",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-series-20261204-123746"
+  ],
+  "last_video": {
+   "id": "yo-series-20261204-123746",
+   "category": "series",
+   "title": "RRR | Bheem's Wrath vs Tiger",
+   "at": "2026-12-04T12:57:51.097903+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-03T23:41:54.004395+05:30",
-  "age_hours": 2.6,
+  "last_run": "2026-12-04T12:14:21.099436+05:30",
+  "age_hours": 0.7,
   "healthy": true,
   "pool": {
-   "gta": 1,
-   "gaming": 5,
+   "gta": 2,
+   "gaming": 4,
    "movie": 4,
    "sports": 5,
    "romance": 6,
    "series": 3,
    "marvel": 12,
-   "dc": 9,
+   "dc": 6,
    "anime": 13,
    "celebrity": 11,
    "comedy": 12,
@@ -1920,5 +2050,62 @@
   },
   "errors": [],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-04T12:58:00.326230+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-celebrity-20261203-200617",
+     "in-comedy-20261203-225623",
+     "in-gaming-20261204-014735",
+     "in-marvel-20261203-105047",
+     "in-movie-20261202-235851",
+     "in-music-20261203-155146",
+     "in-romance-20261203-053619",
+     "in-series-20261202-234335",
+     "in-series-20261203-153558"
+    ],
+    "posted_total": 27
+   },
+   "youtube": {
+    "in_stock": 26,
+    "posted_still_in_stock": 0,
+    "unposted": 26,
+    "unposted_ids": [
+     "yo-celebrity-20261203-200617",
+     "yo-comedy-20261202-191308",
+     "yo-comedy-20261203-225623",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-gaming-20261202-180211",
+     "yo-gaming-20261202-234058",
+     "yo-gaming-20261204-014735",
+     "yo-gta-20261203-054655",
+     "yo-marvel-20261202-192822",
+     "yo-marvel-20261203-104745",
+     "yo-marvel-20261203-105047",
+     "yo-movie-20261202-180154",
+     "yo-movie-20261202-182309",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
+     "yo-music-20261203-155146",
+     "yo-romance-20261203-053619",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335",
+     "yo-series-20261203-125014",
+     "yo-series-20261203-130812",
+     "yo-series-20261203-153558",
+     "yo-series-20261203-200251",
+     "yo-series-20261204-123746"
+    ],
+    "posted_total": 33
+   }
+  }
  }
 }
