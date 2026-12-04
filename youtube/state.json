@@ -23333,6 +23333,54 @@
    "duration": 338.408,
    "category": "dc",
    "at": "2026-12-04 09:52"
+  },
+  "daw8xhaGj2s": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "gritty urban crime",
+   "summary": "A collection of in-game scenes from Grand Theft Auto: San Andreas featuring various characters and environments.",
+   "reject_reasons": [],
+   "bad_ranges": [
+    {
+     "start": 63.9,
+     "end": 65.0,
+     "reason": "title card"
+    }
+   ],
+   "characters": [
+    "CJ",
+    "Big Smoke",
+    "Officer Tenpenny"
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    63.89,
+    222.71,
+    381.53,
+    540.35,
+    699.17,
+    857.98,
+    1016.8,
+    1175.62,
+    699.17
+   ],
+   "title": "Grand Theft Auto: San Andreas - The Introduction",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=daw8xhaGj2s",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 1277.848,
+   "category": "gta",
+   "at": "2026-12-04 14:42"
   }
  },
  "videos": [
@@ -56300,6 +56348,24 @@
    "platform": "youtube",
    "category": "marvel",
    "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-04T20:10:58.427055+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-04T20:38:02.511741+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: render + QA took longer than 20 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-04T21:03:25.562670+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: render + QA took longer than 20 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -56309,6 +56375,10 @@
    "score": 0.018
   },
   "take me to church hozier": {
+   "ringtone": false,
+   "score": 0.0
+  },
+  "starboy the weeknd": {
    "ringtone": false,
    "score": 0.0
   }
