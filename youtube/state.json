@@ -23381,6 +23381,537 @@
    "duration": 1277.848,
    "category": "gta",
    "at": "2026-12-04 14:42"
+  },
+  "Fng-OaFeeO0": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "scenic desert landscape",
+   "summary": "A comparison video showing various environments in Grand Theft Auto V, including desert, city, and night scenes, but contains persistent PS3/PS4 logos and an ESRB rating card.",
+   "reject_reasons": [
+    "persistent PS3/PS4 logos in corners",
+    "ESRB rating card present",
+    "flag:watermark",
+    "flag:channel_logo",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 0,
+     "end": 5,
+     "reason": "ESRB rating card"
+    },
+    {
+     "start": 48.7,
+     "end": 55,
+     "reason": "PS4 logo overlay"
+    }
+   ],
+   "characters": [],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    4.45,
+    15.5,
+    26.56,
+    37.61,
+    48.67,
+    59.72,
+    70.78,
+    81.83,
+    48.67
+   ],
+   "title": "Grand Theft Auto V: PS3 to PS4 Comparison Video",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=Fng-OaFeeO0",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 88.948,
+   "category": "gta",
+   "at": "2026-12-04 20:17"
+  },
+  "rb1vOrm9SX4": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": true,
+   "mood": "vibrant chaotic energy",
+   "summary": "A collection of various in-game scenes from Grand Theft Auto V, including characters in conversation, a beach scene, and a club scene. However, the footage is a trailer/promo as indicated by the ESRB rating card and 'PRE-ORDER NOW' text.",
+   "reject_reasons": [
+    "The footage is a trailer/promo, which is explicitly rejected.",
+    "On-screen text 'PRE-ORDER NOW' and ESRB rating card are present.",
+    "flag:text_overlay"
+   ],
+   "bad_ranges": [
+    {
+     "start": 0,
+     "end": 5,
+     "reason": "ESRB rating card and text overlay"
+    },
+    {
+     "start": 41.5,
+     "end": 43,
+     "reason": "Pre-order text overlay"
+    }
+   ],
+   "characters": [
+    "Franklin",
+    "Michael",
+    "Trevor"
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    3.79,
+    13.22,
+    22.65,
+    32.07,
+    41.5,
+    50.93,
+    60.35,
+    69.78,
+    41.5
+   ],
+   "title": "Grand Theft Auto V: “A Picket Fence and a Dog Named Skip”",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=rb1vOrm9SX4",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 75.848,
+   "category": "gta",
+   "at": "2026-12-04 20:19"
+  },
+  "Z0Aa1Si7jTg": {
+   "accept": false,
+   "official_quality": false,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": true,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "chaotic urban crime",
+   "summary": "Gameplay footage of a GTA-style game featuring various crime scenes, including a bank robbery and street fights, heavily cluttered with game HUD elements and on-screen text.",
+   "reject_reasons": [
+    "Persistent game HUD (minimap, health bars, ammo counters) throughout most frames.",
+    "Burned-in tutorial text and social media messages on screen.",
+    "Footage is gameplay, not cinematic scenes.",
+    "flag:burned_subtitles",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not official/full quality",
+    "not editable"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    97.31,
+    339.18,
+    581.06,
+    822.93,
+    1064.81,
+    1306.69,
+    1548.56,
+    1790.44,
+    1064.81
+   ],
+   "title": "GTA6 Has a Major Rockstar Problem",
+   "channel": "ENDYMIONtv",
+   "credit": "ENDYMIONtv",
+   "url": "https://www.youtube.com/watch?v=Z0Aa1Si7jTg",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 1946.128,
+   "category": "gta",
+   "at": "2026-12-04 20:20"
+  },
+  "nlXjEXhAcgE": {
+   "accept": false,
+   "official_quality": false,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": true,
+   "has_dialogue": false,
+   "mood": "urban street life",
+   "summary": "Gameplay footage from GTA 6 showing various street scenes, including cars driving, people walking, and a character in a white tank top. The footage contains heavy game HUD elements like minimaps, stats, and photo mode menus.",
+   "reject_reasons": [
+    "hud_overlay",
+    "text_overlay",
+    "flag:watermark",
+    "flag:channel_logo",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not official/full quality"
+   ],
+   "bad_ranges": [
+    {
+     "start": 26.8,
+     "end": 26.8,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 93.2,
+     "end": 93.2,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 159.7,
+     "end": 159.7,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 226.2,
+     "end": 226.2,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 292.7,
+     "end": 292.7,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 359.2,
+     "end": 359.2,
+     "reason": "photo mode text overlay"
+    },
+    {
+     "start": 425.7,
+     "end": 425.7,
+     "reason": "game HUD/minimap"
+    },
+    {
+     "start": 492.2,
+     "end": 492.2,
+     "reason": "game HUD/minimap"
+    }
+   ],
+   "characters": [
+    ""
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    26.75,
+    93.25,
+    159.74,
+    226.24,
+    292.74,
+    359.23,
+    425.73,
+    492.23,
+    292.74
+   ],
+   "title": "15 INSANE GTA 6 ATTENTION TO DETAILS!",
+   "channel": "Vučko100",
+   "credit": "Vučko100",
+   "url": "https://www.youtube.com/watch?v=nlXjEXhAcgE",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 535.028,
+   "category": "gta",
+   "at": "2026-12-04 20:20"
+  },
+  "hy91wY8gdPY": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "casual gaming session",
+   "summary": "The footage is a screen recording of a GTA Online session featuring a streamer (J.B. Smoove) in a picture-in-picture window, along with game HUD elements and a Rockstar Games Live logo.",
+   "reject_reasons": [
+    "reaction-cam or picture-in-picture",
+    "game HUD / minimap / scoreboard / score bug / live-broadcast graphics",
+    "channel logo / bug in a corner",
+    "flag:watermark",
+    "flag:channel_logo",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 101.8,
+     "end": 101.8
+    },
+    {
+     "start": 174.4,
+     "end": 174.4
+    },
+    {
+     "start": 247.0,
+     "end": 247.0
+    },
+    {
+     "start": 319.6,
+     "end": 319.6
+    },
+    {
+     "start": 392.2,
+     "end": 392.2
+    },
+    {
+     "start": 464.8,
+     "end": 464.8
+    },
+    {
+     "start": 537.4,
+     "end": 537.4
+    }
+   ],
+   "characters": [
+    "J.B. Smoove"
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    29.21,
+    101.81,
+    174.42,
+    247.02,
+    319.62,
+    392.23,
+    464.83,
+    537.43,
+    319.62
+   ],
+   "title": "GTA Online Sessions: J.B. Smoove Plays GTA Online",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=hy91wY8gdPY",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 584.168,
+   "category": "gta",
+   "at": "2026-12-04 20:21"
+  },
+  "Q5DYvXjVPTw": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": true,
+   "mood": "energetic gaming session",
+   "summary": "The footage consists of an official Rockstar Games upload featuring a GTA Online session with various personalities. However, it contains significant overlays including player names, a reaction-cam (picture-in-picture), game HUD (minimap, race timer, position), and text overlays throughout.",
+   "reject_reasons": [
+    "reaction-cam/picture-in-picture",
+    "game HUD/minimap/race timer",
+    "persistent text overlays (player names)",
+    "channel logo/bug",
+    "flag:watermark",
+    "flag:channel_logo",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 82.8,
+     "end": 92.8
+    },
+    {
+     "start": 200.8,
+     "end": 210.8
+    },
+    {
+     "start": 259.9,
+     "end": 270.0
+    },
+    {
+     "start": 318.9,
+     "end": 328.9
+    },
+    {
+     "start": 377.9,
+     "end": 387.9
+    },
+    {
+     "start": 437.0,
+     "end": 447.0
+    }
+   ],
+   "characters": [
+    "Carly Aquilino",
+    "Nessa",
+    "Daym Drops",
+    "Lazlow"
+   ],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    23.75,
+    82.78,
+    141.81,
+    200.84,
+    259.88,
+    318.91,
+    377.94,
+    436.97,
+    259.88
+   ],
+   "title": "SUMO with Carly Aquilino, Nessa, Daym Drops & Lazlow (GTA Online Sessions)",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=Q5DYvXjVPTw",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 474.968,
+   "category": "gta",
+   "at": "2026-12-04 20:22"
+  },
+  "9KPdmv4ygqM": {
+   "accept": true,
+   "official_quality": true,
+   "watermark": false,
+   "channel_logo": false,
+   "burned_subtitles": false,
+   "hud_overlay": false,
+   "text_overlay": false,
+   "editable": true,
+   "has_dialogue": false,
+   "mood": "chaotic neon vehicular combat",
+   "summary": "Official Rockstar Games gameplay footage of the Arena War update in GTA Online, featuring high-action car crashes and explosions in a stadium setting.",
+   "reject_reasons": [],
+   "bad_ranges": [
+    {
+     "start": 0,
+     "end": 5,
+     "reason": "ESRB rating card"
+    },
+    {
+     "start": 36,
+     "end": 45,
+     "reason": "Title card and end slate with 'Play Now' text"
+    }
+   ],
+   "characters": [],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    2.31,
+    8.05,
+    13.8,
+    19.54,
+    25.28,
+    31.03,
+    36.77,
+    42.51,
+    25.28
+   ],
+   "title": "GTA Online: Arena War",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=9KPdmv4ygqM",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 46.208,
+   "category": "gta",
+   "at": "2026-12-04 20:23"
+  },
+  "So77SI_Ax_U": {
+   "accept": false,
+   "official_quality": true,
+   "watermark": true,
+   "channel_logo": true,
+   "burned_subtitles": false,
+   "hud_overlay": true,
+   "text_overlay": true,
+   "editable": false,
+   "has_dialogue": false,
+   "mood": "chaotic gaming livestream",
+   "summary": "The footage is a livestream of GTA Online gameplay featuring Funhaus members. It contains heavy overlays including a reaction cam (picture-in-picture), game HUD, scoreboard, and various text overlays/logos.",
+   "reject_reasons": [
+    "reaction-cam",
+    "game HUD",
+    "channel logo",
+    "text overlay",
+    "flag:watermark",
+    "flag:channel_logo",
+    "flag:hud_overlay",
+    "flag:text_overlay",
+    "not editable"
+   ],
+   "bad_ranges": [
+    {
+     "start": 86.5,
+     "end": 100.0
+    },
+    {
+     "start": 148.2,
+     "end": 160.0
+    },
+    {
+     "start": 209.9,
+     "end": 230.0
+    },
+    {
+     "start": 271.6,
+     "end": 290.0
+    },
+    {
+     "start": 333.3,
+     "end": 350.0
+    },
+    {
+     "start": 395.0,
+     "end": 410.0
+    },
+    {
+     "start": 456.7,
+     "end": 470.0
+    }
+   ],
+   "characters": [],
+   "checked_by": "gemini",
+   "vet_via": "keyframes",
+   "keyframe_times": [
+    24.82,
+    86.52,
+    148.21,
+    209.91,
+    271.61,
+    333.3,
+    395.0,
+    456.7,
+    271.61
+   ],
+   "title": "GTA Online Sessions: ILL-GOTTEN GAINS Part One Featuring Funhaus + Lui Calibre + Lazlow",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=So77SI_Ax_U",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 496.408,
+   "category": "gta",
+   "at": "2026-12-04 20:24"
   }
  },
  "videos": [
@@ -34517,6 +35048,228 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.preview.mp4"
+  },
+  {
+   "id": "yo-gta-20261205-015552",
+   "platform": "youtube",
+   "category": "gta",
+   "format": "wide",
+   "state": "qa_failed",
+   "created": "2026-12-05T02:19:16.176479+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gta-20261205-015552.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gta-20261205-015552.mp4",
+   "preview_mb": 22.2,
+   "size_mb": 267.1,
+   "title": "Vice Cartel - Stayin' Alive (GTA Arena War x San Andreas Edit)",
+   "hook": "YOU AIN'T NO GANGSTER",
+   "description": "From Grove Street dreams to Arena War nightmares. Can Jeffery actually prove himself in the streets? 🚗🔥 Drop your thoughts below!\n\n🎵 Song: \"Stayin' Alive\" – Bee Gees (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Bee%20Gees%20Stayin%27%20Alive\n🎬 Footage: Rockstar Games – \"GTA Online: Arena War\"; Rockstar Games – \"Grand Theft Auto: San Andreas - The Introduction\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#gta #gtaedit #gtasanandreas #gtaonline #arenawar #vicecartel #beegees #stayinalive #gtav #cj #grovestreet #rockstargames #fanedit #gaming #nostalgia #viral #edit #hiphop #GTA6 #GTAVI #GrandTheftAuto6 #ViceCity #GTA6Edit #RockstarGames",
+   "hashtags": [
+    "gta",
+    "gtaedit",
+    "gtasanandreas",
+    "gtaonline",
+    "arenawar",
+    "vicecartel",
+    "beegees",
+    "stayinalive",
+    "gtav",
+    "cj",
+    "grovestreet",
+    "rockstargames",
+    "fanedit",
+    "gaming",
+    "nostalgia",
+    "viral",
+    "edit",
+    "hiphop",
+    "GTA6",
+    "GTAVI",
+    "GrandTheftAuto6",
+    "ViceCity",
+    "GTA6Edit",
+    "RockstarGames"
+   ],
+   "song": {
+    "title": "Stayin' Alive",
+    "artist": "Bee Gees",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/Bee%20Gees%20Stayin%27%20Alive"
+   },
+   "song_credit": "\"Stayin' Alive\" – Bee Gees",
+   "pattern": {
+    "id": "P13",
+    "name": "Comic"
+   },
+   "captions": [
+    "SHOW",
+    "ME EXACTLY",
+    "HOW MUCH",
+    "YOU WANT",
+    "MY ORGANIZATION'S",
+    "INVOLVEMENT",
+    "THAT'S A",
+    "GANGSTER NAME",
+    "MAN",
+    "LIKE SWEET",
+    "OR BIG",
+    "SLOW",
+    "JEFFERY",
+    "YOU AIN'T",
+    "NO GANGSTER",
+    "MAN",
+    "YOU AIN'T",
+    "NEVER PUT",
+    "IN NO",
+    "WORK FOR",
+    "A SET",
+    "YOU A",
+    "FRIEND BUT",
+    "YOU AIN'T",
+    "NO GANGSTER",
+    "MAN",
+    "I'M FOR",
+    "REAL HOMIE",
+    "FOR REAL",
+    "OKAY",
+    "COOL",
+    "NOW KICK",
+    "ROCKS",
+    "YOU MESSIN'",
+    "UP MY",
+    "GANG",
+    "YOU KNOW",
+    "WHAT?",
+    "I'MA PROVE",
+    "TO Y",
+    "'ALL HOW",
+    "REAL I",
+    "AM",
+    "WATCH ME",
+    "JEFFERY",
+    "GO TO",
+    "COLLEGE MAN",
+    "MAKE SOMETHING",
+    "FOR YOURSELF",
+    "BE IN",
+    "THE FAT",
+    "MAN",
+    "WE MESS",
+    "OUR LIVES",
+    "UP",
+    "WE FUCKED",
+    "UP IN",
+    "THE GAME",
+    "MAN",
+    "WE PRODUCTS",
+    "OF THE",
+    "ENVIRONMENT",
+    "DON'T BE",
+    "AN IDIOT",
+    "MAN",
+    "MAKE US",
+    "PROUD",
+    "OUT"
+   ],
+   "duration": 42.17,
+   "sources": [
+    {
+     "id": "9KPdmv4ygqM",
+     "src_id": "9KPdmv4ygqM",
+     "path": "/mnt/ph/youtube/sources/9KPdmv4ygqM.mkv",
+     "title": "GTA Online: Arena War",
+     "credit": "Rockstar Games",
+     "url": "https://www.youtube.com/watch?v=9KPdmv4ygqM"
+    },
+    {
+     "id": "daw8xhaGj2s_c02",
+     "src_id": "daw8xhaGj2s",
+     "path": "/mnt/ph/youtube/sources/chunks/daw8xhaGj2s_c02.mkv",
+     "title": "Grand Theft Auto: San Andreas - The Introduction",
+     "credit": "Rockstar Games",
+     "url": "https://www.youtube.com/watch?v=daw8xhaGj2s"
+    },
+    {
+     "id": "daw8xhaGj2s_c01",
+     "src_id": "daw8xhaGj2s",
+     "path": "/mnt/ph/youtube/sources/chunks/daw8xhaGj2s_c01.mkv",
+     "title": "Grand Theft Auto: San Andreas - The Introduction",
+     "credit": "Rockstar Games",
+     "url": "https://www.youtube.com/watch?v=daw8xhaGj2s"
+    }
+   ],
+   "qa": {
+    "pass": false,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 42.17
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -16.4
+     },
+     "black_frames": {
+      "ok": false,
+      "mid_video": [
+       [
+        4.733333,
+        5.2
+       ]
+      ],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 68
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 74.9,
+    "song": 111.7,
+    "beats": 10.7,
+    "scan_plan": 226.4,
+    "render": 595.7,
+    "gemini_meta": 1.2,
+    "wide_4k": 290.2,
+    "qa": 18.9,
+    "preview": 74.0
+   },
+   "layout": "story"
   }
  ],
  "listing_cache": {
@@ -56378,6 +57131,24 @@
    "platform": "youtube",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-05T01:45:49.132789+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-05T01:55:50.527385+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-05T02:19:16.243551+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[4.733333, 5.2]], \"ending_black\": true}}"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -56397,6 +57168,10 @@
   "sunglasses at night corey hart": {
    "ringtone": false,
    "score": 0.05
+  },
+  "stayin alive bee gees": {
+   "ringtone": false,
+   "score": 0.0
   }
  },
  "pattern_cycle": {

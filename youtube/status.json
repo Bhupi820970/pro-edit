@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-04T22:44:39.741833+05:30",
+ "updated": "2026-12-05T02:19:36.566247+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill instagram (0/20 ready)",
+ "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
    "ready": 12,
-   "target": 20,
+   "target": 30,
    "warning": false,
-   "produced_today": 3,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "12/20 ready"
+   "message": "12/30 ready"
   },
   "instagram": {
    "ready": 0,
-   "target": 20,
+   "target": 30,
    "warning": true,
    "produced_today": 0,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (0/20 ready)"
+   "message": "BACKUP LOW: refill instagram (0/30 ready)"
   }
  },
  "ready": [
@@ -1690,24 +1690,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-04T01:57:20.033392+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "ShortPlan: plan is 17.6s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-04T12:31:28.536287+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-04T12:35:19.231701+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
    "at": "2026-12-04T12:37:44.931097+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -1778,6 +1760,24 @@
    "platform": "youtube",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-05T01:45:49.132789+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-05T01:55:50.527385+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-05T02:19:16.243551+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[4.733333, 5.2]], \"ending_black\": true}}"
   }
  ],
  "pattern_history": [
@@ -1904,7 +1904,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-04T20:09:04.543345+05:30",
-  "age_hours": 2.6,
+  "age_hours": 6.2,
   "healthy": true,
   "pool": {
    "gta": 1,
