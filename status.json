@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:19:53.051617+05:30",
+ "updated": "2026-12-05T02:19:56.802932+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,15 +14,15 @@
    "message": "12/30 ready"
   },
   "instagram": {
-   "ready": 11,
-   "target": 20,
+   "ready": 12,
+   "target": 30,
    "warning": false,
-   "produced_today": 7,
+   "produced_today": 1,
    "per_day": [
     6,
     7
    ],
-   "message": "11/20 ready"
+   "message": "12/30 ready"
   }
  },
  "ready": [
@@ -5647,6 +5647,341 @@
    "twin_of": "in-series-20261204-225233",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-225233.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-225233.preview.mp4"
+  },
+  {
+   "id": "in-movie-20261205-014956",
+   "platform": "instagram",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-05T02:09:07.478986+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-movie-20261205-014956.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-movie-20261205-014956.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 84.4,
+   "title": "Tony Stark & A24 Tony Edit",
+   "hook": "THEY THOUGHT HE WAS DONE",
+   "description": "Genius, billionaire, and broken all at once. Which version of Tony hits harder?\n\n🎵 Song: \"Bury a Friend\" – Billie Eilish (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=HUHC9tYz8ik\n🎧 Spotify: https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend\n🎬 Footage: A24 – \"Tony | Official Clip HD | A24\"; Marvel Entertainment – \"Iron Man Suits Save Tony and Rhodey | Iron Man 3 | Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ironman #ironman3 #tonystark #robertdowneyjr #a24 #a24movies #marvel #mcu #marvelstudios #edits #aftereffects #capcut #ae #videostar #fanedit #cinematic #trending #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "ironman",
+    "ironman3",
+    "tonystark",
+    "robertdowneyjr",
+    "a24",
+    "a24movies",
+    "marvel",
+    "mcu",
+    "marvelstudios",
+    "edits",
+    "aftereffects",
+    "capcut",
+    "ae",
+    "videostar",
+    "fanedit",
+    "cinematic",
+    "trending",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Bury a Friend",
+    "artist": "Billie Eilish",
+    "url": "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+    "official_channel": "Billie Eilish",
+    "spotify_search": "https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend"
+   },
+   "song_credit": "\"Bury a Friend\" – Billie Eilish",
+   "pattern": {
+    "id": "P15",
+    "name": "Subtitle bar"
+   },
+   "captions": [
+    "You know",
+    "What?",
+    "I'm sorry",
+    "Brother",
+    "You're a",
+    "Cook",
+    "Help me",
+    "Plate these",
+    "You be",
+    "Help me",
+    "Out",
+    "I'm behind",
+    "Please",
+    "You see",
+    "That?",
+    "Now that",
+    "Yeah",
+    "You really",
+    "Killed the",
+    "Glass",
+    "I was",
+    "Aiming for",
+    "The bulb",
+    "You can't",
+    "Hit a",
+    "Bulb this",
+    "Distance"
+   ],
+   "duration": 22.8,
+   "sources": [
+    {
+     "id": "GyvqfAnYdm4",
+     "src_id": "GyvqfAnYdm4",
+     "path": "/mnt/ph/instagram/sources/GyvqfAnYdm4.mkv",
+     "title": "Tony | Official Clip HD | A24",
+     "credit": "A24",
+     "url": "https://www.youtube.com/watch?v=GyvqfAnYdm4"
+    },
+    {
+     "id": "Fg-FXVnp5KY",
+     "src_id": "Fg-FXVnp5KY",
+     "path": "/mnt/ph/instagram/sources/Fg-FXVnp5KY.mkv",
+     "title": "Iron Man Suits Save Tony and Rhodey | Iron Man 3 | Official Clip",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=Fg-FXVnp5KY"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 22.8
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -21.1
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 27
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 303.9,
+    "song": 104.0,
+    "beats": 10.4,
+    "scan_plan": 157.8,
+    "render": 370.8,
+    "gemini_meta": 2.9,
+    "shorts_9x16": 147.5,
+    "qa": 8.0,
+    "preview": 45.2
+   },
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261205-014956.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261205-014956.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261205-014956",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-05T02:09:07.478986+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-movie-20261205-014956.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-movie-20261205-014956.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 84.4,
+   "title": "Tony Stark & A24 Tony Edit",
+   "hook": "THEY THOUGHT HE WAS DONE",
+   "description": "Genius, billionaire, and broken all at once. Which version of Tony hits harder?\n\n🎵 Song: \"Bury a Friend\" – Billie Eilish (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=HUHC9tYz8ik\n🎧 Spotify: https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend\n🎬 Footage: A24 – \"Tony | Official Clip HD | A24\"; Marvel Entertainment – \"Iron Man Suits Save Tony and Rhodey | Iron Man 3 | Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ironman #ironman3 #tonystark #robertdowneyjr #a24 #a24movies #marvel #mcu #marvelstudios #edits #aftereffects #capcut #ae #videostar #fanedit #cinematic #trending #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "ironman",
+    "ironman3",
+    "tonystark",
+    "robertdowneyjr",
+    "a24",
+    "a24movies",
+    "marvel",
+    "mcu",
+    "marvelstudios",
+    "edits",
+    "aftereffects",
+    "capcut",
+    "ae",
+    "videostar",
+    "fanedit",
+    "cinematic",
+    "trending",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Bury a Friend",
+    "artist": "Billie Eilish",
+    "url": "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+    "official_channel": "Billie Eilish",
+    "spotify_search": "https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend"
+   },
+   "song_credit": "\"Bury a Friend\" – Billie Eilish",
+   "pattern": {
+    "id": "P15",
+    "name": "Subtitle bar"
+   },
+   "captions": [
+    "You know",
+    "What?",
+    "I'm sorry",
+    "Brother",
+    "You're a",
+    "Cook",
+    "Help me",
+    "Plate these",
+    "You be",
+    "Help me",
+    "Out",
+    "I'm behind",
+    "Please",
+    "You see",
+    "That?",
+    "Now that",
+    "Yeah",
+    "You really",
+    "Killed the",
+    "Glass",
+    "I was",
+    "Aiming for",
+    "The bulb",
+    "You can't",
+    "Hit a",
+    "Bulb this",
+    "Distance"
+   ],
+   "duration": 22.8,
+   "sources": [
+    {
+     "id": "GyvqfAnYdm4",
+     "src_id": "GyvqfAnYdm4",
+     "path": "/mnt/ph/instagram/sources/GyvqfAnYdm4.mkv",
+     "title": "Tony | Official Clip HD | A24",
+     "credit": "A24",
+     "url": "https://www.youtube.com/watch?v=GyvqfAnYdm4"
+    },
+    {
+     "id": "Fg-FXVnp5KY",
+     "src_id": "Fg-FXVnp5KY",
+     "path": "/mnt/ph/instagram/sources/Fg-FXVnp5KY.mkv",
+     "title": "Iron Man Suits Save Tony and Rhodey | Iron Man 3 | Official Clip",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=Fg-FXVnp5KY"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 22.8
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -21.1
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 27
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 303.9,
+    "song": 104.0,
+    "beats": 10.4,
+    "scan_plan": 157.8,
+    "render": 370.8,
+    "gemini_meta": 2.9,
+    "shorts_9x16": 147.5,
+    "qa": 8.0,
+    "preview": 45.2
+   },
+   "layout": "story",
+   "twin_of": "in-movie-20261205-014956",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-014956.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-014956.preview.mp4"
   }
  ],
  "approved": [],
@@ -5742,30 +6077,6 @@
    "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[4.733333, 5.2]], \"ending_black\": true}}"
   },
   {
-   "at": "2026-12-04T15:11:54.965898+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-04T15:14:41.228411+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-04T15:17:17.336181+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-12-04T15:44:27.654828+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
    "at": "2026-12-04T15:58:49.726661+05:30",
    "platform": "instagram",
    "category": "sports",
@@ -5830,6 +6141,30 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "ShortPlan: plan is 17.6s, outside 28-50s -> skipped before render"
+  },
+  {
+   "at": "2026-12-05T01:49:54.565583+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-05T02:13:03.723365+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-05T02:15:33.836168+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-05T02:18:13.655377+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 1 clean sources for gta"
   }
  ],
  "box_fetcher": {
