@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T13:02:41.812678+05:30",
+ "updated": "2026-12-04T15:46:04.115289+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
    "ready": 13,
    "target": 20,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
@@ -14,157 +14,18 @@
    "message": "13/20 ready"
   },
   "instagram": {
-   "ready": 10,
+   "ready": 9,
    "target": 20,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     6,
     7
    ],
-   "message": "10/20 ready"
+   "message": "9/20 ready"
   }
  },
  "ready": [
-  {
-   "id": "yo-movie-20261202-180154",
-   "platform": "youtube",
-   "category": "movie",
-   "format": "wide",
-   "state": "ready",
-   "created": "2026-12-02T18:22:46.696278+05:30",
-   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261202-180154.mp4",
-   "preview": "/mnt/ph/youtube/prev/yo-movie-20261202-180154.mp4",
-   "preview_mb": 22.8,
-   "size_mb": 244.0,
-   "title": "PAW Patrol: The Dino Movie - Rex & Timmy Edit (Unstoppable)",
-   "hook": "HE CHOSE TOTAL CHAOS",
-   "description": "Rex and Timmy pulling up to Dino Island like they own the place. Drop your favorite pup in the comments!\n\n🎵 Song: \"Unstoppable\" – Sia (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=cxjvTXo9WWM\n🎧 Spotify: https://open.spotify.com/search/Sia%20Unstoppable\n🎬 Footage: Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips\"; Movieclips – \"PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#PawPatrol #TheDinoMovie #RexAndTimmy #MovieClips #ViceCartel #SiaUnstoppable #AnimatonEdit #MovieEdit #DinoIsland #ActionScene #BadassEdit #TrendingEdits #PawPatrolEdit #KidsMovies #Cinematic #ViralEdits #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "PawPatrol",
-    "TheDinoMovie",
-    "RexAndTimmy",
-    "MovieClips",
-    "ViceCartel",
-    "SiaUnstoppable",
-    "AnimatonEdit",
-    "MovieEdit",
-    "DinoIsland",
-    "ActionScene",
-    "BadassEdit",
-    "TrendingEdits",
-    "PawPatrolEdit",
-    "KidsMovies",
-    "Cinematic",
-    "ViralEdits",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Unstoppable",
-    "artist": "Sia",
-    "url": "https://www.youtube.com/watch?v=cxjvTXo9WWM",
-    "official_channel": "Sia",
-    "spotify_search": "https://open.spotify.com/search/Sia%20Unstoppable"
-   },
-   "song_credit": "\"Unstoppable\" – Sia",
-   "pattern": {
-    "id": "P09",
-    "name": "2-word upper"
-   },
-   "captions": [
-    "HOW RUDE",
-    "OF ME",
-    "I'M REX",
-    "AND THIS",
-    "IS TIMMY",
-    "THE T",
-    "REX",
-    "YOU'RE A",
-    "GOOD BOY",
-    "AREN'T YOU",
-    "BUDDY?",
-    "YEAH",
-    "YOU'RE A",
-    "GOOD BOY"
-   ],
-   "duration": 38.67,
-   "sources": [
-    {
-     "id": "a0ABSxq3K-w",
-     "src_id": "a0ABSxq3K-w",
-     "path": "/mnt/ph/youtube/sources/a0ABSxq3K-w.mkv",
-     "title": "PAW Patrol: The Dino Movie (2026) 4K - Meet Rex and Timmy! (3/9) | Movieclips",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=a0ABSxq3K-w"
-    },
-    {
-     "id": "C9fdm2gI-Zg",
-     "src_id": "C9fdm2gI-Zg",
-     "path": "/mnt/ph/youtube/sources/C9fdm2gI-Zg.mkv",
-     "title": "PAW Patrol: The Dino Movie (2026) 4K - Suit Up for Dino Island! (2/9) | Movieclips",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=C9fdm2gI-Zg"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.67
-     },
-     "resolution": {
-      "ok": true,
-      "value": "3840x2160",
-      "want": "3840x2160"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "3840x2160"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -13.0
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 14
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 267.8,
-    "song": 146.6,
-    "beats": 11.4,
-    "scan_plan": 95.4,
-    "render": 470.1,
-    "gemini_meta": 1.0,
-    "wide_4k": 196.7,
-    "qa": 14.6,
-    "preview": 48.3
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-180154.preview.mp4"
-  },
   {
    "id": "yo-movie-20261202-182309",
    "platform": "youtube",
@@ -1800,62 +1661,84 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-123746.preview.mp4"
   },
   {
-   "id": "yo-gaming-20261202-180211",
+   "id": "yo-dc-20261204-152157",
    "platform": "youtube",
-   "category": "gaming",
-   "format": "shorts",
+   "category": "dc",
+   "format": "wide",
    "state": "ready",
-   "created": "2026-12-02T18:27:52.108505+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261202-180211.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261202-180211.mp4",
-   "preview_mb": 22.2,
-   "size_mb": 137.7,
-   "title": "Vice Cartel | DMZ Intelligence Briefing Cinematic Edit",
-   "hook": "THEY NEVER SAW IT COMING",
-   "description": "Pure tactical silence from the shadows. What is your go-to contraband weapon in DMZ?\n\n🎵 Song: \"Sail\" – AWOLNATION (original recording)\n🔗 Official audio: https://soundcloud.com/awolnation/10-sail\n🎧 Spotify: https://open.spotify.com/search/AWOLNATION%20Sail\n🎬 Footage: Call of Duty – \"Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#CallOfDuty #ModernWarfare #DMZ #CoDEdit #GamingEdit #AWOLNATION #Sail #ViceCartel #CallOfDutyEdits #MWII #GamingReels #SavageEdits #TacticalShooter #FPSGaming #CodCommunity #GamingClips #ReelsGaming #Gaming #GameEdit",
+   "created": "2026-12-04T15:44:55.374079+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-dc-20261204-152157.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-dc-20261204-152157.mp4",
+   "preview_mb": 21.6,
+   "size_mb": 244.7,
+   "title": "Vice Cartel - Zatanna & Superman Lose Control",
+   "hook": "NOBODY SAW THIS COMING",
+   "description": "When power goes completely unchecked. Who wins this fight?\n\n🎵 Song: \"Take Me to Church\" – Hozier (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=PVjiKRfKpPI\n🎧 Spotify: https://open.spotify.com/search/Hozier%20Take%20Me%20to%20Church\n🎬 Footage: DC – \"Justice League Dark - Zatanna LOSES CONTROL 😤 | DC\"; DC – \"Justice League Dark: Apokolips War - Superman Gets POSSESSED | Super Scenes | DC\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#dc #dcedit #zatanna #superman #justiceleaguedark #apokolipswar #dccomics #superheroes #badassmoments #animeedit #videograph #takemetochurch #hozier #editing #multiverse #darkdc #DC #DCEdit #Batman #Superman",
    "hashtags": [
-    "CallOfDuty",
-    "ModernWarfare",
-    "DMZ",
-    "CoDEdit",
-    "GamingEdit",
-    "AWOLNATION",
-    "Sail",
-    "ViceCartel",
-    "CallOfDutyEdits",
-    "MWII",
-    "GamingReels",
-    "SavageEdits",
-    "TacticalShooter",
-    "FPSGaming",
-    "CodCommunity",
-    "GamingClips",
-    "ReelsGaming",
-    "Gaming",
-    "GameEdit"
+    "dc",
+    "dcedit",
+    "zatanna",
+    "superman",
+    "justiceleaguedark",
+    "apokolipswar",
+    "dccomics",
+    "superheroes",
+    "badassmoments",
+    "animeedit",
+    "videograph",
+    "takemetochurch",
+    "hozier",
+    "editing",
+    "multiverse",
+    "darkdc",
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
    ],
    "song": {
-    "title": "Sail",
-    "artist": "AWOLNATION",
-    "url": "https://soundcloud.com/awolnation/10-sail",
-    "official_channel": "AWOLNATION",
-    "spotify_search": "https://open.spotify.com/search/AWOLNATION%20Sail"
+    "title": "Take Me to Church",
+    "artist": "Hozier",
+    "url": "https://www.youtube.com/watch?v=PVjiKRfKpPI",
+    "official_channel": "Hozier",
+    "spotify_search": "https://open.spotify.com/search/Hozier%20Take%20Me%20to%20Church"
    },
-   "song_credit": "\"Sail\" – AWOLNATION",
+   "song_credit": "\"Take Me to Church\" – Hozier",
    "pattern": {
     "id": "P02",
     "name": "Beside-upper"
    },
-   "captions": [],
-   "duration": 38.4,
+   "captions": [
+    "NO WOMAN",
+    "CAN SPEAK IN",
+    "MY SANCTUM",
+    "SANCTORIUM",
+    "I CONJURED IT",
+    "JUST FOR YOU",
+    "AND OF",
+    "WHAT HAVE YOU",
+    "DONE",
+    "KRYPTONIAN",
+    "NOT THE",
+    "KRYPTONIAN"
+   ],
+   "duration": 38.77,
    "sources": [
     {
-     "id": "bIqyYMTN0aA",
-     "src_id": "bIqyYMTN0aA",
-     "path": "/mnt/ph/instagram/sources/bIqyYMTN0aA.mp4",
-     "title": "Call of Duty: Modern Warfare 4 | Season 1 DMZ Intelligence Briefing Trailer",
-     "credit": "Call of Duty",
-     "url": "https://www.youtube.com/watch?v=bIqyYMTN0aA"
+     "id": "DJrPFw_ZPMo_c00",
+     "src_id": "DJrPFw_ZPMo",
+     "path": "/mnt/ph/youtube/sources/chunks/DJrPFw_ZPMo_c00.mkv",
+     "title": "Justice League Dark - Zatanna LOSES CONTROL 😤 | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=DJrPFw_ZPMo"
+    },
+    {
+     "id": "H0daRo6WjyI",
+     "src_id": "H0daRo6WjyI",
+     "path": "/mnt/ph/youtube/sources/H0daRo6WjyI.mkv",
+     "title": "Justice League Dark: Apokolips War - Superman Gets POSSESSED | Super Scenes | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=H0daRo6WjyI"
     }
    ],
    "qa": {
@@ -1863,20 +1746,20 @@
     "checks": {
      "duration": {
       "ok": true,
-      "value": 38.4
+      "value": 38.77
      },
      "resolution": {
       "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
+      "value": "3840x2160",
+      "want": "3840x2160"
      },
      "min_1080p": {
       "ok": true,
-      "value": "2160x3840"
+      "value": "3840x2160"
      },
      "audio": {
       "ok": true,
-      "mean_db": -7.9
+      "mean_db": -10.9
      },
      "black_frames": {
       "ok": true,
@@ -1886,7 +1769,7 @@
      "captions_safe_area": {
       "ok": true,
       "outside": [],
-      "count": 0
+      "count": 12
      },
      "captions_clear_of_faces": {
       "ok": true,
@@ -1898,24 +1781,30 @@
      },
      "no_name_pops": {
       "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
      }
     }
    },
    "timings": {
-    "gather": 206.2,
-    "song": 75.0,
-    "beats": 11.4,
-    "scan_plan": 61.6,
-    "more_clips": 127.1,
-    "render": 744.5,
-    "gemini_meta": 1.0,
-    "shorts_9x16": 240.0,
-    "qa": 12.1,
-    "preview": 61.9
+    "gather": 57.8,
+    "song": 60.2,
+    "beats": 11.5,
+    "scan_plan": 401.2,
+    "render": 498.8,
+    "gemini_meta": 1.1,
+    "wide_4k": 263.5,
+    "qa": 17.0,
+    "preview": 67.1
    },
-   "twin_of": "in-gaming-20261202-180211",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-180211.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261202-180211.preview.mp4"
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.preview.mp4"
   },
   {
    "id": "yo-comedy-20261202-191308",
@@ -2369,142 +2258,6 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261202-211119.preview.mp4"
   },
   {
-   "id": "in-series-20261202-234335",
-   "platform": "instagram",
-   "category": "series",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-02T23:58:10.677887+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-series-20261202-234335.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-series-20261202-234335.mp4",
-   "preview_mb": 21.7,
-   "size_mb": 113.7,
-   "title": "The Rings of Power Season 3 Rivendell Behind the Scenes",
-   "hook": "PURE FANTASY ROMANCE",
-   "description": "Stepping into full fantasy romance with Rivendell in Season 3. Are you ready for this? Let us know in the comments.\n\n🎵 Song: \"Red Right Hand\" – Nick Cave & The Bad Seeds (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=YUNFgN-Lh6c\n🎧 Spotify: https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand\n🎬 Footage: Prime Video – \"The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ViceCartel #TheRingsOfPower #RingsOfPower #PrimeVideo #Rivendell #LordOfTheRings #LOTR #FantasySeries #SeriesEdit #BehindTheScenes #NickCave #RedRightHand #FanEdit #Reels #InstaReels #TVEdit #EpicFantasy #WebSeries #OfficialClip",
-   "hashtags": [
-    "ViceCartel",
-    "TheRingsOfPower",
-    "RingsOfPower",
-    "PrimeVideo",
-    "Rivendell",
-    "LordOfTheRings",
-    "LOTR",
-    "FantasySeries",
-    "SeriesEdit",
-    "BehindTheScenes",
-    "NickCave",
-    "RedRightHand",
-    "FanEdit",
-    "Reels",
-    "InstaReels",
-    "TVEdit",
-    "EpicFantasy",
-    "WebSeries",
-    "OfficialClip"
-   ],
-   "song": {
-    "title": "Red Right Hand",
-    "artist": "Nick Cave & The Bad Seeds",
-    "url": "https://www.youtube.com/watch?v=YUNFgN-Lh6c",
-    "official_channel": "Nick Cave & The Bad Seeds",
-    "spotify_search": "https://open.spotify.com/search/Nick%20Cave%20%26%20The%20Bad%20Seeds%20Red%20Right%20Hand"
-   },
-   "song_credit": "\"Red Right Hand\" – Nick Cave & The Bad Seeds",
-   "pattern": {
-    "id": "P11",
-    "name": "Even mix"
-   },
-   "captions": [
-    "THIS SEASON I",
-    "KNEW WE WERE",
-    "GOING TO DO",
-    "RIVENDELL",
-    "WHICH IS A",
-    "REALLY IMPORTANT CHARACTER",
-    "BUT IT'S LIKE",
-    "SOMETHING THAT I",
-    "KNEW I WAS",
-    "JUST EXCITED TO",
-    "SEE",
-    "WE HAD ALL",
-    "THESE INCREDIBLE DANCES",
-    "KIND OF SPINNING",
-    "AROUND US AND",
-    "IT JUST FELT",
-    "LIKE FULL",
-    "FANTASY",
-    "ROMANCE"
-   ],
-   "duration": 38.43,
-   "sources": [
-    {
-     "id": "C3no7dzJqzE",
-     "src_id": "C3no7dzJqzE",
-     "path": "/mnt/ph/instagram/sources/C3no7dzJqzE.mkv",
-     "title": "The Forging of Season 3 Episode 1 | The Lord of the Rings: The Rings of Power | Prime Video",
-     "credit": "Prime Video",
-     "url": "https://www.youtube.com/watch?v=C3no7dzJqzE"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.43
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -14.3
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 19
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 66.3,
-    "song": 47.3,
-    "beats": 9.2,
-    "scan_plan": 152.4,
-    "render": 392.5,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 154.5,
-    "qa": 8.9,
-    "preview": 42.7
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261202-234335.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261202-234335.preview.mp4"
-  },
-  {
    "id": "yo-series-20261202-234335",
    "platform": "youtube",
    "category": "series",
@@ -2640,157 +2393,6 @@
    "twin_of": "in-series-20261202-234335",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261202-234335.preview.mp4"
-  },
-  {
-   "id": "in-movie-20261202-235851",
-   "platform": "instagram",
-   "category": "movie",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-03T00:15:07.856498+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-movie-20261202-235851.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-movie-20261202-235851.mp4",
-   "preview_mb": 22.9,
-   "size_mb": 127.9,
-   "title": "Vice Cartel | Vision & Oasis Edit",
-   "hook": "THEY REALLY DID THIS",
-   "description": "When two completely different worlds collide and still make absolute sense. Which side are you taking in this edit? 🔥\n\n🎵 Song: \"Another One Bites the Dust\" – Queen (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=rY0WxgSXdEE\n🎧 Spotify: https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust\n🎬 Footage: Disney – \"Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters\"; Marvel Entertainment – \"Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #marvel #vision #wandamaximoff #oasis #dontlookbackinanger #queen #anotheronebitethedust #disneyplus #movieedit #fanedit #editing #aftereffects #capcut #trending #viral #cinematic #multiverse #MovieEdit #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "vicecartel",
-    "marvel",
-    "vision",
-    "wandamaximoff",
-    "oasis",
-    "dontlookbackinanger",
-    "queen",
-    "anotheronebitethedust",
-    "disneyplus",
-    "movieedit",
-    "fanedit",
-    "editing",
-    "aftereffects",
-    "capcut",
-    "trending",
-    "viral",
-    "cinematic",
-    "multiverse",
-    "MovieEdit",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Another One Bites the Dust",
-    "artist": "Queen",
-    "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
-    "official_channel": "Queen Official",
-    "spotify_search": "https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust"
-   },
-   "song_credit": "\"Another One Bites the Dust\" – Queen",
-   "pattern": {
-    "id": "P12",
-    "name": "Upper/lower tick-tock beside"
-   },
-   "captions": [
-    "IT WOULD HAVE",
-    "NOTHING TO DO",
-    "WITH ME AND",
-    "EVERYTHING TO DO",
-    "WITH WANDA MAXIMOFF",
-    "IF I COULD",
-    "JUST JUMP IN",
-    "HERE",
-    "ONE OF PALADIN'S",
-    "DRONES IS HEADED",
-    "IN OUR DIRECTION",
-    "WE",
-    "LOOK",
-    "MY",
-    "LIFE WAS SHITE",
-    "YEAH",
-    "YEAH",
-    "BUT IT WAS",
-    "NORMAL ISH",
-    "OKAY",
-    "AND THEN AND",
-    "THEN SUDDENLY"
-   ],
-   "duration": 38.67,
-   "sources": [
-    {
-     "id": "ICQuSWAOS_g",
-     "src_id": "ICQuSWAOS_g",
-     "path": "/mnt/ph/instagram/sources/ICQuSWAOS_g.mkv",
-     "title": "Oasis: Don't Look Back In Anger | Official Clip | Now Playing in Theaters",
-     "credit": "Disney",
-     "url": "https://www.youtube.com/watch?v=ICQuSWAOS_g"
-    },
-    {
-     "id": "HAHYgmnlZuw",
-     "src_id": "HAHYgmnlZuw",
-     "path": "/mnt/ph/instagram/sources/HAHYgmnlZuw.mkv",
-     "title": "Losing My Mind: Official Clip | VisionQuest | Stream Now on Disney+",
-     "credit": "Marvel Entertainment",
-     "url": "https://www.youtube.com/watch?v=HAHYgmnlZuw"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.67
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -18.2
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 22
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 77.4,
-    "song": 66.8,
-    "beats": 0.4,
-    "scan_plan": 43.3,
-    "more_clips": 120.7,
-    "render": 435.5,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 174.4,
-    "qa": 9.2,
-    "preview": 47.2
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-235851.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261202-235851.preview.mp4"
   },
   {
    "id": "yo-movie-20261202-235851",
@@ -5115,40 +4717,359 @@
    "twin_of": "in-romance-20261204-124210",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261204-124210.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261204-124210.preview.mp4"
+  },
+  {
+   "id": "in-music-20261204-151719",
+   "platform": "instagram",
+   "category": "music",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-04T15:32:11.843439+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-music-20261204-151719.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-music-20261204-151719.mp4",
+   "preview_mb": 22.6,
+   "size_mb": 134.7,
+   "title": "Vice Cartel Presents: The VMA Chaos Uncut",
+   "hook": "THEY REALLY HAD NO IDEA",
+   "description": "The microphone was definitely on for this one. Who had the best moment of the night? 🔥\n\n🎵 Song: \"Sweet but Psycho\" – Ava Max (original recording)\n🔗 Official audio: https://soundcloud.com/avamax/sweetbutpsycho\n🎧 Spotify: https://open.spotify.com/search/Ava%20Max%20Sweet%20but%20Psycho\n🎬 Footage: BBC Radio 1 – \"Chase & Status - Gone Too Far Feat. Debbie in the Live Lounge\"; MTV – \"Taylor Swift Receives the MTV VMA Artist Director Honors | 2026 VMAs\"; MTV – \"Madonna Wins Best Dance for \"Confessions II\" | 2026 VMAs\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ViceCartel #VMAs2026 #AvaMax #TaylorSwift #Madonna #ChaseAndStatus #LiveLounge #MusicEdits #ViralEdits #PopCulture #AwardShowMoments #MusicIndustry #FanEdit #ArtistDirector #BestDance #IconicMoments #VMAHighlights #MusicVideoEditor #PopIcons #BackstagePass #Music #Singer #LivePerformance #Artist",
+   "hashtags": [
+    "ViceCartel",
+    "VMAs2026",
+    "AvaMax",
+    "TaylorSwift",
+    "Madonna",
+    "ChaseAndStatus",
+    "LiveLounge",
+    "MusicEdits",
+    "ViralEdits",
+    "PopCulture",
+    "AwardShowMoments",
+    "MusicIndustry",
+    "FanEdit",
+    "ArtistDirector",
+    "BestDance",
+    "IconicMoments",
+    "VMAHighlights",
+    "MusicVideoEditor",
+    "PopIcons",
+    "BackstagePass",
+    "Music",
+    "Singer",
+    "LivePerformance",
+    "Artist"
+   ],
+   "song": {
+    "title": "Sweet but Psycho",
+    "artist": "Ava Max",
+    "url": "https://soundcloud.com/avamax/sweetbutpsycho",
+    "official_channel": "AVA MAX",
+    "spotify_search": "https://open.spotify.com/search/Ava%20Max%20Sweet%20but%20Psycho"
+   },
+   "song_credit": "\"Sweet but Psycho\" – Ava Max",
+   "pattern": {
+    "id": "P09",
+    "name": "2-word upper"
+   },
+   "captions": [
+    "YOU GUYS",
+    "DIDN'T GET",
+    "MY JOKE",
+    "DID YOU",
+    "ABOUT THE",
+    "LASER AT",
+    "MY ASS",
+    "DID YOU",
+    "GET IT?",
+    "IT WAS",
+    "UP HERE",
+    "ALL NIGHT",
+    "AND I",
+    "YEAH",
+    "AND I",
+    "TOOK IT",
+    "OUT",
+    "PROJECTS",
+    "MAINLY I",
+    "WANT TO",
+    "SAY THANK",
+    "YOU TO",
+    "THE FANS",
+    "AND RATHER",
+    "THAN SAY",
+    "ANYTHING ELSE",
+    "I WOULD",
+    "OH!"
+   ],
+   "duration": 38.5,
+   "sources": [
+    {
+     "id": "VPq2wxB1XAQ",
+     "src_id": "VPq2wxB1XAQ",
+     "path": "/mnt/ph/instagram/sources/VPq2wxB1XAQ.mkv",
+     "title": "Chase & Status - Gone Too Far Feat. Debbie in the Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=VPq2wxB1XAQ"
+    },
+    {
+     "id": "nUQ3fg3DA50",
+     "src_id": "nUQ3fg3DA50",
+     "path": "/mnt/ph/instagram/sources/nUQ3fg3DA50.mkv",
+     "title": "Taylor Swift Receives the MTV VMA Artist Director Honors | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=nUQ3fg3DA50"
+    },
+    {
+     "id": "b8DvRSdcPrU",
+     "src_id": "b8DvRSdcPrU",
+     "path": "/mnt/ph/instagram/sources/b8DvRSdcPrU.mkv",
+     "title": "Madonna Wins Best Dance for \"Confessions II\" | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=b8DvRSdcPrU"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.5
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -12.1
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 28
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 30.3,
+    "song": 57.9,
+    "beats": 9.1,
+    "scan_plan": 131.0,
+    "render": 429.1,
+    "gemini_meta": 8.4,
+    "shorts_9x16": 172.6,
+    "qa": 10.0,
+    "preview": 44.0
+   },
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261204-151719.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-music-20261204-151719.preview.mp4"
+  },
+  {
+   "id": "yo-music-20261204-151719",
+   "platform": "youtube",
+   "category": "music",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-04T15:32:11.843439+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-music-20261204-151719.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-music-20261204-151719.mp4",
+   "preview_mb": 22.6,
+   "size_mb": 134.7,
+   "title": "Vice Cartel Presents: The VMA Chaos Uncut",
+   "hook": "THEY REALLY HAD NO IDEA",
+   "description": "The microphone was definitely on for this one. Who had the best moment of the night? 🔥\n\n🎵 Song: \"Sweet but Psycho\" – Ava Max (original recording)\n🔗 Official audio: https://soundcloud.com/avamax/sweetbutpsycho\n🎧 Spotify: https://open.spotify.com/search/Ava%20Max%20Sweet%20but%20Psycho\n🎬 Footage: BBC Radio 1 – \"Chase & Status - Gone Too Far Feat. Debbie in the Live Lounge\"; MTV – \"Taylor Swift Receives the MTV VMA Artist Director Honors | 2026 VMAs\"; MTV – \"Madonna Wins Best Dance for \"Confessions II\" | 2026 VMAs\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ViceCartel #VMAs2026 #AvaMax #TaylorSwift #Madonna #ChaseAndStatus #LiveLounge #MusicEdits #ViralEdits #PopCulture #AwardShowMoments #MusicIndustry #FanEdit #ArtistDirector #BestDance #IconicMoments #VMAHighlights #MusicVideoEditor #PopIcons #BackstagePass #Music #Singer #LivePerformance #Artist",
+   "hashtags": [
+    "ViceCartel",
+    "VMAs2026",
+    "AvaMax",
+    "TaylorSwift",
+    "Madonna",
+    "ChaseAndStatus",
+    "LiveLounge",
+    "MusicEdits",
+    "ViralEdits",
+    "PopCulture",
+    "AwardShowMoments",
+    "MusicIndustry",
+    "FanEdit",
+    "ArtistDirector",
+    "BestDance",
+    "IconicMoments",
+    "VMAHighlights",
+    "MusicVideoEditor",
+    "PopIcons",
+    "BackstagePass",
+    "Music",
+    "Singer",
+    "LivePerformance",
+    "Artist"
+   ],
+   "song": {
+    "title": "Sweet but Psycho",
+    "artist": "Ava Max",
+    "url": "https://soundcloud.com/avamax/sweetbutpsycho",
+    "official_channel": "AVA MAX",
+    "spotify_search": "https://open.spotify.com/search/Ava%20Max%20Sweet%20but%20Psycho"
+   },
+   "song_credit": "\"Sweet but Psycho\" – Ava Max",
+   "pattern": {
+    "id": "P09",
+    "name": "2-word upper"
+   },
+   "captions": [
+    "YOU GUYS",
+    "DIDN'T GET",
+    "MY JOKE",
+    "DID YOU",
+    "ABOUT THE",
+    "LASER AT",
+    "MY ASS",
+    "DID YOU",
+    "GET IT?",
+    "IT WAS",
+    "UP HERE",
+    "ALL NIGHT",
+    "AND I",
+    "YEAH",
+    "AND I",
+    "TOOK IT",
+    "OUT",
+    "PROJECTS",
+    "MAINLY I",
+    "WANT TO",
+    "SAY THANK",
+    "YOU TO",
+    "THE FANS",
+    "AND RATHER",
+    "THAN SAY",
+    "ANYTHING ELSE",
+    "I WOULD",
+    "OH!"
+   ],
+   "duration": 38.5,
+   "sources": [
+    {
+     "id": "VPq2wxB1XAQ",
+     "src_id": "VPq2wxB1XAQ",
+     "path": "/mnt/ph/instagram/sources/VPq2wxB1XAQ.mkv",
+     "title": "Chase & Status - Gone Too Far Feat. Debbie in the Live Lounge",
+     "credit": "BBC Radio 1",
+     "url": "https://www.youtube.com/watch?v=VPq2wxB1XAQ"
+    },
+    {
+     "id": "nUQ3fg3DA50",
+     "src_id": "nUQ3fg3DA50",
+     "path": "/mnt/ph/instagram/sources/nUQ3fg3DA50.mkv",
+     "title": "Taylor Swift Receives the MTV VMA Artist Director Honors | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=nUQ3fg3DA50"
+    },
+    {
+     "id": "b8DvRSdcPrU",
+     "src_id": "b8DvRSdcPrU",
+     "path": "/mnt/ph/instagram/sources/b8DvRSdcPrU.mkv",
+     "title": "Madonna Wins Best Dance for \"Confessions II\" | 2026 VMAs",
+     "credit": "MTV",
+     "url": "https://www.youtube.com/watch?v=b8DvRSdcPrU"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.5
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -12.1
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 28
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 30.3,
+    "song": 57.9,
+    "beats": 9.1,
+    "scan_plan": 131.0,
+    "render": 429.1,
+    "gemini_meta": 8.4,
+    "shorts_9x16": 172.6,
+    "qa": 10.0,
+    "preview": 44.0
+   },
+   "twin_of": "in-music-20261204-151719",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261204-151719.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-music-20261204-151719.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-03T20:02:49.850168+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T22:57:29.959780+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-03T22:59:56.698782+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-03T23:02:00.420325+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T23:02:57.558474+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: no clips of a single title for series"
-  },
   {
    "at": "2026-12-03T23:07:04.606142+05:30",
    "platform": "youtube",
@@ -5210,28 +5131,34 @@
    "error": "CategoryUnavailable: no clips of a single title for series"
   },
   {
-   "at": "2026-12-03T15:35:57.574996+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-03T20:00:21.268331+05:30",
-   "platform": "instagram",
+   "at": "2026-12-04T15:13:50.327356+05:30",
+   "platform": "youtube",
    "category": "gaming",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
   },
   {
-   "at": "2026-12-03T20:01:51.074810+05:30",
-   "platform": "instagram",
+   "at": "2026-12-04T15:15:15.607281+05:30",
+   "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
   },
   {
-   "at": "2026-12-03T20:04:38.945140+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+   "at": "2026-12-04T15:15:58.443259+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T15:16:52.914173+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
+  },
+  {
+   "at": "2026-12-04T15:21:55.101645+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
   },
   {
    "at": "2026-12-03T20:06:15.803676+05:30",
@@ -5298,18 +5225,42 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-04T15:11:54.965898+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-04T15:14:41.228411+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T15:17:17.336181+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-04T15:44:27.654828+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-04T12:14:21.099436+05:30",
+  "last_run": "2026-12-04T14:58:55.240615+05:30",
   "age_hours": 0.8,
   "healthy": true,
   "pool": {
-   "gta": 2,
-   "gaming": 4,
+   "gta": 1,
+   "gaming": 5,
    "movie": 4,
    "sports": 5,
-   "romance": 6,
+   "romance": 8,
    "series": 3,
    "marvel": 12,
    "dc": 6,
