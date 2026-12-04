@@ -139,10 +139,14 @@ class NoExtraSfxAndHttydQaFails(unittest.TestCase):
         self.assertFalse(r["checks"]["ending_not_ringtone"]["ok"])
         self.assertFalse(r["pass"])
 
-    def test_renderer_adds_no_sound_effects(self):
-        src = (HERE / "vicestyle.py").read_text()
-        self.assertIn('"sfx_events": [],', src)
-        self.assertNotIn("whoosh.wav", src)
+    def test_renderer_adds_only_the_riyio_sfx_pair(self):
+        from pipeline_lib import story_edit as SE
+        tl = {"drop_s": 20.0, "flash_s": [7.0]}
+        ev, _ = SE.sfx_events(tl, [(1.0, 6.2), (7.5, 19.0), (20.0, 20.4)])
+        self.assertEqual(sorted(e["kind"] for e in ev), ["hit", "whoosh"])
+        self.assertEqual(QA.quality_problems({**self._clean(), "sfx_events": ev,
+                                              "dialogue_speech": [{"t0": 0, "t1": 7.0, "words": 9, "max_gap_s": 0.3,
+                                                                   "spans": [(1.0, 6.2)]}]}), [])
 
 
 def _write_wav(path, x, sr=22050):

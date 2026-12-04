@@ -55,6 +55,10 @@ def qa_video(path: str, meta: dict, fmt: str, cfg: dict) -> dict:
     checks["no_name_pops"] = {"ok": not any(s.get("name") for s in meta.get("segments", []))}
     bad_q = quality_problems(meta, int(cfg.get("dialogue_min_words") or 6))
     checks["real_spoken_lines_sfx_song"] = {"ok": not bad_q, "problems": bad_q[:8]}
+    if meta.get("layout") == "story":
+        from .story_edit import story_problems
+        bad_s = story_problems(meta)
+        checks["story_structure"] = {"ok": not bad_s, "problems": bad_s[:8]}
     try:
         from .song_quality import ringtone_like
         tone, score = ringtone_like(path, max(0.0, dur - 8.0), 8.0)
@@ -93,8 +97,10 @@ def quality_problems(meta: dict, min_words: int = 6) -> list[str]:
     if others:
         bad.append(f"extra sound effects: {[e.get('kind') for e in others][:5]}")
     spans = [tuple(sp) for d in speech for sp in d.get("spans") or []]
-    over = [e for e in sfx if any(float(e.get("t", 0)) < b and float(e.get("t", 0)) + float(e.get("len", 0.45)) > a
-                                  for a, b in spans)]
+    # the drop hit lands ON the punch word by design (riyio); a whoosh must never sound over a spoken word
+    tol = 0.017      # half a frame, as riyio's sfx_inside_speech / story_edit.sfx_events
+    over = [e for e in whooshes if any(float(e.get("t", 0)) < b - tol and
+                                       float(e.get("t", 0)) + float(e.get("len", 0.45)) > a + tol for a, b in spans)]
     if over:
         bad.append(f"SFX over spoken words at {[round(float(e.get('t', 0)), 2) for e in over][:5]}s")
     if int(meta.get("montage_source_audio") or 0) > 0:

@@ -40,7 +40,10 @@ class PlanLengthGate(unittest.TestCase):
                 calls.append(k.get("min_seconds"))
                 return plans[len(calls) - 1], None
             render = MagicMock(side_effect=RuntimeError("render reached"))
-            with patch.object(P.V, "auto_plan", side_effect=fake_plan), \
+            # Dec 4: the riyio story edit is tried first (it gathers more clips once when it finds no real
+            # conversation); these tests cover the beat-cut montage fallback that follows.
+            with patch.object(P.V, "story_plan", side_effect=P.V.NoConversation("no conversation")), \
+                    patch.object(P.V, "auto_plan", side_effect=fake_plan), \
                     patch.object(P.V, "detect_beats", return_value={"period": 0.5, "beats": []}), \
                     patch.object(P.V, "render", render), \
                     patch("pipeline_lib.songs.pick_song", return_value={"title": "t", "artist": "x", "url": "",
@@ -73,7 +76,7 @@ class PlanLengthGate(unittest.TestCase):
     def test_good_plan_renders_without_extension(self):
         err, calls, src, render, tm = self._run([_segs(76)])
         self.assertEqual(calls, [None])
-        self.assertEqual(src.gather.call_count, 1)
+        self.assertEqual(src.gather.call_count, 2)      # 1 normal gather + 1 more-clips try for a conversation
         self.assertTrue(render.called)
 
     def test_attempt_cap_raises_timeout(self):

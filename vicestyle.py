@@ -199,6 +199,8 @@ class Seg:
     sfx: float = 0.0         # montage: source-audio level (0 = music only)
     gamma: float | None = None  # exposure lift; None = automatic for dark shots
     fix_phrases: list = field(default_factory=list)  # [{"from": "...", "to": "..."}]
+    dur: float | None = None  # story edit: explicit length in seconds (conversations, beat-timed montage cuts)
+    bars: bool = True         # dialogue 21:9 letterbox bars (story edit: off - the banner touches the picture)
     # filled at render time
     t0: float = 0.0
     t1: float = 0.0
@@ -228,6 +230,7 @@ def seg_filter(seg: Seg, W: int, H: int) -> str:
     f.append(GRADE)
     if seg.kind == "dialogue":
         f.append("vignette=angle=PI/4.6")
+    if seg.kind == "dialogue" and seg.bars:
         bar = int(round((H - W * 9 / 21) / 2))
         f.append(f"drawbox=x=0:y=0:w={W}:h={bar}:color=black:t=fill")
         f.append(f"drawbox=x=0:y={H - bar}:w={W}:h={bar}:color=black:t=fill")
@@ -862,6 +865,19 @@ def animate(e: dict, k: int, W: int, H: int):
     return img, x, y
 
 
+def flash_events(story: dict, W: int, H: int) -> list[dict]:
+    """White flash into conversation 2 (riyio ref1) and a soft one on the drop. Not captions (sub=True)."""
+    from pipeline_lib.story_edit import SCENE_FLASH, DROP_FLASH
+    white = Image.new("RGBA", (W, H), (255, 255, 255, 255))
+    out = []
+    for t, (peak, nfr) in [(t, SCENE_FLASH) for t in story.get("flash_s") or []] + \
+            [(story["drop_s"], DROP_FLASH)]:
+        f0 = int(round(float(t) * FPS))
+        out.append({"f0": f0, "f1": f0 + nfr, "img": white, "x": 0, "y": 0, "pop": False, "anim": "flash",
+                    "peak": peak, "n": nfr, "sub": True, "flash": True, "text": ""})
+    return out
+
+
 def composite(base: Path, events: list[dict], wm: Image.Image | None, W: int, H: int,
               audio: Path, out: Path, nframes: int, crf: int):
     dec = subprocess.Popen(["ffmpeg", "-v", "error", "-i", str(base), "-f", "rawvideo",
@@ -893,6 +909,8 @@ def composite(base: Path, events: list[dict], wm: Image.Image | None, W: int, H:
                     img2 = img.resize((nw, nh), Image.LANCZOS)
                     x = e["x"] + (img.width - nw) // 2
                     y = e["y"] + (img.height - nh) // 2
+                elif anim == "flash":
+                    img2, x, y = _fade(img, e["peak"] * (1 - k / max(1, e["n"]))), 0, 0
                 elif anim not in ("pop", "none", "reveal"):
                     img2, x, y = animate(e, k, W, H)
                 else:
@@ -913,8 +931,33 @@ def composite(base: Path, events: list[dict], wm: Image.Image | None, W: int, H:
 
 
 # ---------------------------------------------------------------- audio
+def sfx_wave(kind: str, sr: int = 48000) -> np.ndarray:
+    """Self-made SFX (riyio make_sfx, no downloads): a low boom hit and a pink-noise whoosh, stereo."""
+    if kind == "hit":
+        t = np.arange(int(0.7 * sr)) / sr
+        x = 0.9 * np.sin(2 * np.pi * (45 + 110 * np.exp(-t * 22)) * t) * np.exp(-t * 6)
+        fo = int(0.2 * sr)
+        x[-fo:] *= np.linspace(1, 0, fo)
+    else:
+        n = int(0.45 * sr)
+        rng = np.random.default_rng(7)
+        spec = np.fft.rfft(rng.standard_normal(n))
+        f = np.fft.rfftfreq(n, 1 / sr)
+        spec *= ((f >= 700) & (f <= 7000)) / np.sqrt(np.maximum(f, 1.0))      # pink, 700 Hz - 7 kHz
+        x = np.fft.irfft(spec, n)
+        x = 0.6 * x / (np.max(np.abs(x)) + 1e-9)
+        fi, fo = int(0.28 * sr), int(0.17 * sr)
+        x[:fi] *= np.linspace(0, 1, fi) ** 2
+        x[-fo:] *= np.linspace(1, 0, fo)
+    return np.stack([x, x], axis=1).astype(np.float32)
+
+
+SFX_GAIN = {"hit": 0.85, "whoosh": 0.55}
+
+
 def mix_audio(song: Path, song_start: float, total: float, segs: list[Seg], out: Path,
-              duck: float = 0.28, ramp: float = 0.25, tail_fade: float = 1.8):
+              duck: float = 0.28, ramp: float = 0.25, tail_fade: float = 1.8, sfx: list | None = None,
+              full_from: float | None = None):
     sr = 48000
     n = int(round(total * sr))
     music = load_audio(song, sr, song_start, total)
@@ -935,6 +978,13 @@ def mix_audio(song: Path, song_start: float, total: float, segs: list[Seg], out:
         elif seg.sfx > 0:
             v = load_audio(Path(seg.src), sr, seg.start, seg.t1 - seg.t0) * seg.sfx
             voice[a:a + len(v)] += v[: n - a]
+    if full_from is not None:            # story edit: music at full level from the drop on
+        env[int(full_from * sr):] = 1.0
+    for e in sfx or []:                  # story edit: one whoosh after conversation 1 + one hit on the drop
+        a = int(float(e["t"]) * sr)
+        if 0 <= a < n:
+            v = sfx_wave(e["kind"], sr) * SFX_GAIN.get(e["kind"], 0.5)
+            voice[a:a + len(v)] += v[: n - a]
     # smooth the duck envelope (ramps)
     k = int(ramp * sr)
     if k > 1:
@@ -952,6 +1002,14 @@ def mix_audio(song: Path, song_start: float, total: float, segs: list[Seg], out:
 
 # ---------------------------------------------------------------- timeline + render
 def layout(segs: list[Seg], binfo: dict, song_start: float) -> float:
+    if any(s.dur for s in segs):          # story edit: lengths in seconds (cuts already on the song's beats)
+        t = 0.0
+        for s in segs:
+            s.f0 = int(round(t * FPS))
+            t += float(s.dur or s.beats * binfo["period"])
+            s.f1 = max(s.f0 + 1, int(round(t * FPS)))
+            s.t0, s.t1 = s.f0 / FPS, s.f1 / FPS
+        return segs[-1].t1
     grid = [b for b in binfo["beats"] if b >= song_start - 1e-3]
     if abs(grid[0] - song_start) > 0.02:
         grid = [song_start] + grid
@@ -970,14 +1028,17 @@ def layout(segs: list[Seg], binfo: dict, song_start: float) -> float:
 def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mode: str,
            res: str, hook: str | None, watermark: str | None, font: str | None,
            black_tail: float = 0.6, workers: int = 4, crf: int = 15,
-           name_pops: bool = False, pattern: str | None = None) -> dict:
+           name_pops: bool = False, pattern: str | None = None, story: dict | None = None) -> dict:
     W, H = map(int, res.lower().split("x"))
     fpath = font_path(font)
     binfo = detect_beats(song)
-    if song_start is None:
-        song_start = pick_song_start(binfo, sum(s.beats for s in segs))
-    # snap to grid
-    song_start = min(binfo["beats"], key=lambda b: abs(b - song_start))
+    if story:                             # the drop beat already sits on the last punch word
+        song_start = float(story["song_start"])
+    else:
+        if song_start is None:
+            song_start = pick_song_start(binfo, sum(s.beats for s in segs))
+        # snap to grid
+        song_start = min(binfo["beats"], key=lambda b: abs(b - song_start))
     total_cut = layout(segs, binfo, song_start)
     tmp = cache_dir() / f"tmp_{out.stem}"
     if tmp.exists():
@@ -999,7 +1060,15 @@ def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mod
     nframes = segs[-1].f1 + tail_fr
     total = nframes / FPS
     wav = tmp / "mix.wav"
-    mix_audio(song, song_start, total_cut, segs, wav)
+    sfx, sfx_removed = [], []
+    if story:
+        from pipeline_lib.story_edit import sfx_events
+        spans = [tuple(sp) for d in dialogue_speech(segs) for sp in d["spans"]]
+        sfx, sfx_removed = sfx_events(story, spans)
+        if sfx_removed:
+            log("whoosh removed (would sound over a spoken word):", sfx_removed)
+    mix_audio(song, song_start, total_cut, segs, wav, sfx=sfx,
+              full_from=float(story["dialogue_end_s"]) if story else None)
     # black tail = silence (hard cut on the beat)
     import soundfile as sf
     a, sr = sf.read(str(wav))
@@ -1007,6 +1076,8 @@ def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mod
     sf.write(str(wav), a, sr, subtype="PCM_24")
     pat = CP.get(pattern) if pattern else None
     events = build_captions(segs, W, H, fpath, base, pat)
+    if story:
+        events += flash_events(story, W, H)
     if name_pops:  # off by default: big character-name pops are opt-in only
         events += build_name_pops(segs, W, H, fpath)
     wm = (watermark, fpath) if watermark else None
@@ -1025,13 +1096,15 @@ def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mod
                            "box": [int(e["x"]), int(e["y"]), int(e["img"].width), int(e["img"].height)],
                            "zone": e.get("zone"), "overlap_px": e.get("overlap_px", 0)}
                           for e in events if not e.get("sub")],
-        "letterbox_bar": int(round((H - W * 9 / 21) / 2)),
+        "letterbox_bar": 0 if story else int(round((H - W * 9 / 21) / 2)),
         "segment_times": [{"kind": s.kind, "t0": s.t0, "t1": s.t1} for s in segs],
         # Dec 4 quality checks (pipeline_lib/qa.py): the spoken words of every dialogue scene, and every sound
         # effect added on top of the song + dialogue. This renderer adds none (hard cuts, approved look).
         "dialogue_speech": dialogue_speech(segs),
-        "sfx_events": [],
+        "sfx_events": sfx, "sfx_removed": sfx_removed,
         "montage_source_audio": sum(1 for s in segs if s.kind == "montage" and s.sfx > 0),
+        "layout": "story" if story else "beat-montage",
+        "story": story or None, "made_by": None,
     }
     Path(str(out) + ".json").write_text(json.dumps(meta, indent=1))
     shutil.rmtree(tmp, ignore_errors=True)
@@ -1056,7 +1129,29 @@ def _dur(p: Path) -> float:
         return 9999.0
 
 
-def make_shorts(wide: Path, out: Path, hook: str, fpath: str):
+BANNER_FONTS = ["/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf",
+                "/usr/share/fonts/truetype/liberation/LiberationSerif-Bold.ttf"]
+
+
+def banner_png(text: str, W: int, bh: int, fpath: str | None = None) -> Image.Image:
+    """riyio top banner: white band, black bold title in quotes, centred (JuraijEdit BANNER_H = 12.5% of width)."""
+    img = Image.new("RGBA", (W, bh), (255, 255, 255, 255))
+    d = ImageDraw.Draw(img)
+    fp = next((f for f in BANNER_FONTS if Path(f).exists()), None) or fpath or font_path()
+    txt = f"\u201c{text.strip().strip(chr(34))}\u201d"
+    size = int(bh * 0.40)
+    while size > 24:
+        f = ImageFont.truetype(fp, size)
+        bb = d.textbbox((0, 0), txt, font=f)
+        if bb[2] - bb[0] <= W - int(W * 0.06):
+            break
+        size -= 4
+    bb = d.textbbox((0, 0), txt, font=f)
+    d.text(((W - (bb[2] - bb[0])) / 2 - bb[0], (bh - (bb[3] - bb[1])) / 2 - bb[1]), txt, font=f, fill=(0, 0, 0, 255))
+    return img
+
+
+def make_shorts(wide: Path, out: Path, hook: str, fpath: str, banner: str | None = None):
     """2160x3840: blurred fill background, full 16:9 video (no crop). No banner, no
     burned-in text: clean screen. The hook lives in the post caption only."""
     W, H = 2160, 3840
@@ -1065,6 +1160,22 @@ def make_shorts(wide: Path, out: Path, hook: str, fpath: str):
     # The savage hook goes only in the post caption/description.
     hook = ""
     vy = (H - BH) // 2
+    if banner:
+        # riyio story edit (Dec 4, t615u): white banner with the black title for the whole video, sitting directly
+        # ON TOP of the 16:9 picture (no gap). The picture itself is not cropped or resized.
+        bh = int(W * 0.125)
+        bp = out.parent / f".{out.stem}_banner.png"
+        banner_png(banner, W, bh, fpath).save(bp)
+        vf = (f"[0:v]split[a][b];[a]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,"
+              f"boxblur=10:3,eq=brightness=-0.08,scale={W}:{H}[bg];"
+              f"[b]scale={BW}:{BH}:flags=lanczos[fg];[bg][fg]overlay=0:{vy}[v1];"
+              f"[v1][1:v]overlay=0:{vy - bh},format=yuv420p")
+        run(["ffmpeg", "-y", "-v", "error", "-i", str(wide), "-i", str(bp), "-filter_complex", vf,
+             "-map", "0:a", "-c:v", "libx264", "-preset", "medium", "-crf", "17", "-maxrate", "50M",
+             "-bufsize", "100M", "-pix_fmt", "yuv420p", "-profile:v", "high", "-c:a", "copy",
+             "-movflags", "+faststart", str(out)])
+        bp.unlink(missing_ok=True)
+        return {"banner_y": vy - bh, "banner_h": bh, "picture_y": vy}
     words = hook.split()
     # up to 2 lines, balanced
     if len(hook) > 18 and len(words) > 2:
@@ -1621,6 +1732,103 @@ def auto_plan(song: Path, clips: Path, target: float, binfo: dict, exclude: dict
     if not segs or segs[0].kind != "montage" and not open_with_dialogue:
         raise RuntimeError("not enough distinct montage shots in --clips")
     return segs, None
+
+
+class NoConversation(RuntimeError):
+    """No real continuous conversation in the clips: the story edit cannot start on dialogue."""
+
+
+def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None, seed: int | None = None,
+               avoid: list | None = None, min_words: int = DLG_MIN_WORDS) -> tuple[list[Seg], dict]:
+    """riyio story edit (pipeline_lib/story_edit.py): starts on conversation 1, 1-3 separate real conversations of
+    this title in different places (never invented, one sitting never split), the drop on the last punch word,
+    then a ~6s beat-cut montage of the same title (silent shots, not the conversations' own sitting, no repeat).
+    Returns (segs with explicit lengths, timeline)."""
+    import random
+    from pipeline_lib import story_edit as SE
+    from pipeline_lib.edit_ranges import overlaps_long, source_id
+    rng = random.Random(seed) if seed is not None else None
+    exclude = exclude or {}
+    taken = list(avoid or [])
+
+    def excluded(src, a, b):
+        return any(not (b < x0 or a > x1) for x0, x1 in exclude.get(Path(src).name, []))
+    files = dedupe_clips(sorted(p for p in clips.iterdir() if p.suffix.lower() in VIDEO_EXT))
+    log("story edit: scanning", len(files), "clips")
+    allshots, cands, spoken = [], [], []
+    for f in files:
+        allshots += scan_clip(f)
+        dur = probe_duration(f)
+        words = transcribe(f, 0.0, dur)
+        spoken += [(str(f), w["s"] - 0.3, w["e"] + 0.3) for w in words]
+        for c in SE.conversation_candidates(str(f), words, dur, min_words):
+            if excluded(c["src"], c["s"] - 0.3, c["e"] + 0.3):
+                continue
+            if rng:
+                c["score"] *= rng.uniform(0.85, 1.15)
+            cands.append(c)
+    chosen = SE.choose_conversations(
+        cands, is_real_dialogue, same_sitting,
+        taken=[lambda c: overlaps_long(source_id(c["src"]), c["s"], c["e"], taken)])
+    if not chosen:
+        raise NoConversation(f"no real continuous conversation in {len(files)} clip(s)")
+    lens = SE.conversation_lens(chosen)
+    drop = pick_song_start(binfo, 16)
+    tl = SE.plan_story_timeline(binfo["beats"], drop, float(binfo.get("duration") or binfo["beats"][-1]),
+                                lens, SE.punch_rel(chosen))
+    log(f"story edit: {len(chosen)} conversation(s) {lens} -> drop {tl['drop_s']:.2f}s, montage {tl['outro_s']:.1f}s")
+    # full picture, no 21:9 bars: aspect / crop unchanged and the white banner sits directly on the picture
+    segs = [Seg("dialogue", c["src"], max(0.0, c["s"] - SE.LEAD_IN_S), 0, dur=ln, bars=False)
+            for c, ln in zip(chosen, lens)]
+    here = [(source_id(c["src"]), max(0.0, c["s"] - SE.LEAD_IN_S), c["s"] + ln) for c, ln in zip(chosen, lens)]
+    conv_h = [color_hist(c["src"], (c["s"] + c["e"]) / 2) for c in chosen]
+
+    def is_spoken(sh):
+        return any(src == sh.src and not (sh.e < a or sh.s > b) for src, a, b in spoken)
+    pool = [sh for sh in allshots if not sh.bad and not is_spoken(sh) and not excluded(sh.src, sh.s, sh.e)
+            and not overlaps_long(source_id(sh.src), sh.s, sh.e, here, 0.05)]
+    for sh in pool:
+        sh.score = sh.motion * 0.08 + sh.color * 2.0
+        if rng:
+            sh.score *= rng.uniform(0.7, 1.3)
+    by_src: dict = {}
+    for sh in sorted(pool, key=lambda x: -x.score):
+        by_src.setdefault(sh.src, []).append(sh)
+    order = []
+    while any(by_src.values()):
+        for k in list(by_src):
+            if by_src[k]:
+                order.append(by_src[k].pop(0))
+    used: list = []
+    cursor = {id(sh): sh.s + 0.15 for sh in order}
+    for d, kind in tl["outro_cuts"]:
+        pick = None
+        for sh in list(order):
+            mid = cursor[id(sh)]
+            while sh.e - mid >= d + 0.05:
+                if overlaps_long(source_id(sh.src), mid, mid + d, used, 0.05) \
+                        or overlaps_long(source_id(sh.src), mid, mid + d, taken):
+                    mid += d + 0.5
+                    continue
+                if any(hist_sim(color_hist(sh.src, mid + d / 2), h) >= SAME_SITTING_SIM for h in conv_h):
+                    mid += d + 0.5   # the conversations' own sitting again is not the ending montage
+                    continue
+                pick = (sh, mid)
+                break
+            cursor[id(sh)] = mid
+            if pick:
+                break
+        if pick is None:
+            raise RuntimeError("not enough distinct silent shots of this title for the ending montage")
+        sh, mid = pick
+        used.append((source_id(sh.src), mid, mid + d))
+        cursor[id(sh)] = mid + d + 1.0           # a later cut of a long shot shows a different moment
+        order.remove(sh)
+        order.append(sh)                         # round-robin: the next cut comes from another shot / source
+        segs.append(Seg("montage", sh.src, mid, 0, zoom=1.04, dur=d))
+    tl = {**tl, "conversations": [{"src": Path(c["src"]).name, "s": round(c["s"], 2), "e": round(c["e"], 2),
+                                   "words": c["nw"], "text": c["text"][:160]} for c in chosen]}
+    return segs, tl
 
 
 # ---------------------------------------------------------------- cli

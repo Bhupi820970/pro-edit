@@ -1,6 +1,8 @@
 # pro-edit · `vicestyle.py`
 
 Beat-synced GTA 6 "Vice City" fan-edit generator for the **Vice Cartel** channel.
+**Since Dec 4 the produce pipeline makes the riyio story edit** (`pipeline_lib/story_edit.py`, `vicestyle.story_plan`): it starts on a real conversation (1-3 separate ones in different places, never invented, one sitting never split), white flash + whoosh into conversation 2, hard cut into a 3rd, the drop + one hit on the last punch word, a ~6 s beat-cut montage of the same title, no end card; Shorts/Reels get the white title banner directly on top of the picture (no 21:9 bars in this layout), VICE CARTEL watermark unchanged. Clips with no real conversation at all fall back to the beat-cut montage below (`story_montage_fallback`).
+
 Feed it **one song + a folder of clips** and it cuts a ~52 s edit in this style:
 
 | Element | What the script does |

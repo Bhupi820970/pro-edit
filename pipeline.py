@@ -243,13 +243,21 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
                                avoid=state.avoid_windows(), open_with_dialogue=(category == "sports"),
                                prefer_dialogue_from=prefer_dlg, min_seconds=min_seconds,
                                min_words=V.min_dialogue_words(category))[0]
+
+        def splan():
+            return V.story_plan(song_p, cdir, binfo, exclude=exclude, seed=attempt_seed,
+                                avoid=state.avoid_windows(), min_words=V.min_dialogue_words(category))
+        # Dec 4 (BiBi t615u): the riyio story edit is THE layout - it starts on a real conversation (1-3, separate
+        # places), the drop is the last punch word, then a ~6s montage. Only clips with no real conversation at
+        # all (cfg story_montage_fallback, default on) still get the old beat-cut montage so a slot is not empty.
+        story = None
         T.step("scan_plan")
-        segs = plan()
-        planned = plan_seconds(segs, binfo["period"])
-        if planned < min_s:
-            # 1) combine more box clips (more sources + more 5-min chunks of the vetted ones)
+        try:
+            segs, story = splan()
+        except (V.NoConversation, ValueError, RuntimeError) as ex:
+            log(f"story edit not possible with these clips ({type(ex).__name__}: {str(ex)[:160]}); "
+                "adding more vetted box clips")
             T.step("more_clips")
-            log(f"plan only {planned:.1f}s (< {min_s:.1f}s): adding more vetted box clips before render")
             more = restrict(sourcer.gather(category, attempt_seed, want + 3, need_dialogue=1,
                                            chunks_per_source=4)) or []
             have_ids = {c["id"] for c in clips}
@@ -258,10 +266,25 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
                 log(f"+{len(new)} clips: " + ", ".join(c["id"] for c in new)[:300])
                 clips = clips + new
                 link_clips(new)
-            # 2) re-plan; if still short, extend/loop the beat-cut timeline to the song window
             T.step("scan_plan")
-            segs = plan(min_seconds=min_s)
+            try:
+                segs, story = splan()
+            except (V.NoConversation, ValueError, RuntimeError) as ex2:
+                if not CFG.get("story_montage_fallback", True):
+                    raise ShortPlan(f"story edit not possible: {str(ex2)[:200]}")
+                log(f"WARNING story edit still not possible ({str(ex2)[:160]}): beat-cut montage fallback")
+        if story:
+            from pipeline_lib.story_edit import TIMELINE_MIN_S, TIMELINE_MAX_S
+            lo, hi = TIMELINE_MIN_S, TIMELINE_MAX_S + 1.0
+            min_s = lo
+            planned = float(story["total_s"]) + 0.6
+        else:
+            segs = plan()
             planned = plan_seconds(segs, binfo["period"])
+            if planned < min_s:
+                T.step("scan_plan")
+                segs = plan(min_seconds=min_s)
+                planned = plan_seconds(segs, binfo["period"])
         if not (min_s - 0.01 <= planned <= hi):
             raise ShortPlan(f"plan is {planned:.1f}s, outside {lo}-{hi}s -> skipped before render")
         log(f"plan {planned:.1f}s, {len(segs)} shots -> render")
@@ -270,7 +293,7 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         T.step("render")
         wide = work / f"{vid}_wide.mp4"
         meta = V.render(segs, song_p, None, wide, "wide", pcfg["res"], None, "VICE CARTEL", None,
-                        workers=os.cpu_count() or 4, crf=18, pattern=pattern)
+                        workers=os.cpu_count() or 4, crf=18, pattern=pattern, story=story)
         lines = [c["text"] for c in meta["captions"]]
         T.step("gemini_meta")
         m = write_meta(gem, platform, "Short/Reel" if fmt == "shorts" else "video", category, song, clips, lines, CFG)
@@ -279,7 +302,8 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         out = rdir / f"{vid}.mp4"
         if fmt == "shorts":
             T.step("shorts_9x16")
-            V.make_shorts(wide, out, m["hook"], V.font_path())
+            # story edit: riyio's white title banner on top of the picture (the hook); montage fallback stays clean
+            V.make_shorts(wide, out, m["hook"], V.font_path(), banner=m["hook"] if story else None)
         else:
             T.step("wide_4k")
             V.make_4k_wide(wide, out)
@@ -288,7 +312,8 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         meta = {**meta, "song_title": f'{song["title"]} - {song["artist"]}',
                 "song_meme": SQ.meme_title(song), "song_ringtone": song_flagged(state, song)}
         qa = qa_video(str(out), meta, fmt, {**CFG, "platform_res": pcfg["res"],
-                                            "dialogue_min_words": V.min_dialogue_words(category)})
+                                            "dialogue_min_words": V.min_dialogue_words(category),
+                                            **({"qa_duration": [lo, hi]} if story else {})})
         T.step("preview")
         prev = home() / "prev" / f"{vid}.mp4"
         make_preview(out, prev, fmt)
@@ -305,7 +330,7 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
             "captions": lines, "duration": round(meta["duration"], 2),
             "sources": [{"id": c["id"], "src_id": c.get("src_id"), "path": c.get("path"),
                          "title": c.get("title"), "credit": c.get("credit"), "url": c.get("url")} for c in clips],
-            "qa": qa, "timings": dict(T.steps),
+            "qa": qa, "timings": dict(T.steps), "layout": meta.get("layout"),
         }
         save_json(Path(str(out) + ".json"), {**entry, "render": {k: meta[k] for k in ("song_start", "tempo", "shots", "segments")}})
         if qa["pass"]:
