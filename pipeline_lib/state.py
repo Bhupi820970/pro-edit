@@ -22,22 +22,49 @@ class State:
     def save(self):
         save_json(self.path, self.d)
 
-    # -------- caption patterns: never reuse one inside the cool-down window (2-3 days)
+    # -------- caption patterns: strict no-repeat rotation through ALL 15 real patterns (caption_patterns.py)
+    # Dec 4 (BiBi, ported from riyio-edits eec72d8): every video gets a pattern not used since the last full cycle;
+    # only after all 15 were used does a new cycle start, and never with the pattern used last (never twice in a
+    # row). The cycle is kept in state.json ("pattern_cycle", saved to branch pipeline-state after every run).
+    def pattern_cycle(self, platform: str) -> list[str]:
+        cyc = (self.d.get("pattern_cycle") or {}).get(platform)
+        if isinstance(cyc, list):
+            return list(dict.fromkeys(x for x in cyc if x in CP.ROTATION))
+        # first run with the rotation: rebuild the running cycle from the old history (newest first, until a repeat)
+        out = []
+        for p in reversed([p for p in self.d["patterns"] if p.get("platform") in (platform, None)]):
+            if p.get("id") not in CP.ROTATION:
+                continue
+            if p["id"] in out:
+                break
+            out.append(p["id"])
+        return [] if len(out) >= len(CP.ROTATION) else list(reversed(out))   # a full cycle: start a new one
+
+    def last_pattern(self, platform: str) -> str | None:
+        for p in reversed(self.d["patterns"]):
+            if p.get("platform") in (platform, None) and p.get("id") in CP.ROTATION:
+                return p["id"]
+        return None
+
     def pick_pattern(self, platform: str, cooldown_days: float = 2.5) -> str:
-        cutoff = (now_local() - dt.timedelta(days=cooldown_days)).isoformat()
-        recent = [p for p in self.d["patterns"] if p["at"] >= cutoff]
-        used = {p["id"] for p in recent}
-        free = [pid for pid in CP.ROTATION if pid not in used]
-        if not free:  # more videos than patterns inside the window: take the least recently used
-            last = {}
-            for p in self.d["patterns"]:
-                last[p["id"]] = p["at"]
-            free = sorted(CP.ROTATION, key=lambda pid: last.get(pid, ""))[:3]
-        return random.choice(free[:4]) if len(free) > 4 else free[0]
+        """cooldown_days is kept for callers; the full-cycle rotation is stricter than any cool-down."""
+        cyc = self.pattern_cycle(platform)
+        free = [pid for pid in CP.ROTATION if pid not in cyc]
+        if not free:
+            free = list(CP.ROTATION)
+        last = self.last_pattern(platform)
+        if len(free) > 1 and last in free:
+            free.remove(last)
+        return random.choice(free)
 
     def use_pattern(self, pid: str, video_id: str, platform: str):
         self.d["patterns"].append({"id": pid, "at": now_local().isoformat(), "video": video_id, "platform": platform})
         self.d["patterns"] = self.d["patterns"][-400:]
+        if pid in CP.ROTATION:
+            cyc = self.pattern_cycle(platform)
+            if pid in cyc or len(cyc) >= len(CP.ROTATION):
+                cyc = []            # the cycle is complete: this pattern opens the next one
+            self.d.setdefault("pattern_cycle", {})[platform] = cyc + [pid]
 
     # -------- songs
     def recent_songs(self, days: int = 10) -> list[str]:

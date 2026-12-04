@@ -683,6 +683,9 @@ def build_captions_pattern(segs: list[Seg], W: int, H: int, fpath: str, base_vid
         img, x, y, ov, zone = place_beside(items, pat, n, fset, main, W, H, fpath, alt)
         if not main:
             alt += 1
+        if ov > 0:   # every spot (even shrunk) touches a face: skip this chunk - a caption never sits on a face
+            log(f"caption skipped (no face-free spot): {' '.join(i[0] for i in items)}")
+            continue
         events.append({"f0": f0, "f1": f1, "img": img, "x": x, "y": y, "pop": True, "anim": "pop",
                        "zone": zone, "overlap_px": ov, "text": " ".join(i[0] for i in items)})
     return events
@@ -772,11 +775,34 @@ def build_captions_classic(segs: list[Seg], W: int, H: int, fpath: str, base_vid
                     got = _clear_spot(img, fl, W, H, bar + 8, H - bar - 8, margin, (x, y))
                     if got:
                         img, x, y, ov = got
+                if ov:   # no face-free spot even shrunk: skip it - a caption never sits on a face
+                    log(f"caption skipped (no face-free spot): {' '.join(i[0] for i in items)}")
+                    continue
             events.append({"f0": f0, "f1": f1, "img": img, "x": x, "y": y, "pop": True, "anim": "pop",
                            "zone": "beside" if face else side, "overlap_px": ov,
                            "text": " ".join(i[0] for i in items)})
     cap.release()
     return events
+
+
+def dialogue_speech(segs: list[Seg]) -> list[dict]:
+    """Per dialogue scene: spoken word count, longest pause between words, and the words' edit times."""
+    out = []
+    for seg in segs:
+        if seg.kind != "dialogue":
+            continue
+        dur = seg.t1 - seg.t0
+        try:
+            words = transcribe(Path(seg.src), seg.start, dur + 0.3)
+        except Exception as ex:
+            log("dialogue speech check unavailable:", repr(ex)[:120])
+            out.append({"t0": seg.t0, "t1": seg.t1, "words": None, "max_gap_s": None, "spans": []})
+            continue
+        ws = [w for w in words if w["s"] >= seg.start - 0.05 and w["e"] <= seg.start + dur + 0.05]
+        spans = [(round(seg.t0 + w["s"] - seg.start, 3), round(seg.t0 + w["e"] - seg.start, 3)) for w in ws]
+        out.append({"t0": seg.t0, "t1": seg.t1, "words": len(ws), "max_gap_s": round(max_word_gap(spans), 2),
+                    "spans": spans})
+    return out
 
 
 def build_name_pops(segs: list[Seg], W: int, H: int, fpath: str) -> list[dict]:
@@ -1001,6 +1027,11 @@ def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mod
                           for e in events if not e.get("sub")],
         "letterbox_bar": int(round((H - W * 9 / 21) / 2)),
         "segment_times": [{"kind": s.kind, "t0": s.t0, "t1": s.t1} for s in segs],
+        # Dec 4 quality checks (pipeline_lib/qa.py): the spoken words of every dialogue scene, and every sound
+        # effect added on top of the song + dialogue. This renderer adds none (hard cuts, approved look).
+        "dialogue_speech": dialogue_speech(segs),
+        "sfx_events": [],
+        "montage_source_audio": sum(1 for s in segs if s.kind == "montage" and s.sfx > 0),
     }
     Path(str(out) + ".json").write_text(json.dumps(meta, indent=1))
     shutil.rmtree(tmp, ignore_errors=True)
@@ -1182,6 +1213,38 @@ def dialogue_windows(path: Path, shots: list[Shot]) -> list[dict]:
 
 DLG_MIN_P = 0.55          # whisper word confidence: sung / foreign lyrics forced to English score lower
 DLG_MAX_GAP_RATIO = 0.6   # loudness between words vs during words: a music bed keeps the gaps loud
+# Dec 4 (BiBi, ported from riyio-edits eec72d8, the How to Train Your Dragon video): a dialogue scene must be REAL,
+# CONTINUOUS spoken lines - never single words with creature noises / music / silence between them.
+DLG_MIN_WORDS = 6         # spoken words a dialogue scene needs at least
+DLG_MIN_WORDS_LIGHT = 5   # games / GTA / sports: commentary, team radio and cutscene lines are shorter
+LIGHT_DIALOGUE_CATEGORIES = {"gta", "gaming", "sports"}
+DLG_MAX_WORD_GAP_S = 3.0  # a longer pause between two words = not one continuous exchange
+SAME_SITTING_SIM = 0.85   # colour-histogram similarity at/above which two dialogue scenes are the same sitting
+SAME_SITTING_NEAR_SIM = 0.6   # ... when both are within 20s of each other in the same source video
+
+
+def min_dialogue_words(category: str | None) -> int:
+    return DLG_MIN_WORDS_LIGHT if (category or "") in LIGHT_DIALOGUE_CATEGORIES else DLG_MIN_WORDS
+
+
+def max_word_gap(spans) -> float:
+    """Longest pause between two consecutive spoken words ((start, end) spans, seconds)."""
+    sp = sorted((float(a), float(b)) for a, b in (spans or []))
+    return max((b[0] - a[1] for a, b in zip(sp, sp[1:])), default=0.0)
+
+
+def spoken_lines_problem(win: dict) -> str:
+    """'' when the window is real continuous spoken lines, else why not (word fragments / long gaps)."""
+    need = int(win.get("min_words") or DLG_MIN_WORDS)
+    nw = win.get("nw")
+    if nw is None and win.get("spans") is not None:
+        nw = len(win["spans"])
+    if nw is not None and int(nw) < need:
+        return f"only {nw} spoken word(s) (< {need}): not a real line"
+    gap = max_word_gap(win.get("spans"))
+    if gap > DLG_MAX_WORD_GAP_S:
+        return f"{gap:.1f}s without speech between words (> {DLG_MAX_WORD_GAP_S:.0f}s): word fragments"
+    return ""
 _DLG_CACHE: dict = {}
 
 
@@ -1194,6 +1257,9 @@ def _frame_at(src: str, t: float, w: int = 640, h: int = 360) -> np.ndarray | No
 
 def speech_not_music(win: dict, audio: np.ndarray | None = None, sr: int = 16000) -> tuple[bool, str]:
     """Reject sung lyrics / songs in the source (e.g. a Spanish track forced through English whisper)."""
+    frag = spoken_lines_problem(win)
+    if frag:
+        return False, frag
     if win.get("p", 1.0) < DLG_MIN_P:
         return False, f"low word confidence {win.get('p', 0):.2f}"
     dur = max(0.1, win["e"] - win["s"])
@@ -1220,7 +1286,7 @@ def speech_not_music(win: dict, audio: np.ndarray | None = None, sr: int = 16000
 
 def is_real_dialogue(win: dict) -> bool:
     """A dialogue scene (21:9 bars + ducked music) must be speech, not a song, with a face on screen."""
-    key = (win["src"], round(win["s"], 2), round(win["e"], 2))
+    key = (win["src"], round(win["s"], 2), round(win["e"], 2), int(win.get("min_words") or DLG_MIN_WORDS))
     if key in _DLG_CACHE:
         return _DLG_CACHE[key]
     ok, why = speech_not_music(win)
@@ -1238,6 +1304,40 @@ def is_real_dialogue(win: dict) -> bool:
         log(f"not a dialogue scene ({why}): {Path(win['src']).name} {win['s']:.1f}-{win['e']:.1f}")
     _DLG_CACHE[key] = ok
     return ok
+
+
+_HIST_CACHE: dict = {}
+
+
+def color_hist(src: str, t: float) -> np.ndarray:
+    """4x4x4 RGB histogram of one small frame (zeros when the frame cannot be read)."""
+    key = (src, round(t, 2))
+    if key not in _HIST_CACHE:
+        fr = _frame_at(src, t, 64, 36)
+        if fr is None:
+            _HIST_CACHE[key] = np.zeros(64)
+        else:
+            a = fr.reshape(-1, 3) // 64
+            h = np.bincount(a[:, 0] * 16 + a[:, 1] * 4 + a[:, 2], minlength=64).astype(float)
+            _HIST_CACHE[key] = h / h.sum()
+    return _HIST_CACHE[key]
+
+
+def hist_sim(a: np.ndarray, b: np.ndarray) -> float:
+    return float(np.minimum(a, b).sum()) if a.sum() and b.sum() else 0.0
+
+
+def same_sitting(w1: dict, w2: dict, hist=None) -> bool:
+    """Two dialogue windows that are ONE sitting (same place, same people, another angle / later line): playing them
+    as two scenes splits one conversation (riyio ref1 rule, Dec 4: sitting != setting). Same source and closer than
+    20s with a similar picture (>= SAME_SITTING_NEAR_SIM), or the pictures look the same (>= SAME_SITTING_SIM).
+    Fast-cut trailers (GTA) keep two different scenes that sit close together in one video."""
+    hist = hist or color_hist
+    near = w1["src"] == w2["src"] and min(abs(w2["s"] - w1["e"]), abs(w1["s"] - w2["e"])) < 20.0
+    ts1 = (w1["s"] + 0.3, (w1["s"] + w1["e"]) / 2)
+    ts2 = (w2["s"] + 0.3, (w2["s"] + w2["e"]) / 2)
+    sims = [hist_sim(hist(w1["src"], a), hist(w2["src"], b)) for a in ts1 for b in ts2]
+    return bool(sims) and max(sims) >= (SAME_SITTING_NEAR_SIM if near else SAME_SITTING_SIM)
 
 
 def clip_signature(path: Path) -> tuple[float, np.ndarray | None]:
@@ -1274,7 +1374,8 @@ def auto_plan(song: Path, clips: Path, target: float, binfo: dict, exclude: dict
               seed: int | None = None, avoid: list | None = None,
               open_with_dialogue: bool = False,
               prefer_dialogue_from: list | None = None,
-              min_seconds: float | None = None) -> tuple[list[Seg], float]:
+              min_seconds: float | None = None,
+              min_words: int = DLG_MIN_WORDS) -> tuple[list[Seg], float]:
     """exclude: {file name: [[s, e], ...]} ranges to never use (e.g. title cards / text Gemini found).
     seed: varies shot / dialogue choice between videos (None = deterministic approved behaviour).
     avoid: [(source_id, start, end), ...] ranges used in earlier videos (long overlap is skipped).
@@ -1310,6 +1411,8 @@ def auto_plan(song: Path, clips: Path, target: float, binfo: dict, exclude: dict
         return any(not (b < x0 or a > x1) for x0, x1 in exclude.get(Path(src).name, []))
     from pipeline_lib.edit_ranges import overlaps_long, source_id
     wins = [w for w in wins if not excluded(w["src"], w["s"] - 0.3, w["e"] + 0.3)]
+    for w in wins:
+        w.setdefault("min_words", min_words)   # real continuous spoken lines only (is_real_dialogue)
     prefer = {Path(p).name for p in (prefer_dialogue_from or [])}
     # recent videos: treat used long ranges as already taken (short <1.5s overlap is ok)
     taken = list(avoid or [])
@@ -1385,6 +1488,10 @@ def auto_plan(song: Path, clips: Path, target: float, binfo: dict, exclude: dict
         if any(_text_overlap(w["text"], c["text"]) >= 0.40 for c in chosen):
             return False
         if not all(w["src"] != c["src"] or w["e"] < c["s"] - 5 or w["s"] > c["e"] + 5 for c in chosen):
+            return False
+        if any(same_sitting(c, w) for c in chosen):
+            # never split one sitting into two scenes: 1 real conversation is fine, a fake 2nd one is not
+            log(f"same sitting as dialogue 1, skipped: {Path(w['src']).name} {w['s']:.1f}-{w['e']:.1f}")
             return False
         return is_real_dialogue(w)
 

@@ -34,6 +34,7 @@ import caption_patterns as CP  # noqa: E402
 from pipeline_lib.util import home, log, run, save_json, load_json, now_local, today, Lock  # noqa: E402
 from pipeline_lib.state import State  # noqa: E402
 from pipeline_lib.qa import qa_video  # noqa: E402
+from pipeline_lib import song_quality as SQ  # noqa: E402
 
 CFG = json.loads((HERE / "config" / "pipeline.json").read_text())
 
@@ -240,7 +241,8 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         def plan(min_seconds=None):
             return V.auto_plan(song_p, cdir, CFG["duration"], binfo, exclude=exclude, seed=attempt_seed,
                                avoid=state.avoid_windows(), open_with_dialogue=(category == "sports"),
-                               prefer_dialogue_from=prefer_dlg, min_seconds=min_seconds)[0]
+                               prefer_dialogue_from=prefer_dlg, min_seconds=min_seconds,
+                               min_words=V.min_dialogue_words(category))[0]
         T.step("scan_plan")
         segs = plan()
         planned = plan_seconds(segs, binfo["period"])
@@ -282,7 +284,11 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
             T.step("wide_4k")
             V.make_4k_wide(wide, out)
         T.step("qa")
-        qa = qa_video(str(out), meta, fmt, {**CFG, "platform_res": pcfg["res"]})
+        from pipeline_lib.songs import song_flagged
+        meta = {**meta, "song_title": f'{song["title"]} - {song["artist"]}',
+                "song_meme": SQ.meme_title(song), "song_ringtone": song_flagged(state, song)}
+        qa = qa_video(str(out), meta, fmt, {**CFG, "platform_res": pcfg["res"],
+                                            "dialogue_min_words": V.min_dialogue_words(category)})
         T.step("preview")
         prev = home() / "prev" / f"{vid}.mp4"
         make_preview(out, prev, fmt)

@@ -7,6 +7,7 @@ import urllib.parse
 from pathlib import Path
 
 from .util import REPO, home, log, run
+from . import song_quality as SQ
 
 SONG_SCHEMA = {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
     "title": {"type": "STRING"}, "artist": {"type": "STRING"}, "year": {"type": "INTEGER"},
@@ -22,6 +23,9 @@ Rules:
 - ORIGINAL studio recordings only (no remixes, covers, sped-up/slowed, live, mashups, AI songs).
 - Must have an official upload (artist channel / VEVO / "Artist - Topic") on YouTube.
 - Steady, punchy beat (roughly 90-135 BPM) with an energetic section; it must fit the footage's mood.
+- Pick the BEST, most famous, most fitting track for THIS video - a real song people know from top edits. Never a
+  meme / joke beat, a "goofy" sound, a ringtone-like or notification-like beep melody, a sound effect or a toy /
+  cartoon jingle.
 - Do NOT pick any of these recently used songs: {recent}
 Return the 8 best options, best first, as JSON."""
 
@@ -277,6 +281,9 @@ Rules:
 - Steady, punchy beat (roughly 90-135 BPM) with an energetic section.
 - NO rap / hip-hop / trap / drill songs (owner rule 2 Dec). Pick big, popular tracks that already work on
   viral edits: rock and pop anthems, synthwave/80s, EDM, phonk, funk, cinematic/orchestral, Bollywood hits.
+- Pick the BEST, most famous, most fitting track for THIS video - a real song people know from top edits. Never a
+  meme / joke beat, a "goofy" sound, a ringtone-like or notification-like beep melody, a sound effect or a toy /
+  cartoon jingle.
 - Do NOT pick any of these recently used songs: {recent}
 Return the 6 best options, best first, as JSON."""
 
@@ -357,6 +364,37 @@ def is_rap(rec: dict) -> bool:
     return bool(_RAP.search(blob))
 
 
+def song_flagged(state, rec: dict) -> bool:
+    """A meme / ringtone / sound-effect title, or a song already heard as ringtone-like (remembered in state).
+    Such songs are only skipped: the file stays in the songs release and the lists are never edited."""
+    if SQ.meme_title(rec):
+        return True
+    tones = (getattr(state, "d", None) or {}).get("song_tone") or {}
+    return bool((tones.get(tag_key(str(rec.get("title") or ""), str(rec.get("artist") or ""))) or {}).get("ringtone"))
+
+
+def song_sounds_ok(state, title: str, artist: str, wav) -> bool:
+    """Listen to the track once (Dec 4, riyio run 47290970787 "last m ringtoon"): a repeating high pure beep
+    (phone ringtone / notification sound) never ships. The verdict is remembered in state.json ("song_tone",
+    saved to branch pipeline-state), so each song is measured only once."""
+    d = getattr(state, "d", None)
+    tones = d.setdefault("song_tone", {}) if isinstance(d, dict) else {}
+    key = tag_key(title, artist)
+    t = tones.get(key)
+    if not isinstance(t, dict) or "ringtone" not in t:
+        try:
+            bad, score = SQ.ringtone_like(Path(wav))
+        except Exception as ex:
+            log("song ringtone check failed (song skipped this time):", f"{title} - {artist}", repr(ex)[:120])
+            return False
+        t = {"ringtone": bool(bad), "score": score}
+        tones[key] = t
+    if t.get("ringtone"):
+        log(f"song sounds like a ringtone (score {t.get('score')}), skipped (file kept):", f"{title} - {artist}")
+        return False
+    return True
+
+
 def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: set, rng=None) -> dict:
     """ONE song per video, from the songs tagged with this video's genre, rotated by song_cooldown_days.
     Gemini may rank the genre stock or ask for a specific song not in stock; that song is then fetched from
@@ -378,7 +416,10 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
         tag = f'{o["title"]} - {o["artist"]}'
         return _norm(tag) not in recent_l and tag not in banned
 
-    fresh = [r for r in pool if usable(r) and not is_rap(r)]
+    fresh = [r for r in pool if usable(r) and not is_rap(r) and not song_flagged(state, r)]
+    skipped = sorted({f'{r.get("title")} - {r.get("artist")}' for r in pool if usable(r) and song_flagged(state, r)})
+    if skipped:
+        log("songs skipped (meme / ringtone-like, files kept):", "; ".join(skipped)[:300])
     rng.shuffle(fresh)
     # best mood / genre / bpm fit first (shuffle above keeps ties varied)
     fresh.sort(key=lambda r: -song_fit_score(r, category, cfg, moods))
@@ -419,7 +460,8 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             log("backup song brain failed:", (type(ex).__name__ + " " + str(ex))[:160])
             opts = []
     opts = [o for o in (opts or []) if isinstance(o, dict) and safe_search_term(o.get("title") or "")
-            and safe_search_term(o.get("artist") or "") and not is_rap(o)][:6]
+            and safe_search_term(o.get("artist") or "") and not is_rap(o)
+            and not song_flagged(state, o)][:6]
 
     # 1) Gemini's choice when it is in the genre stock (or any cached song Gemini names for this genre)
     for o in opts:
@@ -427,8 +469,10 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             continue
         rec = match_cached(pool, o["title"], o["artist"]) or match_cached(cached, o["title"], o["artist"])
         if rec:
+            if song_flagged(state, rec):
+                continue
             wav = as_wav(song_audio_path(sdir, rec), sdir)
-            if wav:
+            if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
                 log(f"using stock song ({picker} pick):", f'{rec["title"]} - {rec["artist"]}')
                 return _result(rec["title"], rec["artist"], o.get("why", ""), wav, rec, "gemini-stock")
     # 2) Gemini wants a song we don't have: fetch it once (best option only), use it, add it to the stock
@@ -442,14 +486,14 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             banned.add(tag)
             continue
         wav = as_wav(sdir / rec["file"], sdir)
-        if wav:
+        if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
             _remember_new_song(sdir, rec)
             log("using new song (gemini request, added to stock):", tag)
             return _result(rec["title"], rec["artist"], o.get("why", ""), wav, rec, "gemini-new")
     # 3) rotate the genre stock: random unused song tagged with this genre
     for rec in fresh:
         wav = as_wav(song_audio_path(sdir, rec), sdir)
-        if wav:
+        if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
             log("using genre stock song:", f'{rec["title"]} - {rec["artist"]}')
             return _result(rec["title"], rec["artist"], rec.get("why", ""), wav, rec, "genre-stock")
     # 4) genre-tagged catalogue / seed songs not yet downloaded
@@ -457,19 +501,19 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
     seeds += [{**x, "genres": [category]} for x in (load_songs_cfg().get("seeds") or {}).get(category, [])
               if isinstance(x, dict)]
     for o in seeds[:12]:
-        if not usable(o) or match_cached(cached, o["title"], o["artist"]):
+        if not usable(o) or match_cached(cached, o["title"], o["artist"]) or song_flagged(state, o):
             continue
         rec = download_official(o, sdir, [category], "runner-seed")
         wav = as_wav(sdir / rec["file"], sdir) if rec else None
-        if wav:
+        if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
             _remember_new_song(sdir, rec)
             return _result(rec["title"], rec["artist"], o.get("why", ""), wav, rec, "genre-seed")
         banned.add(f'{o["title"]} - {o["artist"]}')
     # 5) last resort: any unused song in the pool (logged loudly; genre stock is empty)
     for rec in cached:
-        if usable(rec):
+        if usable(rec) and not song_flagged(state, rec):
             wav = as_wav(song_audio_path(sdir, rec), sdir)
-            if wav:
+            if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
                 log(f"WARNING: {category} song stock empty; using untagged pool song")
                 return _result(rec["title"], rec["artist"], rec.get("why", ""), wav, rec, "box-pool")
     raise RuntimeError("no usable song found")

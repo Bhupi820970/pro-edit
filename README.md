@@ -87,7 +87,7 @@ vicestyle auto edit (approved look) + rotating caption pattern ─► QA ─► 
 | Sourcing: links inbox → official channels (Rockstar Games etc.) → fallback YouTube search / Gemini Google-search discovery / box-fetched clips; Gemini Files-API vetting, bad-range (title cards, text) exclusion | `pipeline_lib/sourcing.py` |
 | Song pick (original recordings, not used in the last 10 days) + official audio download | `pipeline_lib/songs.py` |
 | Title / hook / description + credit block (song, official link, footage credit, "Edit by Vice Cartel") | `pipeline_lib/meta.py` |
-| QA: duration, resolution, audio, black frames (except the ending), captions in safe area, captions clear of faces, captions only during dialogue, no name pops | `pipeline_lib/qa.py` |
+| QA: duration, resolution, audio, black frames (except the ending), captions in safe area, captions never on a face, captions only during dialogue, no name pops, dialogue scenes are real continuous spoken lines (6+ words, 5 for GTA/games/sports, no pause over 3 s), no extra booms/whooshes or SFX over speech, no meme/ringtone song, ending not ringtone-like | `pipeline_lib/qa.py` |
 | 15 caption patterns (all variations of the approved beside-speaker look) | `caption_patterns.py`, grid: `tools/pattern_grid.py` |
 | Daily plan, channels, categories, buffer size | `config/pipeline.json` |
 | Box-side downloader fallback | `box_fetch.py` |
@@ -124,7 +124,7 @@ All 15 keep the approved look (beside the speaker on the side away from the face
 never over a face, Anton + hard shadow, pop-in, big neon key words + small white fillers). They differ only in
 vertical rhythm (mid / upper / lower / stepping / wave), distance and nudge, 2- vs 3-word groups and size mix.
 Every palette has 4–5 colours incl. the approved hot pink `#FF2EC4`. P01 = the approved edit exactly.
-A pattern is not reused on the same platform within 2.5 days (`state.json`).
+Patterns rotate per platform through all 15 before any repeats, never the same twice in a row (`pattern_cycle` in `state.json`, saved to branch `pipeline-state`).
 
 ## Run
 ```bash

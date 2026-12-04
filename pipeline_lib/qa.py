@@ -43,7 +43,7 @@ def qa_video(path: str, meta: dict, fmt: str, cfg: dict) -> dict:
         x, y, w, h = c["box"]
         if x < W * 0.02 or x + w > W * 0.98 or y < bar or y + h > H - bar:
             bad.append(c["text"])
-        if c.get("overlap_px", 0) > 0.02 * w * h:
+        if c.get("overlap_px", 0) > 0:      # Dec 4: a caption NEVER sits on a face (was: up to 2% allowed)
             face.append(c["text"])
     checks["captions_safe_area"] = {"ok": not bad, "outside": bad[:5], "count": len(meta.get("caption_boxes", []))}
     checks["captions_clear_of_faces"] = {"ok": not face, "covering": face[:5]}
@@ -53,5 +53,52 @@ def qa_video(path: str, meta: dict, fmt: str, cfg: dict) -> dict:
              if not any(a - 0.05 <= c["t0"] and c["t1"] <= b + 0.05 for a, b in dl)]
     checks["captions_only_in_dialogue"] = {"ok": not stray, "stray": stray[:5]}
     checks["no_name_pops"] = {"ok": not any(s.get("name") for s in meta.get("segments", []))}
+    bad_q = quality_problems(meta, int(cfg.get("dialogue_min_words") or 6))
+    checks["real_spoken_lines_sfx_song"] = {"ok": not bad_q, "problems": bad_q[:8]}
+    try:
+        from .song_quality import ringtone_like
+        tone, score = ringtone_like(path, max(0.0, dur - 8.0), 8.0)
+    except Exception as ex:          # analysis unavailable: do not fail the video on the tool itself
+        tone, score = False, f"n/a ({type(ex).__name__})"
+    checks["ending_not_ringtone"] = {"ok": not tone, "score": score}
     return {"pass": all(c["ok"] for c in checks.values()), "checks": checks}
 
+
+
+MAX_WORD_GAP_S = 3.0
+
+
+def quality_problems(meta: dict, min_words: int = 6) -> list[str]:
+    """Dec 4 (ported from riyio-edits eec72d8, the How to Train Your Dragon video): fail a video whose dialogue
+    scene is word fragments (too few words, long pauses between them), that has extra booms / whooshes or a sound
+    effect over speech, or whose song is a meme / ringtone-like track. Pure function of the render meta."""
+    bad = []
+    speech = meta.get("dialogue_speech") or []
+    for i, d in enumerate(speech):
+        if d.get("words") is None:
+            continue
+        if int(d["words"]) < min_words:
+            bad.append(f"dialogue {i + 1} has only {d['words']} spoken word(s) (not a real line)")
+        if float(d.get("max_gap_s") or 0) > MAX_WORD_GAP_S + 0.25:
+            bad.append(f"dialogue {i + 1} has {d['max_gap_s']}s without speech between its words")
+    sfx = meta.get("sfx_events") or []
+    hits = [e for e in sfx if e.get("kind") in ("hit", "boom", "impact")]
+    whooshes = [e for e in sfx if e.get("kind") == "whoosh"]
+    others = [e for e in sfx if e not in hits and e not in whooshes]
+    if len(hits) > 1:
+        bad.append(f"{len(hits)} hit / boom SFX (only the last punch may have one)")
+    first_end = speech[0]["t1"] if speech else None
+    if len(whooshes) > 1 or any(first_end is None or abs(float(e.get("t", 0)) - first_end) > 1.0 for e in whooshes):
+        bad.append("whoosh SFX outside the change after the first conversation")
+    if others:
+        bad.append(f"extra sound effects: {[e.get('kind') for e in others][:5]}")
+    spans = [tuple(sp) for d in speech for sp in d.get("spans") or []]
+    over = [e for e in sfx if any(float(e.get("t", 0)) < b and float(e.get("t", 0)) + float(e.get("len", 0.45)) > a
+                                  for a, b in spans)]
+    if over:
+        bad.append(f"SFX over spoken words at {[round(float(e.get('t', 0)), 2) for e in over][:5]}s")
+    if int(meta.get("montage_source_audio") or 0) > 0:
+        bad.append("source sound under the montage (extra booms / noises over the song)")
+    if meta.get("song_meme") or meta.get("song_ringtone"):
+        bad.append(f"song {meta.get('song_title') or ''} is a meme / ringtone-like track".replace("  ", " "))
+    return bad
