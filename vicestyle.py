@@ -30,6 +30,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageEnhance, ImageCho
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import caption_patterns as CP  # noqa: E402
+import typo_render as TR  # noqa: E402
 
 HERE = Path(__file__).resolve().parent
 FPS = 30
@@ -311,10 +312,14 @@ def style_word(txt: str, color_i: int, H: int) -> tuple[tuple, int, int]:
 
 
 def render_block(items: list[tuple], fpath: str, align: str, outline: str = "shadow",
-                 visible: int | None = None) -> Image.Image:
-    """items: (text, rgb, size[, small]). Consecutive small words share a line; big words get their own.
+                 visible: int | None = None, pat: dict | None = None, H: int = 1350,
+                 active: int | None = None, partial: tuple | None = None) -> Image.Image:
+    """pat with a "look" = one of the 15 riyio typography styles (typo_render), else the old Anton look.
+    items: (text, rgb, size[, small]). Consecutive small words share a line; big words get their own.
     outline: shadow (approved look) | heavy | glow.  visible: draw only the first N words (reveal)."""
     items = [(it[0], it[1], it[2], it[3] if len(it) > 3 else it[1] == (255, 255, 255)) for it in items]
+    if pat is not None and pat.get("look"):
+        return TR.render_typo_block(items, pat, align, H / 1350.0, visible=visible, active=active, partial=partial)
     lines, cur, cur_small = [], [], None
     for t, c, s, small in items:
         if cur and (not small or not cur_small):
@@ -600,7 +605,7 @@ def _clear_spot(img, faces: list[tuple], W: int, H: int, top: int, bot: int, mar
 
 
 def place_beside(items: list[tuple], pat: dict, step: int, faces: list[tuple], main, W: int, H: int,
-                 fpath: str, alt: int):
+                 fpath: str, alt: int, info: dict | None = None):
     """Place one caption chunk beside the speaker (approved rule) with the pattern's rhythm/offsets.
     Returns (img, x, y, overlap_px, zone).  Never covers a face: tries mirror side and vertical shifts."""
     bar = int(round((H - W * 9 / 21) / 2))
@@ -616,7 +621,9 @@ def place_beside(items: list[tuple], pat: dict, step: int, faces: list[tuple], m
         fy = (main[1] + main[3]) / 2 * H
         side = "right" if fx < W / 2 else "left"
         for sd in (side, "left" if side == "right" else "right"):
-            img = render_block(items, fpath, "left" if sd == "right" else "right")
+            al = "left" if sd == "right" else "right"
+            img = render_block(items, fpath, al, pat=pat, H=H)
+            img.info["align"] = al
             for ddy in (dy, dy - 0.7, dy + 0.7, 0.0):
                 if sd == "right":
                     x = int(min(fx + fw * pat["gap"], W - margin - img.width))
@@ -629,17 +636,23 @@ def place_beside(items: list[tuple], pat: dict, step: int, faces: list[tuple], m
     else:
         sd = "left" if alt % 2 == 0 else "right"
         for s2 in (sd, "right" if sd == "left" else "left"):
-            img = render_block(items, fpath, "left" if s2 == "right" else "right")
+            al = "left" if s2 == "right" else "right"
+            img = render_block(items, fpath, al, pat=pat, H=H)
+            img.info["align"] = al
             x = margin if s2 == "left" else W - margin - img.width
             cands.append((img, x, int(H * pat["no_face_y"]), f"noface-{s2}"))
     best = None
     for img, x, y, zone in cands:
+        if info is not None and best is None:
+            info["align"] = img.info.get("align")
         y = max(top, min(y, bot - img.height))
         x = max(margin // 2, min(x, W - img.width - margin // 2))
         box = (x + 12, y + 12, x + img.width - 12, y + img.height - 12)
         ov = int(sum(_inter(box, pb) for pb in person_boxes(faces, W, H, tight=True)))
         if best is None or ov < best[3]:
             best = (img, x, y, ov, zone)
+            if info is not None:
+                info["align"] = img.info.get("align")
         if ov == 0:
             break
     if best and best[3] > 0:   # all candidates touch a face -> search a clear spot (QA never fails on faces)
@@ -651,6 +664,8 @@ def place_beside(items: list[tuple], pat: dict, step: int, faces: list[tuple], m
 
 
 def style_items(ch: list[dict], pat: dict, H: int, color_i: int):
+    if pat.get("look"):          # riyio typography style: own case, sizes, colours (typo_render)
+        return TR.style_items(ch, pat, H, color_i, clean_word, FILLER)
     items = []
     for w in ch:
         t = clean_word(w["raw"])
@@ -683,15 +698,67 @@ def build_captions_pattern(segs: list[Seg], W: int, H: int, fpath: str, base_vid
         mid_faces = faces_at.get((f0 + f1) // 2, [])
         main = max(mid_faces, key=lambda b: (b[2] - b[0]) * (b[3] - b[1])) if mid_faces else None
         items, color_i = style_items(ch, pat, H, color_i)
-        img, x, y, ov, zone = place_beside(items, pat, n, fset, main, W, H, fpath, alt)
+        info = {}
+        img, x, y, ov, zone = place_beside(items, pat, n, fset, main, W, H, fpath, alt, info)
         if not main:
             alt += 1
         if ov > 0:   # every spot (even shrunk) touches a face: skip this chunk - a caption never sits on a face
             log(f"caption skipped (no face-free spot): {' '.join(i[0] for i in items)}")
             continue
-        events.append({"f0": f0, "f1": f1, "img": img, "x": x, "y": y, "pop": True, "anim": "pop",
-                       "zone": zone, "overlap_px": ov, "text": " ".join(i[0] for i in items)})
+        ev = {"f0": f0, "f1": f1, "img": img, "x": x, "y": y, "pop": True, "anim": "pop",
+              "zone": zone, "overlap_px": ov, "text": " ".join(i[0] for i in items)}
+        if pat.get("look"):
+            events += reveal_events(ev, ch, items, pat, H, fpath, info.get("align") or "left")
+        else:
+            events.append(ev)
     return events
+
+
+def reveal_steps(ch: list[dict], items: list[tuple], look: str, f0: int, f1: int) -> list[tuple]:
+    """riyio word-level reveal (lip sync): (frame_from, frame_to, visible, active, partial) steps for one chunk.
+    Every look reveals word by word as it is said; karaoke shows the whole line dim and lights the spoken word;
+    typewriter also types the spoken word letter by letter with a block cursor."""
+    n = len(items)
+    starts = [max(f0, int(round((w["s"] - 0.04) * FPS))) for w in ch[:n]] or [f0]
+    starts[0] = f0
+    starts = [min(max(s, f0), f1 - 1) for s in starts]
+    steps = []
+    for k in range(n):
+        a = starts[k]
+        b = starts[k + 1] if k + 1 < n else f1
+        if b <= a:
+            continue
+        if look == "typewriter":
+            s, e = ch[k]["s"], ch[k]["e"]
+            L = len(items[k][0])
+            prev = None
+            for fi in range(a, b):
+                t = fi / FPS
+                kk = math.ceil(L * min(1, max(0.15, (t - s) / max(0.12, e - s))))
+                if prev and prev[4] == (k, kk):
+                    prev[1] = fi + 1
+                    continue
+                prev = [fi, fi + 1, k + 1, k, (k, kk)]
+                steps.append(prev)
+        else:
+            steps.append([a, b, k + 1, k, None])
+    return [tuple(s) for s in steps]
+
+
+def reveal_events(ev: dict, ch: list[dict], items: list[tuple], pat: dict, H: int, fpath: str, align: str) -> list[dict]:
+    """Split one placed caption into its reveal steps; every step is the same size at the same spot (the placed
+    block, which never touches a face), so only the words change. The first step pops in, the rest are static."""
+    out = []
+    for j, (a, b, vis, act, part) in enumerate(reveal_steps(ch, items, pat["look"], ev["f0"], ev["f1"])):
+        full = vis >= len(items) and (part is None or part[1] >= len(items[part[0]][0])) and pat["look"] != "karaoke"
+        img = ev["img"] if full else render_block(items, fpath, align, pat=pat, H=H, visible=vis, active=act, partial=part)
+        if img.size != ev["img"].size:
+            img = img.resize(ev["img"].size, Image.LANCZOS)
+        e2 = {**ev, "f0": a, "f1": b, "img": img}
+        if j:
+            e2.update(pop=False, anim="none", sub=True, reveal=True)
+        out.append(e2)
+    return out or [ev]
 
 
 def build_captions_classic(segs: list[Seg], W: int, H: int, fpath: str, base_video: Path) -> list[dict]:

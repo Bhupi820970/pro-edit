@@ -28,7 +28,9 @@ def test_layout_budget_never_clips_speech():
 def test_stark_pattern_is_separate_from_gta_patterns():
     import caption_patterns as CP
     assert F.STARK_PATTERN["id"] not in [p["id"] for p in CP.PATTERNS]
-    assert CP.get("P01")["classic"] is True        # approved GTA default untouched
+    # Dec 4 (BiBi t617u/t622u): P01 is now riyio's "Heavy outline" typography style, not the old Anton classic;
+    # the Stark pattern keeps its own look and is never part of the GTA rotation
+    assert CP.get("P01")["look"] == "outline" and "look" not in F.STARK_PATTERN
 
 
 def test_seg_filter_full_frame_no_letterbox():

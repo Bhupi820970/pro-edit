@@ -141,5 +141,48 @@ class Dialogue(unittest.TestCase):
         self.assertTrue(0.25 <= d <= 0.30)
 
 
+class RingtoneWithoutFfmpeg(unittest.TestCase):
+    """GitHub CI has no ffmpeg (run 47308117330). A real ringtone .wav must still be skipped there, and a missing
+    decoder must not make every song 'unusable'."""
+
+    class St:
+        def __init__(self):
+            self.d = {}
+
+    def _wav(self, path, beep: bool):
+        import math, struct, wave
+        sr = 22050
+        with wave.open(str(path), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr)
+            fr = []
+            for i in range(sr * 7):
+                t = i / sr
+                v = 0.5 * math.sin(2 * math.pi * 5300 * t) if (beep and (t % 0.5) < 0.3) else \
+                    0.3 * math.sin(2 * math.pi * 220 * t) + 0.2 * math.sin(2 * math.pi * 330 * t)
+                fr.append(struct.pack("<h", int(v * 30000)))
+            w.writeframes(b"".join(fr))
+
+    def _no_ffmpeg(self, *a, **k):
+        raise FileNotFoundError("ffmpeg")
+
+    def test_real_ringtone_wav_is_skipped_even_without_ffmpeg(self):
+        with tempfile.TemporaryDirectory() as td, patch("subprocess.run", self._no_ffmpeg):
+            ring, song = Path(td) / "ring.wav", Path(td) / "song.wav"
+            self._wav(ring, True)
+            self._wav(song, False)
+            st = self.St()
+            self.assertFalse(S.song_sounds_ok(st, "Beep", "X", ring))
+            self.assertTrue(S.song_sounds_ok(st, "Song", "Y", song))
+            self.assertTrue(st.d["song_tone"][S.tag_key("Beep", "X")]["ringtone"])
+
+    def test_missing_decoder_is_not_a_verdict(self):
+        with tempfile.TemporaryDirectory() as td, patch("subprocess.run", self._no_ffmpeg):
+            f = Path(td) / "x.m4a"
+            f.write_bytes(b"0" * 2000)
+            st = self.St()
+            self.assertTrue(S.song_sounds_ok(st, "Some", "One", f))
+            self.assertNotIn(S.tag_key("Some", "One"), st.d.get("song_tone", {}))   # nothing remembered
+
+
 if __name__ == "__main__":
     unittest.main()

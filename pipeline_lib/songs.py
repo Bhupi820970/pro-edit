@@ -384,6 +384,13 @@ def song_sounds_ok(state, title: str, artist: str, wav) -> bool:
     if not isinstance(t, dict) or "ringtone" not in t:
         try:
             bad, score = SQ.ringtone_like(Path(wav))
+        except FileNotFoundError as ex:
+            # the decoder (ffmpeg) is missing on THIS machine (e.g. GitHub CI): the audio can not be measured here.
+            # Not a verdict on the song: nothing is remembered, the song is not blamed, and the finished video's QA
+            # (qa.py, runs where ffmpeg exists) still listens for a ringtone. Real .wav stock is measured without
+            # ffmpeg (song_quality._load_wav), so a real ringtone .wav is still skipped even here.
+            log("song ringtone check could not run here (no decoder), not blamed:", f"{title} - {artist}", repr(ex)[:120])
+            return True
         except Exception as ex:
             log("song ringtone check failed (song skipped this time):", f"{title} - {artist}", repr(ex)[:120])
             return False

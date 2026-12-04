@@ -2,7 +2,7 @@
 
 Every pattern keeps the approved caption look: words BESIDE the speaker on the side away from
 their face, alternating left/right when there is no face, never covering a face (mirrored /
-nudged if they would), Anton font, hard black drop-shadow + outline, the same 80%->100% pop-in,
+nudged if they would), the same 80%->100% pop-in,
 key words big + filler words small and white, every key word a different colour.
 
 Only the placement rhythm, offsets, word grouping and size mix change between patterns:
@@ -13,8 +13,8 @@ Only the placement rhythm, offsets, word grouping and size mix change between pa
   words  : max words per caption chunk (approved = 3)
   key/key_long/filler : text heights as a fraction of frame height (approved .098/.082/.052)
   no_face_y : vertical position (fraction of height) when nobody's face is visible
-Every palette has 4-5 colours and includes the approved hot pink (255, 46, 196).
-P01 is the approved edit exactly and is also the renderer default.
+Dec 4: each pattern also carries its own riyio typography style (TYPO below: own font + letter treatment);
+the key-word colours come from that style. R00 (riyio serif glow) is never defined or picked here.
 """
 from __future__ import annotations
 
@@ -41,13 +41,37 @@ _P = [
     ("P14", "Upper + nudge, bold keys", [-0.5], 0.8, 0.03, 3, (.106, .088, .050), [PINK, PURPLE, GOLD, CYAN, CORAL], .24),
     ("P15", "Lower far, 2 words", [0.6], 1.15, 0.0, 2, (.100, .084, .050), [TEAL, PINK, YELLOW, ORANGE], .42),
 ]
+# 15 REAL typography styles, copied exactly from riyio-edits 0d8ba75 (BiBi Dec 4 t612u/t614u/t617u: "colour badl rha
+# hai style nhi"). Every id has its own OFL font (assets/fonts) AND its own letter treatment, drawn by
+# vicestyle.render_typo_block. Placement rhythm / offsets / word count still come from _P above (beside the speaker,
+# never on a face). case: how the words are written; ls: letter spacing (em); kmul/fmul: key/filler size multipliers.
+TYPO = {
+    "P01": {"keys": [(250, 204, 21)], "name": "Heavy outline", "font": "archivo", "look": "outline", "case": "upper", "ls": 0.0},
+    "P02": {"keys": [(255, 255, 255), (232, 196, 104)], "name": "Tall condensed", "font": "bebas", "look": "condensed", "case": "upper", "ls": 0.06, "kmul": 1.2, "fmul": 1.15},
+    "P03": {"keys": [(236, 72, 153)], "name": "Rounded bubble", "font": "fredoka", "look": "rounded", "case": "lower", "ls": 0.0},
+    "P04": {"keys": [(250, 204, 21)], "name": "Handwritten brush", "font": "caveat", "look": "hand", "case": "title", "ls": 0.0, "kmul": 1.15, "fmul": 1.15},
+    "P05": {"keys": [(245, 236, 215)], "name": "Typewriter", "font": "courier", "look": "typewriter", "case": "lower", "ls": 0.0, "kmul": 0.8, "fmul": 0.95},
+    "P06": {"keys": [(239, 68, 68)], "name": "Word pills", "font": "montserrat", "look": "pill", "case": "upper", "ls": 0.0, "kmul": 0.78, "fmul": 0.95},
+    "P07": {"keys": [(52, 211, 153)], "name": "Karaoke", "font": "poppins", "look": "karaoke", "case": "upper", "ls": 0.0, "kmul": 0.85},
+    "P08": {"keys": [(255, 255, 255)], "name": "Italic dramatic", "font": "barlow", "look": "italic", "case": "upper", "ls": 0.02, "kmul": 1.1},
+    "P09": {"keys": [(147, 197, 253)], "name": "Thin modern", "font": "raleway", "look": "thin", "case": "lower", "ls": 0.16, "kmul": 0.8, "fmul": 0.95},
+    "P10": {"keys": [(244, 63, 94)], "name": "Stacked punch", "font": "oswald", "look": "stack", "case": "upper", "ls": 0.0, "kmul": 1.35, "fmul": 0.75},
+    "P11": {"keys": [(250, 204, 21)], "name": "Highlighter", "font": "rubik", "look": "marker", "case": "title", "ls": 0.0, "kmul": 0.85},
+    "P12": {"keys": [(239, 68, 68)], "name": "Rough stamp", "font": "rubikdirt", "look": "stamp", "case": "upper", "ls": 0.04, "kmul": 0.85},
+    "P13": {"keys": [(220, 38, 38)], "name": "Comic", "font": "bangers", "look": "comic", "case": "upper", "ls": 0.04, "kmul": 1.1},
+    "P14": {"keys": [(34, 211, 238)], "name": "Neon tube", "font": "tiltneon", "look": "neon", "case": "lower", "ls": 0.02, "kmul": 0.95},
+    "P15": {"keys": [(250, 204, 21)], "name": "Subtitle bar", "font": "inter", "look": "bar", "case": "sentence", "ls": 0.0, "kmul": 0.62, "fmul": 0.85},
+}
+LOOKS = sorted({t["look"] for t in TYPO.values()})
+# classic = the old Anton+shadow renderer; no rotating style uses it any more (fanedit_stark keeps its own pattern)
 PATTERNS = [{"id": i, "name": n, "y": y, "gap": g, "nudge": nu, "words": w, "key": k[0], "key_long": k[1],
-             "filler": k[2], "keys": pal, "no_face_y": nf, "classic": i == "P01"}
+             "filler": k[2], "keys": pal, "no_face_y": nf, "classic": False, **TYPO[i]}
             for i, n, y, g, nu, w, k, pal, nf in _P]
 ROTATION = [p["id"] for p in PATTERNS]
 BY_ID = {p["id"]: p for p in PATTERNS}
 BY_ID["P00"] = BY_ID["original_gta"] = BY_ID["P01"]
-assert all(PINK in p["keys"] and 4 <= len(p["keys"]) <= 5 for p in PATTERNS)
+assert len({p["font"] for p in PATTERNS}) == 15 and len({p["look"] for p in PATTERNS}) == 15   # 15 real styles
+assert "R00" not in ROTATION
 
 
 def get(pid: str | None) -> dict:

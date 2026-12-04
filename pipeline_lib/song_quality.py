@@ -35,8 +35,36 @@ def meme_title(entry: dict | None) -> bool:
         "memes india" in str(e.get("artist") or "").lower()
 
 
+def _load_wav(path: Path, sr: int, start: float, dur: float | None):
+    """Plain PCM .wav (how the song stock is stored) decoded with the stdlib, so the ringtone check works even on a
+    machine without ffmpeg (GitHub CI). Returns None when the file is not a readable PCM wav."""
+    import wave
+    import numpy as np
+    try:
+        with wave.open(str(path), "rb") as w:
+            ch, sw, fr, n = w.getnchannels(), w.getsampwidth(), w.getframerate(), w.getnframes()
+            if sw not in (1, 2, 4) or fr <= 0:
+                return None
+            w.setpos(min(n, int(start * fr)))
+            raw = w.readframes(n if dur is None else int(dur * fr))
+    except Exception:
+        return None
+    dt = {1: np.uint8, 2: np.int16, 4: np.int32}[sw]
+    x = np.frombuffer(raw, dt).astype(np.float32)
+    x = (x - 128.0) / 128.0 if sw == 1 else x / float(2 ** (8 * sw - 1))
+    if ch > 1:
+        x = x[: len(x) // ch * ch].reshape(-1, ch).mean(axis=1)
+    if fr != sr and len(x):
+        idx = np.arange(0, len(x), fr / sr)
+        x = np.interp(idx, np.arange(len(x)), x).astype(np.float32)
+    return x, sr
+
+
 def _load(path: Path, sr: int = 22050, start: float = 0.0, dur: float | None = None):
     import numpy as np
+    got = _load_wav(Path(path), sr, start, dur) if str(path).lower().endswith(".wav") else None
+    if got is not None:
+        return got
     cmd = ["ffmpeg", "-v", "error", "-ss", f"{start:.3f}"] + (["-t", f"{dur:.3f}"] if dur else []) + \
           ["-i", str(path), "-ac", "1", "-ar", str(sr), "-f", "s16le", "-"]
     raw = subprocess.run(cmd, capture_output=True, timeout=300).stdout
