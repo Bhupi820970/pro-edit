@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:57:51.474160+05:30",
+ "updated": "2026-12-04T13:01:37.260327+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/20 ready)",
@@ -1805,12 +1805,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-03T20:01:08.421441+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-03T20:02:49.850168+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -1893,6 +1887,12 @@
    "platform": "youtube",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T13:00:03.057187+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: no clips of a single title for series"
   }
  ],
  "pattern_history": [
@@ -2017,22 +2017,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-series-20261204-123746"
-  ],
-  "last_video": {
-   "id": "yo-series-20261204-123746",
-   "category": "series",
-   "title": "RRR | Bheem's Wrath vs Tiger",
-   "at": "2026-12-04T12:57:51.097903+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-04T12:14:21.099436+05:30",
-  "age_hours": 0.7,
+  "age_hours": 0.8,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -2050,62 +2037,5 @@
   },
   "errors": [],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-04T12:58:00.326230+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-celebrity-20261203-200617",
-     "in-comedy-20261203-225623",
-     "in-gaming-20261204-014735",
-     "in-marvel-20261203-105047",
-     "in-movie-20261202-235851",
-     "in-music-20261203-155146",
-     "in-romance-20261203-053619",
-     "in-series-20261202-234335",
-     "in-series-20261203-153558"
-    ],
-    "posted_total": 27
-   },
-   "youtube": {
-    "in_stock": 26,
-    "posted_still_in_stock": 0,
-    "unposted": 26,
-    "unposted_ids": [
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261202-191308",
-     "yo-comedy-20261203-225623",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-gaming-20261202-180211",
-     "yo-gaming-20261202-234058",
-     "yo-gaming-20261204-014735",
-     "yo-gta-20261203-054655",
-     "yo-marvel-20261202-192822",
-     "yo-marvel-20261203-104745",
-     "yo-marvel-20261203-105047",
-     "yo-movie-20261202-180154",
-     "yo-movie-20261202-182309",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-movie-20261202-235851",
-     "yo-music-20261203-155146",
-     "yo-romance-20261203-053619",
-     "yo-series-20261202-215239",
-     "yo-series-20261202-234335",
-     "yo-series-20261203-125014",
-     "yo-series-20261203-130812",
-     "yo-series-20261203-153558",
-     "yo-series-20261203-200251",
-     "yo-series-20261204-123746"
-    ],
-    "posted_total": 33
-   }
-  }
  }
 }
