@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:53:20.372396+05:30",
+ "updated": "2026-12-04T23:12:38.198024+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
@@ -8,7 +8,7 @@
    "ready": 17,
    "target": 20,
    "warning": false,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     5,
     6
@@ -19,7 +19,7 @@
    "ready": 11,
    "target": 20,
    "warning": false,
-   "produced_today": 6,
+   "produced_today": 7,
    "per_day": [
     6,
     7
@@ -28,162 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-comedy-20261202-191308",
-   "platform": "youtube",
-   "category": "comedy",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-02T19:27:16.773640+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-comedy-20261202-191308.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-comedy-20261202-191308.mp4",
-   "preview_mb": 21.7,
-   "size_mb": 92.7,
-   "title": "Nate Bargatze on Being the Class Clown Runner-Up",
-   "hook": "SECOND PLACE IS A JOKE",
-   "description": "Bro really peaked at silver medal status. Were you ever the class clown or just the quiet kid in the back? 👇\n\n🎵 Song: \"Can't Stop the Feeling!\" – Justin Timberlake (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=ru0K8uYEZWw\n🎧 Spotify: https://open.spotify.com/search/Justin%20Timberlake%20Can%27t%20Stop%20the%20Feeling%21\n🎬 Footage: The Tonight Show Starring Jimmy Fallon – \"Nate Bargatze Was His School's Class Clown Runner-Up, Calls Himself a Thanksgiving \"Ham Guy\"\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#vicecartel #natebargatze #jimmyfallon #tonightshow #standupcomedy #comedians #funny #classclown #comedyclips #lol #humor #lateight #justintimberlake #cantstopthefeeling #viralcomedy #standuphub #comedyvideo #Comedy #Funny #SNL #TonightShow",
-   "hashtags": [
-    "vicecartel",
-    "natebargatze",
-    "jimmyfallon",
-    "tonightshow",
-    "standupcomedy",
-    "comedians",
-    "funny",
-    "classclown",
-    "comedyclips",
-    "lol",
-    "humor",
-    "lateight",
-    "justintimberlake",
-    "cantstopthefeeling",
-    "viralcomedy",
-    "standuphub",
-    "comedyvideo",
-    "Comedy",
-    "Funny",
-    "SNL",
-    "TonightShow"
-   ],
-   "song": {
-    "title": "Can't Stop the Feeling!",
-    "artist": "Justin Timberlake",
-    "url": "https://www.youtube.com/watch?v=ru0K8uYEZWw",
-    "official_channel": "Justin Timberlake",
-    "spotify_search": "https://open.spotify.com/search/Justin%20Timberlake%20Can%27t%20Stop%20the%20Feeling%21"
-   },
-   "song_credit": "\"Can't Stop the Feeling!\" – Justin Timberlake",
-   "pattern": {
-    "id": "P10",
-    "name": "Big keys, tiny fillers"
-   },
-   "captions": [
-    "I MEAN",
-    "IT'S IN A",
-    "WAY THAT YOU",
-    "KNOW THAT THEY",
-    "ARE GOOD",
-    "SO IT'S LIKE",
-    "WHEN IT DOESN'T",
-    "GO GOOD",
-    "IT'S LIKE YOU",
-    "GET TO SEE",
-    "THEM BE DIFFERENT",
-    "AND HAVE TO",
-    "GET OUT OF",
-    "THIS SITUATION",
-    "SO THEN YOU",
-    "YOU WERE NICE",
-    "TO HAVE TO",
-    "SEND ME A",
-    "LINK SO I",
-    "COULD WATCH IT",
-    "AT HOME",
-    "SO I WATCHED",
-    "IT",
-    "IT WAS A",
-    "LINK FOR 24",
-    "HOURS",
-    "I WATCHED IT",
-    "WITH"
-   ],
-   "duration": 38.83,
-   "sources": [
-    {
-     "id": "GZ3Q27Yp9UE_c00",
-     "src_id": "GZ3Q27Yp9UE",
-     "path": "/mnt/ph/instagram/sources/chunks/GZ3Q27Yp9UE_c00.mkv",
-     "title": "Nate Bargatze Was His School's Class Clown Runner-Up, Calls Himself a Thanksgiving \"Ham Guy\"",
-     "credit": "The Tonight Show Starring Jimmy Fallon",
-     "url": "https://www.youtube.com/watch?v=GZ3Q27Yp9UE"
-    },
-    {
-     "id": "GZ3Q27Yp9UE_c01",
-     "src_id": "GZ3Q27Yp9UE",
-     "path": "/mnt/ph/instagram/sources/chunks/GZ3Q27Yp9UE_c01.mkv",
-     "title": "Nate Bargatze Was His School's Class Clown Runner-Up, Calls Himself a Thanksgiving \"Ham Guy\"",
-     "credit": "The Tonight Show Starring Jimmy Fallon",
-     "url": "https://www.youtube.com/watch?v=GZ3Q27Yp9UE"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.83
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -14.7
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 28
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 116.3,
-    "song": 86.5,
-    "beats": 8.0,
-    "scan_plan": 146.8,
-    "render": 333.7,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 113.8,
-    "qa": 8.1,
-    "preview": 34.4
-   },
-   "twin_of": "in-comedy-20261202-191308",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261202-191308.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261202-191308.preview.mp4"
-  },
   {
    "id": "yo-marvel-20261202-192822",
    "platform": "youtube",
@@ -903,144 +747,6 @@
    "twin_of": "in-romance-20261203-053619",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261203-053619.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261203-053619.preview.mp4"
-  },
-  {
-   "id": "in-marvel-20261203-105047",
-   "platform": "instagram",
-   "category": "marvel",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-03T11:10:46.738171+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-marvel-20261203-105047.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-marvel-20261203-105047.mp4",
-   "preview_mb": 22.0,
-   "size_mb": 107.8,
-   "title": "Spider-Man vs Scorpion - Brand New Day Rooftop Scene",
-   "hook": "HE CHOSE VIOLENCE TODAY",
-   "description": "Nobody walks away from this rooftop clean. What would you do if you were in Peter's shoes?\n\n🎵 Song: \"Heroes\" – David Bowie (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=44FId4BpMx0\n🎧 Spotify: https://open.spotify.com/search/David%20Bowie%20Heroes\n🎬 Footage: Spider-Man – \"SPIDER-MAN: BRAND NEW DAY - Rooftop Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#spiderman #marvel #mcu #spidermanedit #brandnewday #peterparker #scorpion #marvelcinematicuniverse #comicbooks #spidermanfans #marvelstudios #davidbowie #heroes #edit #aftereffects #videostar #vicecartel #Marvel #MarvelEdit #MCU #Avengers",
-   "hashtags": [
-    "spiderman",
-    "marvel",
-    "mcu",
-    "spidermanedit",
-    "brandnewday",
-    "peterparker",
-    "scorpion",
-    "marvelcinematicuniverse",
-    "comicbooks",
-    "spidermanfans",
-    "marvelstudios",
-    "davidbowie",
-    "heroes",
-    "edit",
-    "aftereffects",
-    "videostar",
-    "vicecartel",
-    "Marvel",
-    "MarvelEdit",
-    "MCU",
-    "Avengers"
-   ],
-   "song": {
-    "title": "Heroes",
-    "artist": "David Bowie",
-    "url": "https://www.youtube.com/watch?v=44FId4BpMx0",
-    "official_channel": "David Bowie",
-    "spotify_search": "https://open.spotify.com/search/David%20Bowie%20Heroes"
-   },
-   "song_credit": "\"Heroes\" – David Bowie",
-   "pattern": {
-    "id": "P14",
-    "name": "Upper + nudge, bold keys"
-   },
-   "captions": [
-    "PROLONGED",
-    "ISOLATION OR",
-    "EMOTIONAL TRAUMA",
-    "COULD BE CONTRIBUTING",
-    "TO THIS SUDDEN",
-    "CHANGE",
-    "HAVE YOU",
-    "EXPERIENCED ANY",
-    "RECENT TRAUMATIC",
-    "EVENTS?",
-    "CENTER IN MANHATTAN",
-    "SUSPECT FACIAL",
-    "MATCH WITH",
-    "SCORPION",
-    "OKAY",
-    "I'M ON MY",
-    "WAY",
-    "COME ON",
-    "THREE"
-   ],
-   "duration": 38.6,
-   "sources": [
-    {
-     "id": "e6GLZpt92Wk",
-     "src_id": "e6GLZpt92Wk",
-     "path": "/mnt/ph/instagram/sources/e6GLZpt92Wk.mkv",
-     "title": "SPIDER-MAN: BRAND NEW DAY - Rooftop Official Clip",
-     "credit": "Spider-Man",
-     "url": "https://www.youtube.com/watch?v=e6GLZpt92Wk"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.6
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -14.8
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 19
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 136.8,
-    "song": 123.2,
-    "beats": 10.5,
-    "scan_plan": 98.6,
-    "render": 517.0,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 232.7,
-    "qa": 12.8,
-    "preview": 66.0
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261203-105047.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261203-105047.preview.mp4"
   },
   {
    "id": "yo-marvel-20261203-105047",
@@ -4028,40 +3734,267 @@
    "twin_of": "in-gaming-20261204-203333",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261204-203333.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261204-203333.preview.mp4"
+  },
+  {
+   "id": "in-series-20261204-225233",
+   "platform": "instagram",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-04T23:10:51.754234+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-series-20261204-225233.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-series-20261204-225233.mp4",
+   "preview_mb": 21.7,
+   "size_mb": 120.7,
+   "title": "Stranger Things 5 | Vice Cartel",
+   "hook": "THE END IS HERE",
+   "description": "The nightmare is finally taking over. Are you ready for Hawkins to fall?\n\n🎵 Song: \"Sweet Dreams (Are Made of This)\" – Eurythmics (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Eurythmics%20Sweet%20Dreams%20%28Are%20Made%20of%20This%29\n🎬 Footage: Stranger Things – \"Stranger Things 5 | Sorcerer (official clip) | Netflix\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#strangerthings #strangerthings5 #vicecartel #netflix #seriesedit #eleven #vecna #upsidedown #edits #ae9 #aftereffects #trending #viral #scifi #horrorseries #netflixoriginal #hawkins #SeriesEdit #TVEdit #WebSeries #OfficialClip",
+   "hashtags": [
+    "strangerthings",
+    "strangerthings5",
+    "vicecartel",
+    "netflix",
+    "seriesedit",
+    "eleven",
+    "vecna",
+    "upsidedown",
+    "edits",
+    "ae9",
+    "aftereffects",
+    "trending",
+    "viral",
+    "scifi",
+    "horrorseries",
+    "netflixoriginal",
+    "hawkins",
+    "SeriesEdit",
+    "TVEdit",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/Eurythmics%20Sweet%20Dreams%20%28Are%20Made%20of%20This%29"
+   },
+   "song_credit": "\"Sweet Dreams (Are Made of This)\" – Eurythmics",
+   "pattern": {
+    "id": "P06",
+    "name": "Word pills"
+   },
+   "captions": [],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "hAhDBHNwJYQ",
+     "src_id": "hAhDBHNwJYQ",
+     "path": "/mnt/ph/instagram/sources/hAhDBHNwJYQ.mkv",
+     "title": "Stranger Things 5 | Sorcerer (official clip) | Netflix",
+     "credit": "Stranger Things",
+     "url": "https://www.youtube.com/watch?v=hAhDBHNwJYQ"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 109.1,
+    "song": 39.2,
+    "beats": 0.4,
+    "scan_plan": 60.4,
+    "more_clips": 63.7,
+    "render": 578.9,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 186.1,
+    "qa": 9.1,
+    "preview": 50.1
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261204-225233.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261204-225233.preview.mp4"
+  },
+  {
+   "id": "yo-series-20261204-225233",
+   "platform": "youtube",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-04T23:10:51.754234+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-series-20261204-225233.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-series-20261204-225233.mp4",
+   "preview_mb": 21.7,
+   "size_mb": 120.7,
+   "title": "Stranger Things 5 | Vice Cartel",
+   "hook": "THE END IS HERE",
+   "description": "The nightmare is finally taking over. Are you ready for Hawkins to fall?\n\n🎵 Song: \"Sweet Dreams (Are Made of This)\" – Eurythmics (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Eurythmics%20Sweet%20Dreams%20%28Are%20Made%20of%20This%29\n🎬 Footage: Stranger Things – \"Stranger Things 5 | Sorcerer (official clip) | Netflix\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#strangerthings #strangerthings5 #vicecartel #netflix #seriesedit #eleven #vecna #upsidedown #edits #ae9 #aftereffects #trending #viral #scifi #horrorseries #netflixoriginal #hawkins #SeriesEdit #TVEdit #WebSeries #OfficialClip",
+   "hashtags": [
+    "strangerthings",
+    "strangerthings5",
+    "vicecartel",
+    "netflix",
+    "seriesedit",
+    "eleven",
+    "vecna",
+    "upsidedown",
+    "edits",
+    "ae9",
+    "aftereffects",
+    "trending",
+    "viral",
+    "scifi",
+    "horrorseries",
+    "netflixoriginal",
+    "hawkins",
+    "SeriesEdit",
+    "TVEdit",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "Sweet Dreams (Are Made of This)",
+    "artist": "Eurythmics",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/Eurythmics%20Sweet%20Dreams%20%28Are%20Made%20of%20This%29"
+   },
+   "song_credit": "\"Sweet Dreams (Are Made of This)\" – Eurythmics",
+   "pattern": {
+    "id": "P06",
+    "name": "Word pills"
+   },
+   "captions": [],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "hAhDBHNwJYQ",
+     "src_id": "hAhDBHNwJYQ",
+     "path": "/mnt/ph/instagram/sources/hAhDBHNwJYQ.mkv",
+     "title": "Stranger Things 5 | Sorcerer (official clip) | Netflix",
+     "credit": "Stranger Things",
+     "url": "https://www.youtube.com/watch?v=hAhDBHNwJYQ"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -14.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 109.1,
+    "song": 39.2,
+    "beats": 0.4,
+    "scan_plan": 60.4,
+    "more_clips": 63.7,
+    "render": 578.9,
+    "gemini_meta": 1.0,
+    "shorts_9x16": 186.1,
+    "qa": 9.1,
+    "preview": 50.1
+   },
+   "layout": "beat-montage",
+   "twin_of": "in-series-20261204-225233",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-225233.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261204-225233.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-03T22:56:22.300232+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-04T01:47:33.523072+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-04T12:34:35.516187+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-12-04T12:36:40.897674+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-04T12:42:09.853577+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
   {
    "at": "2026-12-04T15:11:54.965898+05:30",
    "platform": "instagram",
@@ -4121,15 +4054,39 @@
    "platform": "instagram",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T22:32:14.885735+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-04T22:37:18.298441+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-04T22:38:19.768273+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-04T22:48:20.068542+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-04T22:52:32.251530+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "ShortPlan: plan is 17.6s, outside 28-50s -> skipped before render"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P08",
-   "at": "2026-12-02T16:45:39.745311+05:30",
-   "video": "in-romance-20261202-162535",
-   "platform": "instagram"
-  },
   {
    "id": "P04",
    "at": "2026-12-02T17:06:19.533449+05:30",
@@ -4243,14 +4200,20 @@
    "at": "2026-12-04T20:51:13.849275+05:30",
    "video": "in-gaming-20261204-203333",
    "platform": "instagram"
+  },
+  {
+   "id": "P06",
+   "at": "2026-12-04T23:10:51.755187+05:30",
+   "video": "in-series-20261204-225233",
+   "platform": "instagram"
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-04T18:04:25.266658+05:30",
-  "age_hours": 2.8,
+  "last_run": "2026-12-04T20:09:04.543345+05:30",
+  "age_hours": 3.1,
   "healthy": true,
   "pool": {
-   "gta": 0,
+   "gta": 1,
    "gaming": 5,
    "movie": 6,
    "sports": 7,
