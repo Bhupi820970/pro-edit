@@ -363,6 +363,36 @@ def title_key(category: str, title: str, channel: str = "") -> str:
     return name if len(name) >= 3 and name.lower() not in {"the", "official", "movie", "scene"} else ""
 
 
+
+_SPEECH_MODEL = None
+
+
+def speech_scan(f: Path) -> dict | None:
+    """Whisper (small, int8, CPU) over the first 180 s: speech seconds + has_dialogue. None on any error."""
+    if os.environ.get("BOX_PRECUT", "1") == "0":
+        return None
+    global _SPEECH_MODEL
+    try:
+        import numpy as np
+        from faster_whisper import WhisperModel
+        if _SPEECH_MODEL is None:
+            _SPEECH_MODEL = WhisperModel("small", device="cpu", compute_type="int8", cpu_threads=4)
+        pcm = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(f), "-t", "180", "-vn", "-ac", "1",
+                              "-ar", "16000", "-f", "s16le", "-"], capture_output=True, timeout=600).stdout
+        if len(pcm) < 32000:
+            return {"has_dialogue": False, "speech_s": 0.0, "words": 0, "model": "small"}
+        audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+        segs, _info = _SPEECH_MODEL.transcribe(audio, language="en", beam_size=1, word_timestamps=True,
+                                              vad_filter=True)
+        words = [w for s in segs for w in (s.words or []) if (w.probability or 0) >= 0.4]
+        speech = sum(min(w.end - w.start, 1.5) for w in words)
+        return {"has_dialogue": len(words) >= 12 and speech >= 4.0, "speech_s": round(speech, 1),
+                "words": len(words), "model": "small"}
+    except Exception as ex:
+        log("whisper pre-cut skipped:", str(ex)[:160])
+        return None
+
+
 class Box:
     def __init__(self, a):
         self.a = a
@@ -802,13 +832,16 @@ class Box:
                     pass
                 log(f"REJECT at download [{e['id']}] {(e.get('title') or '')[:60]} — {why}")
                 return False
+            speech = speech_scan(f)
             rec = {"id": e["id"], "file": f.name, "url": e["url"], "title": e.get("title", ""),
                    "channel": e.get("channel", ""), "credit": e.get("credit") or e.get("channel", ""),
                    "category": category, "genre": category, "resolution": f"{size[0]}x{size[1]}",
-                   # has_dialogue / vetted are filled by the Actions vet (Gemini); the box only runs
-                   # the plain overlay + resolution checks, no AI
-                   "has_dialogue": None, "vetted": False,
-                   "box_checks": {"overlay": "clean", "min_res": MIN_HEIGHT},
+                   # 1st pre-cut: whisper on the box fills has_dialogue, so the Actions vet skips Gemini for
+                   # this clip (overlay check is the plain no-AI one). No whisper -> Gemini vets as before.
+                   "has_dialogue": speech["has_dialogue"] if speech else None, "vetted": False,
+                   "speech_s": speech["speech_s"] if speech else None,
+                   "box_checks": {"overlay": "clean", "min_res": MIN_HEIGHT,
+                                  **({"whisper": speech["model"]} if speech else {})},
                    "via": e.get("via"), "added": now_local().isoformat(), "by": "box", "_new": True}
             if work:
                 rec["work"] = work

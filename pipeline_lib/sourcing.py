@@ -639,6 +639,8 @@ class Sourcer:
         mp = self.manual.get(key)
         if mp and mp["category"] == category:
             return mp["accept"]
+        if self._box_precut_vet(e):
+            return True
         if self.gem.quota_exhausted():
             self.note_manual(e, category)
             raise GeminiError(f"skip pre-vet for {key}: all Gemini keys quota-exhausted")
@@ -805,6 +807,20 @@ class Sourcer:
                 "official_quality": True, "editable": True,
                 "checked_by": "box-local", "vet_via": "box_checks.overlay=clean"}
 
+    @staticmethod
+    def _box_precut_vet(e: dict) -> dict | None:
+        """1st pre-cut (BiBi Dec 5, t135u): the box already ran the no-AI overlay check AND whisper on this clip,
+        so the pipeline uses that result and spends no Gemini call on it. Off with PRECUT_TRUST_BOX=0."""
+        if os.environ.get("PRECUT_TRUST_BOX", "1") == "0":
+            return None
+        if not (e.get("box_checks") or {}).get("whisper") or e.get("has_dialogue") is None:
+            return None
+        res = Sourcer._box_local_vet(e)
+        if res:
+            res["vet_via"] = "box_checks.overlay=clean+whisper"
+            res["speech_s"] = e.get("speech_s")
+        return res
+
     def vet(self, e: dict, path: Path, category: str) -> dict:
         key = e["id"]
         cached = (self.state.d.get("vet") or {}).get(key)
@@ -822,6 +838,8 @@ class Sourcer:
             res = {"accept": mp["accept"], "reject_reasons": mp["reasons"] if not mp["accept"] else [],
                    "bad_ranges": [], "has_dialogue": mp["has_dialogue"], "mood": "", "summary": "",
                    "checked_by": "manual", "vet_via": "queue/manual_picks.json"}
+        elif self._box_precut_vet(e):
+            res = self._box_precut_vet(e)
         elif getattr(self, "_gem_down", False) and self._box_local_vet(e):
             # Gemini already failed this run (overload/timeouts): don't burn minutes per clip on it
             res = self._box_local_vet(e)
