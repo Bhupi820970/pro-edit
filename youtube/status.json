@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T21:18:59.433488+05:30",
+ "updated": "2026-12-05T23:09:25.546220+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 14,
+   "ready": 15,
    "target": 30,
    "warning": false,
-   "produced_today": 5,
+   "produced_today": 6,
    "per_day": [
     5,
     6
    ],
-   "message": "14/30 ready"
+   "message": "15/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -1946,22 +1946,141 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261205-210253.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261205-210253.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261205-224711",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-05T23:08:26.787003+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261205-224711.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261205-224711.mp4",
+   "preview_mb": 22.6,
+   "size_mb": 246.1,
+   "title": "GOAT Edit | Another One Bites the Dust Edit",
+   "hook": "MAIN CHARACTER ENERGY",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Another One Bites the Dust\" – Queen (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=rY0WxgSXdEE\n🎧 Spotify: https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust\n🎬 Footage: Movieclips – \"GOAT (2026) 4K - One-on-One With a MEAN Horse (1/12) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Another One Bites the Dust",
+    "artist": "Queen",
+    "url": "https://www.youtube.com/watch?v=rY0WxgSXdEE",
+    "official_channel": "Queen Official",
+    "spotify_search": "https://open.spotify.com/search/Queen%20Another%20One%20Bites%20the%20Dust"
+   },
+   "song_credit": "\"Another One Bites the Dust\" – Queen",
+   "pattern": {
+    "id": "P06",
+    "name": "Word pills"
+   },
+   "captions": [
+    "BUT UH WHY",
+    "DON'T YOU JUST",
+    "RUN ON BACK",
+    "TO THE KIDDIE",
+    "POOL OR SOMETHING",
+    "GET YOU AN",
+    "ICE CREAM",
+    "BUT SERIOUSLY",
+    "ANY",
+    "TAKERS",
+    "EVEN IF I",
+    "PUT MONEY ON",
+    "IT",
+    "LET'S GET",
+    "SERIOUS",
+    "LOOKS LIKE YOU'RE",
+    "GONNA MAKE ME",
+    "TAKE MY CHAINS",
+    "OFF"
+   ],
+   "duration": 38.67,
+   "sources": [
+    {
+     "id": "BzWyzVyZRYk",
+     "src_id": "BzWyzVyZRYk",
+     "path": "/mnt/ph/youtube/sources/BzWyzVyZRYk.mkv",
+     "title": "GOAT (2026) 4K - One-on-One With a MEAN Horse (1/12) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=BzWyzVyZRYk"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.67
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -17.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 19
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 132.5,
+    "song": 111.6,
+    "beats": 8.7,
+    "scan_plan": 100.6,
+    "more_clips": 138.3,
+    "render": 467.9,
+    "gemini_meta": 55.2,
+    "wide_4k": 199.6,
+    "qa": 14.1,
+    "preview": 46.9
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-224711.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-224711.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-04T15:16:52.914173+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: no clips of a single title for series"
-  },
-  {
-   "at": "2026-12-04T15:21:55.101645+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
-  },
   {
    "at": "2026-12-04T20:10:58.427055+05:30",
    "platform": "youtube",
@@ -2039,15 +2158,21 @@
    "platform": "youtube",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-05T22:42:35.638115+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-05T22:47:09.317736+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P02",
-   "at": "2026-12-02T16:38:21.869545+05:30",
-   "video": "yo-gaming-20261202-162151",
-   "platform": "youtube"
-  },
   {
    "id": "P05",
    "at": "2026-12-02T17:00:07.367897+05:30",
@@ -2161,11 +2286,30 @@
    "at": "2026-12-05T21:18:04.739188+05:30",
    "video": "yo-series-20261205-210253",
    "platform": "youtube"
+  },
+  {
+   "id": "P06",
+   "at": "2026-12-05T23:08:26.787677+05:30",
+   "video": "yo-movie-20261205-224711",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-movie-20261205-224711"
+  ],
+  "last_video": {
+   "id": "yo-movie-20261205-224711",
+   "category": "movie",
+   "title": "GOAT Edit | Another One Bites the Dust Edit",
+   "at": "2026-12-05T23:09:25.066842+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-05T15:14:08.228191+05:30",
-  "age_hours": 6.1,
+  "age_hours": 7.9,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -2187,5 +2331,68 @@
    "queue instagram-202612050218-gta: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-05T23:09:38.420178+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-dc-20261205-210410",
+     "in-gaming-20261204-203333",
+     "in-gta-20261205-112023",
+     "in-movie-20261204-201444",
+     "in-movie-20261205-014956",
+     "in-music-20261204-151719",
+     "in-romance-20261204-124210",
+     "in-romance-20261205-204302",
+     "in-series-20261204-225233"
+    ],
+    "posted_total": 36
+   },
+   "youtube": {
+    "in_stock": 32,
+    "posted_still_in_stock": 0,
+    "unposted": 32,
+    "unposted_ids": [
+     "yo-celebrity-20261203-200617",
+     "yo-comedy-20261203-225623",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-dc-20261205-210410",
+     "yo-gaming-20261202-234058",
+     "yo-gaming-20261204-014735",
+     "yo-gaming-20261204-203333",
+     "yo-gta-20261203-054655",
+     "yo-gta-20261205-112023",
+     "yo-marvel-20261203-104745",
+     "yo-marvel-20261203-105047",
+     "yo-movie-20261202-235851",
+     "yo-movie-20261204-201444",
+     "yo-movie-20261205-014956",
+     "yo-movie-20261205-110854",
+     "yo-movie-20261205-112940",
+     "yo-movie-20261205-224711",
+     "yo-music-20261203-155146",
+     "yo-music-20261204-151719",
+     "yo-romance-20261203-053619",
+     "yo-romance-20261204-124210",
+     "yo-romance-20261205-204302",
+     "yo-series-20261203-125014",
+     "yo-series-20261203-130812",
+     "yo-series-20261203-153558",
+     "yo-series-20261203-200251",
+     "yo-series-20261204-123746",
+     "yo-series-20261204-225233",
+     "yo-series-20261205-204327",
+     "yo-series-20261205-210253"
+    ],
+    "posted_total": 42
+   }
+  }
  }
 }
