@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:48:48.861418+05:30",
+ "updated": "2026-12-05T11:49:25.148324+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
@@ -2179,20 +2179,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261205-110854",
-   "yo-movie-20261205-112940"
-  ],
-  "last_video": {
-   "id": "yo-movie-20261205-112940",
-   "category": "movie",
-   "title": "Evil Dead Burn x Bury a Friend | Vice Cartel",
-   "at": "2026-12-05T11:48:48.333923+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-05T09:11:24.303951+05:30",
   "age_hours": 2.6,
@@ -2217,69 +2203,5 @@
    "queue instagram-202612050218-gta: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-05T11:48:57.091759+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 11,
-    "posted_still_in_stock": 0,
-    "unposted": 11,
-    "unposted_ids": [
-     "in-celebrity-20261203-200617",
-     "in-comedy-20261203-225623",
-     "in-gaming-20261204-014735",
-     "in-gaming-20261204-203333",
-     "in-gta-20261205-112023",
-     "in-movie-20261204-201444",
-     "in-movie-20261205-014956",
-     "in-music-20261203-155146",
-     "in-music-20261204-151719",
-     "in-romance-20261204-124210",
-     "in-series-20261204-225233"
-    ],
-    "posted_total": 32
-   },
-   "youtube": {
-    "in_stock": 31,
-    "posted_still_in_stock": 0,
-    "unposted": 31,
-    "unposted_ids": [
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261203-225623",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-gaming-20261202-234058",
-     "yo-gaming-20261204-014735",
-     "yo-gaming-20261204-203333",
-     "yo-gta-20261203-054655",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261203-104745",
-     "yo-marvel-20261203-105047",
-     "yo-movie-20261202-211119",
-     "yo-movie-20261202-213423",
-     "yo-movie-20261202-235851",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-014956",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-music-20261203-155146",
-     "yo-music-20261204-151719",
-     "yo-romance-20261203-053619",
-     "yo-romance-20261204-124210",
-     "yo-series-20261202-215239",
-     "yo-series-20261202-234335",
-     "yo-series-20261203-125014",
-     "yo-series-20261203-130812",
-     "yo-series-20261203-153558",
-     "yo-series-20261203-200251",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233"
-    ],
-    "posted_total": 38
-   }
-  }
  }
 }
