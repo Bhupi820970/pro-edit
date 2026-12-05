@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T11:29:29.809380+05:30",
+ "updated": "2026-12-05T11:48:48.861418+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 13,
+   "ready": 14,
    "target": 30,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
    ],
-   "message": "13/30 ready"
+   "message": "14/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -1836,6 +1836,132 @@
    "layout": "story",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-110854.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-110854.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261205-112940",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-05T11:48:27.075229+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261205-112940.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261205-112940.mp4",
+   "preview_mb": 21.8,
+   "size_mb": 243.3,
+   "title": "Evil Dead Burn x Bury a Friend | Vice Cartel",
+   "hook": "NOBODY IS SURVIVING THIS",
+   "description": "Pure chaos on screen. Would you last five minutes in this house? Let us know below.\n\n🎵 Song: \"Bury a Friend\" – Billie Eilish (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=HUHC9tYz8ik\n🎧 Spotify: https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend\n🎬 Footage: Warner Bros. – \"Evil Dead Burn | \"The Perfect Family\" Film Clip | In Theaters July 10\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#EvilDead #EvilDeadBurn #EvilDeadRise #HorrorEdit #MovieEdit #FilmEdit #ViceCartel #BuryAFriend #BillieEilish #HorrorMovies #ScaryMovie #Cinematic #Visuals #DarkAesthetic #TrendingEdits #MovieClips #HorrorTok #MovieScenes #Cinema",
+   "hashtags": [
+    "EvilDead",
+    "EvilDeadBurn",
+    "EvilDeadRise",
+    "HorrorEdit",
+    "MovieEdit",
+    "FilmEdit",
+    "ViceCartel",
+    "BuryAFriend",
+    "BillieEilish",
+    "HorrorMovies",
+    "ScaryMovie",
+    "Cinematic",
+    "Visuals",
+    "DarkAesthetic",
+    "TrendingEdits",
+    "MovieClips",
+    "HorrorTok",
+    "MovieScenes",
+    "Cinema"
+   ],
+   "song": {
+    "title": "Bury a Friend",
+    "artist": "Billie Eilish",
+    "url": "https://www.youtube.com/watch?v=HUHC9tYz8ik",
+    "official_channel": "Billie Eilish",
+    "spotify_search": "https://open.spotify.com/search/Billie%20Eilish%20Bury%20a%20Friend"
+   },
+   "song_credit": "\"Bury a Friend\" – Billie Eilish",
+   "pattern": {
+    "id": "P15",
+    "name": "Subtitle bar"
+   },
+   "captions": [],
+   "duration": 38.47,
+   "sources": [
+    {
+     "id": "AA0jxV9mlu8",
+     "src_id": "AA0jxV9mlu8",
+     "path": "/mnt/ph/youtube/sources/AA0jxV9mlu8.mkv",
+     "title": "Evil Dead Burn | \"The Perfect Family\" Film Clip | In Theaters July 10",
+     "credit": "Warner Bros.",
+     "url": "https://www.youtube.com/watch?v=AA0jxV9mlu8"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.47
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.7
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 175.2,
+    "song": 53.8,
+    "beats": 0.4,
+    "scan_plan": 24.7,
+    "more_clips": 79.3,
+    "render": 495.0,
+    "gemini_meta": 6.8,
+    "wide_4k": 220.0,
+    "qa": 14.4,
+    "preview": 57.3
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-112940.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-112940.preview.mp4"
   }
  ],
  "approved": [],
@@ -1932,12 +2058,6 @@
   }
  ],
  "pattern_history": [
-  {
-   "id": "P08",
-   "at": "2026-11-30T16:23:07.916989+05:30",
-   "video": "yo-movie-20261130-160000",
-   "platform": "youtube"
-  },
   {
    "id": "P01",
    "at": "2026-12-02T11:44:10.400010+05:30",
@@ -2051,24 +2171,31 @@
    "at": "2026-12-05T11:28:39.031621+05:30",
    "video": "yo-movie-20261205-110854",
    "platform": "youtube"
+  },
+  {
+   "id": "P15",
+   "at": "2026-12-05T11:48:27.076121+05:30",
+   "video": "yo-movie-20261205-112940",
+   "platform": "youtube"
   }
  ],
  "last_run": {
   "platform": "youtube",
   "in_progress": true,
   "made": [
-   "yo-movie-20261205-110854"
+   "yo-movie-20261205-110854",
+   "yo-movie-20261205-112940"
   ],
   "last_video": {
-   "id": "yo-movie-20261205-110854",
+   "id": "yo-movie-20261205-112940",
    "category": "movie",
-   "title": "Gus Fring & Nacho Varga | Do I Wanna Know?",
-   "at": "2026-12-05T11:29:29.334412+05:30"
+   "title": "Evil Dead Burn x Bury a Friend | Vice Cartel",
+   "at": "2026-12-05T11:48:48.333923+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-05T09:11:24.303951+05:30",
-  "age_hours": 2.3,
+  "age_hours": 2.6,
   "healthy": true,
   "pool": {
    "gta": 2,
@@ -2092,18 +2219,19 @@
   "message": "OK"
  },
  "stock": {
-  "updated": "2026-12-05T11:29:38.628270+05:30",
+  "updated": "2026-12-05T11:48:57.091759+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 10,
+    "in_stock": 11,
     "posted_still_in_stock": 0,
-    "unposted": 10,
+    "unposted": 11,
     "unposted_ids": [
      "in-celebrity-20261203-200617",
      "in-comedy-20261203-225623",
      "in-gaming-20261204-014735",
      "in-gaming-20261204-203333",
+     "in-gta-20261205-112023",
      "in-movie-20261204-201444",
      "in-movie-20261205-014956",
      "in-music-20261203-155146",
@@ -2114,9 +2242,9 @@
     "posted_total": 32
    },
    "youtube": {
-    "in_stock": 29,
+    "in_stock": 31,
     "posted_still_in_stock": 0,
-    "unposted": 29,
+    "unposted": 31,
     "unposted_ids": [
      "yo-celebrity-20261203-200617",
      "yo-comedy-20261203-225623",
@@ -2127,6 +2255,7 @@
      "yo-gaming-20261204-014735",
      "yo-gaming-20261204-203333",
      "yo-gta-20261203-054655",
+     "yo-gta-20261205-112023",
      "yo-marvel-20261203-104745",
      "yo-marvel-20261203-105047",
      "yo-movie-20261202-211119",
@@ -2135,6 +2264,7 @@
      "yo-movie-20261204-201444",
      "yo-movie-20261205-014956",
      "yo-movie-20261205-110854",
+     "yo-movie-20261205-112940",
      "yo-music-20261203-155146",
      "yo-music-20261204-151719",
      "yo-romance-20261203-053619",
