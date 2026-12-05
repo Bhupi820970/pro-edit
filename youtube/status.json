@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:09:25.546220+05:30",
+ "updated": "2026-12-05T23:13:59.233128+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
@@ -2082,12 +2082,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-04T20:10:58.427055+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
    "at": "2026-12-04T20:38:02.511741+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -2170,6 +2164,12 @@
    "platform": "youtube",
    "category": "gaming",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-05T23:12:09.196053+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
   }
  ],
  "pattern_history": [
@@ -2294,22 +2294,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-movie-20261205-224711"
-  ],
-  "last_video": {
-   "id": "yo-movie-20261205-224711",
-   "category": "movie",
-   "title": "GOAT Edit | Another One Bites the Dust Edit",
-   "at": "2026-12-05T23:09:25.066842+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-05T15:14:08.228191+05:30",
-  "age_hours": 7.9,
+  "age_hours": 8.0,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -2331,68 +2318,5 @@
    "queue instagram-202612050218-gta: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-05T23:09:38.420178+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-dc-20261205-210410",
-     "in-gaming-20261204-203333",
-     "in-gta-20261205-112023",
-     "in-movie-20261204-201444",
-     "in-movie-20261205-014956",
-     "in-music-20261204-151719",
-     "in-romance-20261204-124210",
-     "in-romance-20261205-204302",
-     "in-series-20261204-225233"
-    ],
-    "posted_total": 36
-   },
-   "youtube": {
-    "in_stock": 32,
-    "posted_still_in_stock": 0,
-    "unposted": 32,
-    "unposted_ids": [
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261203-225623",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261205-210410",
-     "yo-gaming-20261202-234058",
-     "yo-gaming-20261204-014735",
-     "yo-gaming-20261204-203333",
-     "yo-gta-20261203-054655",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261203-104745",
-     "yo-marvel-20261203-105047",
-     "yo-movie-20261202-235851",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-014956",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-music-20261203-155146",
-     "yo-music-20261204-151719",
-     "yo-romance-20261203-053619",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-series-20261203-125014",
-     "yo-series-20261203-130812",
-     "yo-series-20261203-153558",
-     "yo-series-20261203-200251",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253"
-    ],
-    "posted_total": 42
-   }
-  }
  }
 }
