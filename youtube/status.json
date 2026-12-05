@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-05T02:19:36.566247+05:30",
+ "updated": "2026-12-05T11:29:29.809380+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 12,
+   "ready": 13,
    "target": 30,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "12/30 ready"
+   "message": "13/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -1685,22 +1685,161 @@
    },
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261204-152157.preview.mp4"
+  },
+  {
+   "id": "yo-movie-20261205-110854",
+   "platform": "youtube",
+   "category": "movie",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-05T11:28:39.031097+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-movie-20261205-110854.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-movie-20261205-110854.mp4",
+   "preview_mb": 23.2,
+   "size_mb": 223.4,
+   "title": "Gus Fring & Nacho Varga | Do I Wanna Know?",
+   "hook": "HE DOESN'T TELL ME SHIT",
+   "description": "The moment Nacho realized there was no way out. What would you have done in his shoes?\n\n🎵 Song: \"Do I Wanna Know?\" – Arctic Monkeys (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=bpOSxM0rNPM\n🎧 Spotify: https://open.spotify.com/search/Arctic%20Monkeys%20Do%20I%20Wanna%20Know%3F\n🎬 Footage: Movieclips – \"Better Call Saul - Gus Kidnaps Nacho (S5E2) | Movieclips\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#bettercallsaul #gusfring #nachovarga #breakingbad #amc #edit #fanedit #movieclips #arcticmonkeys #doidoyouwannaknow #cartel #mikeehrmantraut #gringomichael #tvshow #cinematic #vincegilligan #MovieEdit #MovieScenes #Cinema #FilmEdit",
+   "hashtags": [
+    "bettercallsaul",
+    "gusfring",
+    "nachovarga",
+    "breakingbad",
+    "amc",
+    "edit",
+    "fanedit",
+    "movieclips",
+    "arcticmonkeys",
+    "doidoyouwannaknow",
+    "cartel",
+    "mikeehrmantraut",
+    "gringomichael",
+    "tvshow",
+    "cinematic",
+    "vincegilligan",
+    "MovieEdit",
+    "MovieScenes",
+    "Cinema",
+    "FilmEdit"
+   ],
+   "song": {
+    "title": "Do I Wanna Know?",
+    "artist": "Arctic Monkeys",
+    "url": "https://www.youtube.com/watch?v=bpOSxM0rNPM",
+    "official_channel": "Official Arctic Monkeys",
+    "spotify_search": "https://open.spotify.com/search/Arctic%20Monkeys%20Do%20I%20Wanna%20Know%3F"
+   },
+   "song_credit": "\"Do I Wanna Know?\" – Arctic Monkeys",
+   "pattern": {
+    "id": "P10",
+    "name": "Stacked punch"
+   },
+   "captions": [
+    "SO",
+    "I NEED",
+    "WHAT HE IS",
+    "THINKING",
+    "PLANNING",
+    "I NEED TO",
+    "KNOW WHAT HE'S",
+    "GOING TO DO",
+    "BEFORE HE DOES",
+    "IT",
+    "I'VE BEEN TRYING",
+    "OKAY?",
+    "HE DOESN'T TELL",
+    "ME SHIT",
+    "HE JUST KEEPS",
+    "TALKING ABOUT SOME",
+    "AND",
+    "SOME",
+    "GRINGO MICHAEL",
+    "THAT'S IT"
+   ],
+   "duration": 34.63,
+   "sources": [
+    {
+     "id": "BPYQ9cYLc8M",
+     "src_id": "BPYQ9cYLc8M",
+     "path": "/mnt/ph/youtube/sources/BPYQ9cYLc8M.mkv",
+     "title": "Better Call Saul - Gus Kidnaps Nacho (S5E2) | Movieclips",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=BPYQ9cYLc8M"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 34.63
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 20
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 349.2,
+    "song": 95.6,
+    "beats": 8.6,
+    "scan_plan": 57.8,
+    "render": 396.1,
+    "gemini_meta": 10.1,
+    "wide_4k": 202.2,
+    "qa": 14.2,
+    "preview": 51.2
+   },
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-110854.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-110854.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-04T12:37:44.931097+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-04T13:00:03.057187+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: no clips of a single title for series"
-  },
   {
    "at": "2026-12-04T15:13:50.327356+05:30",
    "platform": "youtube",
@@ -1778,15 +1917,21 @@
    "platform": "youtube",
    "category": "gta",
    "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[4.733333, 5.2]], \"ending_black\": true}}"
+  },
+  {
+   "at": "2026-12-05T11:07:28.842312+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-05T11:08:52.747712+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P01",
-   "at": "2026-11-29T10:17:35.117012+05:30",
-   "video": "yo-dc-20261129-095719",
-   "platform": "youtube"
-  },
   {
    "id": "P08",
    "at": "2026-11-30T16:23:07.916989+05:30",
@@ -1900,27 +2045,111 @@
    "at": "2026-12-04T15:44:55.374800+05:30",
    "video": "yo-dc-20261204-152157",
    "platform": "youtube"
+  },
+  {
+   "id": "P10",
+   "at": "2026-12-05T11:28:39.031621+05:30",
+   "video": "yo-movie-20261205-110854",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-movie-20261205-110854"
+  ],
+  "last_video": {
+   "id": "yo-movie-20261205-110854",
+   "category": "movie",
+   "title": "Gus Fring & Nacho Varga | Do I Wanna Know?",
+   "at": "2026-12-05T11:29:29.334412+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-04T20:09:04.543345+05:30",
-  "age_hours": 6.2,
+  "last_run": "2026-12-05T09:11:24.303951+05:30",
+  "age_hours": 2.3,
   "healthy": true,
   "pool": {
-   "gta": 1,
-   "gaming": 5,
-   "movie": 6,
-   "sports": 7,
+   "gta": 2,
+   "gaming": 4,
+   "movie": 7,
+   "sports": 6,
    "romance": 8,
-   "series": 3,
-   "marvel": 15,
-   "dc": 8,
+   "series": 9,
+   "marvel": 12,
+   "dc": 5,
    "anime": 13,
    "celebrity": 11,
    "comedy": 12,
    "music": 3
   },
-  "errors": [],
+  "errors": [
+   "queue instagram-202612050218-movie: Object of type bool is not JSON serializable",
+   "queue instagram-202612050218-gaming: Object of type bool is not JSON serializable",
+   "queue instagram-202612050218-gta: Object of type bool is not JSON serializable"
+  ],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-05T11:29:38.628270+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 10,
+    "posted_still_in_stock": 0,
+    "unposted": 10,
+    "unposted_ids": [
+     "in-celebrity-20261203-200617",
+     "in-comedy-20261203-225623",
+     "in-gaming-20261204-014735",
+     "in-gaming-20261204-203333",
+     "in-movie-20261204-201444",
+     "in-movie-20261205-014956",
+     "in-music-20261203-155146",
+     "in-music-20261204-151719",
+     "in-romance-20261204-124210",
+     "in-series-20261204-225233"
+    ],
+    "posted_total": 32
+   },
+   "youtube": {
+    "in_stock": 29,
+    "posted_still_in_stock": 0,
+    "unposted": 29,
+    "unposted_ids": [
+     "yo-celebrity-20261203-200617",
+     "yo-comedy-20261203-225623",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-gaming-20261202-234058",
+     "yo-gaming-20261204-014735",
+     "yo-gaming-20261204-203333",
+     "yo-gta-20261203-054655",
+     "yo-marvel-20261203-104745",
+     "yo-marvel-20261203-105047",
+     "yo-movie-20261202-211119",
+     "yo-movie-20261202-213423",
+     "yo-movie-20261202-235851",
+     "yo-movie-20261204-201444",
+     "yo-movie-20261205-014956",
+     "yo-movie-20261205-110854",
+     "yo-music-20261203-155146",
+     "yo-music-20261204-151719",
+     "yo-romance-20261203-053619",
+     "yo-romance-20261204-124210",
+     "yo-series-20261202-215239",
+     "yo-series-20261202-234335",
+     "yo-series-20261203-125014",
+     "yo-series-20261203-130812",
+     "yo-series-20261203-153558",
+     "yo-series-20261203-200251",
+     "yo-series-20261204-123746",
+     "yo-series-20261204-225233"
+    ],
+    "posted_total": 38
+   }
+  }
  }
 }
