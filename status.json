@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-06T11:15:14.838256+05:30",
+ "updated": "2026-12-06T11:29:05.762208+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 16,
+   "ready": 17,
    "target": 30,
    "warning": false,
-   "produced_today": 2,
+   "produced_today": 3,
    "per_day": [
     5,
     6
    ],
-   "message": "16/30 ready"
+   "message": "17/30 ready"
   },
   "instagram": {
    "ready": 13,
@@ -2233,6 +2233,130 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-104901.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-104901.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261206-110742",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-06T11:27:35.980226+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-marvel-20261206-110742.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-marvel-20261206-110742.mp4",
+   "preview_mb": 21.9,
+   "size_mb": 244.6,
+   "title": "The Avengers x Back In Black | Vice Cartel",
+   "hook": "THEY CAME TO FIGHT",
+   "description": "Nothing beats the original Avengers assembling to ACDC. Does this beat modern Marvel?\n\n🎵 Song: \"Back in Black\" – AC/DC (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=pAgnJDJN4VA\n🎧 Spotify: https://open.spotify.com/search/AC/DC%20Back%20in%20Black\n🎬 Footage: MarvelMusicVEVO – \"Alan Silvestri - The Avengers (From \"The Avengers\")\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Marvel #TheAvengers #ViceCartel #ACDC #BackInBlack #IronMan #CaptainAmerica #Thor #Hulk #MarvelEdit #MCU #AvengersAssemble #ClassicMarvel #EpicEdit #BadassEdit #Superhero #Avengers",
+   "hashtags": [
+    "Marvel",
+    "TheAvengers",
+    "ViceCartel",
+    "ACDC",
+    "BackInBlack",
+    "IronMan",
+    "CaptainAmerica",
+    "Thor",
+    "Hulk",
+    "MarvelEdit",
+    "MCU",
+    "AvengersAssemble",
+    "ClassicMarvel",
+    "EpicEdit",
+    "BadassEdit",
+    "Superhero",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "url": "https://www.youtube.com/watch?v=pAgnJDJN4VA",
+    "official_channel": "AC/DC",
+    "spotify_search": "https://open.spotify.com/search/AC/DC%20Back%20in%20Black"
+   },
+   "song_credit": "\"Back in Black\" – AC/DC",
+   "pattern": {
+    "id": "P12",
+    "name": "Rough stamp"
+   },
+   "captions": [],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "XNCQZ0wxphY",
+     "src_id": "XNCQZ0wxphY",
+     "path": "/mnt/ph/youtube/sources/XNCQZ0wxphY.mkv",
+     "title": "Alan Silvestri - The Avengers (From \"The Avengers\")",
+     "credit": "MarvelMusicVEVO",
+     "url": "https://www.youtube.com/watch?v=XNCQZ0wxphY"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 59.0,
+    "song": 39.7,
+    "beats": 10.7,
+    "scan_plan": 144.5,
+    "more_clips": 40.9,
+    "render": 536.9,
+    "gemini_meta": 1.5,
+    "wide_4k": 275.3,
+    "qa": 17.1,
+    "preview": 68.1
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.preview.mp4"
   },
   {
    "id": "yo-movie-20261202-235851",
@@ -7663,7 +7787,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-05T15:14:08.228191+05:30",
-  "age_hours": 19.9,
+  "age_hours": 20.2,
   "healthy": false,
   "pool": {
    "gta": 0,
