@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T05:53:13.938101+05:30",
+ "updated": "2026-12-06T05:58:45.686821+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,15 +14,15 @@
    "message": "16/30 ready"
   },
   "instagram": {
-   "ready": 11,
+   "ready": 13,
    "target": 30,
    "warning": false,
-   "produced_today": 5,
+   "produced_today": 2,
    "per_day": [
     6,
     7
    ],
-   "message": "11/30 ready"
+   "message": "13/30 ready"
   }
  },
  "ready": [
@@ -6732,6 +6732,582 @@
    "twin_of": "in-comedy-20261205-230602",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261205-230602.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261205-230602.preview.mp4"
+  },
+  {
+   "id": "in-romance-20261206-052114",
+   "platform": "instagram",
+   "category": "romance",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-06T05:38:35.018635+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-romance-20261206-052114.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-romance-20261206-052114.mp4",
+   "preview_mb": 21.8,
+   "size_mb": 68.7,
+   "title": "Love Scene Edit | Lover Edit",
+   "hook": "NOBODY SAW THIS COMING",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Lover\" – Taylor Swift (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=-BjZmE2gtdo\n🎧 Spotify: https://open.spotify.com/search/Taylor%20Swift%20Lover\n🎬 Footage: Rotten Tomatoes Indie – \"After Movie Clip - Pride & Prejudice (2019) | Movieclips Indie\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#RomanceEdit #LoveStory #MovieEdit",
+   "hashtags": [
+    "RomanceEdit",
+    "LoveStory",
+    "MovieEdit"
+   ],
+   "song": {
+    "title": "Lover",
+    "artist": "Taylor Swift",
+    "url": "https://www.youtube.com/watch?v=-BjZmE2gtdo",
+    "official_channel": "Taylor Swift",
+    "spotify_search": "https://open.spotify.com/search/Taylor%20Swift%20Lover"
+   },
+   "song_credit": "\"Lover\" – Taylor Swift",
+   "pattern": {
+    "id": "P01",
+    "name": "Heavy outline"
+   },
+   "captions": [
+    "DARCY'S ATTITUDE",
+    "WAS RUDE AND",
+    "MOCKING",
+    "I THINK THAT",
+    "HE WAS LUCKY",
+    "TO BE WITH",
+    "A WOMAN WITH",
+    "AS MUCH INTEGRITY",
+    "AS ELIZABETH",
+    "THE ONLY REASON",
+    "HE EVEN ASKED",
+    "HER TO MARRY",
+    "HIM WAS BECAUSE",
+    "SHE WOULDN'T STOP",
+    "THROWING HERSELF AT",
+    "HIM",
+    "THROWING HERSELF AT"
+   ],
+   "duration": 31.27,
+   "sources": [
+    {
+     "id": "X4u1dKoBG6c",
+     "src_id": "X4u1dKoBG6c",
+     "path": "/mnt/ph/instagram/sources/X4u1dKoBG6c.mkv",
+     "title": "After Movie Clip - Pride & Prejudice (2019) | Movieclips Indie",
+     "credit": "Rotten Tomatoes Indie",
+     "url": "https://www.youtube.com/watch?v=X4u1dKoBG6c"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 31.27
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.6
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 17
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 131.9,
+    "song": 106.6,
+    "beats": 11.1,
+    "scan_plan": 44.2,
+    "more_clips": 133.4,
+    "render": 386.8,
+    "gemini_meta": 22.8,
+    "shorts_9x16": 149.3,
+    "qa": 8.3,
+    "preview": 45.8
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261206-052114.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261206-052114.preview.mp4"
+  },
+  {
+   "id": "yo-romance-20261206-052114",
+   "platform": "youtube",
+   "category": "romance",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-06T05:38:35.018635+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-romance-20261206-052114.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-romance-20261206-052114.mp4",
+   "preview_mb": 21.8,
+   "size_mb": 68.7,
+   "title": "Love Scene Edit | Lover Edit",
+   "hook": "NOBODY SAW THIS COMING",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Lover\" – Taylor Swift (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=-BjZmE2gtdo\n🎧 Spotify: https://open.spotify.com/search/Taylor%20Swift%20Lover\n🎬 Footage: Rotten Tomatoes Indie – \"After Movie Clip - Pride & Prejudice (2019) | Movieclips Indie\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#RomanceEdit #LoveStory #MovieEdit",
+   "hashtags": [
+    "RomanceEdit",
+    "LoveStory",
+    "MovieEdit"
+   ],
+   "song": {
+    "title": "Lover",
+    "artist": "Taylor Swift",
+    "url": "https://www.youtube.com/watch?v=-BjZmE2gtdo",
+    "official_channel": "Taylor Swift",
+    "spotify_search": "https://open.spotify.com/search/Taylor%20Swift%20Lover"
+   },
+   "song_credit": "\"Lover\" – Taylor Swift",
+   "pattern": {
+    "id": "P01",
+    "name": "Heavy outline"
+   },
+   "captions": [
+    "DARCY'S ATTITUDE",
+    "WAS RUDE AND",
+    "MOCKING",
+    "I THINK THAT",
+    "HE WAS LUCKY",
+    "TO BE WITH",
+    "A WOMAN WITH",
+    "AS MUCH INTEGRITY",
+    "AS ELIZABETH",
+    "THE ONLY REASON",
+    "HE EVEN ASKED",
+    "HER TO MARRY",
+    "HIM WAS BECAUSE",
+    "SHE WOULDN'T STOP",
+    "THROWING HERSELF AT",
+    "HIM",
+    "THROWING HERSELF AT"
+   ],
+   "duration": 31.27,
+   "sources": [
+    {
+     "id": "X4u1dKoBG6c",
+     "src_id": "X4u1dKoBG6c",
+     "path": "/mnt/ph/instagram/sources/X4u1dKoBG6c.mkv",
+     "title": "After Movie Clip - Pride & Prejudice (2019) | Movieclips Indie",
+     "credit": "Rotten Tomatoes Indie",
+     "url": "https://www.youtube.com/watch?v=X4u1dKoBG6c"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 31.27
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.6
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 17
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 131.9,
+    "song": 106.6,
+    "beats": 11.1,
+    "scan_plan": 44.2,
+    "more_clips": 133.4,
+    "render": 386.8,
+    "gemini_meta": 22.8,
+    "shorts_9x16": 149.3,
+    "qa": 8.3,
+    "preview": 45.8
+   },
+   "layout": "beat-montage",
+   "twin_of": "in-romance-20261206-052114",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261206-052114.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261206-052114.preview.mp4"
+  },
+  {
+   "id": "in-dc-20261206-054313",
+   "platform": "instagram",
+   "category": "dc",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-06T05:57:07.775861+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-dc-20261206-054313.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-dc-20261206-054313.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 56.2,
+   "title": "Vice Cartel | The Dark Knight Trilogy - Come As You Are",
+   "hook": "HE DIDN'T COME TO TALK",
+   "description": "Good cop, bad cop, and everything in between. Which version of the Dark Knight is your absolute favorite? Let us know below.\n\n🎵 Song: \"Come As You Are\" – Nirvana (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=vabnZ9-ex7o\n🎧 Spotify: https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are\n🎬 Footage: Movieclips – \"The Dark Knight Trilogy's Best Scenes\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#thedarkknight #batman #christianbale #heathledger #joker #dccomics #batmantrilogy #christophernolan #gotham #movieedits #bestscenes #nirvana #comeasyouare #vicecartel #capedcrusader #dcfilms #reelsinstagram #DC #DCEdit #Batman #Superman",
+   "hashtags": [
+    "thedarkknight",
+    "batman",
+    "christianbale",
+    "heathledger",
+    "joker",
+    "dccomics",
+    "batmantrilogy",
+    "christophernolan",
+    "gotham",
+    "movieedits",
+    "bestscenes",
+    "nirvana",
+    "comeasyouare",
+    "vicecartel",
+    "capedcrusader",
+    "dcfilms",
+    "reelsinstagram",
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
+   ],
+   "song": {
+    "title": "Come As You Are",
+    "artist": "Nirvana",
+    "url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+    "official_channel": "Nirvana",
+    "spotify_search": "https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are"
+   },
+   "song_credit": "\"Come As You Are\" – Nirvana",
+   "pattern": {
+    "id": "P07",
+    "name": "Karaoke"
+   },
+   "captions": [
+    "THE GOOD COP",
+    "BAD COP",
+    "NOT",
+    "EXACTLY",
+    "NEVER START WITH",
+    "THE HEAD THE",
+    "VICTIM GETS ALL",
+    "FUZZY",
+    "HE CAN'T FEEL",
+    "THE NECK"
+   ],
+   "duration": 17.47,
+   "sources": [
+    {
+     "id": "JlELZSdfWKs_c02",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c02.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    },
+    {
+     "id": "JlELZSdfWKs_c00",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c00.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    },
+    {
+     "id": "JlELZSdfWKs_c01",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c01.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 17.47
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -19.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 10
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 62.7,
+    "song": 26.7,
+    "beats": 0.6,
+    "scan_plan": 309.1,
+    "more_clips": 40.6,
+    "render": 268.0,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 91.1,
+    "qa": 5.1,
+    "preview": 29.7
+   },
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-dc-20261206-054313.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-dc-20261206-054313.preview.mp4"
+  },
+  {
+   "id": "yo-dc-20261206-054313",
+   "platform": "youtube",
+   "category": "dc",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-06T05:57:07.775861+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-dc-20261206-054313.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-dc-20261206-054313.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 56.2,
+   "title": "Vice Cartel | The Dark Knight Trilogy - Come As You Are",
+   "hook": "HE DIDN'T COME TO TALK",
+   "description": "Good cop, bad cop, and everything in between. Which version of the Dark Knight is your absolute favorite? Let us know below.\n\n🎵 Song: \"Come As You Are\" – Nirvana (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=vabnZ9-ex7o\n🎧 Spotify: https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are\n🎬 Footage: Movieclips – \"The Dark Knight Trilogy's Best Scenes\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#thedarkknight #batman #christianbale #heathledger #joker #dccomics #batmantrilogy #christophernolan #gotham #movieedits #bestscenes #nirvana #comeasyouare #vicecartel #capedcrusader #dcfilms #reelsinstagram #DC #DCEdit #Batman #Superman",
+   "hashtags": [
+    "thedarkknight",
+    "batman",
+    "christianbale",
+    "heathledger",
+    "joker",
+    "dccomics",
+    "batmantrilogy",
+    "christophernolan",
+    "gotham",
+    "movieedits",
+    "bestscenes",
+    "nirvana",
+    "comeasyouare",
+    "vicecartel",
+    "capedcrusader",
+    "dcfilms",
+    "reelsinstagram",
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
+   ],
+   "song": {
+    "title": "Come As You Are",
+    "artist": "Nirvana",
+    "url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+    "official_channel": "Nirvana",
+    "spotify_search": "https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are"
+   },
+   "song_credit": "\"Come As You Are\" – Nirvana",
+   "pattern": {
+    "id": "P07",
+    "name": "Karaoke"
+   },
+   "captions": [
+    "THE GOOD COP",
+    "BAD COP",
+    "NOT",
+    "EXACTLY",
+    "NEVER START WITH",
+    "THE HEAD THE",
+    "VICTIM GETS ALL",
+    "FUZZY",
+    "HE CAN'T FEEL",
+    "THE NECK"
+   ],
+   "duration": 17.47,
+   "sources": [
+    {
+     "id": "JlELZSdfWKs_c02",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c02.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    },
+    {
+     "id": "JlELZSdfWKs_c00",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c00.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    },
+    {
+     "id": "JlELZSdfWKs_c01",
+     "src_id": "JlELZSdfWKs",
+     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c01.mkv",
+     "title": "The Dark Knight Trilogy's Best Scenes",
+     "credit": "Movieclips",
+     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 17.47
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -19.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 10
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 62.7,
+    "song": 26.7,
+    "beats": 0.6,
+    "scan_plan": 309.1,
+    "more_clips": 40.6,
+    "render": 268.0,
+    "gemini_meta": 1.1,
+    "shorts_9x16": 91.1,
+    "qa": 5.1,
+    "preview": 29.7
+   },
+   "layout": "story",
+   "twin_of": "in-dc-20261206-054313",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.preview.mp4"
   }
  ],
  "approved": [],
@@ -6827,30 +7403,6 @@
    "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
   },
   {
-   "at": "2026-12-05T02:18:13.655377+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 1 clean sources for gta"
-  },
-  {
-   "at": "2026-12-05T11:12:08.310017+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-05T11:14:01.759962+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-05T11:15:33.431802+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for romance, need 2"
-  },
-  {
    "at": "2026-12-05T11:18:58.899471+05:30",
    "platform": "instagram",
    "category": "sports",
@@ -6912,6 +7464,30 @@
   },
   {
    "at": "2026-12-05T23:06:02.630450+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-06T05:17:36.483040+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-06T05:21:13.139652+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-06T05:42:41.483698+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-06T05:43:12.900301+05:30",
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
