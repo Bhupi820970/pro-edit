@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T23:13:18.872519+05:30",
+ "updated": "2026-12-06T23:14:08.394416+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
@@ -2558,19 +2558,6 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-marvel-20261206-225252"
-  ],
-  "last_video": {
-   "id": "yo-marvel-20261206-225252",
-   "category": "marvel",
-   "title": "Anthony Russo Breaks Down Avengers: Endgame | Vice Cartel",
-   "at": "2026-12-06T23:13:18.069713+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-06T11:36:17.857507+05:30",
   "age_hours": 11.6,
@@ -2595,74 +2582,5 @@
    "pool dc: Object of type bool is not JSON serializable"
   ],
   "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-12-06T23:13:37.214683+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 10,
-    "posted_still_in_stock": 0,
-    "unposted": 10,
-    "unposted_ids": [
-     "in-comedy-20261205-230602",
-     "in-dc-20261205-210410",
-     "in-dc-20261206-054313",
-     "in-gta-20261205-112023",
-     "in-marvel-20261206-105427",
-     "in-movie-20261205-014956",
-     "in-music-20261206-204628",
-     "in-romance-20261205-204302",
-     "in-romance-20261206-052114",
-     "in-series-20261204-225233"
-    ],
-    "posted_total": 40
-   },
-   "youtube": {
-    "in_stock": 37,
-    "posted_still_in_stock": 0,
-    "unposted": 37,
-    "unposted_ids": [
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261203-225623",
-     "yo-comedy-20261205-230602",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261205-210410",
-     "yo-dc-20261206-053054",
-     "yo-dc-20261206-054313",
-     "yo-gaming-20261204-014735",
-     "yo-gaming-20261204-203333",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261203-104745",
-     "yo-marvel-20261203-105047",
-     "yo-marvel-20261206-104901",
-     "yo-marvel-20261206-105427",
-     "yo-marvel-20261206-110742",
-     "yo-marvel-20261206-225252",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-014956",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-music-20261203-155146",
-     "yo-music-20261204-151719",
-     "yo-music-20261206-204628",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-romance-20261206-052114",
-     "yo-series-20261203-125014",
-     "yo-series-20261203-130812",
-     "yo-series-20261203-153558",
-     "yo-series-20261203-200251",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253"
-    ],
-    "posted_total": 46
-   }
-  }
  }
 }
