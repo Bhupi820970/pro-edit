@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-05T23:26:19.731735+05:30",
+ "updated": "2026-12-06T05:53:13.938101+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 15,
+   "ready": 16,
    "target": 30,
    "warning": false,
-   "produced_today": 6,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "15/30 ready"
+   "message": "16/30 ready"
   },
   "instagram": {
    "ready": 11,
@@ -2075,6 +2075,155 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-224711.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261205-224711.preview.mp4"
+  },
+  {
+   "id": "yo-dc-20261206-053054",
+   "platform": "youtube",
+   "category": "dc",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-06T05:51:46.532537+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-dc-20261206-053054.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-dc-20261206-053054.mp4",
+   "preview_mb": 22.6,
+   "size_mb": 247.2,
+   "title": "The Batman | Come As You Are",
+   "hook": "THE SYSTEM NEVER STOOD A CHANCE",
+   "description": "Gotham's darkest nights hit different with Nirvana. Who is your favorite live-action Dark Knight?\n\n🎵 Song: \"Come As You Are\" – Nirvana (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=vabnZ9-ex7o\n🎧 Spotify: https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are\n🎬 Footage: ClipZone: Heroes & Villains – \"The Batman | Action Packed Compilation | ClipZone: Heroes & Villains\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#TheBatman #RobertPattinson #DCComics #BatmanEdit #Nirvana #ComeAsYouAre #DarkKnight #ViceCartel #DC #Batman #Gotham #SuperheroEdit #ActionCompilation #ClipZone #MovieEdits #Vibes #DCEdit #Superman",
+   "hashtags": [
+    "TheBatman",
+    "RobertPattinson",
+    "DCComics",
+    "BatmanEdit",
+    "Nirvana",
+    "ComeAsYouAre",
+    "DarkKnight",
+    "ViceCartel",
+    "DC",
+    "Batman",
+    "Gotham",
+    "SuperheroEdit",
+    "ActionCompilation",
+    "ClipZone",
+    "MovieEdits",
+    "Vibes",
+    "DCEdit",
+    "Superman"
+   ],
+   "song": {
+    "title": "Come As You Are",
+    "artist": "Nirvana",
+    "url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
+    "official_channel": "Nirvana",
+    "spotify_search": "https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are"
+   },
+   "song_credit": "\"Come As You Are\" – Nirvana",
+   "pattern": {
+    "id": "P14",
+    "name": "Neon tube"
+   },
+   "captions": [
+    "you will",
+    "what people?",
+    "it's so much",
+    "bigger than you",
+    "could ever imagine",
+    "it's the whole",
+    "system"
+   ],
+   "duration": 38.37,
+   "sources": [
+    {
+     "id": "jU6fi3vQlhA_c01",
+     "src_id": "jU6fi3vQlhA",
+     "path": "/mnt/ph/youtube/sources/chunks/jU6fi3vQlhA_c01.mkv",
+     "title": "The Batman | Action Packed Compilation | ClipZone: Heroes & Villains",
+     "credit": "ClipZone: Heroes & Villains",
+     "url": "https://www.youtube.com/watch?v=jU6fi3vQlhA"
+    },
+    {
+     "id": "jU6fi3vQlhA_c02",
+     "src_id": "jU6fi3vQlhA",
+     "path": "/mnt/ph/youtube/sources/chunks/jU6fi3vQlhA_c02.mkv",
+     "title": "The Batman | Action Packed Compilation | ClipZone: Heroes & Villains",
+     "credit": "ClipZone: Heroes & Villains",
+     "url": "https://www.youtube.com/watch?v=jU6fi3vQlhA"
+    },
+    {
+     "id": "jU6fi3vQlhA_c00",
+     "src_id": "jU6fi3vQlhA",
+     "path": "/mnt/ph/youtube/sources/chunks/jU6fi3vQlhA_c00.mkv",
+     "title": "The Batman | Action Packed Compilation | ClipZone: Heroes & Villains",
+     "credit": "ClipZone: Heroes & Villains",
+     "url": "https://www.youtube.com/watch?v=jU6fi3vQlhA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.37
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -11.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 7
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 63.0,
+    "song": 55.0,
+    "beats": 0.6,
+    "scan_plan": 244.4,
+    "more_clips": 40.2,
+    "render": 492.0,
+    "gemini_meta": 1.2,
+    "wide_4k": 268.9,
+    "qa": 17.8,
+    "preview": 68.7
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-053054.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-053054.preview.mp4"
   },
   {
    "id": "yo-movie-20261202-235851",
@@ -6588,36 +6737,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-04T20:38:02.511741+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "AttemptTimeout: render + QA took longer than 20 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-04T21:03:25.562670+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "AttemptTimeout: render + QA took longer than 20 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-04T22:34:21.874390+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-04T22:44:23.379579+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-05T01:45:49.132789+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
    "at": "2026-12-05T01:55:50.527385+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -6676,6 +6795,36 @@
    "platform": "youtube",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-06T05:22:05.604794+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-06T05:26:08.596553+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-06T05:27:12.301905+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-06T05:28:07.722743+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-06T05:30:52.582836+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
   },
   {
    "at": "2026-12-05T02:18:13.655377+05:30",
@@ -6770,8 +6919,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-05T15:14:08.228191+05:30",
-  "age_hours": 8.0,
-  "healthy": true,
+  "age_hours": 14.6,
+  "healthy": false,
   "pool": {
    "gta": 0,
    "gaming": 4,
@@ -6791,7 +6940,7 @@
    "queue instagram-202612050218-gaming: Object of type bool is not JSON serializable",
    "queue instagram-202612050218-gta: Object of type bool is not JSON serializable"
   ],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 15h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": false,
  "message": "OK"
