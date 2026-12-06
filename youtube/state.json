@@ -26371,6 +26371,25 @@
    "duration": 127.148,
    "category": "marvel",
    "at": "2026-12-06 05:38"
+  },
+  "sieV5FBL98Q": {
+   "accept": true,
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "has_dialogue": false,
+   "mood": "",
+   "summary": "",
+   "checked_by": "manual",
+   "vet_via": "queue/manual_picks.json",
+   "title": "Anthony Russo Breaks Down Iconic Avengers: Endgame Scenes",
+   "channel": "Marvel Entertainment",
+   "credit": "Marvel Entertainment",
+   "url": "https://www.youtube.com/watch?v=sieV5FBL98Q",
+   "via": "box-fetch",
+   "height": 1440,
+   "duration": 341.288,
+   "category": "marvel",
+   "at": "2026-12-06 15:15"
   }
  },
  "videos": [
@@ -38815,6 +38834,172 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261206-204422",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "wide",
+   "state": "qa_failed",
+   "created": "2026-12-06T21:05:45.414986+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-marvel-20261206-204422.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-marvel-20261206-204422.mp4",
+   "preview_mb": 22.1,
+   "size_mb": 233.8,
+   "title": "Vice Cartel - Tony Stark's Final Stand (Endgame Edit)",
+   "hook": "HE CHOSE TO END IT ALL",
+   "description": "Was killing off Tony Stark the biggest mistake in MCU history? Drop your thoughts below.\n\n🎵 Song: \"Highway to Hell\" – AC/DC (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=l482T0yNkeo\n🎧 Spotify: https://open.spotify.com/search/AC/DC%20Highway%20to%20Hell\n🎬 Footage: Marvel Entertainment – \"Anthony Russo Breaks Down Iconic Avengers: Endgame Scenes\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Marvel #AvengersEndgame #TonyStark #IronMan #Thanos #AnthonyRusso #ACDC #HighwayToHell #ViceCartel #MarvelEdit #MCU #RobertDowneyJr #Avengers #MovieEdits #EpicEdit #FilmEditing",
+   "hashtags": [
+    "Marvel",
+    "AvengersEndgame",
+    "TonyStark",
+    "IronMan",
+    "Thanos",
+    "AnthonyRusso",
+    "ACDC",
+    "HighwayToHell",
+    "ViceCartel",
+    "MarvelEdit",
+    "MCU",
+    "RobertDowneyJr",
+    "Avengers",
+    "MovieEdits",
+    "EpicEdit",
+    "FilmEditing"
+   ],
+   "song": {
+    "title": "Highway to Hell",
+    "artist": "AC/DC",
+    "url": "https://www.youtube.com/watch?v=l482T0yNkeo",
+    "official_channel": "AC/DC",
+    "spotify_search": "https://open.spotify.com/search/AC/DC%20Highway%20to%20Hell"
+   },
+   "song_credit": "\"Highway to Hell\" – AC/DC",
+   "pattern": {
+    "id": "P04",
+    "name": "Handwritten brush"
+   },
+   "captions": [
+    "Was An Incredibly",
+    "Fun Scene",
+    "To Conceive And",
+    "Execute",
+    "Thinking About",
+    "How",
+    "We Were Gonna",
+    "Trick Thanos",
+    "How We Were",
+    "Gonna Trick The",
+    "Audience",
+    "Everywhere We Went",
+    "With Robert",
+    "Downey And Tony",
+    "Stark Was Challenging",
+    "And Killing Tony",
+    "Stark Was A",
+    "Very",
+    "Difficult",
+    "Idea",
+    "Because We Know",
+    "How Powerful The",
+    "Character Is And",
+    "How Meaningful The",
+    "Character Is",
+    "But You Know",
+    "Robert Is A",
+    "Very",
+    "Brave",
+    "Artist",
+    "Like My Brother",
+    "And I",
+    "He Wants To",
+    "Go Places That",
+    "Make Him Feel",
+    "Uncomfortable"
+   ],
+   "duration": 36.73,
+   "sources": [
+    {
+     "id": "sieV5FBL98Q",
+     "src_id": "sieV5FBL98Q",
+     "path": "/mnt/ph/youtube/sources/sieV5FBL98Q.mkv",
+     "title": "Anthony Russo Breaks Down Iconic Avengers: Endgame Scenes",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=sieV5FBL98Q"
+    }
+   ],
+   "qa": {
+    "pass": false,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 36.73
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.1
+     },
+     "black_frames": {
+      "ok": false,
+      "mid_video": [
+       [
+        31.3,
+        32.333333
+       ]
+      ],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 36
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.019
+     }
+    }
+   },
+   "timings": {
+    "gather": 115.3,
+    "song": 120.3,
+    "beats": 10.8,
+    "scan_plan": 166.2,
+    "render": 523.5,
+    "gemini_meta": 5.3,
+    "wide_4k": 256.4,
+    "qa": 17.1,
+    "preview": 68.0
+   },
+   "layout": "story"
   }
  ],
  "listing_cache": {
@@ -55564,6 +55749,12 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-05 23:48"
+  },
+  "10B-WAII3EU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-06 15:07"
   }
  },
  "failures": [
@@ -60684,6 +60875,36 @@
    "platform": "youtube",
    "category": "series",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-06T20:36:25.475758+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-06T20:40:58.531421+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-06T20:42:07.151475+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-06T20:44:20.322280+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-06T21:05:45.482919+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[31.3, 32.333333]], \"ending_black\": true}}"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -60739,6 +60960,10 @@
   "back in black acdc": {
    "ringtone": false,
    "score": 0.0
+  },
+  "highway to hell acdc": {
+   "ringtone": false,
+   "score": 0.05
   }
  },
  "pattern_cycle": {
