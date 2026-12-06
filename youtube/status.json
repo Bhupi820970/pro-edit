@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-06T21:06:18.646146+05:30",
+ "updated": "2026-12-06T23:13:18.872519+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 16,
+   "ready": 17,
    "target": 30,
    "warning": false,
-   "produced_today": 4,
+   "produced_today": 5,
    "per_day": [
     5,
     6
    ],
-   "message": "16/30 ready"
+   "message": "17/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -2190,40 +2190,161 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-110742.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261206-225252",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-06T23:12:54.923904+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-marvel-20261206-225252.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-marvel-20261206-225252.mp4",
+   "preview_mb": 21.9,
+   "size_mb": 244.6,
+   "title": "Anthony Russo Breaks Down Avengers: Endgame | Vice Cartel",
+   "hook": "THEY BROKE THE SCENE OPEN",
+   "description": "The genius behind the biggest cinematic moment in history. What is your favorite Endgame scene? 🎬\n\n🎵 Song: \"Welcome to the Jungle\" – Guns N' Roses (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=o1tj2zJ2Wvg\n🎧 Spotify: https://open.spotify.com/search/Guns%20N%27%20Roses%20Welcome%20to%20the%20Jungle\n🎬 Footage: Marvel Entertainment – \"Anthony Russo Breaks Down Iconic Avengers: Endgame Scenes\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#avengersendgame #anthonyrusso #marvel #mcu #avengers #marvelstudios #russobrothers #behindthescenes #filmmaking #directing #marveledit #endgame #ironman #captainamerica #thanos #mcuvids #cinema #vicecartel #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "avengersendgame",
+    "anthonyrusso",
+    "marvel",
+    "mcu",
+    "avengers",
+    "marvelstudios",
+    "russobrothers",
+    "behindthescenes",
+    "filmmaking",
+    "directing",
+    "marveledit",
+    "endgame",
+    "ironman",
+    "captainamerica",
+    "thanos",
+    "mcuvids",
+    "cinema",
+    "vicecartel",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Welcome to the Jungle",
+    "artist": "Guns N' Roses",
+    "url": "https://www.youtube.com/watch?v=o1tj2zJ2Wvg",
+    "official_channel": "Guns N' Roses",
+    "spotify_search": "https://open.spotify.com/search/Guns%20N%27%20Roses%20Welcome%20to%20the%20Jungle"
+   },
+   "song_credit": "\"Welcome to the Jungle\" – Guns N' Roses",
+   "pattern": {
+    "id": "P03",
+    "name": "Rounded bubble"
+   },
+   "captions": [
+    "and he's the",
+    "kind of collaborator",
+    "who's going to",
+    "go to the",
+    "hard places",
+    "i think",
+    "and he knows",
+    "how to pull",
+    "those hard places",
+    "off",
+    "and that's",
+    "i think",
+    "why audiences",
+    "respond to",
+    "said",
+    "look",
+    "this is",
+    "not a wonder",
+    "and it finally",
+    "broke the scene",
+    "open for us"
+   ],
+   "duration": 38.53,
+   "sources": [
+    {
+     "id": "sieV5FBL98Q",
+     "src_id": "sieV5FBL98Q",
+     "path": "/mnt/ph/youtube/sources/sieV5FBL98Q.mkv",
+     "title": "Anthony Russo Breaks Down Iconic Avengers: Endgame Scenes",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=sieV5FBL98Q"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.53
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -12.8
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 21
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 42.5,
+    "song": 59.0,
+    "beats": 0.8,
+    "scan_plan": 159.6,
+    "more_clips": 41.1,
+    "render": 526.3,
+    "gemini_meta": 3.0,
+    "wide_4k": 281.9,
+    "qa": 19.8,
+    "preview": 68.1
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-225252.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261206-225252.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-05T23:12:09.196053+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-06T05:22:05.604794+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-06T05:26:08.596553+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-06T05:27:12.301905+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-06T05:28:07.722743+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
   {
    "at": "2026-12-06T05:30:52.582836+05:30",
    "platform": "youtube",
@@ -2283,15 +2404,39 @@
    "platform": "youtube",
    "category": "marvel",
    "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[31.3, 32.333333]], \"ending_black\": true}}"
+  },
+  {
+   "at": "2026-12-06T22:46:41.175400+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-06T22:48:35.791797+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-06T22:50:53.558112+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-06T22:51:56.895453+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-06T22:52:50.721762+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P06",
-   "at": "2026-12-02T21:50:17.084137+05:30",
-   "video": "yo-movie-20261202-213423",
-   "platform": "youtube"
-  },
   {
    "id": "P12",
    "at": "2026-12-02T22:14:10.801561+05:30",
@@ -2405,11 +2550,30 @@
    "at": "2026-12-06T11:27:35.981119+05:30",
    "video": "yo-marvel-20261206-110742",
    "platform": "youtube"
+  },
+  {
+   "id": "P03",
+   "at": "2026-12-06T23:12:54.924504+05:30",
+   "video": "yo-marvel-20261206-225252",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-marvel-20261206-225252"
+  ],
+  "last_video": {
+   "id": "yo-marvel-20261206-225252",
+   "category": "marvel",
+   "title": "Anthony Russo Breaks Down Avengers: Endgame | Vice Cartel",
+   "at": "2026-12-06T23:13:18.069713+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-06T11:36:17.857507+05:30",
-  "age_hours": 9.5,
+  "age_hours": 11.6,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -2430,6 +2594,75 @@
    "pool dc: Object of type bool is not JSON serializable",
    "pool dc: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 10h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
+ },
+ "stock": {
+  "updated": "2026-12-06T23:13:37.214683+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 10,
+    "posted_still_in_stock": 0,
+    "unposted": 10,
+    "unposted_ids": [
+     "in-comedy-20261205-230602",
+     "in-dc-20261205-210410",
+     "in-dc-20261206-054313",
+     "in-gta-20261205-112023",
+     "in-marvel-20261206-105427",
+     "in-movie-20261205-014956",
+     "in-music-20261206-204628",
+     "in-romance-20261205-204302",
+     "in-romance-20261206-052114",
+     "in-series-20261204-225233"
+    ],
+    "posted_total": 40
+   },
+   "youtube": {
+    "in_stock": 37,
+    "posted_still_in_stock": 0,
+    "unposted": 37,
+    "unposted_ids": [
+     "yo-celebrity-20261203-200617",
+     "yo-comedy-20261203-225623",
+     "yo-comedy-20261205-230602",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-dc-20261205-210410",
+     "yo-dc-20261206-053054",
+     "yo-dc-20261206-054313",
+     "yo-gaming-20261204-014735",
+     "yo-gaming-20261204-203333",
+     "yo-gta-20261205-112023",
+     "yo-marvel-20261203-104745",
+     "yo-marvel-20261203-105047",
+     "yo-marvel-20261206-104901",
+     "yo-marvel-20261206-105427",
+     "yo-marvel-20261206-110742",
+     "yo-marvel-20261206-225252",
+     "yo-movie-20261204-201444",
+     "yo-movie-20261205-014956",
+     "yo-movie-20261205-110854",
+     "yo-movie-20261205-112940",
+     "yo-movie-20261205-224711",
+     "yo-music-20261203-155146",
+     "yo-music-20261204-151719",
+     "yo-music-20261206-204628",
+     "yo-romance-20261204-124210",
+     "yo-romance-20261205-204302",
+     "yo-romance-20261206-052114",
+     "yo-series-20261203-125014",
+     "yo-series-20261203-130812",
+     "yo-series-20261203-153558",
+     "yo-series-20261203-200251",
+     "yo-series-20261204-123746",
+     "yo-series-20261204-225233",
+     "yo-series-20261205-204327",
+     "yo-series-20261205-210253"
+    ],
+    "posted_total": 46
+   }
+  }
  }
 }
