@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-07T05:43:03.714720+05:30",
+ "updated": "2026-12-07T06:11:18.955106+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 17,
+   "ready": 18,
    "target": 30,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "17/30 ready"
+   "message": "18/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -2358,40 +2358,185 @@
    "layout": "beat-montage",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261207-052257.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261207-052257.preview.mp4"
+  },
+  {
+   "id": "yo-dc-20261207-055200",
+   "platform": "youtube",
+   "category": "dc",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-07T06:10:53.915242+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-dc-20261207-055200.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-dc-20261207-055200.mp4",
+   "preview_mb": 22.9,
+   "size_mb": 254.7,
+   "title": "I... am... BATMAN! 🦇 Edit | The Kill Edit",
+   "hook": "HE DIDN'T COME TO TALK",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"The Kill\" – Thirty Seconds to Mars (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=8yvGCAvOAfM\n🎧 Spotify: https://open.spotify.com/search/Thirty%20Seconds%20to%20Mars%20The%20Kill\n🎬 Footage: DC – \"I... am... BATMAN! 🦇 | Best of DC Animated Movies | DC\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#DC #DCEdit #Batman #Superman",
+   "hashtags": [
+    "DC",
+    "DCEdit",
+    "Batman",
+    "Superman"
+   ],
+   "song": {
+    "title": "The Kill",
+    "artist": "Thirty Seconds to Mars",
+    "url": "https://www.youtube.com/watch?v=8yvGCAvOAfM",
+    "official_channel": "THIRTY SECONDS TO MARS",
+    "spotify_search": "https://open.spotify.com/search/Thirty%20Seconds%20to%20Mars%20The%20Kill"
+   },
+   "song_credit": "\"The Kill\" – Thirty Seconds to Mars",
+   "pattern": {
+    "id": "P11",
+    "name": "Highlighter"
+   },
+   "captions": [
+    "It Has Nothing",
+    "To Do With",
+    "Easy",
+    "It's About",
+    "Doing What's Right",
+    "Because It's Right",
+    "And That's The",
+    "Only Reason You",
+    "Need",
+    "Seems",
+    "Right To Me",
+    "That's The Problem",
+    "Shut Up And",
+    "Help The Big",
+    "Blue Boy Scouts",
+    "Snaps Out Of",
+    "It",
+    "Get",
+    "It's Your Choice",
+    "Not",
+    "Ivs",
+    "The Effects Of",
+    "The Pit Don't",
+    "Last Forever",
+    "I'm Betting Even",
+    "Now You Can",
+    "Feel It",
+    "All That Strength",
+    "And Genius",
+    "Slipping Away",
+    "Just When",
+    "You Need It",
+    "Most",
+    "No",
+    "No!"
+   ],
+   "duration": 40.03,
+   "sources": [
+    {
+     "id": "hcAchkiY4wo_c00",
+     "src_id": "hcAchkiY4wo",
+     "path": "/mnt/ph/youtube/sources/chunks/hcAchkiY4wo_c00.mkv",
+     "title": "I... am... BATMAN! 🦇 | Best of DC Animated Movies | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=hcAchkiY4wo"
+    },
+    {
+     "id": "hcAchkiY4wo_c02",
+     "src_id": "hcAchkiY4wo",
+     "path": "/mnt/ph/youtube/sources/chunks/hcAchkiY4wo_c02.mkv",
+     "title": "I... am... BATMAN! 🦇 | Best of DC Animated Movies | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=hcAchkiY4wo"
+    },
+    {
+     "id": "hcAchkiY4wo_c01",
+     "src_id": "hcAchkiY4wo",
+     "path": "/mnt/ph/youtube/sources/chunks/hcAchkiY4wo_c01.mkv",
+     "title": "I... am... BATMAN! 🦇 | Best of DC Animated Movies | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=hcAchkiY4wo"
+    },
+    {
+     "id": "hcAchkiY4wo_c04",
+     "src_id": "hcAchkiY4wo",
+     "path": "/mnt/ph/youtube/sources/chunks/hcAchkiY4wo_c04.mkv",
+     "title": "I... am... BATMAN! 🦇 | Best of DC Animated Movies | DC",
+     "credit": "DC",
+     "url": "https://www.youtube.com/watch?v=hcAchkiY4wo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 40.03
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -15.2
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 35
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 55.8,
+    "song": 77.3,
+    "beats": 0.5,
+    "scan_plan": 354.4,
+    "more_clips": 47.0,
+    "render": 346.4,
+    "gemini_meta": 23.8,
+    "wide_4k": 170.8,
+    "qa": 12.5,
+    "preview": 44.6
+   },
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-055200.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-055200.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-06T05:30:52.582836+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "ShortPlan: plan is 16.6s, outside 28-50s -> skipped before render"
-  },
-  {
-   "at": "2026-12-06T10:42:21.217335+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-06T10:46:14.444461+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-06T10:47:48.532095+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-06T10:48:59.196556+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
   {
    "at": "2026-12-06T20:36:25.475758+05:30",
    "platform": "youtube",
@@ -2451,15 +2596,39 @@
    "platform": "youtube",
    "category": "series",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-07T05:46:11.662072+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-07T05:48:35.382539+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-07T05:50:08.498753+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-07T05:51:16.576983+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-07T05:51:58.501735+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P11",
-   "at": "2026-12-03T00:02:54.590548+05:30",
-   "video": "yo-gaming-20261202-234058",
-   "platform": "youtube"
-  },
   {
    "id": "P08",
    "at": "2026-12-03T06:04:00.903901+05:30",
@@ -2573,24 +2742,31 @@
    "at": "2026-12-07T05:41:31.628354+05:30",
    "video": "yo-gaming-20261207-052257",
    "platform": "youtube"
+  },
+  {
+   "id": "P11",
+   "at": "2026-12-07T06:10:53.915813+05:30",
+   "video": "yo-dc-20261207-055200",
+   "platform": "youtube"
   }
  ],
  "last_run": {
   "platform": "youtube",
   "in_progress": true,
   "made": [
-   "yo-gaming-20261207-052257"
+   "yo-gaming-20261207-052257",
+   "yo-dc-20261207-055200"
   ],
   "last_video": {
-   "id": "yo-gaming-20261207-052257",
-   "category": "gaming",
-   "title": "Fortnite x One Piece: Warriors (Hybrid Trailer)",
-   "at": "2026-12-07T05:43:02.753480+05:30"
+   "id": "yo-dc-20261207-055200",
+   "category": "dc",
+   "title": "I... am... BATMAN! 🦇 Edit | The Kill Edit",
+   "at": "2026-12-07T06:11:18.014510+05:30"
   }
  },
  "box_fetcher": {
   "last_run": "2026-12-06T11:36:17.857507+05:30",
-  "age_hours": 18.1,
+  "age_hours": 18.6,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -2611,33 +2787,35 @@
    "pool dc: Object of type bool is not JSON serializable",
    "pool dc: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 18h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 19h: check the box crontab entry for box/fetch_sources.sh"
  },
  "stock": {
-  "updated": "2026-12-07T05:43:25.812823+05:30",
+  "updated": "2026-12-07T06:11:41.437453+05:30",
   "ledger_readable": true,
   "platforms": {
    "instagram": {
-    "in_stock": 9,
+    "in_stock": 11,
     "posted_still_in_stock": 0,
-    "unposted": 9,
+    "unposted": 11,
     "unposted_ids": [
      "in-comedy-20261205-230602",
      "in-dc-20261205-210410",
      "in-dc-20261206-054313",
      "in-gta-20261205-112023",
      "in-marvel-20261206-105427",
+     "in-marvel-20261207-055252",
      "in-movie-20261205-014956",
      "in-music-20261206-204628",
      "in-romance-20261205-204302",
-     "in-romance-20261206-052114"
+     "in-romance-20261206-052114",
+     "in-romance-20261207-052732"
     ],
     "posted_total": 41
    },
    "youtube": {
-    "in_stock": 37,
+    "in_stock": 40,
     "posted_still_in_stock": 0,
-    "unposted": 37,
+    "unposted": 40,
     "unposted_ids": [
      "yo-celebrity-20261203-200617",
      "yo-comedy-20261203-225623",
@@ -2648,6 +2826,7 @@
      "yo-dc-20261205-210410",
      "yo-dc-20261206-053054",
      "yo-dc-20261206-054313",
+     "yo-dc-20261207-055200",
      "yo-gaming-20261204-014735",
      "yo-gaming-20261204-203333",
      "yo-gaming-20261207-052257",
@@ -2657,6 +2836,7 @@
      "yo-marvel-20261206-105427",
      "yo-marvel-20261206-110742",
      "yo-marvel-20261206-225252",
+     "yo-marvel-20261207-055252",
      "yo-movie-20261204-201444",
      "yo-movie-20261205-014956",
      "yo-movie-20261205-110854",
@@ -2668,6 +2848,7 @@
      "yo-romance-20261204-124210",
      "yo-romance-20261205-204302",
      "yo-romance-20261206-052114",
+     "yo-romance-20261207-052732",
      "yo-series-20261203-125014",
      "yo-series-20261203-130812",
      "yo-series-20261203-153558",
