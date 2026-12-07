@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-07T06:12:22.037159+05:30",
+ "updated": "2026-12-07T11:38:58.636980+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 18,
+   "ready": 17,
    "target": 30,
    "warning": false,
    "produced_today": 2,
@@ -13,7 +13,7 @@
     5,
     6
    ],
-   "message": "18/30 ready"
+   "message": "17/30 ready"
   },
   "instagram": {
    "ready": 0,
@@ -28,147 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-series-20261203-125014",
-   "platform": "youtube",
-   "category": "series",
-   "format": "wide",
-   "state": "ready",
-   "created": "2026-12-03T13:07:04.229238+05:30",
-   "path": "/mnt/ph/youtube/ready/youtube/yo-series-20261203-125014.mp4",
-   "preview": "/mnt/ph/youtube/prev/yo-series-20261203-125014.mp4",
-   "preview_mb": 22.2,
-   "size_mb": 244.4,
-   "title": "Vice Cartel | The Rings of Power Season 3 Edit",
-   "hook": "HE DIDN'T COME TO TALK",
-   "description": "Growing up with legends. Which character evolved the most? 🐺🔥\n\n🎵 Song: \"Running With the Wolves\" – AURORA (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=W_QNOSi8_vE\n🎧 Spotify: https://open.spotify.com/search/AURORA%20Running%20With%20the%20Wolves\n🎬 Footage: Prime Video – \"Forging of Season 3 Episode 3 | The Lord of the Rings: The Rings of Power | Prime Video\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#TheRingsOfPower #LordOfTheRings #PrimeVideo #ViceCartel #SeriesEdit #RunningWithTheWolves #AURORA #Tolkien #MiddleEarth #FantasySeries #TVEdit #CharacterArc #EpicEdit #AmazonPrime #ROPSaison3 #Cinematic #Vibes #WebSeries #OfficialClip",
-   "hashtags": [
-    "TheRingsOfPower",
-    "LordOfTheRings",
-    "PrimeVideo",
-    "ViceCartel",
-    "SeriesEdit",
-    "RunningWithTheWolves",
-    "AURORA",
-    "Tolkien",
-    "MiddleEarth",
-    "FantasySeries",
-    "TVEdit",
-    "CharacterArc",
-    "EpicEdit",
-    "AmazonPrime",
-    "ROPSaison3",
-    "Cinematic",
-    "Vibes",
-    "WebSeries",
-    "OfficialClip"
-   ],
-   "song": {
-    "title": "Running With the Wolves",
-    "artist": "AURORA",
-    "url": "https://www.youtube.com/watch?v=W_QNOSi8_vE",
-    "official_channel": "Aurora - Topic",
-    "spotify_search": "https://open.spotify.com/search/AURORA%20Running%20With%20the%20Wolves"
-   },
-   "song_credit": "\"Running With the Wolves\" – AURORA",
-   "pattern": {
-    "id": "P03",
-    "name": "Beside-lower"
-   },
-   "captions": [
-    "I WAS BROUGHT",
-    "UP KNOWING THAT",
-    "TOLKIEN HAD",
-    "A BIG LOVE",
-    "FOR WALES AND",
-    "A BIG LOVE",
-    "FOR THE WELSH",
-    "LANGUAGE",
-    "SO I ALWAYS",
-    "THOUGHT WE'D END",
-    "UP THERE AND",
-    "EVENTUALLY WE DID",
-    "AND IT WAS",
-    "HE'S PLAYING THE",
-    "SAME CHARACTER",
-    "BUT IN SUCH",
-    "A DIFFERENT STAGE",
-    "OF HIS LIFE",
-    "IT REALLY IS",
-    "LIKE GROWING UP",
-    "WITH A CHARACTER",
-    "FOR HIM FOR",
-    "ALL OF US",
-    "AND"
-   ],
-   "duration": 38.57,
-   "sources": [
-    {
-     "id": "Rk61pLyGong",
-     "src_id": "Rk61pLyGong",
-     "path": "/mnt/ph/youtube/sources/Rk61pLyGong.mkv",
-     "title": "Forging of Season 3 Episode 3 | The Lord of the Rings: The Rings of Power | Prime Video",
-     "credit": "Prime Video",
-     "url": "https://www.youtube.com/watch?v=Rk61pLyGong"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.57
-     },
-     "resolution": {
-      "ok": true,
-      "value": "3840x2160",
-      "want": "3840x2160"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "3840x2160"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -12.3
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 24
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 279.0,
-    "song": 67.4,
-    "beats": 7.5,
-    "scan_plan": 118.6,
-    "render": 327.9,
-    "gemini_meta": 1.1,
-    "wide_4k": 155.3,
-    "qa": 12.3,
-    "preview": 41.1
-   },
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261203-125014.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261203-125014.preview.mp4"
-  },
   {
    "id": "yo-series-20261203-130812",
    "platform": "youtube",
@@ -2538,54 +2397,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-06T20:36:25.475758+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-06T20:40:58.531421+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-06T20:42:07.151475+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-06T20:44:20.322280+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-06T21:05:45.482919+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "QAFail: QA failed: {\"black_frames\": {\"ok\": false, \"mid_video\": [[31.3, 32.333333]], \"ending_black\": true}}"
-  },
-  {
-   "at": "2026-12-06T22:46:41.175400+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-06T22:48:35.791797+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-06T22:50:53.558112+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
    "at": "2026-12-06T22:51:56.895453+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -2626,6 +2437,54 @@
    "platform": "youtube",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-07T11:08:44.087741+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-07T11:10:39.030891+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-07T11:11:42.854905+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-07T11:12:38.758688+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-07T11:15:37.756725+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-07T11:17:28.614900+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-07T11:27:28.999069+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-07T11:37:31.129883+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -2752,7 +2611,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-06T11:36:17.857507+05:30",
-  "age_hours": 18.6,
+  "age_hours": 24.0,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -2773,6 +2632,6 @@
    "pool dc: Object of type bool is not JSON serializable",
    "pool dc: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 19h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 24h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
