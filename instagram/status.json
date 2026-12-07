@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:27:08.004898+05:30",
+ "updated": "2026-12-08T03:58:37.763119+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
@@ -5197,60 +5197,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-07T11:19:07.105463+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-07T11:27:45.270236+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-07T11:32:46.089888+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-07T19:38:07.922760+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-12-07T19:39:44.972389+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-07T19:41:37.001301+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-07T19:44:44.998219+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-07T19:46:19.693680+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-12-07T23:46:07.794852+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
    "at": "2026-12-07T23:47:45.620287+05:30",
    "platform": "instagram",
    "category": "movie",
@@ -5282,6 +5228,60 @@
   },
   {
    "at": "2026-12-08T00:05:35.796829+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T03:24:57.627741+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T03:28:30.685711+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-08T03:31:18.180834+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-08T03:35:00.519844+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T03:37:27.655372+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T03:41:58.932599+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-08T03:43:28.846815+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:59.320054+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T03:57:39.071816+05:30",
    "platform": "instagram",
    "category": "comedy",
    "error": "RuntimeError: not enough distinct montage shots in --clips"
@@ -5411,7 +5411,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-07T20:00:17.114695+05:30",
-  "age_hours": 4.5,
+  "age_hours": 8.0,
   "healthy": true,
   "pool": {
    "gta": 0,

@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-08T00:27:46.108276+05:30",
+ "updated": "2026-12-08T03:59:29.735993+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
-   "ready": 17,
+   "ready": 18,
    "target": 30,
    "warning": false,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     5,
     6
    ],
-   "message": "17/30 ready"
+   "message": "18/30 ready"
   },
   "instagram": {
    "ready": 10,
@@ -2433,6 +2433,140 @@
    "layout": "story",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-234449.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-234449.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261208-032815",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "wide",
+   "state": "ready",
+   "created": "2026-12-08T03:48:05.644505+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-gaming-20261208-032815.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-gaming-20261208-032815.mp4",
+   "preview_mb": 22.0,
+   "size_mb": 246.9,
+   "title": "Vice Cartel | The Ultimate Gaming Crossover Edit",
+   "hook": "THE FIGHT IS FINALLY HERE",
+   "description": "Gaming just got a whole lot wilder this season. Which of these drops are you hyped for the most?\n\n🎵 Song: \"Centuries\" – Fall Out Boy (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=LBr7kECsjcQ\n🎧 Spotify: https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries\n🎬 Footage: Rockstar Games – \"Red Dead Redemption and Undead Nightmare Coming to PC October 29\"; Fortnite – \"Consider the fight… BEGUN! Scott Pilgrim is coming to Fortnite\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#gaming #fortnite #reddeadredemption #scottpilgrim #rockstargames #falloutboy #centuries #gamingedits #videogames #epicgames #undeadnightmare #gamingcommunity #pcgaming #gamerlife #mashup #vicecartel #GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "gaming",
+    "fortnite",
+    "reddeadredemption",
+    "scottpilgrim",
+    "rockstargames",
+    "falloutboy",
+    "centuries",
+    "gamingedits",
+    "videogames",
+    "epicgames",
+    "undeadnightmare",
+    "gamingcommunity",
+    "pcgaming",
+    "gamerlife",
+    "mashup",
+    "vicecartel",
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Centuries",
+    "artist": "Fall Out Boy",
+    "url": "https://www.youtube.com/watch?v=LBr7kECsjcQ",
+    "official_channel": "Fall Out Boy",
+    "spotify_search": "https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries"
+   },
+   "song_credit": "\"Centuries\" – Fall Out Boy",
+   "pattern": {
+    "id": "P04",
+    "name": "Handwritten brush"
+   },
+   "captions": [],
+   "duration": 38.77,
+   "sources": [
+    {
+     "id": "mnvc6uC6xZE",
+     "src_id": "mnvc6uC6xZE",
+     "path": "/mnt/ph/youtube/sources/mnvc6uC6xZE.mkv",
+     "title": "Red Dead Redemption and Undead Nightmare Coming to PC October 29",
+     "credit": "Rockstar Games",
+     "url": "https://www.youtube.com/watch?v=mnvc6uC6xZE"
+    },
+    {
+     "id": "2UPbbYenEOs",
+     "src_id": "2UPbbYenEOs",
+     "path": "/mnt/ph/youtube/sources/2UPbbYenEOs.mkv",
+     "title": "Consider the fight… BEGUN! Scott Pilgrim is coming to Fortnite",
+     "credit": "Fortnite",
+     "url": "https://www.youtube.com/watch?v=2UPbbYenEOs"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.77
+     },
+     "resolution": {
+      "ok": true,
+      "value": "3840x2160",
+      "want": "3840x2160"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "3840x2160"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -8.0
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 134.0,
+    "song": 76.2,
+    "beats": 7.4,
+    "scan_plan": 88.0,
+    "more_clips": 29.3,
+    "render": 577.2,
+    "gemini_meta": 1.3,
+    "wide_4k": 210.9,
+    "qa": 14.8,
+    "preview": 51.4
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-032815.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-032815.preview.mp4"
   },
   {
    "id": "yo-celebrity-20261203-200617",
@@ -7603,12 +7737,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-07T05:51:16.576983+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
    "at": "2026-12-07T05:51:58.501735+05:30",
    "platform": "youtube",
    "category": "marvel",
@@ -7693,58 +7821,10 @@
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
   },
   {
-   "at": "2026-12-07T11:19:07.105463+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-07T11:27:45.270236+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-07T11:32:46.089888+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-07T19:38:07.922760+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-12-07T19:39:44.972389+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-07T19:41:37.001301+05:30",
-   "platform": "instagram",
+   "at": "2026-12-08T03:28:14.879218+05:30",
+   "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-07T19:44:44.998219+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-07T19:46:19.693680+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
-  {
-   "at": "2026-12-07T23:46:07.794852+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   },
   {
    "at": "2026-12-07T23:47:45.620287+05:30",
@@ -7781,11 +7861,65 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T03:24:57.627741+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T03:28:30.685711+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
+  },
+  {
+   "at": "2026-12-08T03:31:18.180834+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-08T03:35:00.519844+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T03:37:27.655372+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T03:41:58.932599+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-08T03:43:28.846815+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:59.320054+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T03:57:39.071816+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
   }
  ],
  "box_fetcher": {
   "last_run": "2026-12-07T20:00:17.114695+05:30",
-  "age_hours": 4.1,
+  "age_hours": 7.8,
   "healthy": true,
   "pool": {
    "gta": 0,
