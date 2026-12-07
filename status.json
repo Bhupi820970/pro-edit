@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:59:29.735993+05:30",
+ "updated": "2026-12-08T04:02:18.509445+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -7737,42 +7737,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-07T05:51:58.501735+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-07T11:08:44.087741+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-07T11:10:39.030891+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-07T11:11:42.854905+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-07T11:12:38.758688+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-07T11:15:37.756725+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
    "at": "2026-12-07T11:17:28.614900+05:30",
    "platform": "youtube",
    "category": "dc",
@@ -7825,6 +7789,42 @@
    "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T03:49:24.533041+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-08T03:49:56.931793+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:21.756268+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:38.737603+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:54.396229+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T04:00:54.817324+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   },
   {
    "at": "2026-12-07T23:47:45.620287+05:30",
@@ -7919,7 +7919,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-07T20:00:17.114695+05:30",
-  "age_hours": 7.8,
+  "age_hours": 8.0,
   "healthy": true,
   "pool": {
    "gta": 0,

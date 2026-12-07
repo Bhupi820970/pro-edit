@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:48:33.098208+05:30",
+ "updated": "2026-12-08T04:01:55.520135+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (0/30 ready)",
@@ -2574,42 +2574,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-07T05:51:58.501735+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-07T11:08:44.087741+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for gaming, need 2"
-  },
-  {
-   "at": "2026-12-07T11:10:39.030891+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-07T11:11:42.854905+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-07T11:12:38.758688+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-07T11:15:37.756725+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
    "at": "2026-12-07T11:17:28.614900+05:30",
    "platform": "youtube",
    "category": "dc",
@@ -2662,6 +2626,42 @@
    "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T03:49:24.533041+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-08T03:49:56.931793+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:21.756268+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:38.737603+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-08T03:50:54.396229+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T04:00:54.817324+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -2786,22 +2786,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-gaming-20261208-032815"
-  ],
-  "last_video": {
-   "id": "yo-gaming-20261208-032815",
-   "category": "gaming",
-   "title": "Vice Cartel | The Ultimate Gaming Crossover Edit",
-   "at": "2026-12-08T03:48:32.546880+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-07T20:00:17.114695+05:30",
-  "age_hours": 7.8,
+  "age_hours": 8.0,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -2823,76 +2810,5 @@
    "pool music: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-08T03:48:46.142223+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-anime-20261207-113247",
-     "in-dc-20261206-054313",
-     "in-dc-20261207-194619",
-     "in-marvel-20261206-105427",
-     "in-marvel-20261207-055252",
-     "in-music-20261206-204628",
-     "in-romance-20261206-052114",
-     "in-romance-20261207-052732",
-     "in-romance-20261208-000538"
-    ],
-    "posted_total": 46
-   },
-   "youtube": {
-    "in_stock": 40,
-    "posted_still_in_stock": 0,
-    "unposted": 40,
-    "unposted_ids": [
-     "yo-anime-20261207-113247",
-     "yo-celebrity-20261203-200617",
-     "yo-comedy-20261203-225623",
-     "yo-comedy-20261205-230602",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261205-210410",
-     "yo-dc-20261206-053054",
-     "yo-dc-20261206-054313",
-     "yo-dc-20261207-055200",
-     "yo-dc-20261207-194619",
-     "yo-dc-20261207-234449",
-     "yo-gaming-20261204-014735",
-     "yo-gaming-20261204-203333",
-     "yo-gaming-20261207-052257",
-     "yo-gaming-20261208-032815",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261206-104901",
-     "yo-marvel-20261206-105427",
-     "yo-marvel-20261206-110742",
-     "yo-marvel-20261206-225252",
-     "yo-marvel-20261207-055252",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-014956",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-music-20261204-151719",
-     "yo-music-20261206-204628",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-romance-20261206-052114",
-     "yo-romance-20261207-052732",
-     "yo-romance-20261208-000538",
-     "yo-series-20261203-200251",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253"
-    ],
-    "posted_total": 52
-   }
-  }
  }
 }
