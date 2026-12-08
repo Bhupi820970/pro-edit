@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:20:20.941009+05:30",
+ "updated": "2026-12-08T19:38:29.699481+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": false,
  "message": "OK",
@@ -8,7 +8,7 @@
    "ready": 24,
    "target": 30,
    "warning": false,
-   "produced_today": 3,
+   "produced_today": 4,
    "per_day": [
     5,
     6
@@ -19,7 +19,7 @@
    "ready": 10,
    "target": 30,
    "warning": false,
-   "produced_today": 3,
+   "produced_today": 4,
    "per_day": [
     6,
     7
@@ -28,136 +28,6 @@
   }
  },
  "ready": [
-  {
-   "id": "yo-comedy-20261203-225623",
-   "platform": "youtube",
-   "category": "comedy",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-03T23:10:18.948970+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-comedy-20261203-225623.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-comedy-20261203-225623.mp4",
-   "preview_mb": 22.3,
-   "size_mb": 93.2,
-   "title": "Comedy Moment Edit | Hey Mickey Edit",
-   "hook": "WRONG PERSON TO TEST",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Hey Mickey\" – Toni Basil (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=F8j1KVppRtc\n🎧 Spotify: https://open.spotify.com/search/Toni%20Basil%20Hey%20Mickey\n🎬 Footage: The Tonight Show Starring Jimmy Fallon – \"Claire Foy Challenges Jimmy to a Game of Two Truths and a Lie and Talks Becoming a Falconer for Ink\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#Comedy #Funny #SNL #TonightShow",
-   "hashtags": [
-    "Comedy",
-    "Funny",
-    "SNL",
-    "TonightShow"
-   ],
-   "song": {
-    "title": "Hey Mickey",
-    "artist": "Toni Basil",
-    "url": "https://www.youtube.com/watch?v=F8j1KVppRtc",
-    "official_channel": "Toni Basil - Topic",
-    "spotify_search": "https://open.spotify.com/search/Toni%20Basil%20Hey%20Mickey"
-   },
-   "song_credit": "\"Hey Mickey\" – Toni Basil",
-   "pattern": {
-    "id": "P07",
-    "name": "Far beside"
-   },
-   "captions": [
-    "NO",
-    "I DON'T THINK",
-    "I CAN DO",
-    "THAT BUT WITH",
-    "MY BIRDS I",
-    "COULD BE GET",
-    "AWAY WITH THAT",
-    "I THINK BUT",
-    "YOU EVER HAVE",
-    "TO DO THAT",
-    "OR LIKE ANY",
-    "LIKE A LIKE",
-    "A RACE CAR",
-    "OR ANY OF",
-    "THOSE GETAWAY STUFF",
-    "WELL I HAD",
-    "YEAH",
-    "IT WAS SOMETHING",
-    "THAT I NEVER",
-    "THOUGHT I WOULD",
-    "DO IN MY",
-    "WHOLE ENTIRE LIFE",
-    "AND NOW I",
-    "CAN SORT OF",
-    "DO IT",
-    "OH",
-    "IS THERE"
-   ],
-   "duration": 38.47,
-   "sources": [
-    {
-     "id": "-_POJD_q5uk_c00",
-     "src_id": "-_POJD_q5uk",
-     "path": "/mnt/ph/instagram/sources/chunks/-_POJD_q5uk_c00.mkv",
-     "title": "Claire Foy Challenges Jimmy to a Game of Two Truths and a Lie and Talks Becoming a Falconer for Ink",
-     "credit": "The Tonight Show Starring Jimmy Fallon",
-     "url": "https://www.youtube.com/watch?v=-_POJD_q5uk"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.47
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -12.8
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 27
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     }
-    }
-   },
-   "timings": {
-    "gather": 153.3,
-    "song": 27.0,
-    "beats": 0.4,
-    "scan_plan": 69.3,
-    "render": 410.0,
-    "gemini_meta": 21.6,
-    "shorts_9x16": 111.5,
-    "qa": 7.9,
-    "preview": 34.2
-   },
-   "twin_of": "in-comedy-20261203-225623",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261203-225623.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-comedy-20261203-225623.preview.mp4"
-  },
   {
    "id": "yo-gaming-20261204-014735",
    "platform": "youtube",
@@ -2427,150 +2297,6 @@
    "twin_of": "in-dc-20261206-054313",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.preview.mp4"
-  },
-  {
-   "id": "in-marvel-20261206-105427",
-   "platform": "instagram",
-   "category": "marvel",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-06T11:12:18.054421+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-marvel-20261206-105427.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-marvel-20261206-105427.mp4",
-   "preview_mb": 22.1,
-   "size_mb": 105.1,
-   "title": "When the Avengers Tried to Lift Mjolnir",
-   "hook": "CAP KNEW HE COULD DO IT",
-   "description": "Bro pretended he couldn't lift it just to spare Thor's ego. Who was closest to actually wielding it?\n\n🎵 Song: \"Song 2\" – Blur (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=Bz4l9_bzfZM\n🎧 Spotify: https://open.spotify.com/search/Blur%20Song%202\n🎬 Footage: Marvel Entertainment – \"Avengers Try to Lift Mjolnir | Avengers: Age of Ultron | Official Clip\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#marvel #avengers #ageofultron #thor #mjolnir #captainamerica #steverogers #ironman #marvelstudios #mcu #marvelclips #avengersedit #thoredit #blur #song2 #vicecartel #edits #reels #Marvel #MarvelEdit #MCU #Avengers",
-   "hashtags": [
-    "marvel",
-    "avengers",
-    "ageofultron",
-    "thor",
-    "mjolnir",
-    "captainamerica",
-    "steverogers",
-    "ironman",
-    "marvelstudios",
-    "mcu",
-    "marvelclips",
-    "avengersedit",
-    "thoredit",
-    "blur",
-    "song2",
-    "vicecartel",
-    "edits",
-    "reels",
-    "Marvel",
-    "MarvelEdit",
-    "MCU",
-    "Avengers"
-   ],
-   "song": {
-    "title": "Song 2",
-    "artist": "Blur",
-    "url": "https://www.youtube.com/watch?v=Bz4l9_bzfZM",
-    "official_channel": "Blur",
-    "spotify_search": "https://open.spotify.com/search/Blur%20Song%202"
-   },
-   "song_credit": "\"Song 2\" – Blur",
-   "pattern": {
-    "id": "P14",
-    "name": "Neon tube"
-   },
-   "captions": [
-    "all difference to",
-    "the man who",
-    "wouldn't be king",
-    "but it's rigged",
-    "bet your ass",
-    "steve",
-    "he said a",
-    "bad language word",
-    "do you tell",
-    "everyone about the",
-    "handles imprinted",
-    "right like a",
-    "security cut",
-    "whosoever"
-   ],
-   "duration": 38.53,
-   "sources": [
-    {
-     "id": "rgFjcUXyWW0",
-     "src_id": "rgFjcUXyWW0",
-     "path": "/mnt/ph/instagram/sources/rgFjcUXyWW0.mkv",
-     "title": "Avengers Try to Lift Mjolnir | Avengers: Age of Ultron | Official Clip",
-     "credit": "Marvel Entertainment",
-     "url": "https://www.youtube.com/watch?v=rgFjcUXyWW0"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.53
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -15.5
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 14
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 137.2,
-    "song": 35.8,
-    "beats": 10.7,
-    "scan_plan": 52.9,
-    "more_clips": 100.0,
-    "render": 462.5,
-    "gemini_meta": 1.2,
-    "shorts_9x16": 202.4,
-    "qa": 10.7,
-    "preview": 57.1
-   },
-   "layout": "beat-montage",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261206-105427.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261206-105427.preview.mp4"
   },
   {
    "id": "yo-marvel-20261206-105427",
@@ -5258,58 +4984,285 @@
    "twin_of": "in-gaming-20261208-165546",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.preview.mp4"
+  },
+  {
+   "id": "in-marvel-20261208-192205",
+   "platform": "instagram",
+   "category": "marvel",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-08T19:34:28.185960+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-marvel-20261208-192205.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-marvel-20261208-192205.mp4",
+   "preview_mb": 22.0,
+   "size_mb": 106.8,
+   "title": "Avengers: Doomsday - Thor & Steve Back in Black Edit",
+   "hook": "THE KINGS ARE BACK",
+   "description": "Back and ready for war. Are you ready for December 18? Drop your thoughts below!\n\n🎵 Song: \"Back in Black\" – AC/DC (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=pAgnJDJN4VA\n🎧 Spotify: https://open.spotify.com/search/AC/DC%20Back%20in%20Black\n🎬 Footage: Marvel Entertainment – \"Avengers: Doomsday | Official Clip: “Thor & Steve”\"; Marvel Entertainment – \"Avengers: Doomsday | In Theaters December 18\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#avengersdoomsday #thor #steverogers #captainamerica #marvel #mcu #marvelstudios #acdc #backinblack #fanedit #aftereffects #capcut #edits #marvelcinematicuniverse #avengers #multiversesaga #badass #viral #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "avengersdoomsday",
+    "thor",
+    "steverogers",
+    "captainamerica",
+    "marvel",
+    "mcu",
+    "marvelstudios",
+    "acdc",
+    "backinblack",
+    "fanedit",
+    "aftereffects",
+    "capcut",
+    "edits",
+    "marvelcinematicuniverse",
+    "avengers",
+    "multiversesaga",
+    "badass",
+    "viral",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "url": "https://www.youtube.com/watch?v=pAgnJDJN4VA",
+    "official_channel": "AC/DC",
+    "spotify_search": "https://open.spotify.com/search/AC/DC%20Back%20in%20Black"
+   },
+   "song_credit": "\"Back in Black\" – AC/DC",
+   "pattern": {
+    "id": "P08",
+    "name": "Italic dramatic"
+   },
+   "captions": [],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "Grd_L0JjeOk",
+     "src_id": "Grd_L0JjeOk",
+     "path": "/mnt/ph/instagram/sources/Grd_L0JjeOk.mkv",
+     "title": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=Grd_L0JjeOk"
+    },
+    {
+     "id": "iUmHyeNfcXo",
+     "src_id": "iUmHyeNfcXo",
+     "path": "/mnt/ph/instagram/sources/iUmHyeNfcXo.mkv",
+     "title": "Avengers: Doomsday | In Theaters December 18",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 44.0,
+    "song": 90.1,
+    "beats": 0.4,
+    "scan_plan": 24.4,
+    "more_clips": 38.5,
+    "render": 320.9,
+    "gemini_meta": 47.7,
+    "shorts_9x16": 132.4,
+    "qa": 7.8,
+    "preview": 37.0
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261208-192205.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-marvel-20261208-192205.preview.mp4"
+  },
+  {
+   "id": "yo-marvel-20261208-192205",
+   "platform": "youtube",
+   "category": "marvel",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-08T19:34:28.185960+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-marvel-20261208-192205.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-marvel-20261208-192205.mp4",
+   "preview_mb": 22.0,
+   "size_mb": 106.8,
+   "title": "Avengers: Doomsday - Thor & Steve Back in Black Edit",
+   "hook": "THE KINGS ARE BACK",
+   "description": "Back and ready for war. Are you ready for December 18? Drop your thoughts below!\n\n🎵 Song: \"Back in Black\" – AC/DC (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=pAgnJDJN4VA\n🎧 Spotify: https://open.spotify.com/search/AC/DC%20Back%20in%20Black\n🎬 Footage: Marvel Entertainment – \"Avengers: Doomsday | Official Clip: “Thor & Steve”\"; Marvel Entertainment – \"Avengers: Doomsday | In Theaters December 18\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#avengersdoomsday #thor #steverogers #captainamerica #marvel #mcu #marvelstudios #acdc #backinblack #fanedit #aftereffects #capcut #edits #marvelcinematicuniverse #avengers #multiversesaga #badass #viral #Marvel #MarvelEdit #MCU #Avengers",
+   "hashtags": [
+    "avengersdoomsday",
+    "thor",
+    "steverogers",
+    "captainamerica",
+    "marvel",
+    "mcu",
+    "marvelstudios",
+    "acdc",
+    "backinblack",
+    "fanedit",
+    "aftereffects",
+    "capcut",
+    "edits",
+    "marvelcinematicuniverse",
+    "avengers",
+    "multiversesaga",
+    "badass",
+    "viral",
+    "Marvel",
+    "MarvelEdit",
+    "MCU",
+    "Avengers"
+   ],
+   "song": {
+    "title": "Back in Black",
+    "artist": "AC/DC",
+    "url": "https://www.youtube.com/watch?v=pAgnJDJN4VA",
+    "official_channel": "AC/DC",
+    "spotify_search": "https://open.spotify.com/search/AC/DC%20Back%20in%20Black"
+   },
+   "song_credit": "\"Back in Black\" – AC/DC",
+   "pattern": {
+    "id": "P08",
+    "name": "Italic dramatic"
+   },
+   "captions": [],
+   "duration": 38.43,
+   "sources": [
+    {
+     "id": "Grd_L0JjeOk",
+     "src_id": "Grd_L0JjeOk",
+     "path": "/mnt/ph/instagram/sources/Grd_L0JjeOk.mkv",
+     "title": "Avengers: Doomsday | Official Clip: “Thor & Steve”",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=Grd_L0JjeOk"
+    },
+    {
+     "id": "iUmHyeNfcXo",
+     "src_id": "iUmHyeNfcXo",
+     "path": "/mnt/ph/instagram/sources/iUmHyeNfcXo.mkv",
+     "title": "Avengers: Doomsday | In Theaters December 18",
+     "credit": "Marvel Entertainment",
+     "url": "https://www.youtube.com/watch?v=iUmHyeNfcXo"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.43
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -10.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 44.0,
+    "song": 90.1,
+    "beats": 0.4,
+    "scan_plan": 24.4,
+    "more_clips": 38.5,
+    "render": 320.9,
+    "gemini_meta": 47.7,
+    "shorts_9x16": 132.4,
+    "qa": 7.8,
+    "preview": 37.0
+   },
+   "layout": "beat-montage",
+   "twin_of": "in-marvel-20261208-192205",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261208-192205.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-marvel-20261208-192205.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-08T03:43:28.846815+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-08T03:50:59.320054+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-08T03:57:39.071816+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-08T11:42:03.956532+05:30",
-   "platform": "instagram",
-   "category": "sports",
-   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
-  },
-  {
-   "at": "2026-12-08T11:45:47.515063+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-08T11:49:02.127372+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-08T11:49:24.001185+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-08T11:51:10.191811+05:30",
-   "platform": "instagram",
-   "category": "music",
-   "error": "CategoryUnavailable: only 0 clean sources for music"
-  },
   {
    "at": "2026-12-08T11:52:20.498966+05:30",
    "platform": "instagram",
@@ -5351,15 +5304,57 @@
    "platform": "instagram",
    "category": "movie",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T19:10:02.765891+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-08T19:12:53.461946+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T19:13:50.493470+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T19:14:03.163952+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-08T19:15:08.650581+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T19:18:55.477420+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T19:19:36.181010+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T19:22:03.391274+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "RuntimeError: not enough distinct montage shots in --clips"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P04",
-   "at": "2026-12-04T16:24:21.470471+05:30",
-   "video": "in-dc-20261204-160214",
-   "platform": "instagram"
-  },
   {
    "id": "P13",
    "at": "2026-12-04T20:29:53.553483+05:30",
@@ -5473,12 +5468,18 @@
    "at": "2026-12-08T17:17:52.942536+05:30",
    "video": "in-gaming-20261208-165546",
    "platform": "instagram"
+  },
+  {
+   "id": "P08",
+   "at": "2026-12-08T19:34:28.186694+05:30",
+   "video": "in-marvel-20261208-192205",
+   "platform": "instagram"
   }
  ],
  "box_fetcher": {
   "last_run": "2026-12-08T09:23:12.974971+05:30",
-  "age_hours": 8.0,
-  "healthy": true,
+  "age_hours": 10.3,
+  "healthy": false,
   "pool": {
    "gta": 0,
    "gaming": 3,
@@ -5498,6 +5499,6 @@
    "pool music: Object of type bool is not JSON serializable",
    "pool music: Object of type bool is not JSON serializable"
   ],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 10h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
