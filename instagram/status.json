@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-08T23:59:22.393573+05:30",
+ "updated": "2026-12-09T02:06:45.387865+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill instagram (5/30 ready)",
+ "message": "BACKUP LOW: refill instagram (6/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 12,
+   "ready": 13,
    "target": 30,
    "warning": false,
-   "produced_today": 4,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "12/30 ready"
+   "message": "13/30 ready"
   },
   "instagram": {
-   "ready": 5,
+   "ready": 6,
    "target": 30,
    "warning": true,
-   "produced_today": 4,
+   "produced_today": 1,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (5/30 ready)"
+   "message": "BACKUP LOW: refill instagram (6/30 ready)"
   }
  },
  "ready": [
@@ -2888,28 +2888,247 @@
    "twin_of": "in-gaming-20261208-165546",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.preview.mp4"
+  },
+  {
+   "id": "in-gaming-20261209-014610",
+   "platform": "instagram",
+   "category": "gaming",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-09T02:05:42.123448+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-gaming-20261209-014610.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-gaming-20261209-014610.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 127.1,
+   "title": "Minecraft Edit | Believer Edit",
+   "hook": "HE DIDN'T COME TO TALK",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Believer\" – Imagine Dragons (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Believer\n🎬 Footage: PlayStation – \"Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games\"; Minecraft – \"The Copper Age | Official Minecraft Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Believer"
+   },
+   "song_credit": "\"Believer\" – Imagine Dragons",
+   "pattern": {
+    "id": "REF",
+    "name": "Reference mix: 15 styles, changing every line"
+   },
+   "captions": [],
+   "duration": 38.53,
+   "sources": [
+    {
+     "id": "mexNAGKMWSY",
+     "src_id": "mexNAGKMWSY",
+     "path": "/mnt/ph/instagram/sources/mexNAGKMWSY.mkv",
+     "title": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
+     "credit": "PlayStation",
+     "url": "https://www.youtube.com/watch?v=mexNAGKMWSY"
+    },
+    {
+     "id": "jLuJbSjo7NA",
+     "src_id": "jLuJbSjo7NA",
+     "path": "/mnt/ph/instagram/sources/jLuJbSjo7NA.mkv",
+     "title": "The Copper Age | Official Minecraft Trailer",
+     "credit": "Minecraft",
+     "url": "https://www.youtube.com/watch?v=jLuJbSjo7NA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.53
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -8.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 135.6,
+    "song": 47.0,
+    "beats": 8.8,
+    "scan_plan": 58.0,
+    "more_clips": 65.7,
+    "render": 568.0,
+    "gemini_meta": 23.1,
+    "shorts_9x16": 203.7,
+    "qa": 10.2,
+    "preview": 51.4
+   },
+   "layout": "beat-montage",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261209-014610.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261209-014610.preview.mp4"
+  },
+  {
+   "id": "yo-gaming-20261209-014610",
+   "platform": "youtube",
+   "category": "gaming",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-09T02:05:42.123448+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261209-014610.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261209-014610.mp4",
+   "preview_mb": 21.5,
+   "size_mb": 127.1,
+   "title": "Minecraft Edit | Believer Edit",
+   "hook": "HE DIDN'T COME TO TALK",
+   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Believer\" – Imagine Dragons (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Believer\n🎬 Footage: PlayStation – \"Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games\"; Minecraft – \"The Copper Age | Official Minecraft Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#GamingEdit #Gaming #GameEdit",
+   "hashtags": [
+    "GamingEdit",
+    "Gaming",
+    "GameEdit"
+   ],
+   "song": {
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "url": "",
+    "official_channel": "",
+    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Believer"
+   },
+   "song_credit": "\"Believer\" – Imagine Dragons",
+   "pattern": {
+    "id": "REF",
+    "name": "Reference mix: 15 styles, changing every line"
+   },
+   "captions": [],
+   "duration": 38.53,
+   "sources": [
+    {
+     "id": "mexNAGKMWSY",
+     "src_id": "mexNAGKMWSY",
+     "path": "/mnt/ph/instagram/sources/mexNAGKMWSY.mkv",
+     "title": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
+     "credit": "PlayStation",
+     "url": "https://www.youtube.com/watch?v=mexNAGKMWSY"
+    },
+    {
+     "id": "jLuJbSjo7NA",
+     "src_id": "jLuJbSjo7NA",
+     "path": "/mnt/ph/instagram/sources/jLuJbSjo7NA.mkv",
+     "title": "The Copper Age | Official Minecraft Trailer",
+     "credit": "Minecraft",
+     "url": "https://www.youtube.com/watch?v=jLuJbSjo7NA"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 38.53
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -8.5
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": true
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 0
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 135.6,
+    "song": 47.0,
+    "beats": 8.8,
+    "scan_plan": 58.0,
+    "more_clips": 65.7,
+    "render": 568.0,
+    "gemini_meta": 23.1,
+    "shorts_9x16": 203.7,
+    "qa": 10.2,
+    "preview": 51.4
+   },
+   "layout": "beat-montage",
+   "twin_of": "in-gaming-20261209-014610",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261209-014610.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261209-014610.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-08T19:18:55.477420+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
-  {
-   "at": "2026-12-08T19:19:36.181010+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-08T19:22:03.391274+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "RuntimeError: not enough distinct montage shots in --clips"
-  },
   {
    "at": "2026-12-08T23:23:14.415073+05:30",
    "platform": "instagram",
@@ -2981,15 +3200,27 @@
    "platform": "instagram",
    "category": "anime",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-09T01:44:28.777774+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-09T01:45:49.228150+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T01:46:10.514716+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P13",
-   "at": "2026-12-04T20:29:53.553483+05:30",
-   "video": "in-movie-20261204-201444",
-   "platform": "instagram"
-  },
   {
    "id": "P10",
    "at": "2026-12-04T20:51:13.849275+05:30",
@@ -3103,11 +3334,30 @@
    "at": "2026-12-08T19:34:28.186694+05:30",
    "video": "in-marvel-20261208-192205",
    "platform": "instagram"
+  },
+  {
+   "id": "REF",
+   "at": "2026-12-09T02:05:42.124250+05:30",
+   "video": "in-gaming-20261209-014610",
+   "platform": "instagram"
   }
  ],
+ "last_run": {
+  "platform": "instagram",
+  "in_progress": true,
+  "made": [
+   "in-gaming-20261209-014610"
+  ],
+  "last_video": {
+   "id": "in-gaming-20261209-014610",
+   "category": "gaming",
+   "title": "Minecraft Edit | Believer Edit",
+   "at": "2026-12-09T02:06:44.742539+05:30"
+  }
+ },
  "box_fetcher": {
   "last_run": "2026-12-08T09:23:12.974971+05:30",
-  "age_hours": 14.6,
+  "age_hours": 16.7,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -3128,6 +3378,77 @@
    "pool music: Object of type bool is not JSON serializable",
    "pool music: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 15h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 17h: check the box crontab entry for box/fetch_sources.sh"
+ },
+ "stock": {
+  "updated": "2026-12-09T02:07:22.453015+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-anime-20261207-113247",
+     "in-anime-20261208-120126",
+     "in-dc-20261207-194619",
+     "in-gaming-20261208-165546",
+     "in-gaming-20261209-014610",
+     "in-marvel-20261207-055252",
+     "in-marvel-20261208-192205",
+     "in-romance-20261207-052732",
+     "in-romance-20261208-000538"
+    ],
+    "posted_total": 50
+   },
+   "youtube": {
+    "in_stock": 40,
+    "posted_still_in_stock": 0,
+    "unposted": 40,
+    "unposted_ids": [
+     "yo-anime-20261207-113247",
+     "yo-anime-20261208-120126",
+     "yo-comedy-20261205-230602",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-dc-20261205-210410",
+     "yo-dc-20261206-053054",
+     "yo-dc-20261206-054313",
+     "yo-dc-20261207-055200",
+     "yo-dc-20261207-194619",
+     "yo-dc-20261207-234449",
+     "yo-gaming-20261204-203333",
+     "yo-gaming-20261207-052257",
+     "yo-gaming-20261208-032815",
+     "yo-gaming-20261208-165546",
+     "yo-gaming-20261209-014610",
+     "yo-gta-20261205-112023",
+     "yo-marvel-20261206-104901",
+     "yo-marvel-20261206-105427",
+     "yo-marvel-20261206-110742",
+     "yo-marvel-20261206-225252",
+     "yo-marvel-20261207-055252",
+     "yo-marvel-20261208-192205",
+     "yo-movie-20261204-201444",
+     "yo-movie-20261205-014956",
+     "yo-movie-20261205-110854",
+     "yo-movie-20261205-112940",
+     "yo-movie-20261205-224711",
+     "yo-music-20261204-151719",
+     "yo-music-20261206-204628",
+     "yo-romance-20261204-124210",
+     "yo-romance-20261205-204302",
+     "yo-romance-20261206-052114",
+     "yo-romance-20261207-052732",
+     "yo-romance-20261208-000538",
+     "yo-series-20261204-123746",
+     "yo-series-20261204-225233",
+     "yo-series-20261205-204327",
+     "yo-series-20261205-210253"
+    ],
+    "posted_total": 56
+   }
+  }
  }
 }
