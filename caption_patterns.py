@@ -74,6 +74,16 @@ assert len({p["font"] for p in PATTERNS}) == 15 and len({p["look"] for p in PATT
 assert "R00" not in ROTATION
 
 
+# BiBi Dec 8 2026 (t633u, John Wick / Vinland Saga reference): MANY styles in ONE video - the style changes every
+# line (ref_caption_styles G01-G15: gold digital, cyan glow italic, yellow two-tone, red / cyan key word, scanline,
+# glitch, glow rounded ...), centred, never on a face, words appear as they are spoken. This is the default
+# (state.pick_pattern); P01-P15 (one style per video, beside the speaker) stay for PRO_REF_CAPTIONS=0.
+REF = {"id": "REF", "name": "Reference mix: 15 styles, changing every line", "ref": True, "words": 4,
+       "font": "montserrat", "look": "ref"}
+BY_ID["REF"] = REF
+ALLOWED = ROTATION + ["REF"]
+
+
 def get(pid: str | None) -> dict:
     return BY_ID.get(pid or "P01", PATTERNS[0])
 

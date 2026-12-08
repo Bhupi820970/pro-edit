@@ -53,9 +53,17 @@ def _posted_ids() -> set:
     return ids
 
 
+def _old_order(v: dict) -> bool:
+    from pipeline_lib.story_edit import old_order
+    return old_order(v)
+
+
 def ready_unposted(state: State, platform: str) -> list:
+    """Ready, unposted, and in the dialogue-first order (old-order renders do not count as stock, so the
+    producer refills with new story edits; they are kept, never deleted)."""
+    from pipeline_lib.story_edit import old_order
     posted = _posted_ids()
-    return [v for v in state.videos(platform, "ready") if v["id"] not in posted]
+    return [v for v in state.videos(platform, "ready") if v["id"] not in posted and not old_order(v)]
 
 
 def pick_category(state: State, platform: str, skip=()) -> str | None:
@@ -247,9 +255,9 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         def splan():
             return V.story_plan(song_p, cdir, binfo, exclude=exclude, seed=attempt_seed,
                                 avoid=state.avoid_windows(), min_words=V.min_dialogue_words(category))
-        # Dec 4 (BiBi t615u): the riyio story edit is THE layout - it starts on a real conversation (1-3, separate
-        # places), the drop is the last punch word, then a ~6s montage. Only clips with no real conversation at
-        # all (cfg story_montage_fallback, default on) still get the old beat-cut montage so a slot is not empty.
+        # Dec 4 (BiBi t615u) + Dec 8 (t633u): the riyio story edit is THE layout - it starts on a real conversation
+        # (1-2, separate places), the drop is the last punch word, then a 9-10 s flashback of the lead. Only games /
+        # sports / live music (story_edit.montage_allowed) may still get the old beat-cut montage.
         story = None
         T.step("scan_plan")
         try:
@@ -270,8 +278,12 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
             try:
                 segs, story = splan()
             except (V.NoConversation, ValueError, RuntimeError) as ex2:
-                if not CFG.get("story_montage_fallback", True):
-                    raise ShortPlan(f"story edit not possible: {str(ex2)[:200]}")
+                from pipeline_lib.story_edit import montage_allowed
+                if not montage_allowed(category, CFG):
+                    # BiBi Dec 8 (t633u): never the old "action -> talk -> action" montage again for a story
+                    # category - this attempt fails and the run moves on to other clips / another category.
+                    raise ShortPlan(f"story edit not possible (dialogue-first required for {category}): "
+                                    f"{str(ex2)[:200]}")
                 log(f"WARNING story edit still not possible ({str(ex2)[:160]}): beat-cut montage fallback")
         if story:
             from pipeline_lib.story_edit import TIMELINE_MIN_S, TIMELINE_MAX_S
@@ -459,7 +471,8 @@ def write_status(state: State, extra: dict | None = None) -> dict:
         "updated": now_local().isoformat(), "timezone": "Asia/Calcutta (IST)",
         "warning": bool(msgs), "message": " | ".join(msgs) if msgs else "OK",
         "platforms": plats,
-        "ready": [v for v in state.d["videos"] if v["state"] == "ready" and v["id"] not in _posted_ids()],
+        "ready": [v for v in state.d["videos"] if v["state"] == "ready" and v["id"] not in _posted_ids()
+                  and not _old_order(v)],
         "approved": [v for v in state.d["videos"] if v["state"] == "approved"],
         "recent_failures": state.d.get("failures", [])[-15:],
         "pattern_history": state.d["patterns"][-20:],

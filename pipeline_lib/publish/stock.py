@@ -10,6 +10,9 @@ MANIFEST_NAME = "manifest.json"
 STOCK_TAG = "vc-ready"
 
 
+from pipeline_lib.story_edit import old_order
+
+
 def video_record(v: dict) -> dict:
     vid = Path(v.get("path") or "")
     preview = Path(v.get("preview") or "")
@@ -30,6 +33,7 @@ def video_record(v: dict) -> dict:
         "song": v.get("song"),
         "song_credit": v.get("song_credit"),
         "sources": v.get("sources") or [],
+        "layout": v.get("layout"),
     }
     return rec
 
@@ -118,6 +122,8 @@ def unposted_for(items: list[dict], platform: str, posted_ids: set[str]) -> list
             continue
         if it.get("state") in {"qa_failed", "rejected", "posted"}:
             continue
+        if old_order(it):
+            continue           # BiBi Dec 8: old "action -> talk -> action" renders never go out (kept, not deleted)
         out.append(it)
     return out
 

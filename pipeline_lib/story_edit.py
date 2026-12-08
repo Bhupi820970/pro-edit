@@ -2,18 +2,48 @@
 riyio video system, not only the quality rules).
 
 The video STARTS on a conversation (no action / hook montage before it):
-  conversation 1 -> white flash + whoosh, new place -> conversation 2 -> hard cut, new place -> conversation 3 (only
-  when really found) -> the music drop lands on the punch word of the LAST conversation (one hit SFX) -> ~6s beat-cut
-  montage of the same title (no dialogue, no captions) -> end. No end card, no MADE BY. One song = one mood.
+  conversation 1 -> white flash + whoosh, new place -> conversation 2 (only when really found) -> the music drop lands
+  on the punch word of the LAST conversation (one hit SFX) -> 9-10 s beat-cut flashback of the title's lead (no
+  dialogue, no captions) -> end (BiBi Dec 8 2026: 1-2 conversations, 9-10 s flashback). No end card, no MADE BY. One song = one mood.
 1 conversation is fine when only 1 is found; a second one is never invented and one sitting is never split in two.
 Timeline maths (beat_unit ... plan_story_timeline) are riyio's pipeline_lib/style.py, unchanged.
 """
 from __future__ import annotations
 
+import os
+
+# BiBi Dec 8 2026 (t633u): every video is dialogue first, then the 9-10 s lead flashback. Only games, sports and
+# live-music edits (no story conversations to tell) may still be the beat-cut song montage.
+SONG_ONLY_CATEGORIES = ("gta", "gaming", "sports", "music")
+
+
+def story_only() -> bool:
+    return os.environ.get("PRO_STORY_ONLY", "1").strip() != "0"
+
+
+def montage_allowed(category: str | None, cfg: dict | None = None) -> bool:
+    """May this category fall back to the old beat-cut montage when no real conversation is found?"""
+    if not (cfg or {}).get("story_montage_fallback", True):
+        return False
+    if not story_only():
+        return True
+    return (category or "") in SONG_ONLY_CATEGORIES
+
+
+def old_order(v: dict) -> bool:
+    """An unposted render in the old order (beat-cut montage / pre-story layout, talk in the middle of action) of a
+    category that must be dialogue-first. Never posted; posted videos are history and are not judged here."""
+    if not story_only():
+        return False
+    if (v.get("category") or "") in SONG_ONLY_CATEGORIES:
+        return False
+    return v.get("layout") != "story"
+
+
 # ---------------------------------------------------------------- riyio story timeline (pipeline_lib/style.py)
-CONV_MIN, CONV_MAX = 1, 3
-OUTRO_TARGET_S = 6.0
-OUTRO_MIN_S, OUTRO_MAX_S = 5.0, 8.0
+CONV_MIN, CONV_MAX = 1, 2       # BiBi Dec 8 (t633u): 1-2 separate conversations, never invented
+OUTRO_TARGET_S = 9.6            # BiBi Dec 8: strong dialogue first, then a 9-10 s flashback of the lead at the end
+OUTRO_MIN_S, OUTRO_MAX_S = 9.0, 10.4
 DIALOGUE_MIN_S = 8.0
 TIMELINE_MIN_S, TIMELINE_MAX_S = DIALOGUE_MIN_S + OUTRO_MIN_S, 59.0
 END_PAT = [1, 1, 2, 1]
@@ -101,7 +131,7 @@ def plan_story_timeline(song_beats: list[float], song_drop: float, song_len: flo
     D_end = acc
     if D_end < DIALOGUE_MIN_S:
         raise ValueError(f"conversations only {D_end:.1f}s together (need {DIALOGUE_MIN_S:.0f}s)")
-    if D_end + OUTRO_MIN_S > TIMELINE_MAX_S:
+    if D_end + OUTRO_MIN_S > TIMELINE_MAX_S - 0.3:
         raise ValueError(f"conversations {D_end:.1f}s too long for {TIMELINE_MAX_S:.0f}s")
     outro = min(OUTRO_TARGET_S, TIMELINE_MAX_S - 0.3 - D_end)
     P = starts[-1] + punch_rel
@@ -229,13 +259,13 @@ def sfx_events(tl: dict, speech_spans: list[tuple[float, float]]) -> tuple[list[
 
 
 def story_problems(meta: dict) -> list[str]:
-    """riyio story_checks: 1-3 conversations, the video starts on dialogue, nothing captioned after the drop,
-    a ~6s ending montage, no end card / MADE BY, at most one scene-change flash."""
+    """riyio story_checks: 1-2 conversations, the video starts on dialogue, nothing captioned after the drop,
+    a 9-10 s ending flashback, no end card / MADE BY, at most one scene-change flash."""
     st = meta.get("story") or {}
     bad = []
     n = len(st.get("conversation_lens_s") or [])
     if not (CONV_MIN <= n <= CONV_MAX):
-        bad.append(f"{n} conversation(s): the story edit needs 1-3 separate ones")
+        bad.append(f"{n} conversation(s): the story edit needs {CONV_MIN}-{CONV_MAX} separate ones")
     segs = meta.get("segment_times") or []
     if float(st.get("intro_s") or 0) > 0.01 or (segs and segs[0].get("kind") != "dialogue"):
         bad.append("action intro before the first conversation")
@@ -244,8 +274,8 @@ def story_problems(meta: dict) -> list[str]:
     if last_cap > mont + 0.05:
         bad.append("captions continue after the drop")
     o = float(st.get("outro_s") or 0)
-    if not (OUTRO_MIN_S - 0.5 <= o <= OUTRO_MAX_S + 0.5):
-        bad.append(f"ending montage {o:.1f}s (want ~{OUTRO_TARGET_S:.0f}s)")
+    if not (OUTRO_MIN_S - 0.35 <= o <= OUTRO_MAX_S + 0.35):
+        bad.append(f"ending montage {o:.1f}s (want {OUTRO_MIN_S:.0f}-{OUTRO_MAX_S:.0f}s)")
     if st.get("end_card") or meta.get("made_by"):
         bad.append("end card / MADE BY present")
     if len(st.get("flash_s") or []) > 1:

@@ -215,7 +215,8 @@ class NoMemeOrRingtoneSongs(unittest.TestCase):
 class CaptionPatternRotation(unittest.TestCase):
     def setUp(self):
         self.td = tempfile.mkdtemp()
-        self.env = mock.patch.dict(os.environ, {"VICE_PIPELINE_HOME": self.td})
+        # the one-style-per-video P rotation is kept behind PRO_REF_CAPTIONS=0 (default is the REF mix, Dec 8)
+        self.env = mock.patch.dict(os.environ, {"VICE_PIPELINE_HOME": self.td, "PRO_REF_CAPTIONS": "0"})
         self.env.start()
         from pipeline_lib.state import State
         self.State = State

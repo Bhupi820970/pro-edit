@@ -47,7 +47,11 @@ class State:
         return None
 
     def pick_pattern(self, platform: str, cooldown_days: float = 2.5) -> str:
-        """cooldown_days is kept for callers; the full-cycle rotation is stricter than any cool-down."""
+        """cooldown_days is kept for callers; the full-cycle rotation is stricter than any cool-down.
+        Dec 8 2026: every video uses the reference mix (REF: the style changes every line inside the video)."""
+        import os
+        if os.environ.get("PRO_REF_CAPTIONS", "1").strip() != "0":
+            return "REF"
         cyc = self.pattern_cycle(platform)
         free = [pid for pid in CP.ROTATION if pid not in cyc]
         if not free:

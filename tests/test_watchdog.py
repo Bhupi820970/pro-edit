@@ -10,7 +10,10 @@ NOW = dt.datetime(2026, 11, 26, 20, 0, tzinfo=IST)
 
 class Auto(unittest.TestCase):
     def test_silent_when_stock_ok(self):
-        self.assertFalse(A.decide({"youtube": 12, "instagram": 8}, [], (False, ""), NOW)["dispatch"])
+        # BiBi Dec 4 (de4f73d): refill starts AT 8, so 9+ on both platforms is quiet and 8 already refills
+        self.assertFalse(A.decide({"youtube": 12, "instagram": 9}, [], (False, ""), NOW)["dispatch"])
+        d = A.decide({"youtube": 12, "instagram": 8}, [], (False, ""), NOW)
+        self.assertEqual((d["dispatch"], d["platform"]), (True, "instagram"))
 
     def test_refill_starts_below_8(self):
         d = A.decide({"youtube": 12, "instagram": 7}, [], (False, ""), NOW)

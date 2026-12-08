@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Dec 4 (BiBi t615u): pro-edit makes videos with the whole riyio story system (riyio-edits main eec72d8).
-Starts on a conversation, 1-3 separate real conversations (never invented, one sitting never split), white flash +
+Starts on a conversation, 1-2 separate real conversations (BiBi Dec 8; was 1-3) (never invented, one sitting never split), white flash +
 whoosh only into conversation 2, hard cut into a 3rd, the drop (one hit) on the last punch word, a ~6s montage, no
 end card, white title banner on top of the picture, VICE CARTEL watermark kept, captions never R00."""
 from __future__ import annotations
@@ -39,17 +39,34 @@ def conv(src, s, n, score=None):
 
 
 class Timeline(unittest.TestCase):
-    def test_starts_on_dialogue_flash_into_2_hard_cut_into_3_drop_on_punch_6s_montage(self):
-        tl = SE.plan_story_timeline(BEATS, 60.0, 200.0, [7.0, 12.0, 10.0], 8.6)
+    def test_starts_on_dialogue_flash_into_2_drop_on_punch_then_9_to_10s_lead_flashback(self):
+        # BiBi Dec 8 2026 (t633u): strong dialogue first (1-2 conversations), then a 9-10 s flashback at the end
+        tl = SE.plan_story_timeline(BEATS, 60.0, 200.0, [7.0, 12.0], 8.6)
         self.assertEqual(tl["intro_s"], 0.0)
-        self.assertEqual(tl["conversation_starts_s"], [0.0, 7.0, 19.0])
+        self.assertEqual(tl["conversation_starts_s"], [0.0, 7.0])
         self.assertEqual(tl["flash_s"], [7.0])
-        self.assertEqual(tl["hard_cut_s"], [19.0])
-        self.assertAlmostEqual(tl["drop_s"], 27.6)
+        self.assertEqual(tl["hard_cut_s"], [])
+        self.assertAlmostEqual(tl["drop_s"], 15.6)
         self.assertAlmostEqual(tl["song_drop_beat"] - tl["song_start"], tl["drop_s"], places=3)
-        self.assertEqual(tl["outro_s"], 6.0)
-        self.assertAlmostEqual(sum(d for d, _ in tl["outro_cuts"]), 6.0, places=2)
+        self.assertTrue(9.0 <= tl["outro_s"] <= 10.4)
+        self.assertAlmostEqual(tl["outro_s"], SE.OUTRO_TARGET_S)
+        self.assertAlmostEqual(sum(d for d, _ in tl["outro_cuts"]), tl["outro_s"], places=2)
         self.assertFalse(tl["end_card"])
+
+    def test_a_third_conversation_is_refused(self):
+        with self.assertRaises(ValueError):
+            SE.plan_story_timeline(BEATS, 60.0, 200.0, [7.0, 12.0, 10.0], 8.6)
+
+    def test_problems_flag_old_short_montage_and_three_conversations(self):
+        ok = {"story": {"conversation_lens_s": [7.0, 12.0], "dialogue_end_s": 19.0, "outro_s": 9.6, "flash_s": [7.0]},
+              "segment_times": [{"kind": "dialogue"}], "caption_boxes": [{"t1": 18.5}]}
+        self.assertEqual(SE.story_problems(ok), [])
+        old = {**ok, "story": {**ok["story"], "outro_s": 6.0}}
+        self.assertTrue(any("ending montage" in b for b in SE.story_problems(old)))
+        three = {**ok, "story": {**ok["story"], "conversation_lens_s": [7.0, 12.0, 10.0]}}
+        self.assertTrue(any("conversation" in b for b in SE.story_problems(three)))
+        action_first = {**ok, "segment_times": [{"kind": "montage"}, {"kind": "dialogue"}]}
+        self.assertTrue(any("action intro" in b for b in SE.story_problems(action_first)))
 
     def test_one_conversation_has_no_scene_change(self):
         tl = SE.plan_story_timeline(BEATS, 60.0, 200.0, [14.0], 12.0)
@@ -88,10 +105,11 @@ class Conversations(unittest.TestCase):
         self.assertEqual(len(got), 1)
         self.assertEqual(SE.choose_conversations([a], lambda c: False, lambda x, y: False), [])
 
-    def test_two_places_strongest_last_and_a_third_only_when_it_fits(self):
+    def test_two_places_strongest_last_never_a_third(self):
+        # BiBi Dec 8 2026: 1-2 separate conversations (was 1-3)
         a, b, c = conv("a.mp4", 30, 12, 30), conv("b.mp4", 40, 14, 20), conv("c.mp4", 50, 10, 10)
         got = SE.choose_conversations([a, b, c], lambda x: True, lambda x, y: False)
-        self.assertEqual([x["src"] for x in got], ["b.mp4", "c.mp4", "a.mp4"])
+        self.assertEqual([x["src"] for x in got], ["b.mp4", "a.mp4"])
         long = [conv("a.mp4", 30, 50, 30), conv("b.mp4", 40, 40, 20), conv("c.mp4", 50, 30, 10)]
         self.assertEqual(len(SE.choose_conversations(long, lambda x: True, lambda x, y: False)), 2)
 

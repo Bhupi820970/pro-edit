@@ -525,8 +525,34 @@ def person_boxes(faces: list[tuple], W: int, H: int, tight: bool = False) -> lis
     return out
 
 
+def build_captions_ref(segs: list[Seg], W: int, H: int, base_video: Path, pattern: dict) -> list[dict]:
+    """BiBi Dec 8 2026: the reference mix - 15 styles changing every line, centred, never on a face
+    (pipeline_lib/ref_captions.py)."""
+    from pipeline_lib import ref_captions as RC
+    import ref_caption_styles as RS
+    chunks = [(id(seg), ch, s, e) for seg, ch, s, e in caption_chunks(segs, max_words=RS.WORDS_PER_PHRASE)]
+    need = set()
+    for _, _, s, e in chunks:
+        f0, f1 = int(round(s * FPS)), int(round(e * FPS))
+        need |= {f0, (f0 + f1) // 2, max(f0, f1 - 1)}
+    frames = read_frames(base_video, need)
+    faces_at = {fi: find_faces(fr) for fi, fr in frames.items()}
+
+    def faces_for(f0, f1):
+        out = []
+        for fi in (f0, (f0 + f1) // 2, max(f0, f1 - 1)):
+            out += faces_at.get(fi, [])
+        return out
+    ev = RC.plan_events(chunks, faces_for, W, H, FPS, str(pattern.get("seed") or Path(base_video).stem))
+    log(f"captions: reference mix, {len({e['style'] for e in ev})} styles over "
+        f"{sum(1 for e in ev if not e.get('sub'))} lines")
+    return ev
+
+
 def build_captions(segs: list[Seg], W: int, H: int, fpath: str, base_video: Path,
                    pattern: dict | None = None) -> list[dict]:
+    if pattern is not None and pattern.get("ref"):
+        return build_captions_ref(segs, W, H, base_video, pattern)
     if pattern is not None and not pattern.get("classic"):
         return build_captions_pattern(segs, W, H, fpath, base_video, pattern)
     return build_captions_classic(segs, W, H, fpath, base_video)
@@ -1142,6 +1168,8 @@ def render(segs: list[Seg], song: Path, song_start: float | None, out: Path, mod
     a = np.vstack([a, np.zeros((int(round((total - total_cut) * sr)), a.shape[1]))])
     sf.write(str(wav), a, sr, subtype="PCM_24")
     pat = CP.get(pattern) if pattern else None
+    if pat and pat.get("ref"):
+        pat = {**pat, "seed": Path(out).stem}          # every video gets its own style order
     events = build_captions(segs, W, H, fpath, base, pat)
     if story:
         events += flash_events(story, W, H)
@@ -1805,11 +1833,38 @@ class NoConversation(RuntimeError):
     """No real continuous conversation in the clips: the story edit cannot start on dialogue."""
 
 
+LEAD_POOL_MAX = 80            # montage-pool shots checked for the lead's face (one frame each)
+
+
+def _lead_kinds(chosen: list[dict], pool: list) -> dict:
+    """{id(shot): "lead" | "single" | "other"} for the ending montage (pipeline_lib/lead_face)."""
+    from pipeline_lib import lead_face as LF
+    try:
+        models = LF.load(HERE / "models")
+        if models is None:
+            raise RuntimeError("no models")
+        conv = []
+        for c in chosen:
+            for t in (c["s"] + 0.6, (c["s"] + c["e"]) / 2, c["e"] - 0.6):
+                conv += LF.faces(_frame_at(c["src"], t, 640, 360), models)
+        top = sorted(pool, key=lambda x: -x.score)[:LEAD_POOL_MAX]
+        per = {id(sh): LF.faces(_frame_at(sh.src, (sh.s + sh.e) / 2, 640, 360), models) for sh in top}
+        lead = LF.pick_lead([f["feat"] for f in conv] + [f["feat"] for fs in per.values() for f in fs])
+        kinds = {k: LF.shot_kind(fs, lead) for k, fs in per.items()}
+        log(f"story edit: lead face {'found' if lead is not None else 'not found'}; "
+            f"{sum(v == 'lead' for v in kinds.values())}/{len(kinds)} montage shots show the lead")
+        return kinds
+    except Exception as ex:
+        log(f"story edit: lead face check skipped ({type(ex).__name__}: {str(ex)[:80]})")
+        return {}
+
+
 def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None, seed: int | None = None,
                avoid: list | None = None, min_words: int = DLG_MIN_WORDS) -> tuple[list[Seg], dict]:
     """riyio story edit (pipeline_lib/story_edit.py): starts on conversation 1, 1-3 separate real conversations of
     this title in different places (never invented, one sitting never split), the drop on the last punch word,
-    then a ~6s beat-cut montage of the same title (silent shots, not the conversations' own sitting, no repeat).
+    then a 9-10 s beat-cut flashback of the same title's LEAD (silent shots, lead first, not the conversations' own
+    sitting, no repeat).
     Returns (segs with explicit lengths, timeline)."""
     import random
     from pipeline_lib import story_edit as SE
@@ -1858,6 +1913,7 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
         sh.score = sh.motion * 0.08 + sh.color * 2.0
         if rng:
             sh.score *= rng.uniform(0.7, 1.3)
+    kinds = _lead_kinds(chosen, pool)
     by_src: dict = {}
     for sh in sorted(pool, key=lambda x: -x.score):
         by_src.setdefault(sh.src, []).append(sh)
@@ -1866,8 +1922,12 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
         for k in list(by_src):
             if by_src[k]:
                 order.append(by_src[k].pop(0))
+    # BiBi Dec 8: the ending flashback is the named lead - lead shots first, then one-person shots, crowds last
+    from pipeline_lib import lead_face as LF
+    order.sort(key=lambda sh: LF.RANK.get(kinds.get(id(sh), "other"), 2))
     used: list = []
     cursor = {id(sh): sh.s + 0.15 for sh in order}
+    lead_cuts: list = []
     for d, kind in tl["outro_cuts"]:
         pick = None
         for sh in list(order):
@@ -1891,9 +1951,14 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
         used.append((source_id(sh.src), mid, mid + d))
         cursor[id(sh)] = mid + d + 1.0           # a later cut of a long shot shows a different moment
         order.remove(sh)
-        order.append(sh)                         # round-robin: the next cut comes from another shot / source
+        rk = LF.RANK.get(kinds.get(id(sh), "other"), 2)
+        at = sum(1 for o in order if LF.RANK.get(kinds.get(id(o), "other"), 2) <= rk)
+        order.insert(at, sh)                     # round-robin inside its group: lead shots stay ahead of the rest
         segs.append(Seg("montage", sh.src, mid, 0, zoom=1.04, dur=d))
-    tl = {**tl, "conversations": [{"src": Path(c["src"]).name, "s": round(c["s"], 2), "e": round(c["e"], 2),
+        lead_cuts.append(kinds.get(id(sh), "other"))
+    log(f"story edit: ending montage {len(lead_cuts)} cuts, lead on screen in {lead_cuts.count('lead')}"
+        f" ({lead_cuts.count('single')} one-person, {lead_cuts.count('other')} other)")
+    tl = {**tl, "lead_cuts": lead_cuts, "conversations": [{"src": Path(c["src"]).name, "s": round(c["s"], 2), "e": round(c["e"], 2),
                                    "words": c["nw"], "text": c["text"][:160]} for c in chosen]}
     return segs, tl
 
