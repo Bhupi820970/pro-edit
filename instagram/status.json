@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:06:45.387865+05:30",
+ "updated": "2026-12-09T02:11:39.086703+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill instagram (6/30 ready)",
@@ -3130,12 +3130,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-08T23:23:14.415073+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-08T23:25:34.727999+05:30",
    "platform": "instagram",
    "category": "sports",
@@ -3218,6 +3212,12 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T02:10:52.615426+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "pattern_history": [
@@ -3342,22 +3342,9 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-gaming-20261209-014610"
-  ],
-  "last_video": {
-   "id": "in-gaming-20261209-014610",
-   "category": "gaming",
-   "title": "Minecraft Edit | Believer Edit",
-   "at": "2026-12-09T02:06:44.742539+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-08T09:23:12.974971+05:30",
-  "age_hours": 16.7,
+  "age_hours": 16.8,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -3379,76 +3366,5 @@
    "pool music: Object of type bool is not JSON serializable"
   ],
   "message": "BOX FETCHER DOWN for 17h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-12-09T02:07:22.453015+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-anime-20261207-113247",
-     "in-anime-20261208-120126",
-     "in-dc-20261207-194619",
-     "in-gaming-20261208-165546",
-     "in-gaming-20261209-014610",
-     "in-marvel-20261207-055252",
-     "in-marvel-20261208-192205",
-     "in-romance-20261207-052732",
-     "in-romance-20261208-000538"
-    ],
-    "posted_total": 50
-   },
-   "youtube": {
-    "in_stock": 40,
-    "posted_still_in_stock": 0,
-    "unposted": 40,
-    "unposted_ids": [
-     "yo-anime-20261207-113247",
-     "yo-anime-20261208-120126",
-     "yo-comedy-20261205-230602",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261205-210410",
-     "yo-dc-20261206-053054",
-     "yo-dc-20261206-054313",
-     "yo-dc-20261207-055200",
-     "yo-dc-20261207-194619",
-     "yo-dc-20261207-234449",
-     "yo-gaming-20261204-203333",
-     "yo-gaming-20261207-052257",
-     "yo-gaming-20261208-032815",
-     "yo-gaming-20261208-165546",
-     "yo-gaming-20261209-014610",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261206-104901",
-     "yo-marvel-20261206-105427",
-     "yo-marvel-20261206-110742",
-     "yo-marvel-20261206-225252",
-     "yo-marvel-20261207-055252",
-     "yo-marvel-20261208-192205",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-014956",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-music-20261204-151719",
-     "yo-music-20261206-204628",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-romance-20261206-052114",
-     "yo-romance-20261207-052732",
-     "yo-romance-20261208-000538",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253"
-    ],
-    "posted_total": 56
-   }
-  }
  }
 }

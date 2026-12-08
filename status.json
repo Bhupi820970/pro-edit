@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:11:49.540813+05:30",
+ "updated": "2026-12-09T02:12:23.407226+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -3959,12 +3959,6 @@
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   },
   {
-   "at": "2026-12-08T23:23:14.415073+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-08T23:25:34.727999+05:30",
    "platform": "instagram",
    "category": "sports",
@@ -4047,6 +4041,12 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T02:10:52.615426+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "box_fetcher": {
