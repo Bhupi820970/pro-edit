@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:19:54.628757+05:30",
+ "updated": "2026-12-08T17:21:00.421654+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
@@ -11,9 +11,9 @@
   },
   "instagram": {
    "platform": "instagram",
-   "updated": "2026-12-08T06:48:39+0000",
+   "updated": "2026-12-08T11:49:44+0000",
    "reason": "nothing waiting: Gemini checked every clip this run",
-   "gemini_quota_resets": "2026-12-08 13:30 IST",
+   "gemini_quota_resets": "2026-12-09 13:30 IST",
    "categories": {},
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   }
