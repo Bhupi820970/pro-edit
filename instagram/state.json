@@ -35527,6 +35527,27 @@
    "duration": 78.168,
    "category": "gaming",
    "at": "2026-12-08 20:17"
+  },
+  "x8dljI4B4uw": {
+   "accept": true,
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "has_dialogue": false,
+   "mood": "",
+   "summary": "",
+   "official_quality": true,
+   "editable": true,
+   "checked_by": "box-local",
+   "vet_via": "box_checks.overlay=clean",
+   "title": "Aoashi Season 2 Episode 1 SUB/DUB | Starting Line",
+   "channel": "Crunchyroll",
+   "credit": "Crunchyroll",
+   "url": "https://www.youtube.com/watch?v=x8dljI4B4uw",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 1480.048,
+   "category": "anime",
+   "at": "2026-12-08 23:23"
   }
  },
  "videos": [
@@ -98385,6 +98406,78 @@
    "platform": "instagram",
    "category": "anime",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-09T04:30:35.427859+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T04:37:00.449155+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T04:40:42.799064+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-09T04:41:55.489717+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T04:42:59.950641+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-09T04:47:37.092461+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T04:47:49.524984+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-09T04:48:30.021122+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-09T04:49:23.915943+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-09T04:50:11.268827+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-09T04:52:32.211266+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for celebrity): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-09T05:02:34.150776+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -98544,6 +98637,10 @@
   "kick back kenshi yonezu": {
    "ringtone": false,
    "score": 0.0
+  },
+  "celebration kool and the gang": {
+   "ringtone": false,
+   "score": 0.067
   }
  },
  "pattern_cycle": {
