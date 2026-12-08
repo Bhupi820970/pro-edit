@@ -34891,6 +34891,45 @@
    "duration": 60.028,
    "category": "marvel",
    "at": "2026-12-08 13:52"
+  },
+  "pn7iu2V6YyU": {
+   "accept": false,
+   "reject_reasons": [
+    "channel_logo_in_top_right_corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "GTA 5 PS5 - Mission #71 - Meltdown [Gold Medal Guide - 4K 60fps]",
+   "channel": "GTA Series Videos",
+   "credit": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=pn7iu2V6YyU",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-08 17:50"
+  },
+  "-KWOE2GHtbU": {
+   "accept": true,
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "has_dialogue": false,
+   "mood": "",
+   "summary": "",
+   "official_quality": true,
+   "editable": true,
+   "checked_by": "box-local",
+   "vet_via": "box_checks.overlay=clean",
+   "title": "Carter Faith Performs “Still the Sparrow Sings” at Robert’s Western World | Heartland | Netflix",
+   "channel": "Netflix",
+   "credit": "Netflix",
+   "url": "https://www.youtube.com/watch?v=-KWOE2GHtbU",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 142.428,
+   "category": "romance",
+   "at": "2026-12-08 18:14"
   }
  },
  "videos": [
@@ -89187,6 +89226,22 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-07 18:18"
+  },
+  "pn7iu2V6YyU": {
+   "accept": false,
+   "reject_reasons": [
+    "channel_logo_in_top_right_corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-08 17:50"
+  },
+  "-rd-8HRwuCU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-08 17:51"
   }
  },
  "failures": [
@@ -97319,6 +97374,78 @@
    "platform": "instagram",
    "category": "celebrity",
    "error": "RuntimeError: not enough distinct montage shots in --clips"
+  },
+  {
+   "at": "2026-12-08T23:23:14.415073+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-08T23:25:34.727999+05:30",
+   "platform": "instagram",
+   "category": "sports",
+   "error": "CategoryUnavailable: sports edit needs a spoken interview/press clip of the same player"
+  },
+  {
+   "at": "2026-12-08T23:27:34.925322+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-08T23:29:26.160112+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-08T23:32:56.301561+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-08T23:33:50.218073+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-08T23:34:53.821935+05:30",
+   "platform": "instagram",
+   "category": "music",
+   "error": "CategoryUnavailable: only 0 clean sources for music"
+  },
+  {
+   "at": "2026-12-08T23:39:34.772950+05:30",
+   "platform": "instagram",
+   "category": "celebrity",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for celebrity): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-08T23:43:59.345274+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-08T23:47:14.757416+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-08T23:47:59.700030+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-08T23:58:01.445985+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -97450,6 +97577,18 @@
   "espresso sabrina carpenter": {
    "ringtone": false,
    "score": 0.017
+  },
+  "bad romance lady gaga": {
+   "ringtone": false,
+   "score": 0.033
+  },
+  "until i found you stephen sanchez": {
+   "ringtone": false,
+   "score": 0.017
+  },
+  "specialz king gnu": {
+   "ringtone": false,
+   "score": 0.0
   }
  },
  "pattern_cycle": {
