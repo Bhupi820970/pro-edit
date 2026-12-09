@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-09T14:44:37.492425+05:30",
+ "updated": "2026-12-09T15:26:33.702822+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill instagram (3/30 ready)",
+ "message": "BACKUP LOW: refill instagram (2/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 9,
+   "ready": 8,
    "target": 30,
    "warning": false,
    "produced_today": 2,
@@ -13,10 +13,10 @@
     5,
     6
    ],
-   "message": "9/30 ready"
+   "message": "8/30 ready"
   },
   "instagram": {
-   "ready": 3,
+   "ready": 2,
    "target": 30,
    "warning": true,
    "produced_today": 2,
@@ -24,7 +24,7 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (3/30 ready)"
+   "message": "BACKUP LOW: refill instagram (2/30 ready)"
   }
  },
  "ready": [
@@ -346,179 +346,6 @@
    "twin_of": "in-dc-20261204-160214",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.preview.mp4"
-  },
-  {
-   "id": "yo-gta-20261205-112023",
-   "platform": "youtube",
-   "category": "gta",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-05T11:37:46.244691+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-gta-20261205-112023.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-gta-20261205-112023.mp4",
-   "preview_mb": 22.7,
-   "size_mb": 103.4,
-   "title": "Vice Cartel - Winners Win, Losers Hit The Rails",
-   "hook": "COKE IS FOR THE WEAK",
-   "description": "Pure unfiltered San Andreas hustle. Who ran Los Santos better back then?\n\n🎵 Song: \"Starboy\" – The Weeknd (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/The%20Weeknd%20Starboy\n🎬 Footage: Rockstar Games – \"GTA Online: Arena War\"; Rockstar Games – \"Grand Theft Auto: San Andreas - The Introduction\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#gta #gtasanandreas #gtaonline #arenawar #rockstargames #theweeknd #starboy #vicecartel #gtaedit #gtareels #sanandreas #carljohnson #gtav #gaming #ps5 #xbox #viral #GTA6 #GTAVI #GrandTheftAuto6 #ViceCity #GTA6Edit #RockstarGames",
-   "hashtags": [
-    "gta",
-    "gtasanandreas",
-    "gtaonline",
-    "arenawar",
-    "rockstargames",
-    "theweeknd",
-    "starboy",
-    "vicecartel",
-    "gtaedit",
-    "gtareels",
-    "sanandreas",
-    "carljohnson",
-    "gtav",
-    "gaming",
-    "ps5",
-    "xbox",
-    "viral",
-    "GTA6",
-    "GTAVI",
-    "GrandTheftAuto6",
-    "ViceCity",
-    "GTA6Edit",
-    "RockstarGames"
-   ],
-   "song": {
-    "title": "Starboy",
-    "artist": "The Weeknd",
-    "url": "",
-    "official_channel": "",
-    "spotify_search": "https://open.spotify.com/search/The%20Weeknd%20Starboy"
-   },
-   "song_credit": "\"Starboy\" – The Weeknd",
-   "pattern": {
-    "id": "P12",
-    "name": "Rough stamp"
-   },
-   "captions": [
-    "I",
-    "DON'T NEED",
-    "A BUMP",
-    "I DON'T NEED",
-    "A BUMP",
-    "I DON'T NEED",
-    "A BUMP",
-    "COKE IS FOR",
-    "THE WEAK",
-    "COKE IS FOR",
-    "THE WEAK",
-    "I AM STRONG",
-    "I AM",
-    "STRONG",
-    "WINNERS WIN",
-    "AND LOSERS",
-    "HIT THE RAILS",
-    "AND THEY'LL",
-    "HOOKERS",
-    "I AM IN",
-    "CONTROL OF",
-    "MY OWN DESTINY"
-   ],
-   "duration": 29.77,
-   "sources": [
-    {
-     "id": "9KPdmv4ygqM",
-     "src_id": "9KPdmv4ygqM",
-     "path": "/mnt/ph/instagram/sources/9KPdmv4ygqM.mkv",
-     "title": "GTA Online: Arena War",
-     "credit": "Rockstar Games",
-     "url": "https://www.youtube.com/watch?v=9KPdmv4ygqM"
-    },
-    {
-     "id": "daw8xhaGj2s_c03",
-     "src_id": "daw8xhaGj2s",
-     "path": "/mnt/ph/instagram/sources/chunks/daw8xhaGj2s_c03.mkv",
-     "title": "Grand Theft Auto: San Andreas - The Introduction",
-     "credit": "Rockstar Games",
-     "url": "https://www.youtube.com/watch?v=daw8xhaGj2s"
-    },
-    {
-     "id": "daw8xhaGj2s_c02",
-     "src_id": "daw8xhaGj2s",
-     "path": "/mnt/ph/instagram/sources/chunks/daw8xhaGj2s_c02.mkv",
-     "title": "Grand Theft Auto: San Andreas - The Introduction",
-     "credit": "Rockstar Games",
-     "url": "https://www.youtube.com/watch?v=daw8xhaGj2s"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 29.77
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -16.8
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 22
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 21.9,
-    "song": 56.0,
-    "beats": 0.0,
-    "scan_plan": 196.0,
-    "render": 531.7,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 175.3,
-    "qa": 9.7,
-    "preview": 51.3
-   },
-   "layout": "story",
-   "twin_of": "in-gta-20261205-112023",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261205-112023.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gta-20261205-112023.preview.mp4"
   },
   {
    "id": "yo-dc-20261205-210410",
@@ -1422,182 +1249,6 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-anime-20261207-113247.preview.mp4"
   },
   {
-   "id": "in-romance-20261208-000538",
-   "platform": "instagram",
-   "category": "romance",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-08T00:24:40.452126+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-romance-20261208-000538.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-romance-20261208-000538.mp4",
-   "preview_mb": 22.3,
-   "size_mb": 124.1,
-   "title": "A Big Bold Beautiful Journey | Die With A Smile",
-   "hook": "THEY CHOSE CHAOS",
-   "description": "Some connections just defy all logic. Would you risk it all for someone like this? 💔✨\n\n🎵 Song: \"Die With A Smile\" – Lady Gaga (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Lady%20Gaga%20Die%20With%20A%20Smile\n🎬 Footage: Sony Pictures – \"A BIG BOLD BEAUTIFUL JOURNEY – Exclusive 6 Minute Scene\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#ABigBoldBeautifulJourney #SonyPictures #LadyGaga #DieWithASmile #ViceCartel #RomanceEdit #MovieEdits #CinematicRomance #FilmEdits #MovieScenes #RomanceMovies #EmotionalEdits #FilmAesthetic #Cinema #TrendingEdits #ReelRomance #LoveStory #MovieEdit",
-   "hashtags": [
-    "ABigBoldBeautifulJourney",
-    "SonyPictures",
-    "LadyGaga",
-    "DieWithASmile",
-    "ViceCartel",
-    "RomanceEdit",
-    "MovieEdits",
-    "CinematicRomance",
-    "FilmEdits",
-    "MovieScenes",
-    "RomanceMovies",
-    "EmotionalEdits",
-    "FilmAesthetic",
-    "Cinema",
-    "TrendingEdits",
-    "ReelRomance",
-    "LoveStory",
-    "MovieEdit"
-   ],
-   "song": {
-    "title": "Die With A Smile",
-    "artist": "Lady Gaga",
-    "url": "",
-    "official_channel": "",
-    "spotify_search": "https://open.spotify.com/search/Lady%20Gaga%20Die%20With%20A%20Smile"
-   },
-   "song_credit": "\"Die With A Smile\" – Lady Gaga",
-   "pattern": {
-    "id": "P09",
-    "name": "Thin modern"
-   },
-   "captions": [
-    "if you",
-    "have education",
-    "and",
-    "intelligence",
-    "and ability",
-    "so",
-    "much the",
-    "better",
-    "what the",
-    "fuck you",
-    "doing get",
-    "out there?",
-    "my name",
-    "is david",
-    "longley",
-    "i'm 15",
-    "years old",
-    "and i'm",
-    "the lead",
-    "in my",
-    "high school",
-    "musical are",
-    "you saying",
-    "that to",
-    "yourself are",
-    "you saying",
-    "that to",
-    "me both?",
-    "yeah",
-    "you know",
-    "you know",
-    "the bit",
-    "and them",
-    "born identity",
-    "where jason",
-    "bourne",
-    "realizes that",
-    "he can",
-    "be an",
-    "assassin without",
-    "remembering that",
-    "he's actually",
-    "an assassin",
-    "what's jason",
-    "bourne?",
-    "key golden",
-    "few"
-   ],
-   "duration": 35.9,
-   "sources": [
-    {
-     "id": "59waRb6_PNc",
-     "src_id": "59waRb6_PNc",
-     "path": "/mnt/ph/instagram/sources/59waRb6_PNc.mkv",
-     "title": "A BIG BOLD BEAUTIFUL JOURNEY – Exclusive 6 Minute Scene",
-     "credit": "Sony Pictures",
-     "url": "https://www.youtube.com/watch?v=59waRb6_PNc"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 35.9
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -15.8
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 47
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.019
-     }
-    }
-   },
-   "timings": {
-    "gather": 113.4,
-    "song": 98.1,
-    "beats": 0.7,
-    "scan_plan": 110.1,
-    "render": 553.5,
-    "gemini_meta": 6.2,
-    "shorts_9x16": 190.0,
-    "qa": 12.3,
-    "preview": 58.0
-   },
-   "layout": "story",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261208-000538.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-romance-20261208-000538.preview.mp4"
-  },
-  {
    "id": "yo-romance-20261208-000538",
    "platform": "youtube",
    "category": "romance",
@@ -2067,36 +1718,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-09T08:44:09.114201+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-09T08:54:10.767390+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T08:55:01.217247+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-09T08:59:14.145367+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-09T09:34:59.606318+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-09T09:43:35.332886+05:30",
    "platform": "instagram",
    "category": "series",
@@ -2155,6 +1776,36 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T15:06:07.329169+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T15:11:46.517039+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T15:12:59.145516+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-09T15:16:41.445004+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T15:25:48.451500+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -2281,7 +1932,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 4.0,
+  "age_hours": 4.7,
   "healthy": true,
   "pool": {
    "gta": 0,
