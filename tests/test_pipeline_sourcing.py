@@ -197,7 +197,9 @@ class VetCacheAndKeyframes(unittest.TestCase):
                 e = {"id": "srcTEST02cd", "title": "X", "channel": "Rockstar Games",
                      "url": "https://www.youtube.com/watch?v=srcTEST02cd", "via": "official-channel"}
                 # no backup vision provider either -> GeminiError (no network in tests)
+                # strict local vet (Dec 9) also unable to clear it -> still GeminiError
                 with patch.object(Sourcer, "_backup_vet", return_value=None), \
+                        patch.object(Sourcer, "_strict_local_vet", return_value=None), \
                         self.assertRaises(GeminiError):
                     src.vet(e, clip, "gta")
                 gem.generate.assert_not_called()

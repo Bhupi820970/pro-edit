@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import json
 import os
+import subprocess
 import random
 import re
 import shutil
@@ -821,6 +822,52 @@ class Sourcer:
             res["speech_s"] = e.get("speech_s")
         return res
 
+    _SPEECH = None
+
+    @classmethod
+    def _local_speech(cls, path: Path) -> dict | None:
+        """No-AI dialogue check (whisper small int8, first 180 s), same rule as the 1st pre-cut on the box."""
+        try:
+            import numpy as np
+            from faster_whisper import WhisperModel
+            if cls._SPEECH is None:
+                cls._SPEECH = WhisperModel("small", device="cpu", compute_type="int8")
+            pcm = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", str(path), "-t", "180", "-vn", "-ac",
+                                  "1", "-ar", "16000", "-f", "s16le", "-"], capture_output=True, timeout=600).stdout
+            if len(pcm) < 32000:
+                return {"has_dialogue": False, "speech_s": 0.0, "words": 0}
+            audio = np.frombuffer(pcm, np.int16).astype(np.float32) / 32768.0
+            segs, _ = cls._SPEECH.transcribe(audio, language="en", beam_size=1, word_timestamps=True, vad_filter=True)
+            words = [w for sg in segs for w in (sg.words or []) if (w.probability or 0) >= 0.4]
+            speech = sum(min(w.end - w.start, 1.5) for w in words)
+            return {"has_dialogue": len(words) >= 12 and speech >= 4.0, "speech_s": round(speech, 1), "words": len(words)}
+        except Exception as ex:
+            log("local speech check skipped:", str(ex)[:160])
+            return None
+
+    def _strict_local_vet(self, e: dict, path: Path) -> dict | None:
+        """Strict no-AI vet (BIBI Dec 9: QC without Gemini limits, nothing bad may pass). Runs the same overlay
+        check as the 1st on THIS file (logo, watermark, corner bug, burned captions/text, streamer facecam);
+        any hit or any check error = reject. Dialogue comes from whisper. Off with PE_LOCAL_VET=0."""
+        if os.environ.get("PE_LOCAL_VET", "1") == "0" or e.get("unusable"):
+            return None
+        try:
+            from .overlay_check import check_clip
+            clean, why, _d = check_clip(Path(path))
+        except Exception as ex:
+            clean, why = False, f"local overlay check could not run: {type(ex).__name__}"
+        if not clean:
+            return {"accept": False, "reject_reasons": [f"local QC: {why}"], "bad_ranges": [],
+                    "checked_by": "local-strict", "vet_via": "overlay_check"}
+        sp = self._local_speech(path) if e.get("has_dialogue") is None else None
+        hd = bool(sp["has_dialogue"]) if sp else bool(e.get("has_dialogue"))
+        res = {"accept": True, "reject_reasons": [], "bad_ranges": [], "has_dialogue": hd, "mood": "",
+               "summary": "", "official_quality": True, "editable": True, "checked_by": "local-strict",
+               "vet_via": "overlay_check" + ("+whisper" if sp else "")}
+        if sp:
+            res["speech_s"] = sp.get("speech_s")
+        return res
+
     def vet(self, e: dict, path: Path, category: str) -> dict:
         key = e["id"]
         cached = (self.state.d.get("vet") or {}).get(key)
@@ -840,11 +887,12 @@ class Sourcer:
                    "checked_by": "manual", "vet_via": "queue/manual_picks.json"}
         elif self._box_precut_vet(e):
             res = self._box_precut_vet(e)
-        elif getattr(self, "_gem_down", False) and self._box_local_vet(e):
+        elif getattr(self, "_gem_down", False) and (self._box_local_vet(e) or self._strict_local_vet(e, path)):
             # Gemini already failed this run (overload/timeouts): don't burn minutes per clip on it
-            res = self._box_local_vet(e)
+            res = self._box_local_vet(e) or self._strict_local_vet(e, path)
         elif self.gem.quota_exhausted():
-            res = self._box_local_vet(e) or self._backup_vet(e, path, key, dur, category)
+            res = self._box_local_vet(e) or self._backup_vet(e, path, key, dur, category) \
+                or self._strict_local_vet(e, path)
             if res is None:
                 self.note_manual(e, category, local=True)
                 raise GeminiError(f"skip new vet for {key}: all Gemini keys quota-exhausted (use cached vet only)")
@@ -867,7 +915,7 @@ class Sourcer:
             except GeminiError:
                 # Gemini overloaded / timed out: a clip the box (1st) already checked is still usable
                 self._gem_down = True
-                res = self._box_local_vet(e)
+                res = self._box_local_vet(e) or self._strict_local_vet(e, path)
                 if res is None:
                     raise
             finally:
@@ -881,6 +929,11 @@ class Sourcer:
                 res["reject_reasons"] += [f"flag:{f}" for f in flags] + \
                     ([] if res.get("official_quality") else ["not official/full quality"]) + \
                     ([] if res.get("editable") else ["not editable"])
+        if res.get("accept") and res.get("checked_by") == "box-local" and e.get("has_dialogue") is None:
+            sp = self._local_speech(path)
+            if sp:
+                res["has_dialogue"], res["speech_s"] = bool(sp["has_dialogue"]), sp.get("speech_s")
+                res["vet_via"] = str(res.get("vet_via", "")) + "+whisper"
         res.update({"title": e.get("title"), "channel": e.get("channel"), "credit": e.get("credit"),
                     "url": e.get("url"), "via": e.get("via"), "height": h, "duration": dur,
                     "category": category, "at": time.strftime("%Y-%m-%d %H:%M")})
