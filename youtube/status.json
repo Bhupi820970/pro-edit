@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:35:28.939958+05:30",
+ "updated": "2026-12-09T11:49:39.443203+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (1/30 ready)",
@@ -774,30 +774,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-09T02:01:06.623370+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-09T02:11:07.015338+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T04:29:52.152593+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-09T04:34:00.346070+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-09T04:35:41.853463+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -862,6 +838,30 @@
    "platform": "youtube",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T11:36:46.995036+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-09T11:38:12.688664+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T11:39:07.396048+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-09T11:48:59.537012+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -986,22 +986,9 @@
    "platform": "youtube"
   }
  ],
- "last_run": {
-  "platform": "youtube",
-  "in_progress": true,
-  "made": [
-   "yo-series-20261209-112330"
-  ],
-  "last_video": {
-   "id": "yo-series-20261209-112330",
-   "category": "series",
-   "title": "Watch the exact moment Stranger Things 5 shifts completely",
-   "at": "2026-12-09T11:35:28.571374+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 0.8,
+  "age_hours": 1.1,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -1023,75 +1010,5 @@
    "pool marvel: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
- },
- "stock": {
-  "updated": "2026-12-09T11:35:40.513538+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 9,
-    "posted_still_in_stock": 0,
-    "unposted": 9,
-    "unposted_ids": [
-     "in-anime-20261207-113247",
-     "in-anime-20261208-120126",
-     "in-dc-20261207-194619",
-     "in-gaming-20261208-165546",
-     "in-gaming-20261209-014610",
-     "in-marvel-20261207-055252",
-     "in-marvel-20261208-192205",
-     "in-romance-20261208-000538",
-     "in-series-20261209-112330"
-    ],
-    "posted_total": 51
-   },
-   "youtube": {
-    "in_stock": 39,
-    "posted_still_in_stock": 0,
-    "unposted": 39,
-    "unposted_ids": [
-     "yo-anime-20261207-113247",
-     "yo-anime-20261208-120126",
-     "yo-comedy-20261205-230602",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261205-210410",
-     "yo-dc-20261206-053054",
-     "yo-dc-20261206-054313",
-     "yo-dc-20261207-055200",
-     "yo-dc-20261207-194619",
-     "yo-dc-20261207-234449",
-     "yo-gaming-20261204-203333",
-     "yo-gaming-20261207-052257",
-     "yo-gaming-20261208-032815",
-     "yo-gaming-20261208-165546",
-     "yo-gaming-20261209-014610",
-     "yo-gta-20261205-112023",
-     "yo-marvel-20261206-104901",
-     "yo-marvel-20261206-105427",
-     "yo-marvel-20261206-110742",
-     "yo-marvel-20261206-225252",
-     "yo-marvel-20261207-055252",
-     "yo-marvel-20261208-192205",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-music-20261206-204628",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-romance-20261206-052114",
-     "yo-romance-20261207-052732",
-     "yo-romance-20261208-000538",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253",
-     "yo-series-20261209-112330"
-    ],
-    "posted_total": 58
-   }
-  }
  }
 }
