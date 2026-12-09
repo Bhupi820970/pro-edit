@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:00:41.769521+05:30",
+ "updated": "2026-12-09T10:18:00.407296+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,15 +14,15 @@
    "message": "BACKUP LOW: refill youtube (3/30 ready)"
   },
   "instagram": {
-   "ready": 5,
+   "ready": 4,
    "target": 30,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 2,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (5/30 ready)"
+   "message": "BACKUP LOW: refill instagram (4/30 ready)"
   }
  },
  "ready": [
@@ -815,143 +815,6 @@
    "twin_of": "in-dc-20261204-160214",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.preview.mp4"
-  },
-  {
-   "id": "yo-gaming-20261204-203333",
-   "platform": "youtube",
-   "category": "gaming",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-04T20:51:13.848704+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261204-203333.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261204-203333.mp4",
-   "preview_mb": 21.3,
-   "size_mb": 106.8,
-   "title": "Minecraft Dungeons II is coming to destroy us all",
-   "hook": "THE DUNGEON JUST GOT PERSONAL",
-   "description": "Heroes fall and legends are forged in the dark. Are you ready for the sequel?\n\n🎵 Song: \"Warriors\" – Imagine Dragons (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=wPQEeBAXou0\n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Warriors\n🎬 Footage: Minecraft – \"MINECRAFT DUNGEONS II | Reveal Trailer\"; Minecraft – \"Minecraft Dungeons II: Opening Cinematic\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#minecraft #minecraftdungeons #minecraftdungeons2 #minecraftedit #gaming #gamer #gameedit #videogames #trailer #cinematic #imaginedragons #warriors #vicecartel #mojang #gamingcommunity #pcgaming #xbox #playstation #GamingEdit #Gaming #GameEdit",
-   "hashtags": [
-    "minecraft",
-    "minecraftdungeons",
-    "minecraftdungeons2",
-    "minecraftedit",
-    "gaming",
-    "gamer",
-    "gameedit",
-    "videogames",
-    "trailer",
-    "cinematic",
-    "imaginedragons",
-    "warriors",
-    "vicecartel",
-    "mojang",
-    "gamingcommunity",
-    "pcgaming",
-    "xbox",
-    "playstation",
-    "GamingEdit",
-    "Gaming",
-    "GameEdit"
-   ],
-   "song": {
-    "title": "Warriors",
-    "artist": "Imagine Dragons",
-    "url": "https://www.youtube.com/watch?v=wPQEeBAXou0",
-    "official_channel": "ImagineDragons",
-    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Warriors"
-   },
-   "song_credit": "\"Warriors\" – Imagine Dragons",
-   "pattern": {
-    "id": "P10",
-    "name": "Stacked punch"
-   },
-   "captions": [],
-   "duration": 38.33,
-   "sources": [
-    {
-     "id": "VyZKYhM0Kv4",
-     "src_id": "VyZKYhM0Kv4",
-     "path": "/mnt/ph/instagram/sources/VyZKYhM0Kv4.mkv",
-     "title": "MINECRAFT DUNGEONS II | Reveal Trailer",
-     "credit": "Minecraft",
-     "url": "https://www.youtube.com/watch?v=VyZKYhM0Kv4"
-    },
-    {
-     "id": "WD9GtlgU8_c",
-     "src_id": "WD9GtlgU8_c",
-     "path": "/mnt/ph/instagram/sources/WD9GtlgU8_c.mkv",
-     "title": "Minecraft Dungeons II: Opening Cinematic",
-     "credit": "Minecraft",
-     "url": "https://www.youtube.com/watch?v=WD9GtlgU8_c"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.33
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -7.9
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 0
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 147.5,
-    "song": 120.2,
-    "beats": 0.3,
-    "scan_plan": 95.6,
-    "more_clips": 207.2,
-    "render": 315.3,
-    "gemini_meta": 1.8,
-    "shorts_9x16": 129.8,
-    "qa": 7.6,
-    "preview": 34.9
-   },
-   "layout": "beat-montage",
-   "twin_of": "in-gaming-20261204-203333",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261204-203333.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261204-203333.preview.mp4"
   },
   {
    "id": "yo-movie-20261205-014956",
@@ -2712,323 +2575,77 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-romance-20261208-000538.preview.mp4"
   },
   {
-   "id": "in-gaming-20261208-165546",
+   "id": "in-anime-20261209-095944",
    "platform": "instagram",
-   "category": "gaming",
+   "category": "anime",
    "format": "shorts",
    "state": "ready",
-   "created": "2026-12-08T17:17:52.941849+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-gaming-20261208-165546.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-gaming-20261208-165546.mp4",
-   "preview_mb": 21.6,
-   "size_mb": 169.3,
-   "title": "Fortnite Infinite | Centuries Edit",
-   "hook": "THEY WEREN'T READY FOR THIS",
-   "description": "History was written the moment they dropped in. What's your all-time favorite Fortnite cinematic?\n\n🎵 Song: \"Centuries\" – Fall Out Boy (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=LBr7kECsjcQ\n🎧 Spotify: https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries\n🎬 Footage: Fortnite – \"Fortnite Infinite | Official Launch Trailer\"; Fortnite – \"Fortnite Infinite | The Highlights Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#fortnite #fortniteedit #fortniteinfinite #fortnitelaunch #fortnitehighlights #falloutboy #centuries #gamingedit #gamingreels #epicgames #battleroyale #fortniteclips #gamingcommunity #videogames #gamer #vicecartel #GamingEdit #Gaming #GameEdit",
+   "created": "2026-12-09T10:15:18.051533+05:30",
+   "path": "/mnt/ph/instagram/ready/instagram/in-anime-20261209-095944.mp4",
+   "preview": "/mnt/ph/instagram/prev/in-anime-20261209-095944.mp4",
+   "preview_mb": 21.3,
+   "size_mb": 84.5,
+   "title": "Ashito Proves Everyone Wrong in Aoashi Season 2",
+   "hook": "THEY THOUGHT HE WAS FINISHED",
+   "description": "Pure determination right here. Can anyone actually stop him now?\n\n🎵 Song: \"Go!!!\" – FLOW (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=uBqvL0Oee-8\n🎧 Spotify: https://open.spotify.com/search/FLOW%20Go%21%21%21\n🎬 Footage: Crunchyroll – \"Aoashi Season 2 Episode 1 SUB/DUB | Starting Line\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#aoashi #aoashiedit #ashitoaoito #animeedit #animereels #sportsanime #crunchyroll #footballanime #anime #weeb #manga #edit #viralanime #amv #flowband #goflow #vicecartel #Anime #AnimeEdit #Crunchyroll #Cartoon",
    "hashtags": [
-    "fortnite",
-    "fortniteedit",
-    "fortniteinfinite",
-    "fortnitelaunch",
-    "fortnitehighlights",
-    "falloutboy",
-    "centuries",
-    "gamingedit",
-    "gamingreels",
-    "epicgames",
-    "battleroyale",
-    "fortniteclips",
-    "gamingcommunity",
-    "videogames",
-    "gamer",
+    "aoashi",
+    "aoashiedit",
+    "ashitoaoito",
+    "animeedit",
+    "animereels",
+    "sportsanime",
+    "crunchyroll",
+    "footballanime",
+    "anime",
+    "weeb",
+    "manga",
+    "edit",
+    "viralanime",
+    "amv",
+    "flowband",
+    "goflow",
     "vicecartel",
-    "GamingEdit",
-    "Gaming",
-    "GameEdit"
+    "Anime",
+    "AnimeEdit",
+    "Crunchyroll",
+    "Cartoon"
    ],
    "song": {
-    "title": "Centuries",
-    "artist": "Fall Out Boy",
-    "url": "https://www.youtube.com/watch?v=LBr7kECsjcQ",
-    "official_channel": "Fall Out Boy",
-    "spotify_search": "https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries"
+    "title": "Go!!!",
+    "artist": "FLOW",
+    "url": "https://www.youtube.com/watch?v=uBqvL0Oee-8",
+    "official_channel": "FLOW Official YouTube Channel",
+    "spotify_search": "https://open.spotify.com/search/FLOW%20Go%21%21%21"
    },
-   "song_credit": "\"Centuries\" – Fall Out Boy",
-   "pattern": {
-    "id": "P02",
-    "name": "Tall condensed"
-   },
-   "captions": [],
-   "duration": 38.77,
-   "sources": [
-    {
-     "id": "pPCOSEjlSkg",
-     "src_id": "pPCOSEjlSkg",
-     "path": "/mnt/ph/instagram/sources/pPCOSEjlSkg.mkv",
-     "title": "Fortnite Infinite | Official Launch Trailer",
-     "credit": "Fortnite",
-     "url": "https://www.youtube.com/watch?v=pPCOSEjlSkg"
-    },
-    {
-     "id": "HCrOvuY_eNM",
-     "src_id": "HCrOvuY_eNM",
-     "path": "/mnt/ph/instagram/sources/HCrOvuY_eNM.mkv",
-     "title": "Fortnite Infinite | The Highlights Trailer",
-     "credit": "Fortnite",
-     "url": "https://www.youtube.com/watch?v=HCrOvuY_eNM"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.77
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -8.0
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 0
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 122.5,
-    "song": 50.0,
-    "beats": 0.7,
-    "scan_plan": 8.1,
-    "more_clips": 145.8,
-    "render": 652.4,
-    "gemini_meta": 5.9,
-    "shorts_9x16": 263.6,
-    "qa": 13.6,
-    "preview": 64.2
-   },
-   "layout": "beat-montage",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261208-165546.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261208-165546.preview.mp4"
-  },
-  {
-   "id": "yo-gaming-20261208-165546",
-   "platform": "youtube",
-   "category": "gaming",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-08T17:17:52.941849+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261208-165546.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261208-165546.mp4",
-   "preview_mb": 21.6,
-   "size_mb": 169.3,
-   "title": "Fortnite Infinite | Centuries Edit",
-   "hook": "THEY WEREN'T READY FOR THIS",
-   "description": "History was written the moment they dropped in. What's your all-time favorite Fortnite cinematic?\n\n🎵 Song: \"Centuries\" – Fall Out Boy (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=LBr7kECsjcQ\n🎧 Spotify: https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries\n🎬 Footage: Fortnite – \"Fortnite Infinite | Official Launch Trailer\"; Fortnite – \"Fortnite Infinite | The Highlights Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#fortnite #fortniteedit #fortniteinfinite #fortnitelaunch #fortnitehighlights #falloutboy #centuries #gamingedit #gamingreels #epicgames #battleroyale #fortniteclips #gamingcommunity #videogames #gamer #vicecartel #GamingEdit #Gaming #GameEdit",
-   "hashtags": [
-    "fortnite",
-    "fortniteedit",
-    "fortniteinfinite",
-    "fortnitelaunch",
-    "fortnitehighlights",
-    "falloutboy",
-    "centuries",
-    "gamingedit",
-    "gamingreels",
-    "epicgames",
-    "battleroyale",
-    "fortniteclips",
-    "gamingcommunity",
-    "videogames",
-    "gamer",
-    "vicecartel",
-    "GamingEdit",
-    "Gaming",
-    "GameEdit"
-   ],
-   "song": {
-    "title": "Centuries",
-    "artist": "Fall Out Boy",
-    "url": "https://www.youtube.com/watch?v=LBr7kECsjcQ",
-    "official_channel": "Fall Out Boy",
-    "spotify_search": "https://open.spotify.com/search/Fall%20Out%20Boy%20Centuries"
-   },
-   "song_credit": "\"Centuries\" – Fall Out Boy",
-   "pattern": {
-    "id": "P02",
-    "name": "Tall condensed"
-   },
-   "captions": [],
-   "duration": 38.77,
-   "sources": [
-    {
-     "id": "pPCOSEjlSkg",
-     "src_id": "pPCOSEjlSkg",
-     "path": "/mnt/ph/instagram/sources/pPCOSEjlSkg.mkv",
-     "title": "Fortnite Infinite | Official Launch Trailer",
-     "credit": "Fortnite",
-     "url": "https://www.youtube.com/watch?v=pPCOSEjlSkg"
-    },
-    {
-     "id": "HCrOvuY_eNM",
-     "src_id": "HCrOvuY_eNM",
-     "path": "/mnt/ph/instagram/sources/HCrOvuY_eNM.mkv",
-     "title": "Fortnite Infinite | The Highlights Trailer",
-     "credit": "Fortnite",
-     "url": "https://www.youtube.com/watch?v=HCrOvuY_eNM"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 38.77
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -8.0
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": true
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 0
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 122.5,
-    "song": 50.0,
-    "beats": 0.7,
-    "scan_plan": 8.1,
-    "more_clips": 145.8,
-    "render": 652.4,
-    "gemini_meta": 5.9,
-    "shorts_9x16": 263.6,
-    "qa": 13.6,
-    "preview": 64.2
-   },
-   "layout": "beat-montage",
-   "twin_of": "in-gaming-20261208-165546",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261208-165546.preview.mp4"
-  },
-  {
-   "id": "in-gaming-20261209-014610",
-   "platform": "instagram",
-   "category": "gaming",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-09T02:05:42.123448+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-gaming-20261209-014610.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-gaming-20261209-014610.mp4",
-   "preview_mb": 21.5,
-   "size_mb": 127.1,
-   "title": "Minecraft Edit | Believer Edit",
-   "hook": "HE DIDN'T COME TO TALK",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Believer\" – Imagine Dragons (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Believer\n🎬 Footage: PlayStation – \"Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games\"; Minecraft – \"The Copper Age | Official Minecraft Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#GamingEdit #Gaming #GameEdit",
-   "hashtags": [
-    "GamingEdit",
-    "Gaming",
-    "GameEdit"
-   ],
-   "song": {
-    "title": "Believer",
-    "artist": "Imagine Dragons",
-    "url": "",
-    "official_channel": "",
-    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Believer"
-   },
-   "song_credit": "\"Believer\" – Imagine Dragons",
+   "song_credit": "\"Go!!!\" – FLOW",
    "pattern": {
     "id": "REF",
     "name": "Reference mix: 15 styles, changing every line"
    },
-   "captions": [],
-   "duration": 38.53,
+   "captions": [
+    "I'll tell",
+    "You too.",
+    "Please",
+    "DON'T GET HURT."
+   ],
+   "duration": 18.07,
    "sources": [
     {
-     "id": "mexNAGKMWSY",
-     "src_id": "mexNAGKMWSY",
-     "path": "/mnt/ph/instagram/sources/mexNAGKMWSY.mkv",
-     "title": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
-     "credit": "PlayStation",
-     "url": "https://www.youtube.com/watch?v=mexNAGKMWSY"
+     "id": "x8dljI4B4uw_c02",
+     "src_id": "x8dljI4B4uw",
+     "path": "/mnt/ph/instagram/sources/chunks/x8dljI4B4uw_c02.mkv",
+     "title": "Aoashi Season 2 Episode 1 SUB/DUB | Starting Line",
+     "credit": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=x8dljI4B4uw"
     },
     {
-     "id": "jLuJbSjo7NA",
-     "src_id": "jLuJbSjo7NA",
-     "path": "/mnt/ph/instagram/sources/jLuJbSjo7NA.mkv",
-     "title": "The Copper Age | Official Minecraft Trailer",
-     "credit": "Minecraft",
-     "url": "https://www.youtube.com/watch?v=jLuJbSjo7NA"
+     "id": "x8dljI4B4uw_c01",
+     "src_id": "x8dljI4B4uw",
+     "path": "/mnt/ph/instagram/sources/chunks/x8dljI4B4uw_c01.mkv",
+     "title": "Aoashi Season 2 Episode 1 SUB/DUB | Starting Line",
+     "credit": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=x8dljI4B4uw"
     }
    ],
    "qa": {
@@ -3036,7 +2653,7 @@
     "checks": {
      "duration": {
       "ok": true,
-      "value": 38.53
+      "value": 18.07
      },
      "resolution": {
       "ok": true,
@@ -3049,17 +2666,17 @@
      },
      "audio": {
       "ok": true,
-      "mean_db": -8.5
+      "mean_db": -14.8
      },
      "black_frames": {
       "ok": true,
       "mid_video": [],
-      "ending_black": true
+      "ending_black": false
      },
      "captions_safe_area": {
       "ok": true,
       "outside": [],
-      "count": 0
+      "count": 4
      },
      "captions_clear_of_faces": {
       "ok": true,
@@ -3076,6 +2693,10 @@
       "ok": true,
       "problems": []
      },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
      "ending_not_ringtone": {
       "ok": true,
       "score": 0.0
@@ -3083,70 +2704,92 @@
     }
    },
    "timings": {
-    "gather": 135.6,
-    "song": 47.0,
-    "beats": 8.8,
-    "scan_plan": 58.0,
-    "more_clips": 65.7,
-    "render": 568.0,
-    "gemini_meta": 23.1,
-    "shorts_9x16": 203.7,
-    "qa": 10.2,
-    "preview": 51.4
+    "gather": 107.8,
+    "song": 48.8,
+    "beats": 0.8,
+    "scan_plan": 363.6,
+    "render": 274.5,
+    "gemini_meta": 2.1,
+    "shorts_9x16": 99.2,
+    "qa": 6.5,
+    "preview": 30.5
    },
-   "layout": "beat-montage",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261209-014610.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-gaming-20261209-014610.preview.mp4"
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/in-anime-20261209-095944.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/in-anime-20261209-095944.preview.mp4"
   },
   {
-   "id": "yo-gaming-20261209-014610",
+   "id": "yo-anime-20261209-095944",
    "platform": "youtube",
-   "category": "gaming",
+   "category": "anime",
    "format": "shorts",
    "state": "ready",
-   "created": "2026-12-09T02:05:42.123448+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-gaming-20261209-014610.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-gaming-20261209-014610.mp4",
-   "preview_mb": 21.5,
-   "size_mb": 127.1,
-   "title": "Minecraft Edit | Believer Edit",
-   "hook": "HE DIDN'T COME TO TALK",
-   "description": "Which scene hit hardest? 👇\n\n🎵 Song: \"Believer\" – Imagine Dragons (original recording)\n🔗 Official audio: \n🎧 Spotify: https://open.spotify.com/search/Imagine%20Dragons%20Believer\n🎬 Footage: PlayStation – \"Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games\"; Minecraft – \"The Copper Age | Official Minecraft Trailer\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#GamingEdit #Gaming #GameEdit",
+   "created": "2026-12-09T10:15:18.051533+05:30",
+   "path": "/mnt/ph/instagram/ready/youtube/yo-anime-20261209-095944.mp4",
+   "preview": "/mnt/ph/instagram/prev/yo-anime-20261209-095944.mp4",
+   "preview_mb": 21.3,
+   "size_mb": 84.5,
+   "title": "Ashito Proves Everyone Wrong in Aoashi Season 2",
+   "hook": "THEY THOUGHT HE WAS FINISHED",
+   "description": "Pure determination right here. Can anyone actually stop him now?\n\n🎵 Song: \"Go!!!\" – FLOW (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=uBqvL0Oee-8\n🎧 Spotify: https://open.spotify.com/search/FLOW%20Go%21%21%21\n🎬 Footage: Crunchyroll – \"Aoashi Season 2 Episode 1 SUB/DUB | Starting Line\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#aoashi #aoashiedit #ashitoaoito #animeedit #animereels #sportsanime #crunchyroll #footballanime #anime #weeb #manga #edit #viralanime #amv #flowband #goflow #vicecartel #Anime #AnimeEdit #Crunchyroll #Cartoon",
    "hashtags": [
-    "GamingEdit",
-    "Gaming",
-    "GameEdit"
+    "aoashi",
+    "aoashiedit",
+    "ashitoaoito",
+    "animeedit",
+    "animereels",
+    "sportsanime",
+    "crunchyroll",
+    "footballanime",
+    "anime",
+    "weeb",
+    "manga",
+    "edit",
+    "viralanime",
+    "amv",
+    "flowband",
+    "goflow",
+    "vicecartel",
+    "Anime",
+    "AnimeEdit",
+    "Crunchyroll",
+    "Cartoon"
    ],
    "song": {
-    "title": "Believer",
-    "artist": "Imagine Dragons",
-    "url": "",
-    "official_channel": "",
-    "spotify_search": "https://open.spotify.com/search/Imagine%20Dragons%20Believer"
+    "title": "Go!!!",
+    "artist": "FLOW",
+    "url": "https://www.youtube.com/watch?v=uBqvL0Oee-8",
+    "official_channel": "FLOW Official YouTube Channel",
+    "spotify_search": "https://open.spotify.com/search/FLOW%20Go%21%21%21"
    },
-   "song_credit": "\"Believer\" – Imagine Dragons",
+   "song_credit": "\"Go!!!\" – FLOW",
    "pattern": {
     "id": "REF",
     "name": "Reference mix: 15 styles, changing every line"
    },
-   "captions": [],
-   "duration": 38.53,
+   "captions": [
+    "I'll tell",
+    "You too.",
+    "Please",
+    "DON'T GET HURT."
+   ],
+   "duration": 18.07,
    "sources": [
     {
-     "id": "mexNAGKMWSY",
-     "src_id": "mexNAGKMWSY",
-     "path": "/mnt/ph/instagram/sources/mexNAGKMWSY.mkv",
-     "title": "Minecraft - The Deep Freeze Trailer | PS5 & PS4 Games",
-     "credit": "PlayStation",
-     "url": "https://www.youtube.com/watch?v=mexNAGKMWSY"
+     "id": "x8dljI4B4uw_c02",
+     "src_id": "x8dljI4B4uw",
+     "path": "/mnt/ph/instagram/sources/chunks/x8dljI4B4uw_c02.mkv",
+     "title": "Aoashi Season 2 Episode 1 SUB/DUB | Starting Line",
+     "credit": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=x8dljI4B4uw"
     },
     {
-     "id": "jLuJbSjo7NA",
-     "src_id": "jLuJbSjo7NA",
-     "path": "/mnt/ph/instagram/sources/jLuJbSjo7NA.mkv",
-     "title": "The Copper Age | Official Minecraft Trailer",
-     "credit": "Minecraft",
-     "url": "https://www.youtube.com/watch?v=jLuJbSjo7NA"
+     "id": "x8dljI4B4uw_c01",
+     "src_id": "x8dljI4B4uw",
+     "path": "/mnt/ph/instagram/sources/chunks/x8dljI4B4uw_c01.mkv",
+     "title": "Aoashi Season 2 Episode 1 SUB/DUB | Starting Line",
+     "credit": "Crunchyroll",
+     "url": "https://www.youtube.com/watch?v=x8dljI4B4uw"
     }
    ],
    "qa": {
@@ -3154,7 +2797,7 @@
     "checks": {
      "duration": {
       "ok": true,
-      "value": 38.53
+      "value": 18.07
      },
      "resolution": {
       "ok": true,
@@ -3167,17 +2810,17 @@
      },
      "audio": {
       "ok": true,
-      "mean_db": -8.5
+      "mean_db": -14.8
      },
      "black_frames": {
       "ok": true,
       "mid_video": [],
-      "ending_black": true
+      "ending_black": false
      },
      "captions_safe_area": {
       "ok": true,
       "outside": [],
-      "count": 0
+      "count": 4
      },
      "captions_clear_of_faces": {
       "ok": true,
@@ -3194,6 +2837,10 @@
       "ok": true,
       "problems": []
      },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
      "ending_not_ringtone": {
       "ok": true,
       "score": 0.0
@@ -3201,21 +2848,20 @@
     }
    },
    "timings": {
-    "gather": 135.6,
-    "song": 47.0,
-    "beats": 8.8,
-    "scan_plan": 58.0,
-    "more_clips": 65.7,
-    "render": 568.0,
-    "gemini_meta": 23.1,
-    "shorts_9x16": 203.7,
-    "qa": 10.2,
-    "preview": 51.4
+    "gather": 107.8,
+    "song": 48.8,
+    "beats": 0.8,
+    "scan_plan": 363.6,
+    "render": 274.5,
+    "gemini_meta": 2.1,
+    "shorts_9x16": 99.2,
+    "qa": 6.5,
+    "preview": 30.5
    },
-   "layout": "beat-montage",
-   "twin_of": "in-gaming-20261209-014610",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261209-014610.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-gaming-20261209-014610.preview.mp4"
+   "layout": "story",
+   "twin_of": "in-anime-20261209-095944",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/yo-anime-20261209-095944.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/yo-anime-20261209-095944.preview.mp4"
   }
  ],
  "approved": [],
@@ -3311,36 +2957,6 @@
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
   },
   {
-   "at": "2026-12-09T05:52:14.400012+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-09T05:55:01.073800+05:30",
-   "platform": "instagram",
-   "category": "celebrity",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for celebrity): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-09T05:55:56.519319+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-09T06:05:56.764801+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T08:31:56.103321+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-09T08:33:01.881946+05:30",
    "platform": "instagram",
    "category": "movie",
@@ -3399,6 +3015,36 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T09:34:59.606318+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T09:43:35.332886+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for series): conversations only 8.0s together (need 8s)"
+  },
+  {
+   "at": "2026-12-09T09:48:14.693049+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T09:58:16.457750+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-09T09:59:42.627864+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
   }
  ],
  "box_fetcher": {
@@ -3427,5 +3073,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (5/30 ready)"
+ "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (4/30 ready)"
 }
