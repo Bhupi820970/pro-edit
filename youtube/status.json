@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-09T14:45:36.373116+05:30",
+ "updated": "2026-12-10T05:20:42.397166+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (1/30 ready)",
+ "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
  "platforms": {
   "youtube": {
    "ready": 4,
    "target": 30,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     5,
     6
@@ -16,15 +16,15 @@
    "message": "BACKUP LOW: refill youtube (4/30 ready)"
   },
   "instagram": {
-   "ready": 1,
+   "ready": 0,
    "target": 30,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (1/30 ready)"
+   "message": "BACKUP LOW: refill instagram (0/30 ready)"
   }
  },
  "ready": [
@@ -633,176 +633,10 @@
    "layout": "story",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261209-112330.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261209-112330.preview.mp4"
-  },
-  {
-   "id": "in-series-20261209-112330",
-   "platform": "instagram",
-   "category": "series",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-09T11:34:46.411461+05:30",
-   "path": "/mnt/ph/youtube/ready/instagram/in-series-20261209-112330.mp4",
-   "preview": "/mnt/ph/youtube/prev/in-series-20261209-112330.mp4",
-   "preview_mb": 22.4,
-   "size_mb": 104.8,
-   "title": "Watch the exact moment Stranger Things 5 shifts completely",
-   "hook": "THEY CHOSE VIOLENCE",
-   "description": "Hawkins is never going to be the same after this. Are you ready for the final season? 🍿🔥\n\n🎵 Song: \"The Perfect Girl\" – Mareux (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=W5Sq71VTJ9Q\n🎧 Spotify: https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#strangerthings #strangerthings5 #netflix #theturnbowtrap #eleven #milliebobbybrown #edit #aftereffects #capcut #mareux #theperfectgirl #ae #seriesedit #trending #foryou #viral #netflixseries #strangerthingsedit #SeriesEdit #TVEdit #WebSeries #OfficialClip",
-   "hashtags": [
-    "strangerthings",
-    "strangerthings5",
-    "netflix",
-    "theturnbowtrap",
-    "eleven",
-    "milliebobbybrown",
-    "edit",
-    "aftereffects",
-    "capcut",
-    "mareux",
-    "theperfectgirl",
-    "ae",
-    "seriesedit",
-    "trending",
-    "foryou",
-    "viral",
-    "netflixseries",
-    "strangerthingsedit",
-    "SeriesEdit",
-    "TVEdit",
-    "WebSeries",
-    "OfficialClip"
-   ],
-   "song": {
-    "title": "The Perfect Girl",
-    "artist": "Mareux",
-    "url": "https://www.youtube.com/watch?v=W5Sq71VTJ9Q",
-    "official_channel": "Mareux",
-    "spotify_search": "https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl"
-   },
-   "song_credit": "\"The Perfect Girl\" – Mareux",
-   "pattern": {
-    "id": "REF",
-    "name": "Reference mix: 15 styles, changing every line"
-   },
-   "captions": [
-    "SO LET'S",
-    "DO THIS THING ALREADY"
-   ],
-   "duration": 19.97,
-   "sources": [
-    {
-     "id": "Pbds3Qfz2u4",
-     "src_id": "Pbds3Qfz2u4",
-     "path": "/mnt/ph/youtube/sources/Pbds3Qfz2u4.mp4",
-     "title": "Stranger Things 5 | The Turnbow Trap (official clip) | Netflix",
-     "credit": "Stranger Things",
-     "url": "https://www.youtube.com/watch?v=Pbds3Qfz2u4"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 19.97
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -13.3
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 2
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 96.4,
-    "song": 12.2,
-    "beats": 8.4,
-    "scan_plan": 111.9,
-    "render": 302.9,
-    "gemini_meta": 2.1,
-    "shorts_9x16": 105.4,
-    "qa": 6.0,
-    "preview": 30.7
-   },
-   "layout": "story",
-   "twin_of": "yo-series-20261209-112330",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261209-112330.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261209-112330.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-09T05:01:27.259520+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T09:38:28.539464+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-09T09:40:02.156356+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-09T09:50:02.194194+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T10:00:04.107591+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
-  },
   {
    "at": "2026-12-09T11:23:30.210348+05:30",
    "platform": "youtube",
@@ -859,6 +693,36 @@
   },
   {
    "at": "2026-12-09T14:45:18.206637+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T05:01:07.479284+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T05:09:45.777938+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T05:10:12.317997+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T05:11:03.963935+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T05:20:18.142036+05:30",
    "platform": "youtube",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
@@ -988,8 +852,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 4.0,
-  "healthy": true,
+  "age_hours": 18.6,
+  "healthy": false,
   "pool": {
    "gta": 0,
    "gaming": 1,
@@ -1009,6 +873,6 @@
    "pool marvel: Object of type bool is not JSON serializable",
    "pool marvel: Object of type bool is not JSON serializable"
   ],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 19h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
