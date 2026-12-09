@@ -35711,6 +35711,40 @@
    "duration": 59.848,
    "category": "anime",
    "at": "2026-12-09 09:11"
+  },
+  "h2bFDPWOq5A": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 - E3 2019 Cinematic Trailer | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=h2bFDPWOq5A",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 19:16"
+  },
+  "ecO_xfm8JD4": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo overlay in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 | Official E3 2018 Trailer | PS4",
+   "channel": "PlayStation Europe",
+   "credit": "PlayStation Europe",
+   "url": "https://www.youtube.com/watch?v=ecO_xfm8JD4",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 19:16"
   }
  },
  "videos": [
@@ -94697,6 +94731,36 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-09 04:03"
+  },
+  "h2bFDPWOq5A": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 19:16"
+  },
+  "ecO_xfm8JD4": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo overlay in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 19:16"
+  },
+  "qIcTM8WXFjk": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-09 19:17"
+  },
+  "aHH4pobfuqM": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-09 19:17"
   }
  },
  "failures": [
@@ -103315,6 +103379,42 @@
    "platform": "instagram",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T00:33:29.212391+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T00:44:48.635860+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T00:50:48.381251+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T00:51:49.308567+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T00:52:05.597482+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T01:01:24.882940+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -103514,6 +103614,10 @@
   "cant help falling in love elvis presley": {
    "ringtone": false,
    "score": 0.0
+  },
+  "physical dua lipa": {
+   "ringtone": false,
+   "score": 0.067
   }
  },
  "pattern_cycle": {
