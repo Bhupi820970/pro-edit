@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 import urllib.parse
 from pathlib import Path
@@ -439,12 +440,21 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
     cached = load_box_songs(sdir)
     pool = [r for r in cached if category in genres_of(r, idx)]
     log(f"song stock for {category}: {len(pool)} tagged songs with audio")
+    # BiBi's own song list (Dec 9): when the pool has BiBi's songs, ONLY those are used (old songs stay in the
+    # release as backup, never picked). No Gemini new-song fetch, no seeds. PE_BIBI_SONGS_ONLY=0 turns it off.
+    bibi_all = [r for r in cached if r.get("bibi")]
+    bibi_mode = bool(bibi_all) and os.environ.get("PE_BIBI_SONGS_ONLY", "1") != "0"
+    if bibi_mode:
+        pool = [r for r in pool if r.get("bibi")] or bibi_all
+        cached = pool
+        log(f"BiBi song list only: {len(pool)} BiBi songs for {category}")
 
     def usable(o: dict) -> bool:
         tag = f'{o["title"]} - {o["artist"]}'
         return _norm(tag) not in recent_l and tag not in banned
 
-    fresh = [r for r in pool if usable(r) and not is_rap(r) and not is_hindi(r) and not song_flagged(state, r)]
+    fresh = [r for r in pool if usable(r) and (r.get("bibi") or (not is_rap(r) and not is_hindi(r)))
+             and not song_flagged(state, r)]
     skipped = sorted({f'{r.get("title")} - {r.get("artist")}' for r in pool if usable(r) and song_flagged(state, r)})
     if skipped:
         log("songs skipped (meme / ringtone-like, files kept):", "; ".join(skipped)[:300])
@@ -504,7 +514,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
                 log(f"using stock song ({picker} pick):", f'{rec["title"]} - {rec["artist"]}')
                 return _result(rec["title"], rec["artist"], o.get("why", ""), wav, rec, "gemini-stock")
     # 2) Gemini wants a song we don't have: fetch it once (best option only), use it, add it to the stock
-    for o in opts[:2]:
+    for o in ([] if bibi_mode else opts[:2]):
         if not usable(o) or match_cached(cached, o["title"], o["artist"]):
             continue
         tag = f'{o["title"]} - {o["artist"]}'
@@ -528,7 +538,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
     seeds = [s for s in catalogue(cfg) if category in s["genres"]]
     seeds += [{**x, "genres": [category]} for x in (load_songs_cfg().get("seeds") or {}).get(category, [])
               if isinstance(x, dict)]
-    for o in seeds[:12]:
+    for o in ([] if bibi_mode else seeds[:12]):
         if not usable(o) or match_cached(cached, o["title"], o["artist"]) or song_flagged(state, o):
             continue
         rec = download_official(o, sdir, [category], "runner-seed")
@@ -537,6 +547,18 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             _remember_new_song(sdir, rec)
             return _result(rec["title"], rec["artist"], o.get("why", ""), wav, rec, "genre-seed")
         banned.add(f'{o["title"]} - {o["artist"]}')
+    # 4b) BiBi list, every song on cooldown: the least recently used BiBi song (never an old song)
+    if bibi_mode:
+        last = {}
+        for i, u in enumerate((getattr(state, "d", None) or {}).get("songs") or []):
+            last[_norm(f'{u.get("title")} - {u.get("artist")}')] = i
+        for rec in sorted(pool, key=lambda r: last.get(_norm(f'{r["title"]} - {r["artist"]}'), -1)):
+            if song_flagged(state, rec) or f'{rec["title"]} - {rec["artist"]}' in banned:
+                continue
+            wav = as_wav(song_audio_path(sdir, rec), sdir)
+            if wav and song_sounds_ok(state, rec["title"], rec["artist"], wav):
+                log("BiBi list all on cooldown; least recently used:", f'{rec["title"]} - {rec["artist"]}')
+                return _result(rec["title"], rec["artist"], rec.get("why", ""), wav, rec, "bibi-lru")
     # 5) last resort: any unused song in the pool (logged loudly; genre stock is empty)
     for rec in cached:
         if usable(rec) and not song_flagged(state, rec):

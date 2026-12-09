@@ -12,6 +12,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 import subprocess
 import tempfile
 from pathlib import Path
@@ -181,6 +182,9 @@ def refill(dry_run: bool = False, extra: list | None = None, gem=None, workdir: 
     if not dry_run:
         retagged += annotate(man, idx, cfg, sdir)
     need = plan_refill(man, idx, cfg, to_target=to_target)
+    if any(isinstance(r, dict) and r.get("bibi") for r in man.get("songs") or []) and \
+            os.environ.get("PE_BIBI_SONGS_ONLY", "1") != "0":
+        need = {}       # BiBi's own song list is in use (Dec 9): no auto refill with other songs
     log("song stock per genre:", counts(man, idx), "refill:", need or "none")
     max_run = int((cfg.get("stock") or {}).get("max_per_run", 12))
     have_keys = {tag_key(r.get("title", ""), r.get("artist", "")) for r in man["songs"] if isinstance(r, dict)}

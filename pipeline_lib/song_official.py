@@ -73,6 +73,8 @@ def soundcloud_account(url: str) -> str:
 
 def check(rec: dict, artist: str | None = None, title: str | None = None) -> tuple[bool, str]:
     """rec: {source, url, channel, title?, verified?}. Returns (official, reason)."""
+    if rec.get("bibi"):          # BiBi picked this exact upload himself (slowed / instrumental edits included)
+        return True, "BiBi's own song list"
     artist = artist or rec.get("artist") or ""
     src = (rec.get("source") or "").lower()
     url = rec.get("url") or ""
