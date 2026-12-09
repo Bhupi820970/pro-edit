@@ -195,6 +195,23 @@ def layout(items: list[dict], style: dict, max_w: float):
     return out, int(bw), int(bh), pad
 
 
+def side_spots(lay: dict, bw: int, bh: int) -> list[tuple[int, int]]:
+    """BiBi Dec 9 (Stranger Things two-shot lost 8 of 10 lines): when every centred spot touches a face,
+    put the line beside the speakers (left/right of the picture), same heights, never on a face."""
+    px, py, pw, ph = int(lay["plate_x"]), int(lay["plate_y"]), int(lay["plate_w"]), int(lay["plate_h"])
+    m = int(0.03 * pw)
+    xs = [px + m, px + pw - m - bw, int(px + pw * 0.25 - bw / 2), int(px + pw * 0.75 - bw / 2)]
+    xs = [min(max(x, px + m), px + pw - m - bw) for x in xs]
+    out = []
+    for fy in (0.76, 0.70, 0.82, 0.64, 0.58, 0.52, 0.44, 0.36, 0.28, 0.20, 0.12):
+        y = int(py + ph * fy - bh / 2)
+        y = min(max(y, py + int(0.03 * ph)), py + int(ph * 0.81) - bh)
+        for x in xs:
+            if (x, y) not in out:
+                out.append((x, y))
+    return out
+
+
 def centre_spots(lay: dict, bw: int, bh: int) -> list[tuple[int, int]]:
     """Centred x; y around the middle of the picture first (reference), then a little higher / lower."""
     px, py, pw, ph = int(lay["plate_x"]), int(lay["plate_y"]), int(lay["plate_w"]), int(lay["plate_h"])

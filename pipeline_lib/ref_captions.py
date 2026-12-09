@@ -162,6 +162,19 @@ def plan_events(chunks: list[tuple], faces_for, W: int, H: int, fps: int, seed: 
             if got:
                 break
         if got is None:
+            # centre blocked by faces (two-shot): try beside the speakers with a narrower block
+            for k in (1.0, 0.9, 0.8, 0.72, 0.62):
+                items = RS.items_for(words, st, k * scale)
+                if not items:
+                    break
+                lines, bw, bh, pad = RS.layout(items, st, W * 0.40)
+                for x, y in RS.side_spots(lay, bw, bh):
+                    if all(_overlap((x, y, bw, bh), f) == 0 for f in faces):
+                        got = (x, y, bw, bh, lines, pad)
+                        break
+                if got:
+                    break
+        if got is None:
             continue                     # no face-free spot: no caption (a caption never sits on a face)
         x, y, bw, bh, lines, pad = got
         lock.setdefault(key, y + bh / 2)
