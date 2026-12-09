@@ -7,10 +7,15 @@ META_SCHEMA = {"type": "OBJECT", "properties": {
     "hashtags": {"type": "ARRAY", "items": {"type": "STRING"}}},
     "required": ["title", "hook", "caption", "hashtags"]}
 
-PROMPT = """Write upload text for a {platform} {fmt} fan edit by the channel "{brand}".
+PROMPT = """Write upload text for a {platform} {fmt} fan edit.
 Category: {category}. Footage: {footage}. Song: "{song}" by {artist}.
 Lines the characters say on screen: {lines}
-- title: <= 70 chars, punchy, no clickbait lies, no emojis at the start. 
+- title: <= 62 chars, pure English, like the top movie/series/game edit channels: name the character, actor,
+  film, show or game and tease THIS exact moment. Styles that work: "The moment <character> ...",
+  "Why <character> cannot stop ...", "<Character> did not expect this from <other>",
+  "Nobody suspected <character> was this dangerous", "Watch the last two seconds".
+  NEVER put the channel name in the title (no "Vice Cartel", no "Presents"), no ALL CAPS title,
+  no vague titles like "<Show> Edit" or "Chaos Uncut", no clickbait lies, no emoji.
 - hook: 3-7 words, <= 34 chars, ALL CAPS, no emoji. A SAVAGE viral hook line shown under the video for
   the whole edit: confident, cocky, a little disrespectful, makes people stop scrolling and comment
   (e.g. "HE DIDN'T COME TO TALK", "NOBODY SAW THIS COMING", "SHE CHOSE VIOLENCE TODAY",
@@ -36,7 +41,6 @@ def credit_block(song: dict, clips: list[dict], brand: str) -> str:
         f'🎵 Song: "{song["title"]}" – {song["artist"]} (original recording)',
         f'🔗 Official audio: {song["url"]}',
         f'🎧 Spotify: {song["spotify_search"]}',
-        "🎬 Footage: " + "; ".join(foot),
         f"✂️ Edit by {brand}",
         "Fan-made edit for entertainment. All rights to the music and footage belong to their owners; "
         "no copyright infringement intended. Rights holders: contact us and we'll credit or remove.",
@@ -104,5 +108,7 @@ def write_meta(gem, platform: str, fmt: str, category: str, song: dict, clips: l
             tags.append(t)
     hook = "".join(ch for ch in m["hook"].upper() if ord(ch) < 0x2000).strip()[:34]
     desc = m["caption"].strip() + "\n\n" + credit_block(song, clips, brand) + "\n\n" + " ".join("#" + t for t in tags)
-    return {"title": m["title"][:100], "hook": hook, "description": desc, "hashtags": tags}
+    from .publish.captions import strip_brand
+    title = strip_brand(m["title"]) or m["title"]
+    return {"title": title[:100], "hook": hook, "description": desc, "hashtags": tags}
 

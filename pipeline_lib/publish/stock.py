@@ -34,6 +34,7 @@ def video_record(v: dict) -> dict:
         "song_credit": v.get("song_credit"),
         "sources": v.get("sources") or [],
         "layout": v.get("layout"),
+        "format": v.get("format"),
     }
     return rec
 
@@ -122,6 +123,8 @@ def unposted_for(items: list[dict], platform: str, posted_ids: set[str]) -> list
             continue
         if it.get("state") in {"qa_failed", "rejected", "posted"}:
             continue
+        if platform == "youtube" and it.get("format") == "wide":
+            continue           # BiBi Dec 9: YouTube gets only vertical Shorts (wide 16:9 landed in Videos with ~0 views; kept, not deleted)
         if old_order(it):
             continue           # BiBi Dec 8: old "action -> talk -> action" renders never go out (kept, not deleted)
         out.append(it)

@@ -19,12 +19,18 @@ SCHEMA = {
     "required": ["title", "caption", "hashtags"],
 }
 
-PROMPT = """Write upload text for a {platform} fan-edit by the channel Vice Cartel.
+PROMPT = """Write upload text for a {platform} fan-edit.
 Category: {category}. Footage: {footage}. Song: "{song}" by {artist}.
 On-screen hook (if any): {hook}
 Existing title (if any): {title}
 Rules:
-- title: <= 70 chars, punchy hook, no clickbait lies, no emojis, never the words "AI video" or "AI-generated".
+- title: <= 62 chars, pure English, like the top movie/series/game edit channels: name the character, actor,
+  film, show or game and tease THIS exact moment. Styles that work: "The moment <character> ...",
+  "Why <character> cannot stop ...", "<Character> did not expect this from <other>",
+  "Nobody suspected <character> was this dangerous", "Watch the last two seconds".
+  NEVER put the channel name in the title (no "Vice Cartel", no "Presents"), no ALL CAPS title,
+  no vague titles like "<Show> Edit" or "Chaos Uncut", no clickbait lies, no emoji.
+  Never the words "AI video" or "AI-generated".
 - caption: 1-2 short hook lines that make someone watch, then a short question. No emojis. Never say this is an AI video.
 - hashtags: 10-18 relevant tags without '#', mix of broad and niche. No "AIvideo" or similar.
 - tags: up to 12 YouTube tags (words or short phrases) without '#'.
@@ -183,6 +189,17 @@ def song_credit(song: dict | None, song_credit_str: str | None = None) -> str:
     return ""
 
 
+BRAND_RE = re.compile(r"^\s*vice\s*cartel\s*(presents\s*)?[:|\-–—]*\s*|\s*[|\-–—]\s*vice\s*cartel\s*$", re.I)
+
+
+def strip_brand(title: str) -> str:
+    """Titles never carry the channel name (BiBi Dec 9: it cost views); keep the rest of the title."""
+    t = str(title or "")
+    for _ in range(2):
+        t = BRAND_RE.sub("", t).strip(" |:-–—")
+    return t
+
+
 def footage_credit(sources: list | None) -> str:
     foot = []
     for c in sources or []:
@@ -262,17 +279,14 @@ def build(item: dict, platform: str, gem=None) -> dict:
     """Return {title, description, caption, hashtags, tags, song_credit} ready to upload."""
     base = fallback(item)
     got = _from_gemini(gem, item, platform) or {}
-    title = clean_line(got.get("title") or base["title"], 70)
+    title = clean_line(strip_brand(got.get("title") or base["title"]) or base["title"], 70)
     caption = clean_line(got.get("caption") or base["caption"], 400)
     tags = clean_tags((got.get("hashtags") or []) + base["hashtags"] + (item.get("hashtags") or []), 18)
     credit = song_credit(item.get("song"), item.get("song_credit"))
-    foot = footage_credit(item.get("sources"))
     hash_line = " ".join("#" + t for t in tags)
     body = [caption]
     if credit:
         body += ["", credit]
-    if foot:
-        body.append(foot)
     body += ["", "Edit by Vice Cartel"]
     if hash_line:
         body += ["", hash_line]

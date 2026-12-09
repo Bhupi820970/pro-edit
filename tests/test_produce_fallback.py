@@ -106,7 +106,7 @@ class CmdProduceFallbackTests(unittest.TestCase):
                     patch.object(P, "queue_fetch"), patch("pipeline_lib.cleanup.sweep"):
                 P.cmd_produce(a, until_target=True)
             # each topic tried once (mix first, then the fallback topics), then stop
-            self.assertEqual(sorted(calls[:2]), ["gaming", "gta"])
+            self.assertEqual(sorted(calls[:4]), ["gaming", "gta", "movie", "series"])  # Dec 9 mix: games + movies + series
             self.assertEqual(len(calls), len(set(calls)))
             doc = json.loads((Path(td) / "queue" / "needs_manual_pick.json").read_text())
             self.assertEqual(doc["categories"]["gaming"][0]["id"], "abcdefghijk")
@@ -326,6 +326,5 @@ class PlatformFallbackTopicTests(unittest.TestCase):
         import pipeline as P
         st = MagicMock()
         st.produced_today.return_value = []
-        self.assertIn(P.pick_category(st, "youtube"), ("gta", "gaming"))
-        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming"}), "anime")      # Dec 9: anime first
-        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming", "anime"}), "movie")
+        self.assertIn(P.pick_category(st, "youtube"), ("gta", "gaming", "movie", "series"))
+        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming", "movie", "series"}), "anime")      # Dec 9: anime first fallback

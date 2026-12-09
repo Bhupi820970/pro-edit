@@ -17,7 +17,7 @@
   ],
   "platforms": {
     "youtube": {
-      "format": "wide",
+      "format": "shorts",
       "res": "2560x1440",
       "per_day": [
         5,
@@ -25,12 +25,20 @@
       ],
       "mix": {
         "gta": [
-          3,
-          3
+          2,
+          2
         ],
         "gaming": [
-          3,
-          6
+          2,
+          3
+        ],
+        "movie": [
+          1,
+          2
+        ],
+        "series": [
+          1,
+          2
         ]
       },
       "fallback": [
@@ -39,7 +47,6 @@
         "series",
         "marvel",
         "dc",
-        "celebrity",
         "comedy"
       ]
     },
@@ -74,10 +81,6 @@
         "anime": [
           2,
           2
-        ],
-        "celebrity": [
-          0,
-          1
         ],
         "comedy": [
           0,
@@ -1050,6 +1053,8 @@
   "banned_categories": [
     "music",
     "podcast",
-    "sports"
-  ]
+    "sports",
+    "celebrity"
+  ],
+  "banned_note": "BiBi Dec 9 2026: only movies, series and games. pick_category never picks a banned category."
 }

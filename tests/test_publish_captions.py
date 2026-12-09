@@ -56,7 +56,7 @@ class CaptionCleaning(unittest.TestCase):
     def test_build_includes_credit_hashtags_no_emoji_no_ai(self):
         out = C.build(ITEM, "youtube", gem=None)
         self.assertIn("Song: Give It Up - KC and the Sunshine Band", out["description"])
-        self.assertIn("Rockstar Games", out["description"])
+        self.assertNotIn("Footage:", out["description"])  # Dec 9: BiBi asked to drop the footage line
         self.assertIn("#GTA6", out["description"])
         self.assertNotIn("AI video", out["description"].lower())
         self.assertNotIn("🎵", out["description"])
