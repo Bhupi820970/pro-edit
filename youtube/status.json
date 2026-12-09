@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-09T10:00:24.343218+05:30",
+ "updated": "2026-12-09T11:35:28.939958+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
+ "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (1/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 3,
+   "ready": 4,
    "target": 30,
    "warning": true,
-   "produced_today": 0,
+   "produced_today": 1,
    "per_day": [
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (3/30 ready)"
+   "message": "BACKUP LOW: refill youtube (4/30 ready)"
   },
   "instagram": {
-   "ready": 0,
+   "ready": 1,
    "target": 30,
    "warning": true,
-   "produced_today": 0,
+   "produced_today": 1,
    "per_day": [
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (0/30 ready)"
+   "message": "BACKUP LOW: refill instagram (1/30 ready)"
   }
  },
  "ready": [
@@ -498,16 +498,281 @@
    "layout": "story",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-234449.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261207-234449.preview.mp4"
+  },
+  {
+   "id": "yo-series-20261209-112330",
+   "platform": "youtube",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-09T11:34:46.411461+05:30",
+   "path": "/mnt/ph/youtube/ready/youtube/yo-series-20261209-112330.mp4",
+   "preview": "/mnt/ph/youtube/prev/yo-series-20261209-112330.mp4",
+   "preview_mb": 22.4,
+   "size_mb": 104.8,
+   "title": "Watch the exact moment Stranger Things 5 shifts completely",
+   "hook": "THEY CHOSE VIOLENCE",
+   "description": "Hawkins is never going to be the same after this. Are you ready for the final season? 🍿🔥\n\n🎵 Song: \"The Perfect Girl\" – Mareux (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=W5Sq71VTJ9Q\n🎧 Spotify: https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#strangerthings #strangerthings5 #netflix #theturnbowtrap #eleven #milliebobbybrown #edit #aftereffects #capcut #mareux #theperfectgirl #ae #seriesedit #trending #foryou #viral #netflixseries #strangerthingsedit #SeriesEdit #TVEdit #WebSeries #OfficialClip",
+   "hashtags": [
+    "strangerthings",
+    "strangerthings5",
+    "netflix",
+    "theturnbowtrap",
+    "eleven",
+    "milliebobbybrown",
+    "edit",
+    "aftereffects",
+    "capcut",
+    "mareux",
+    "theperfectgirl",
+    "ae",
+    "seriesedit",
+    "trending",
+    "foryou",
+    "viral",
+    "netflixseries",
+    "strangerthingsedit",
+    "SeriesEdit",
+    "TVEdit",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "The Perfect Girl",
+    "artist": "Mareux",
+    "url": "https://www.youtube.com/watch?v=W5Sq71VTJ9Q",
+    "official_channel": "Mareux",
+    "spotify_search": "https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl"
+   },
+   "song_credit": "\"The Perfect Girl\" – Mareux",
+   "pattern": {
+    "id": "REF",
+    "name": "Reference mix: 15 styles, changing every line"
+   },
+   "captions": [
+    "SO LET'S",
+    "DO THIS THING ALREADY"
+   ],
+   "duration": 19.97,
+   "sources": [
+    {
+     "id": "Pbds3Qfz2u4",
+     "src_id": "Pbds3Qfz2u4",
+     "path": "/mnt/ph/youtube/sources/Pbds3Qfz2u4.mp4",
+     "title": "Stranger Things 5 | The Turnbow Trap (official clip) | Netflix",
+     "credit": "Stranger Things",
+     "url": "https://www.youtube.com/watch?v=Pbds3Qfz2u4"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 19.97
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -13.3
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 2
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 96.4,
+    "song": 12.2,
+    "beats": 8.4,
+    "scan_plan": 111.9,
+    "render": 302.9,
+    "gemini_meta": 2.1,
+    "shorts_9x16": 105.4,
+    "qa": 6.0,
+    "preview": 30.7
+   },
+   "layout": "story",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261209-112330.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-series-20261209-112330.preview.mp4"
+  },
+  {
+   "id": "in-series-20261209-112330",
+   "platform": "instagram",
+   "category": "series",
+   "format": "shorts",
+   "state": "ready",
+   "created": "2026-12-09T11:34:46.411461+05:30",
+   "path": "/mnt/ph/youtube/ready/instagram/in-series-20261209-112330.mp4",
+   "preview": "/mnt/ph/youtube/prev/in-series-20261209-112330.mp4",
+   "preview_mb": 22.4,
+   "size_mb": 104.8,
+   "title": "Watch the exact moment Stranger Things 5 shifts completely",
+   "hook": "THEY CHOSE VIOLENCE",
+   "description": "Hawkins is never going to be the same after this. Are you ready for the final season? 🍿🔥\n\n🎵 Song: \"The Perfect Girl\" – Mareux (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=W5Sq71VTJ9Q\n🎧 Spotify: https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#strangerthings #strangerthings5 #netflix #theturnbowtrap #eleven #milliebobbybrown #edit #aftereffects #capcut #mareux #theperfectgirl #ae #seriesedit #trending #foryou #viral #netflixseries #strangerthingsedit #SeriesEdit #TVEdit #WebSeries #OfficialClip",
+   "hashtags": [
+    "strangerthings",
+    "strangerthings5",
+    "netflix",
+    "theturnbowtrap",
+    "eleven",
+    "milliebobbybrown",
+    "edit",
+    "aftereffects",
+    "capcut",
+    "mareux",
+    "theperfectgirl",
+    "ae",
+    "seriesedit",
+    "trending",
+    "foryou",
+    "viral",
+    "netflixseries",
+    "strangerthingsedit",
+    "SeriesEdit",
+    "TVEdit",
+    "WebSeries",
+    "OfficialClip"
+   ],
+   "song": {
+    "title": "The Perfect Girl",
+    "artist": "Mareux",
+    "url": "https://www.youtube.com/watch?v=W5Sq71VTJ9Q",
+    "official_channel": "Mareux",
+    "spotify_search": "https://open.spotify.com/search/Mareux%20The%20Perfect%20Girl"
+   },
+   "song_credit": "\"The Perfect Girl\" – Mareux",
+   "pattern": {
+    "id": "REF",
+    "name": "Reference mix: 15 styles, changing every line"
+   },
+   "captions": [
+    "SO LET'S",
+    "DO THIS THING ALREADY"
+   ],
+   "duration": 19.97,
+   "sources": [
+    {
+     "id": "Pbds3Qfz2u4",
+     "src_id": "Pbds3Qfz2u4",
+     "path": "/mnt/ph/youtube/sources/Pbds3Qfz2u4.mp4",
+     "title": "Stranger Things 5 | The Turnbow Trap (official clip) | Netflix",
+     "credit": "Stranger Things",
+     "url": "https://www.youtube.com/watch?v=Pbds3Qfz2u4"
+    }
+   ],
+   "qa": {
+    "pass": true,
+    "checks": {
+     "duration": {
+      "ok": true,
+      "value": 19.97
+     },
+     "resolution": {
+      "ok": true,
+      "value": "2160x3840",
+      "want": "2160x3840"
+     },
+     "min_1080p": {
+      "ok": true,
+      "value": "2160x3840"
+     },
+     "audio": {
+      "ok": true,
+      "mean_db": -13.3
+     },
+     "black_frames": {
+      "ok": true,
+      "mid_video": [],
+      "ending_black": false
+     },
+     "captions_safe_area": {
+      "ok": true,
+      "outside": [],
+      "count": 2
+     },
+     "captions_clear_of_faces": {
+      "ok": true,
+      "covering": []
+     },
+     "captions_only_in_dialogue": {
+      "ok": true,
+      "stray": []
+     },
+     "no_name_pops": {
+      "ok": true
+     },
+     "real_spoken_lines_sfx_song": {
+      "ok": true,
+      "problems": []
+     },
+     "story_structure": {
+      "ok": true,
+      "problems": []
+     },
+     "ending_not_ringtone": {
+      "ok": true,
+      "score": 0.0
+     }
+    }
+   },
+   "timings": {
+    "gather": 96.4,
+    "song": 12.2,
+    "beats": 8.4,
+    "scan_plan": 111.9,
+    "render": 302.9,
+    "gemini_meta": 2.1,
+    "shorts_9x16": 105.4,
+    "qa": 6.0,
+    "preview": 30.7
+   },
+   "layout": "story",
+   "twin_of": "yo-series-20261209-112330",
+   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261209-112330.mp4",
+   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-series-20261209-112330.preview.mp4"
   }
  ],
  "approved": [],
  "recent_failures": [
-  {
-   "at": "2026-12-09T02:00:24.338502+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
   {
    "at": "2026-12-09T02:01:06.623370+05:30",
    "platform": "youtube",
@@ -591,15 +856,15 @@
    "platform": "youtube",
    "category": "anime",
    "error": "AttemptTimeout: sourcing + song + scan/plan took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-09T11:23:30.210348+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
   }
  ],
  "pattern_history": [
-  {
-   "id": "P03",
-   "at": "2026-12-03T13:07:04.229931+05:30",
-   "video": "yo-series-20261203-125014",
-   "platform": "youtube"
-  },
   {
    "id": "P07",
    "at": "2026-12-03T13:20:32.003354+05:30",
@@ -713,20 +978,39 @@
    "at": "2026-12-08T03:48:05.645212+05:30",
    "video": "yo-gaming-20261208-032815",
    "platform": "youtube"
+  },
+  {
+   "id": "REF",
+   "at": "2026-12-09T11:34:46.411971+05:30",
+   "video": "yo-series-20261209-112330",
+   "platform": "youtube"
   }
  ],
+ "last_run": {
+  "platform": "youtube",
+  "in_progress": true,
+  "made": [
+   "yo-series-20261209-112330"
+  ],
+  "last_video": {
+   "id": "yo-series-20261209-112330",
+   "category": "series",
+   "title": "Watch the exact moment Stranger Things 5 shifts completely",
+   "at": "2026-12-09T11:35:28.571374+05:30"
+  }
+ },
  "box_fetcher": {
-  "last_run": "2026-12-09T01:55:25.627623+05:30",
-  "age_hours": 8.1,
+  "last_run": "2026-12-09T10:44:47.885174+05:30",
+  "age_hours": 0.8,
   "healthy": true,
   "pool": {
    "gta": 0,
-   "gaming": 3,
+   "gaming": 1,
    "movie": 2,
    "sports": 6,
    "romance": 1,
    "series": 6,
-   "marvel": 3,
+   "marvel": 1,
    "dc": 0,
    "anime": 8,
    "celebrity": 10,
@@ -734,10 +1018,80 @@
    "music": 0
   },
   "errors": [
-   "pool romance: Object of type bool is not JSON serializable",
-   "pool romance: Object of type bool is not JSON serializable",
-   "pool romance: Object of type bool is not JSON serializable"
+   "pool marvel: Object of type bool is not JSON serializable",
+   "pool marvel: Object of type bool is not JSON serializable",
+   "pool marvel: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
+ },
+ "stock": {
+  "updated": "2026-12-09T11:35:40.513538+05:30",
+  "ledger_readable": true,
+  "platforms": {
+   "instagram": {
+    "in_stock": 9,
+    "posted_still_in_stock": 0,
+    "unposted": 9,
+    "unposted_ids": [
+     "in-anime-20261207-113247",
+     "in-anime-20261208-120126",
+     "in-dc-20261207-194619",
+     "in-gaming-20261208-165546",
+     "in-gaming-20261209-014610",
+     "in-marvel-20261207-055252",
+     "in-marvel-20261208-192205",
+     "in-romance-20261208-000538",
+     "in-series-20261209-112330"
+    ],
+    "posted_total": 51
+   },
+   "youtube": {
+    "in_stock": 39,
+    "posted_still_in_stock": 0,
+    "unposted": 39,
+    "unposted_ids": [
+     "yo-anime-20261207-113247",
+     "yo-anime-20261208-120126",
+     "yo-comedy-20261205-230602",
+     "yo-dc-20261203-230705",
+     "yo-dc-20261204-015721",
+     "yo-dc-20261204-152157",
+     "yo-dc-20261205-210410",
+     "yo-dc-20261206-053054",
+     "yo-dc-20261206-054313",
+     "yo-dc-20261207-055200",
+     "yo-dc-20261207-194619",
+     "yo-dc-20261207-234449",
+     "yo-gaming-20261204-203333",
+     "yo-gaming-20261207-052257",
+     "yo-gaming-20261208-032815",
+     "yo-gaming-20261208-165546",
+     "yo-gaming-20261209-014610",
+     "yo-gta-20261205-112023",
+     "yo-marvel-20261206-104901",
+     "yo-marvel-20261206-105427",
+     "yo-marvel-20261206-110742",
+     "yo-marvel-20261206-225252",
+     "yo-marvel-20261207-055252",
+     "yo-marvel-20261208-192205",
+     "yo-movie-20261204-201444",
+     "yo-movie-20261205-110854",
+     "yo-movie-20261205-112940",
+     "yo-movie-20261205-224711",
+     "yo-music-20261206-204628",
+     "yo-romance-20261204-124210",
+     "yo-romance-20261205-204302",
+     "yo-romance-20261206-052114",
+     "yo-romance-20261207-052732",
+     "yo-romance-20261208-000538",
+     "yo-series-20261204-123746",
+     "yo-series-20261204-225233",
+     "yo-series-20261205-204327",
+     "yo-series-20261205-210253",
+     "yo-series-20261209-112330"
+    ],
+    "posted_total": 58
+   }
+  }
  }
 }
