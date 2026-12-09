@@ -263,6 +263,7 @@ class RunnerInstagramWiringTests(unittest.TestCase):
             "id": "in-gta-1",
             "platform": "instagram",
             "category": "gta",
+            "layout": "story",
             "title": "Vice City never sleeps",
             "hook": "NIGHT DRIVE",
             "hashtags": ["GTA6"],

@@ -18,6 +18,7 @@ from pathlib import Path
 
 from .songs import (GENRES, compute_bpm, _norm, clean_genres, download_official, genre_index, genres_of,
                     load_songs_cfg, safe_search_term, tag_key)
+from pipeline_lib.songs import is_hindi as songs_is_hindi
 from .util import log, now_local
 
 TAG = "songs"
@@ -33,15 +34,13 @@ HINTS = {
     "gta": "GTA / Vice City crime swagger: synthwave, 80s retro, funk",
     "gaming": "gaming montage hype: EDM, rock anthems, phonk, synthwave",
     "movie": "cinematic, dark, dramatic, tense or epic",
-    "sports": "pump-up sports anthems: rock, stadium hype, EDM",
-    "romance": "love songs: Hindi/Bollywood romantic and English romantic pop/R&B",
+    "romance": "English love songs: romantic pop / R&B / ballads (never Hindi or Bollywood)",
     "series": "TV-series edit: dark, moody, dramatic, cinematic",
     "marvel": "superhero hype: epic rock and stadium anthems",
     "dc": "dark heroes: heavy rock, dark synth",
     "anime": "famous anime openings (official label audio) and upbeat J-rock / J-pop",
     "celebrity": "red-carpet glam: confident pop and R&B hits",
     "comedy": "fun bouncy beats: funk, upbeat pop, playful hits",
-    "music": "the artist energy: confident pop and dance hits",
 }
 
 
@@ -138,7 +137,8 @@ def suggest(gem, genre: str, have: list[str], n: int) -> list[dict]:
         return []
     return [{"title": o["title"], "artist": o["artist"], "why": (o.get("why") or "")[:80]}
             for o in out or [] if isinstance(o, dict)
-            and safe_search_term(o.get("title") or "") and safe_search_term(o.get("artist") or "")]
+            and safe_search_term(o.get("title") or "") and safe_search_term(o.get("artist") or "")
+            and not songs_is_hindi(o)]
 
 
 def vet(gem, genre: str, cands: list[dict]) -> list[dict]:
@@ -196,7 +196,8 @@ def refill(dry_run: bool = False, extra: list | None = None, gem=None, workdir: 
         seen, uniq = set(), []
         for c in cands:
             k = tag_key(c["title"], c["artist"])
-            if k in seen or k in have_keys or not safe_search_term(c["title"]) or not safe_search_term(c["artist"]):
+            if k in seen or k in have_keys or not safe_search_term(c["title"]) or not safe_search_term(c["artist"]) \
+                    or songs_is_hindi(c):
                 continue
             seen.add(k)
             uniq.append(c)

@@ -34,15 +34,13 @@
         ]
       },
       "fallback": [
+        "anime",
         "movie",
         "series",
         "marvel",
         "dc",
-        "anime",
-        "sports",
         "celebrity",
-        "comedy",
-        "music"
+        "comedy"
       ]
     },
     "instagram": {
@@ -58,12 +56,8 @@
           2
         ],
         "movie": [
-          2,
-          3
-        ],
-        "sports": [
           1,
-          1
+          2
         ],
         "romance": [
           1,
@@ -78,8 +72,8 @@
           1
         ],
         "anime": [
-          0,
-          1
+          2,
+          2
         ],
         "celebrity": [
           0,
@@ -90,11 +84,7 @@
           1
         ],
         "series": [
-          0,
-          1
-        ],
-        "music": [
-          0,
+          1,
           1
         ],
         "gaming": [
@@ -470,155 +460,6 @@
         "dark"
       ]
     },
-    "sports": {
-      "sources_per_video": 3,
-      "min_len": 30,
-      "max_len": 1800,
-      "channels": [
-        {
-          "url": "https://www.youtube.com/@NBA/videos",
-          "title_re": "cinematic|mic'd up|mixtape|hype|trailer|season|highlights|best|top plays|mic'd up|interview|press conference|presser|lebron|messi|ronaldo",
-          "credit": "NBA",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast"
-        },
-        {
-          "url": "https://www.youtube.com/@NFL/videos",
-          "title_re": "cinematic|mic'd up|hype|trailer|inside the|highlights|best|top plays|mic'd up|interview|press conference|presser|lebron|messi|ronaldo",
-          "credit": "NFL",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast"
-        },
-        {
-          "url": "https://www.youtube.com/@premierleague/videos",
-          "title_re": "cinematic|trailer|story|season|highlights|best|top plays|mic'd up|interview|press conference|presser|lebron|messi|ronaldo",
-          "credit": "Premier League",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast"
-        },
-        {
-          "url": "https://www.youtube.com/@NFLFilms/videos",
-          "limit": 80,
-          "title_re": "cinematic|hype|mic'd up|highlights|film|season|interview|press conference|presser|lebron|messi|ronaldo",
-          "skip_re": "livestream|podcast|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "NFL Films"
-        },
-        {
-          "url": "https://www.youtube.com/@MLB/videos",
-          "limit": 80,
-          "title_re": "highlights|top plays|cinematic|hype|best|interview|press conference|presser|lebron|messi|ronaldo",
-          "skip_re": "livestream|podcast|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "MLB"
-        },
-        {
-          "url": "https://www.youtube.com/@NHL/videos",
-          "limit": 80,
-          "title_re": "highlights|top plays|cinematic|hype|best|interview|press conference|presser|lebron|messi|ronaldo",
-          "skip_re": "livestream|podcast|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "NHL"
-        },
-        {
-          "url": "https://www.youtube.com/@FIFA/videos",
-          "limit": 80,
-          "title_re": "highlights|official|cinematic|best goals|world cup|interview|press conference|presser|lebron|messi|ronaldo",
-          "skip_re": "livestream|podcast|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "FIFA"
-        },
-        {
-          "url": "https://www.youtube.com/@UEFA/videos",
-          "limit": 80,
-          "title_re": "highlights|cinematic|best|official|interview|press conference|presser|lebron|messi|ronaldo",
-          "skip_re": "livestream|podcast|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "UEFA"
-        },
-        {
-          "url": "https://www.youtube.com/@Lakers/videos",
-          "limit": 80,
-          "title_re": "interview|press conference|presser|sit.?down|one on one|open interview|lebron|messi|ronaldo|highlights|cinematic|hype|official",
-          "skip_re": "livestream|podcast|full match|radio|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "Los Angeles Lakers"
-        },
-        {
-          "url": "https://www.youtube.com/@InterMiamiCF/videos",
-          "limit": 80,
-          "title_re": "interview|press conference|presser|sit.?down|one on one|open interview|lebron|messi|ronaldo|highlights|cinematic|hype|official",
-          "skip_re": "livestream|podcast|full match|radio|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "Inter Miami CF"
-        },
-        {
-          "url": "https://www.youtube.com/@CristianoRonaldo/videos",
-          "limit": 80,
-          "title_re": "interview|press conference|presser|sit.?down|one on one|open interview|lebron|messi|ronaldo|highlights|cinematic|hype|official",
-          "skip_re": "livestream|podcast|full match|radio|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "Cristiano Ronaldo"
-        },
-        {
-          "url": "https://www.youtube.com/@AlNassr/videos",
-          "limit": 80,
-          "title_re": "interview|press conference|presser|sit.?down|one on one|open interview|lebron|messi|ronaldo|highlights|cinematic|hype|official",
-          "skip_re": "livestream|podcast|full match|radio|trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast",
-          "credit": "Al Nassr"
-        }
-      ],
-      "search": [
-        "LeBron James official interview NBA Lakers",
-        "LeBron James official highlights NBA no commentary",
-        "Lionel Messi official interview Inter Miami",
-        "Lionel Messi official highlights MLS",
-        "Cristiano Ronaldo official interview",
-        "Cristiano Ronaldo official highlights Al Nassr",
-        "star player official interview press conference club",
-        "official player sit down interview league",
-        "official cinematic sports hype video",
-        "mic'd up official league",
-        "NBA official cinematic hype",
-        "Premier League official cinematic",
-        "official sports highlights no commentary league",
-        "NBA official highlights no commentary",
-        "NFL Films official cinematic highlights",
-        "Premier League official highlights",
-        "MLB official top plays highlights",
-        "FIFA official world cup highlights",
-        "official press conference NBA Lakers",
-        "official full highlights NBA no commentary",
-        "official press conference football club"
-      ],
-      "discover": "Official interview or press-conference clips plus official/full highlights of ONE star athlete (e.g. LeBron James, Lionel Messi, Cristiano Ronaldo) from official league, club, or player channels — never trailers, teasers, promos or TV spots, and no scoreboard or corner logo",
-      "song_hint": "hype: rock anthems, EDM, phonk",
-      "fallback_songs": [
-        {
-          "title": "Till I Collapse",
-          "artist": "Eminem",
-          "why": "hype"
-        }
-      ],
-      "title_fallback": "Sports Hype Edit",
-      "tags": [
-        "SportsEdit",
-        "Sports",
-        "Hype"
-      ],
-      "allow_channels": [
-        "NBA",
-        "NFL",
-        "Premier League",
-        "NFL Films",
-        "UEFA",
-        "FIFA",
-        "MLB",
-        "NHL",
-        "UFC",
-        "Formula 1",
-        "Los Angeles Lakers",
-        "Inter Miami",
-        "Inter Miami CF",
-        "Cristiano Ronaldo",
-        "Al Nassr",
-        "Manchester United",
-        "Real Madrid",
-        "FC Barcelona"
-      ],
-      "mood": [
-        "high-energy"
-      ]
-    },
     "romance": {
       "sources_per_video": 4,
       "min_len": 40,
@@ -965,13 +806,58 @@
           "title_re": "clip|scene",
           "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
           "credit": "Disney"
+        },
+        {
+          "url": "https://www.youtube.com/@DreamWorks/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "DreamWorks Animation"
+        },
+        {
+          "url": "https://www.youtube.com/@Pixar/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "Pixar"
+        },
+        {
+          "url": "https://www.youtube.com/@illumination/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "Illumination"
+        },
+        {
+          "url": "https://www.youtube.com/@SonyPicturesAnimation/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "Sony Pictures Animation"
+        },
+        {
+          "url": "https://www.youtube.com/@NetflixAnime/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "Netflix Anime"
+        },
+        {
+          "url": "https://www.youtube.com/@AniplexUSA/videos",
+          "limit": 60,
+          "title_re": "clip|scene|official",
+          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|behind the scenes|livestream|podcast|full movie|compilation",
+          "credit": "Aniplex USA"
         }
       ],
       "search": [
         "Crunchyroll official clip anime scene",
         "Toei Animation official clip",
         "Cartoon Network official clip",
-        "Disney official animated movie clip"
+        "Disney official animated movie clip",
+        "DreamWorks official animated movie clip",
+        "Pixar official clip scene",
+        "Netflix anime official clip"
       ],
       "allow_channels": [
         "Crunchyroll",
@@ -981,9 +867,14 @@
         "Walt Disney Animation Studios",
         "Disney",
         "Pixar",
-        "Netflix Anime"
+        "Netflix Anime",
+        "DreamWorks",
+        "DreamWorks Animation",
+        "Illumination",
+        "Sony Pictures Animation",
+        "Aniplex USA"
       ],
-      "discover": "Official anime and cartoon scene clips from Crunchyroll, Toei Animation, Cartoon Network or Disney official channels — never fan uploads, AMVs, trailers or promos",
+      "discover": "Official anime and cartoon scene clips from Crunchyroll, Toei Animation, Cartoon Network, Disney, Pixar, DreamWorks, Illumination, Sony Pictures Animation or Netflix Anime official channels — never fan uploads, AMVs, trailers or promos",
       "song_hint": "famous anime openings and upbeat J-pop/J-rock, or fun cartoon energy",
       "fallback_songs": [
         {
@@ -1129,85 +1020,6 @@
       "mood": [
         "fun"
       ]
-    },
-    "music": {
-      "sources_per_video": 3,
-      "min_len": 20,
-      "max_len": 1800,
-      "channels": [
-        {
-          "url": "https://www.youtube.com/@nprmusic/videos",
-          "limit": 80,
-          "title_re": "tiny desk|live|performance",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|full episode|livestream|compilation|full movie",
-          "credit": "NPR Music"
-        },
-        {
-          "url": "https://www.youtube.com/@BBCRadio1/videos",
-          "limit": 80,
-          "title_re": "live lounge|live|performance|interview",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|full episode|livestream|compilation|full movie",
-          "credit": "BBC Radio 1"
-        },
-        {
-          "url": "https://www.youtube.com/@genius/videos",
-          "limit": 80,
-          "title_re": "verified|open mic|interview",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|full episode|livestream|compilation|full movie",
-          "credit": "Genius"
-        },
-        {
-          "url": "https://www.youtube.com/@colors/videos",
-          "limit": 80,
-          "title_re": "colors|show|performance",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|full episode|livestream|compilation|full movie",
-          "credit": "COLORS"
-        },
-        {
-          "url": "https://www.youtube.com/@MTV/videos",
-          "limit": 80,
-          "title_re": "performance|vma|live|interview",
-          "skip_re": "trailer|teaser|promo|tv\\s*spot|recap|explained|reaction|full episode|livestream|compilation|full movie",
-          "credit": "MTV"
-        }
-      ],
-      "search": [
-        "NPR Tiny Desk concert official",
-        "BBC Radio 1 Live Lounge official performance",
-        "Genius Verified official",
-        "COLORSxSTUDIOS official performance",
-        "MTV VMAs official performance"
-      ],
-      "allow_channels": [
-        "NPR Music",
-        "BBC Radio 1",
-        "Genius",
-        "COLORS",
-        "COLORSxSTUDIOS",
-        "MTV",
-        "Recording Academy / GRAMMYs",
-        "GRAMMYs"
-      ],
-      "discover": "Famous singers and artists: official live performances, Tiny Desk / Live Lounge / COLORS sessions and official artist interviews from the label, broadcaster or show channel; never reuploads or fan cams",
-      "song_hint": "the artist energy: confident pop and dance hits",
-      "fallback_songs": [
-        {
-          "title": "Levitating",
-          "artist": "Dua Lipa",
-          "why": "glam pop"
-        }
-      ],
-      "title_fallback": "Singer Moment Edit",
-      "tags": [
-        "Music",
-        "Singer",
-        "LivePerformance",
-        "Artist"
-      ],
-      "mood": [
-        "glam",
-        "high-energy"
-      ]
     }
   },
   "pool_target": {
@@ -1236,6 +1048,8 @@
   "render_res": "2160x3840",
   "pool_priority_note": "BiBi Dec 4 (t113u): every genre keeps 10 clean unused clips, total capped at ~100; refill starts when usable clips <= 28; used/rejected clips are deleted from the release every cycle (never re-downloaded: used ids stay in the used ledger); a title can make more videos from other scenes/characters, never the same scene again.",
   "banned_categories": [
-    "podcast"
+    "music",
+    "podcast",
+    "sports"
   ]
 }

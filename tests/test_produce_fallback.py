@@ -40,13 +40,13 @@ class PickCategoryTests(unittest.TestCase):
         vids = [{"category": "gta", "state": "ready"} for _ in range(2)] + \
                [{"category": "movie", "state": "ready"} for _ in range(2)] + [{"category": "romance", "state": "ready"}, {"category": "gaming", "state": "ready"}]
         st = self._state(vids)
-        self.assertEqual(P.pick_category(st, "instagram"), "sports")      # sports minimum unfilled
+        self.assertIn(P.pick_category(st, "instagram"), ("anime", "series"))      # minimums unfilled
         for _ in range(20):
-            self.assertNotEqual(P.pick_category(st, "instagram", {"sports"}), "sports")
+            self.assertNotIn(P.pick_category(st, "instagram", {"anime"}), ("anime",))
 
     def test_all_skipped_returns_none(self):
         import pipeline as P
-        allc = {"gta", "gaming", "movie", "series", "marvel", "dc", "anime", "sports", "celebrity", "comedy", "music"}
+        allc = {"gta", "gaming", "movie", "series", "marvel", "dc", "anime", "romance", "celebrity", "comedy"}
         self.assertIsNone(P.pick_category(self._state([]), "youtube", allc))
 
 
@@ -58,8 +58,8 @@ class CmdProduceFallbackTests(unittest.TestCase):
 
             def fake_produce(platform, cat, state, gem, sourcer, seed, timer=None):
                 calls.append(cat)
-                if cat == "sports":
-                    raise P.CategoryUnavailable("no clips of a single star player for sports", cat)
+                if cat == "anime":
+                    raise P.CategoryUnavailable("no anime clips", cat)
                 return {"id": f"in-{cat}-{len(calls)}", "category": cat}
 
             gem = MagicMock()
@@ -68,16 +68,16 @@ class CmdProduceFallbackTests(unittest.TestCase):
             src = MagicMock()
             src.stats = {"thin": []}
             src.manual_pick_doc.return_value = {"platform": "instagram", "categories": {}}
-            a = SimpleNamespace(platform="instagram", category="sports", max_minutes=0, target=7)
+            a = SimpleNamespace(platform="instagram", category="anime", max_minutes=0, target=7)
             with patch.object(P, "produce_one", side_effect=fake_produce), \
                     patch("pipeline_lib.gemini.Gemini", return_value=gem), \
                     patch("pipeline_lib.sourcing.Sourcer", return_value=src), \
                     patch.object(P, "queue_fetch"), patch("pipeline_lib.cleanup.sweep"):
                 rc = P.cmd_produce(a, count=2)
             self.assertEqual(rc, 0)
-            self.assertEqual(calls[:1], ["sports"])          # one miss, then straight to another topic
-            self.assertTrue(all(c != "sports" for c in calls[1:]))
-            self.assertEqual(len([c for c in calls if c != "sports"]), 2)
+            self.assertEqual(calls[:1], ["anime"])           # one miss, then straight to another topic
+            self.assertTrue(all(c != "anime" for c in calls[1:]))
+            self.assertEqual(len([c for c in calls if c != "anime"]), 2)
             doc = json.loads((Path(td) / "queue" / "needs_manual_pick.json").read_text())
             self.assertEqual(doc["categories"], {})
 
@@ -327,5 +327,5 @@ class PlatformFallbackTopicTests(unittest.TestCase):
         st = MagicMock()
         st.produced_today.return_value = []
         self.assertIn(P.pick_category(st, "youtube"), ("gta", "gaming"))
-        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming"}), "movie")
-        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming", "movie"}), "series")
+        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming"}), "anime")      # Dec 9: anime first
+        self.assertEqual(P.pick_category(st, "youtube", {"gta", "gaming", "anime"}), "movie")

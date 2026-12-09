@@ -26,15 +26,13 @@ class Order(unittest.TestCase):
         self.assertEqual((SE.CONV_MIN, SE.CONV_MAX), (1, 2))
         self.assertTrue(9.0 <= SE.OUTRO_MIN_S < SE.OUTRO_TARGET_S < SE.OUTRO_MAX_S <= 10.5)
 
-    def test_old_beat_montage_only_for_games_sports_music(self):
-        with mock.patch.dict(os.environ, {"PRO_STORY_ONLY": "1"}):
-            for c in ("gta", "gaming", "sports", "music"):
-                self.assertTrue(SE.montage_allowed(c, {}))
-            for c in ("movie", "romance", "series", "marvel", "dc", "anime", "celebrity", "comedy"):
-                self.assertFalse(SE.montage_allowed(c, {}), c)
-            self.assertFalse(SE.montage_allowed("gaming", {"story_montage_fallback": False}))
-        with mock.patch.dict(os.environ, {"PRO_STORY_ONLY": "0"}):
-            self.assertTrue(SE.montage_allowed("movie", {}))
+    def test_old_beat_montage_is_gone_for_every_category(self):
+        # BiBi Dec 9 (t686u/t687u): no "action - caption - action" montage anywhere, games included
+        for env in ("1", "0"):
+            with mock.patch.dict(os.environ, {"PRO_STORY_ONLY": env}):
+                for c in ("gta", "gaming", "movie", "romance", "series", "marvel", "dc", "anime", "celebrity",
+                          "comedy"):
+                    self.assertFalse(SE.montage_allowed(c, {}), c)
 
     def test_producer_uses_the_gate(self):
         src = (ROOT / "pipeline.py").read_text()
@@ -51,12 +49,12 @@ class Stock(unittest.TestCase):
         {"id": "posted-old", "platform": "youtube", "category": "movie", "layout": "beat-montage"},
     ]
 
-    def test_old_order_never_uploads_new_order_and_games_do(self):
+    def test_old_order_never_uploads_games_included(self):
         with mock.patch.dict(os.environ, {"PRO_STORY_ONLY": "1"}):
             got = [i["id"] for i in stock.unposted_for(self.ITEMS, "youtube", {"posted-old"})]
-            self.assertEqual(got, ["story-movie", "gta-montage"])
+            self.assertEqual(got, ["story-movie"])
             self.assertEqual(stock.pick_next(self.ITEMS, "youtube", set())["id"], "story-movie")
-            self.assertEqual(stock.counts(self.ITEMS, set())["youtube"], 2)     # so the producer refills
+            self.assertEqual(stock.counts(self.ITEMS, set())["youtube"], 1)     # so the producer refills
 
     def test_manifest_carries_the_layout(self):
         rec = stock.video_record({"id": "x", "path": "/tmp/x.mp4", "layout": "story", "category": "movie"})

@@ -14,7 +14,8 @@ import os
 
 # BiBi Dec 8 2026 (t633u): every video is dialogue first, then the 9-10 s lead flashback. Only games, sports and
 # live-music edits (no story conversations to tell) may still be the beat-cut song montage.
-SONG_ONLY_CATEGORIES = ("gta", "gaming", "sports", "music")
+# BiBi Dec 9 2026 (t687u): the old song-only beat montage is gone everywhere - games too must be dialogue-first.
+SONG_ONLY_CATEGORIES: tuple = ()
 
 
 def story_only() -> bool:
@@ -23,11 +24,7 @@ def story_only() -> bool:
 
 def montage_allowed(category: str | None, cfg: dict | None = None) -> bool:
     """May this category fall back to the old beat-cut montage when no real conversation is found?"""
-    if not (cfg or {}).get("story_montage_fallback", True):
-        return False
-    if not story_only():
-        return True
-    return (category or "") in SONG_ONLY_CATEGORIES
+    return False                    # BiBi t686u/t687u: never - no story = no video (the clip goes back to the pool)
 
 
 def old_order(v: dict) -> bool:

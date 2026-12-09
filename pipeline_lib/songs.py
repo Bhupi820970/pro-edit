@@ -80,7 +80,7 @@ def catalogue(cfg: dict | None = None) -> list[dict]:
     return songs
 
 
-GENRES = ("gta", "gaming", "movie", "sports", "romance", "series", "marvel", "dc", "anime", "celebrity", "comedy", "music")
+GENRES = ("gta", "gaming", "movie", "romance", "series", "marvel", "dc", "anime", "celebrity", "comedy")   # Dec 9: no sports / music
 
 
 def clean_genres(g) -> list[str]:
@@ -280,7 +280,7 @@ Rules:
   that has an official upload (artist channel / VEVO / "Artist - Topic") on YouTube.
 - Steady, punchy beat (roughly 90-135 BPM) with an energetic section.
 - NO rap / hip-hop / trap / drill songs (owner rule 2 Dec). Pick big, popular tracks that already work on
-  viral edits: rock and pop anthems, synthwave/80s, EDM, phonk, funk, cinematic/orchestral, Bollywood hits.
+  viral edits: rock and pop anthems, synthwave/80s, EDM, phonk, funk, cinematic/orchestral. English songs only - never Hindi/Bollywood/Punjabi.
 - Pick the BEST, most famous, most fitting track for THIS video - a real song people know from top edits. Never a
   meme / joke beat, a "goofy" sound, a ringtone-like or notification-like beep melody, a sound effect or a toy /
   cartoon jingle.
@@ -364,6 +364,27 @@ def is_rap(rec: dict) -> bool:
     return bool(_RAP.search(blob))
 
 
+_HINDI_ARTISTS = {"arijit singh", "jubin nautiyal", "vishal mishra", "varun jain", "alka yagnik", "jasleen royal",
+                  "kaifi khalil", "mohit chauhan", "pritam", "shreya ghoshal", "atif aslam", "badshah", "diljit dosanjh",
+                  "neha kakkar", "sonu nigam", "a r rahman", "ar rahman", "yo yo honey singh", "honey singh",
+                  "ap dhillon", "karan aujla", "sidhu moose wala", "darshan raval", "b praak", "anuv jain",
+                  "tanishk bagchi", "amit trivedi", "vishal shekhar", "shankar mahadevan", "lata mangeshkar",
+                  "kishore kumar", "sunidhi chauhan", "armaan malik", "kk", "sachet tandon", "guru randhawa",
+                  "king", "divine", "emiway bantai", "raftaar", "mithoon", "ankit tiwari", "javed ali"}
+_HINDI_RX = re.compile(r"[\u0900-\u0DFF]|\b(bollywood|hindi|punjabi|desi|bhojpuri|tollywood|t-series|tseries|"
+                       r"saregama|zee music|tips official|yrf|eros now|aditya music|speed records)\b", re.I)
+
+
+def is_hindi(rec: dict) -> bool:
+    """BiBi Dec 9 2026 (t686u): pro-edit is English only - no Hindi / Bollywood / Punjabi song is ever picked.
+    Files already in the songs release are only skipped, never deleted."""
+    if _artist_key(str(rec.get("artist") or "")) in {_artist_key(a) for a in _HINDI_ARTISTS}:
+        return True
+    blob = " ".join(str(rec.get(k) or "") for k in ("title", "artist", "mood", "music_genre", "style", "why",
+                                                     "tags", "channel", "credit"))
+    return bool(_HINDI_RX.search(blob))
+
+
 def song_flagged(state, rec: dict) -> bool:
     """A meme / ringtone / sound-effect title, or a song already heard as ringtone-like (remembered in state).
     Such songs are only skipped: the file stays in the songs release and the lists are never edited."""
@@ -423,7 +444,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
         tag = f'{o["title"]} - {o["artist"]}'
         return _norm(tag) not in recent_l and tag not in banned
 
-    fresh = [r for r in pool if usable(r) and not is_rap(r) and not song_flagged(state, r)]
+    fresh = [r for r in pool if usable(r) and not is_rap(r) and not is_hindi(r) and not song_flagged(state, r)]
     skipped = sorted({f'{r.get("title")} - {r.get("artist")}' for r in pool if usable(r) and song_flagged(state, r)})
     if skipped:
         log("songs skipped (meme / ringtone-like, files kept):", "; ".join(skipped)[:300])
@@ -467,7 +488,7 @@ def pick_song(gem, state, category: str, clips: list[dict], cfg: dict, banned: s
             log("backup song brain failed:", (type(ex).__name__ + " " + str(ex))[:160])
             opts = []
     opts = [o for o in (opts or []) if isinstance(o, dict) and safe_search_term(o.get("title") or "")
-            and safe_search_term(o.get("artist") or "") and not is_rap(o)
+            and safe_search_term(o.get("artist") or "") and not is_rap(o) and not is_hindi(o)
             and not song_flagged(state, o)][:6]
 
     # 1) Gemini's choice when it is in the genre stock (or any cached song Gemini names for this genre)

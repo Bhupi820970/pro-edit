@@ -23,11 +23,12 @@ from pipeline_lib.gemini import Gemini  # noqa: E402
 import vicestyle as V  # noqa: E402
 
 
-def _item(vid, platform="youtube", category="gta", **kw):
+def _item(vid, platform="youtube", category="gta", layout="story", **kw):
     d = {
         "id": vid,
         "platform": platform,
         "category": category,
+        "layout": layout,
         "title": "Vice City never sleeps",
         "hook": "NIGHT DRIVE",
         "hashtags": ["GTA6"],

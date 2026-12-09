@@ -35,7 +35,7 @@ class Tags(unittest.TestCase):
     def test_manifest_records_get_genres_from_catalogue(self):
         idx = S.genre_index(CFG)
         self.assertIn("romance", S.genres_of({"title": "Die With A Smile", "artist": "Lady Gaga"}, idx))
-        self.assertEqual(S.genres_of({"title": "X", "artist": "Y", "genres": ["sports", "bogus"]}, idx), ["sports"])
+        self.assertEqual(S.genres_of({"title": "X", "artist": "Y", "genres": ["gaming", "bogus"]}, idx), ["gaming"])
 
 
 class Refill(unittest.TestCase):
@@ -45,7 +45,7 @@ class Refill(unittest.TestCase):
         need = ST.plan_refill(man, {}, {"stock": {"target": 30, "refill_at": 8}})
         self.assertNotIn("gta", need)
         self.assertEqual(need["romance"], 29)
-        self.assertEqual(need["sports"], 30)
+        self.assertEqual(need["anime"], 30)
         need2 = ST.plan_refill(man, {}, {"stock": {"target": 30, "refill_at": 8}}, to_target=True)
         self.assertEqual(need2["gta"], 10)
 
@@ -60,8 +60,8 @@ class Refill(unittest.TestCase):
     def test_suggest_drops_unsafe_terms(self):
         class G:
             def generate(self, *a, **k):
-                return [{"title": "--exec rm", "artist": "x"}, {"title": "Kesariya", "artist": "Arijit Singh"}]
-        self.assertEqual([o["title"] for o in ST.suggest(G(), "romance", [], 5)], ["Kesariya"])
+                return [{"title": "--exec rm", "artist": "x"}, {"title": "Golden Hour", "artist": "JVKE"}]
+        self.assertEqual([o["title"] for o in ST.suggest(G(), "romance", [], 5)], ["Golden Hour"])
 
 
 class FakeState:
@@ -79,7 +79,7 @@ class Pick(unittest.TestCase):
         sd.mkdir()
         recs = []
         for i, (t, a, g) in enumerate([("Love A", "Art", "romance"), ("Love B", "Art", "romance"),
-                                       ("Hype A", "Art", "sports")]):
+                                       ("Hype A", "Art", "gaming")]):
             (sd / f"id{i}.wav").write_bytes(b"0" * 2000)
             recs.append({"id": f"id{i}", "file": f"id{i}.wav", "title": t, "artist": a, "genres": [g]})
         (sd / "manifest.json").write_text(json.dumps({"songs": recs}))
@@ -98,14 +98,14 @@ class Pick(unittest.TestCase):
     def test_gemini_new_song_is_fetched_and_added(self):
         class G:
             def generate(self, *a, **k):
-                return [{"title": "Kesariya", "artist": "Arijit Singh", "why": "fits"}]
+                return [{"title": "Golden Hour", "artist": "JVKE", "why": "fits"}]
         def fake_dl(o, sdir, genres, by, extra=None):
             (sdir / "newid.wav").write_bytes(b"0" * 2000)
             return {"id": "newid", "file": "newid.wav", "url": "https://www.youtube.com/watch?v=newid000000",
                     "title": o["title"], "artist": o["artist"], "genres": genres, "by": by}
         with patch.object(S, "download_official", fake_dl):
             r = S.pick_song(G(), FakeState([]), "romance", [], CFG, set())
-        self.assertEqual(r["title"], "Kesariya")
+        self.assertEqual(r["title"], "Golden Hour")
         new = json.loads((self.tmp / "songs" / "new_songs.json").read_text())["songs"]
         self.assertEqual(new[0]["genres"], ["romance"])
 

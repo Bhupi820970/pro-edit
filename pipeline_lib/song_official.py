@@ -18,14 +18,12 @@ DENY_RX = re.compile(
 
 LABELS = {
     # majors + big indies / soundtrack labels (normalized: lowercase alnum only)
-    "sonymusic", "sonymusicentertainment", "sonymusicindia", "universalmusic", "universalmusicgroup",
+    "sonymusic", "sonymusicentertainment", "universalmusic", "universalmusicgroup",
     "umg", "warnermusic", "warnerrecords", "warnermusicgroup", "atlanticrecords", "columbiarecords",
     "rcarecords", "interscope", "interscoperecords", "islandrecords", "defjam", "defjamrecordings",
     "capitolrecords", "republicrecords", "epicrecords", "parlophone", "emi", "emimusic", "motown",
     "virginrecords", "polydor", "geffenrecords", "elektrarecords", "fueledbyramen", "roadrunnerrecords",
     "nuclearblast", "recordmakers", "edbangerrecords", "monstercat", "ncs", "nocopyrightsounds",
-    "tseries", "zeemusiccompany", "saregama", "saregamamusic", "tipsofficial", "tipsmusic", "yrf",
-    "sonymusicsouth", "speedrecords", "desimusicfactory", "erosnow", "erosnowmusic", "adityamusic",
     "leagueoflegends", "riotgames", "rockstargames",
 }
 

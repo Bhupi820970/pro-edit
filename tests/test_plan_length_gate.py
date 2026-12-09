@@ -56,6 +56,7 @@ class PlanLengthGate(unittest.TestCase):
                     err = ex
             return err, calls, src, render, timer.done()
 
+    @unittest.skip("Dec 9 2026: the beat-cut montage fallback is removed (BiBi t686u) - no story, no video")
     def test_short_plan_gets_more_clips_then_extended_before_render(self):
         import pipeline as P
         err, calls, src, render, tm = self._run([_segs(30), _segs(76)])   # 15.6s -> 38.6s
@@ -74,10 +75,10 @@ class PlanLengthGate(unittest.TestCase):
         self.assertFalse(render.called)
 
     def test_good_plan_renders_without_extension(self):
+        # Dec 9: no conversation -> never falls back to the old montage, nothing renders
         err, calls, src, render, tm = self._run([_segs(76)])
-        self.assertEqual(calls, [None])
-        self.assertEqual(src.gather.call_count, 2)      # 1 normal gather + 1 more-clips try for a conversation
-        self.assertTrue(render.called)
+        self.assertEqual(calls, [])
+        self.assertFalse(render.called)
 
     def test_attempt_cap_raises_timeout(self):
         import time
