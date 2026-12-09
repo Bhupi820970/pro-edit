@@ -27979,6 +27979,96 @@
    "duration": 189.66059,
    "category": "series",
    "at": "2026-12-09 05:54"
+  },
+  "II5UsqP2JAk": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in top-left corner",
+    "State of Play logo in bottom-right corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "The Last of Us Part II – Release Date Reveal Trailer | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=II5UsqP2JAk",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 08:56"
+  },
+  "vhII1qlcZ4E": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo present in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "The Last of Us Part II - Official Story Trailer | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=vhII1qlcZ4E",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 08:56"
+  },
+  "mRj3B3GY9KM": {
+   "accept": false,
+   "reject_reasons": [
+    "channel logo present in top left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "The Last of Us Part II - Inside the Story | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=mRj3B3GY9KM",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 08:56"
+  },
+  "W2Wnvvj33Wo": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo present in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "The Last of Us Part II - PlayStation Experience 2016: Reveal Trailer | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=W2Wnvvj33Wo",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-09 08:57"
+  },
+  "GUSrQbUZ4Yk": {
+   "accept": true,
+   "reject_reasons": [],
+   "bad_ranges": [],
+   "has_dialogue": false,
+   "mood": "",
+   "summary": "",
+   "official_quality": true,
+   "editable": true,
+   "checked_by": "box-local",
+   "vet_via": "box_checks.overlay=clean",
+   "title": "The Silence | FULL EPISODE | The Amazing World of Gumball| Cartoon Network UK",
+   "channel": "Cartoon Network UK",
+   "credit": "Cartoon Network UK",
+   "url": "https://www.youtube.com/watch?v=GUSrQbUZ4Yk",
+   "via": "box-fetch",
+   "height": 1080,
+   "duration": 705.979501,
+   "category": "anime",
+   "at": "2026-12-09 09:06"
   }
  },
  "videos": [
@@ -62050,6 +62140,49 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-09 04:05"
+  },
+  "II5UsqP2JAk": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in top-left corner",
+    "State of Play logo in bottom-right corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 08:56"
+  },
+  "vhII1qlcZ4E": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo present in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 08:56"
+  },
+  "mRj3B3GY9KM": {
+   "accept": false,
+   "reject_reasons": [
+    "channel logo present in top left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 08:56"
+  },
+  "W2Wnvvj33Wo": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation channel logo present in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-09 08:57"
+  },
+  "eOiUtRF8k28": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-09 08:57"
   }
  },
  "failures": [
@@ -67608,6 +67741,36 @@
    "platform": "youtube",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-09T14:30:13.824311+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-09T14:34:18.827451+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T14:35:18.407545+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T14:36:08.798450+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-09T14:45:18.206637+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -67715,6 +67878,10 @@
   "purpose is glorious natalie holt": {
    "ringtone": false,
    "score": 0.017
+  },
+  "firework katy perry": {
+   "ringtone": false,
+   "score": 0.05
   }
  },
  "pattern_cycle": {
