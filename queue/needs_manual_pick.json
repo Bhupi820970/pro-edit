@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:45:49.815175+05:30",
+ "updated": "2026-12-09T15:27:12.902848+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
@@ -11,41 +11,12 @@
   },
   "instagram": {
    "platform": "instagram",
-   "updated": "2026-12-09T09:14:08+0000",
+   "updated": "2026-12-09T09:55:50+0000",
    "reason": "all Gemini keys quota-exhausted: these clips were not watch-checked (logo/watermark)",
    "gemini_quota_resets": "2026-12-10 13:30 IST",
-   "categories": {
-    "anime": [
-     {
-      "id": "MWKDq4bH2OA",
-      "url": "https://www.youtube.com/watch?v=MWKDq4bH2OA",
-      "title": "# I'm Looking For a Zombie Episode 3 SUB/DUB | I'm Looking For a Photo Shop",
-      "channel": "Crunchyroll",
-      "via": "official-channel",
-      "on_runner": false
-     }
-    ],
-    "gta": [
-     {
-      "id": "42O9AyEZ01M",
-      "url": "https://www.youtube.com/watch?v=42O9AyEZ01M",
-      "title": "Grand Theft Auto: Episodes from Liberty City   - Sprunk Presents: Extreme Basejumping Competition",
-      "channel": "Rockstar Games",
-      "via": "official-channel",
-      "on_runner": false
-     },
-     {
-      "id": "_GhCdoY8gtg",
-      "url": "https://www.youtube.com/watch?v=_GhCdoY8gtg",
-      "title": "GTA Online Sessions: Last Team Standing – The Sidemen VS Mae and the Boys (Part One “Mount Josiah”)",
-      "channel": "Rockstar Games",
-      "via": "official-channel",
-      "on_runner": false
-     }
-    ]
-   },
+   "categories": {},
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   }
  },
- "waiting": 3
+ "waiting": 0
 }

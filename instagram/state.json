@@ -103261,6 +103261,36 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T15:06:07.329169+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-09T15:11:46.517039+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-09T15:12:59.145516+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-09T15:16:41.445004+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-09T15:25:48.451500+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -103448,6 +103478,10 @@
   "how long charlie puth": {
    "ringtone": false,
    "score": 0.05
+  },
+  "teenage dream katy perry": {
+   "ringtone": false,
+   "score": 0.033
   }
  },
  "pattern_cycle": {
