@@ -22,9 +22,14 @@ import ref_caption_styles as RS
 
 
 class Order(unittest.TestCase):
-    def test_flashback_is_9_to_10s_and_1_or_2_conversations(self):
+    def test_flashback_is_7_to_11s_of_1_2_to_1_4s_cuts_and_1_or_2_conversations(self):
         self.assertEqual((SE.CONV_MIN, SE.CONV_MAX), (1, 2))
-        self.assertTrue(9.0 <= SE.OUTRO_MIN_S < SE.OUTRO_TARGET_S < SE.OUTRO_MAX_S <= 10.5)
+        self.assertTrue(7.0 <= SE.OUTRO_MIN_S < SE.OUTRO_TARGET_S < SE.OUTRO_MAX_S <= 11.0)
+        grid = [i * 0.47 for i in range(300)]
+        for o in (7.0, 8.3, 9.1, 10.2, 11.0):
+            cuts = SE.flash_cuts(grid, 31.0, 31.0 + o)
+            self.assertAlmostEqual(sum(d for d, _ in cuts), o, places=2)
+            self.assertTrue(all(1.2 - 1e-6 <= d <= 1.4 + 1e-6 for d, _ in cuts), cuts)
 
     def test_old_beat_montage_is_gone_for_every_category(self):
         # BiBi Dec 9 (t686u/t687u): no "action - caption - action" montage anywhere, games included

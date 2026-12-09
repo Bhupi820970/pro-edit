@@ -39,8 +39,9 @@ def old_order(v: dict) -> bool:
 
 # ---------------------------------------------------------------- riyio story timeline (pipeline_lib/style.py)
 CONV_MIN, CONV_MAX = 1, 2       # BiBi Dec 8 (t633u): 1-2 separate conversations, never invented
-OUTRO_TARGET_S = 9.6            # BiBi Dec 8: strong dialogue first, then a 9-10 s flashback of the lead at the end
-OUTRO_MIN_S, OUTRO_MAX_S = 9.0, 10.4
+OUTRO_TARGET_S = 9.1            # BiBi Dec 8/9: strong dialogue first, then a ~9 s flashback of the lead at the end
+OUTRO_MIN_S, OUTRO_MAX_S = 7.0, 11.0   # it may end early (>= 7 s) rather than repeat a look-alike shot
+FLASH_CUT_S = (1.2, 1.4)        # every flashback shot 1.2-1.4 s (snapped to a beat inside that window when one exists)
 DIALOGUE_MIN_S = 8.0
 TIMELINE_MIN_S, TIMELINE_MAX_S = DIALOGUE_MIN_S + OUTRO_MIN_S, 59.0
 END_PAT = [1, 1, 2, 1]
@@ -107,6 +108,29 @@ def beat_cuts(grid: list[float], start: float, end: float, pattern: list[int], u
     return out
 
 
+def flash_cuts(grid: list[float], start: float, end: float) -> list[tuple[float, str]]:
+    """Fixed-length flashback cuts, each 1.2-1.4 s: the flashback is split evenly (~1.3 s a shot) and every cut
+    point moves onto a song beat within 0.1 s when that keeps both neighbouring shots inside 1.2-1.4 s."""
+    lo, hi = FLASH_CUT_S
+    span = end - start
+    if span <= 1e-3:
+        return []
+    n = max(1, round(span / 1.3))
+    while n > 1 and span / n < lo:
+        n -= 1
+    while span / n > hi:
+        n += 1
+    pts = [start + span * i / n for i in range(n + 1)]
+    g = sorted(grid)
+    for i in range(1, n):
+        near = [b for b in g if abs(b - pts[i]) <= 0.1]
+        if near:
+            b = min(near, key=lambda x: abs(x - pts[i]))
+            if lo <= b - pts[i - 1] <= hi and lo <= pts[i + 1] - b <= hi:
+                pts[i] = b
+    return [(round(pts[i + 1] - pts[i], 3), "flash") for i in range(n)]
+
+
 def plan_story_timeline(song_beats: list[float], song_drop: float, song_len: float, conv_lens: list[float],
                         punch_rel: float) -> dict:
     """riyio style.plan_story_timeline: conversation 1 at video 0, back to back, the last conversation's punch word
@@ -143,7 +167,7 @@ def plan_story_timeline(song_beats: list[float], song_drop: float, song_len: flo
         raise ValueError("song too short for this timeline")
     S = drop_b - P
     grid = [b - S for b in sb if b - S > -1e-3]
-    outro_cuts = beat_cuts(grid, D_end, total, END_PAT, unit, flurry=4)
+    outro_cuts = flash_cuts(grid, D_end, total)
     return {"ibi": round(ibi, 4), "unit": unit, "intro_s": 0.0, "intro_cuts": [],
             "conversation_starts_s": starts, "conversation_lens_s": [round(x, 3) for x in lens],
             "flash_s": starts[1:2], "hard_cut_s": starts[2:],
@@ -273,6 +297,9 @@ def story_problems(meta: dict) -> list[str]:
     o = float(st.get("outro_s") or 0)
     if not (OUTRO_MIN_S - 0.35 <= o <= OUTRO_MAX_S + 0.35):
         bad.append(f"ending montage {o:.1f}s (want {OUTRO_MIN_S:.0f}-{OUTRO_MAX_S:.0f}s)")
+    cuts = [float(d) for d, *_ in (st.get("outro_cuts") or [])]
+    if any(not (FLASH_CUT_S[0] - 0.05 <= d <= FLASH_CUT_S[1] + 0.05) for d in cuts):
+        bad.append("ending flashback cut outside 1.2-1.4 s")
     if st.get("end_card") or meta.get("made_by"):
         bad.append("end card / MADE BY present")
     if len(st.get("flash_s") or []) > 1:

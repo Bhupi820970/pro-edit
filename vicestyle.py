@@ -53,11 +53,12 @@ FILLER = set("""a an the to of and or but so is are am was were be been i you he
 me him her us them my your his its our their this that these those in on at for with as by
 from up out do does did not no yes yeah oh uh um huh hey just got get gonna gotta will would
 can could should there here what who how why when where if then than all some kind""".split())
-GRADE = (
-    "eq=contrast=1.13:saturation=1.38:brightness=0.012:gamma=0.97,"
-    "colorbalance=rs=0.03:gs=-0.01:bs=0.05:rm=0.05:gm=0.0:bm=-0.03:rh=0.04:gh=0.01:bh=-0.04,"
-    "vibrance=intensity=0.18"
-)
+# BiBi Dec 9 2026 (t686u): same Vibrant grade as Skywalker (sky_fx.GRADE) - richer colour, gentle S-curve, crisp
+GRADE = ("eq=saturation=1.35,"
+         "curves=master='0/0.01 0.1/0.095 0.3/0.30 0.6/0.63 0.85/0.89 1/1',"
+         "unsharp=5:5:0.6,"
+         "colorbalance=rs=-0.02:bs=0.03:rh=0.02:bh=-0.01,"
+         "noise=alls=4:allf=t")
 
 
 def log(*a):
@@ -1425,6 +1426,8 @@ DLG_MIN_WORDS = 6         # spoken words a dialogue scene needs at least
 DLG_MIN_WORDS_LIGHT = 5   # games / GTA / sports: commentary, team radio and cutscene lines are shorter
 LIGHT_DIALOGUE_CATEGORIES = {"gta", "gaming", "sports"}
 DLG_MAX_WORD_GAP_S = 3.0  # a longer pause between two words = not one continuous exchange
+FLASH_LOOKALIKE_SIM = 0.93   # BiBi Dec 9: two flashback shots this alike (colour histogram) count as the same shot
+FLASH_MAX_SITTING_SHOTS = 4  # at most 4 flashback shots may come from the conversations' own scene
 SAME_SITTING_SIM = 0.85   # colour-histogram similarity at/above which two dialogue scenes are the same sitting
 SAME_SITTING_NEAR_SIM = 0.6   # ... when both are within 20s of each other in the same source video
 
@@ -1926,10 +1929,14 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
     from pipeline_lib import lead_face as LF
     order.sort(key=lambda sh: LF.RANK.get(kinds.get(id(sh), "other"), 2))
     used: list = []
+    used_h: list = []                    # BiBi Dec 9: no two look-alike shots inside the flashback
+    relaxed = 0                          # shots from the conversations' own sitting (edited clips), at most 4
     cursor = {id(sh): sh.s + 0.15 for sh in order}
     lead_cuts: list = []
-    for d, kind in tl["outro_cuts"]:
-        pick = None
+    done_s = 0.0
+    cuts_done: list = []
+
+    def find(d, allow_sitting):
         for sh in list(order):
             mid = cursor[id(sh)]
             while sh.e - mid >= d + 0.05:
@@ -1937,17 +1944,33 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
                         or overlaps_long(source_id(sh.src), mid, mid + d, taken):
                     mid += d + 0.5
                     continue
-                if any(hist_sim(color_hist(sh.src, mid + d / 2), h) >= SAME_SITTING_SIM for h in conv_h):
+                h = color_hist(sh.src, mid + d / 2)
+                if not allow_sitting and any(hist_sim(h, c) >= SAME_SITTING_SIM for c in conv_h):
                     mid += d + 0.5   # the conversations' own sitting again is not the ending montage
                     continue
-                pick = (sh, mid)
-                break
-            cursor[id(sh)] = mid
-            if pick:
-                break
+                if any(hist_sim(h, u) >= FLASH_LOOKALIKE_SIM for u in used_h):
+                    mid += d + 0.5   # looks like a shot already in the flashback
+                    continue
+                if not allow_sitting:
+                    cursor[id(sh)] = mid
+                return sh, mid, h
+            if not allow_sitting:
+                cursor[id(sh)] = mid
+        return None
+    for d, kind in tl["outro_cuts"]:
+        pick = find(d, False)
+        if pick is None and relaxed < FLASH_MAX_SITTING_SHOTS:
+            pick = find(d, True)
+            relaxed += pick is not None
         if pick is None:
+            if done_s >= SE.OUTRO_MIN_S - 1e-3:
+                log(f"story edit: flashback ends early at {done_s:.1f}s (no more distinct shots)")
+                break
             raise RuntimeError("not enough distinct silent shots of this title for the ending montage")
-        sh, mid = pick
+        sh, mid, h = pick
+        used_h.append(h)
+        done_s += d
+        cuts_done.append((d, kind))
         used.append((source_id(sh.src), mid, mid + d))
         cursor[id(sh)] = mid + d + 1.0           # a later cut of a long shot shows a different moment
         order.remove(sh)
@@ -1958,6 +1981,9 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
         lead_cuts.append(kinds.get(id(sh), "other"))
     log(f"story edit: ending montage {len(lead_cuts)} cuts, lead on screen in {lead_cuts.count('lead')}"
         f" ({lead_cuts.count('single')} one-person, {lead_cuts.count('other')} other)")
+    if len(cuts_done) < len(tl["outro_cuts"]):
+        tl = {**tl, "outro_cuts": cuts_done, "outro_s": round(done_s, 3),
+              "total_s": round(float(tl["dialogue_end_s"]) + done_s, 3)}
     tl = {**tl, "lead_cuts": lead_cuts, "conversations": [{"src": Path(c["src"]).name, "s": round(c["s"], 2), "e": round(c["e"], 2),
                                    "words": c["nw"], "text": c["text"][:160]} for c in chosen]}
     return segs, tl
