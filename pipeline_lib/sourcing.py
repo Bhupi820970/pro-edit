@@ -25,6 +25,7 @@ from urllib.parse import urlparse
 from .util import home, log, run, probe, REPO
 from .used_clips import used_ids, is_used
 from .gemini import GeminiError, LITE_MODELS, FULL_MODELS, FALLBACK_MODELS
+from .titles import done_topics, topic_key
 from .titles import SINGLE_WORK_CATEGORIES, is_full_scene_upload, is_gta_title, is_trailer_title, player_name, trailer_blocked, work_title
 
 YTDLP_CLIENT_FALLBACKS = [
@@ -469,6 +470,12 @@ class Sourcer:
             self.used_clips = used_ids()
         except Exception:
             self.used_clips = set()
+        try:  # posted titles from the used-clips ledger (both platforms; covers the other platform's videos)
+            from .used_clips import load_entries
+            self.ledger_topics = {k for k in (topic_key(e.get("title") or "", e.get("category"))
+                                              for e in load_entries().values()) if k}
+        except Exception:
+            self.ledger_topics = set()
         # clip reservations (pipeline_lib/clip_reserve.py): set by cmd_produce; clips another run reserved
         # or that any video already used are never picked (refreshed at every gather)
         self.reserv = None
@@ -936,6 +943,16 @@ class Sourcer:
         return out
 
     # ---------------------------------------------------------------- main entry
+    def done_topics(self) -> set[str]:
+        """Titles that already have a made video on this platform or a posted one anywhere."""
+        out = set()
+        try:
+            out |= done_topics([self.state.d])
+        except Exception:
+            pass
+        out |= getattr(self, "ledger_topics", set())
+        return out
+
     def gather(self, category: str, seed: int, want: int, need_dialogue: int = 1,
                chunks_per_source: int = 2) -> list[dict]:
         """Return `want` vetted clean clips: [{id, path, credit, title, url, mood, bad_ranges, has_dialogue}].
@@ -1043,6 +1060,12 @@ class Sourcer:
                 log(f"content thin for {category} ({len(picked)}/{want}) -> fallback search ({len(cands)} candidates)")
             # prefer box clips, then already-accepted, then never-vetted; rotate by recent use; never retry rejects
             ranked = sorted((e for e in cands if rank(e) is not None), key=rank)
+            done_t = self.done_topics()
+            if done_t:
+                n0 = len(ranked)
+                ranked = [e for e in ranked if topic_key(e.get("title") or "", category) not in done_t]
+                if len(ranked) < n0:
+                    log(f"{category}: topic no-repeat skipped {n0 - len(ranked)} clip(s) of titles already made")
             if category in SINGLE_WORK_CATEGORIES or category == "sports":
                 groups: dict[str, list[dict]] = {}
                 for e in ranked:

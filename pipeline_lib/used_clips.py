@@ -49,7 +49,7 @@ def load_entries(paths=None) -> dict[str, dict]:
     for p in (paths or (LEDGER, BOX_COPY)):
         for it in _read(p):
             cur = out.setdefault(it["id"], {"id": it["id"], "videos": []})
-            for k in ("url", "category", "first_used"):
+            for k in ("url", "category", "first_used", "title"):
                 if it.get(k) and not cur.get(k):
                     cur[k] = it[k]
             for v in it.get("videos") or []:

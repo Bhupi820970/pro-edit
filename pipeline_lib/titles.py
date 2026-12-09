@@ -254,3 +254,66 @@ def restrict_to_single_player(clips: list[dict], seed: int = 0) -> list[dict]:
     key = tied[seed % len(tied)]
     return list(groups[key])
 
+
+
+# ---- topic no-repeat (BiBi Dec 9): once a movie / series / anime / game has a made video, no new video of
+# that title is ever made again (other scenes included). gta is one game by design, celebrity/comedy are
+# talk shows, so those keep only the clip-level no-repeat.
+TOPIC_ONCE_EXEMPT = frozenset({"gta", "celebrity", "comedy"})
+DEAD_VIDEO_STATES = frozenset({"qa_failed", "rejected", "failed"})
+
+
+def topic_key(title: str, category: str | None = None) -> str:
+    """Normalized work name of a clip title ('' when unknown or the category is exempt)."""
+    if (category or "") in TOPIC_ONCE_EXEMPT or is_gta_title(title or ""):
+        return ""
+    t = (title or "").replace("\u2013", "-").replace("\u2014", "-")
+    parts = [x.strip() for x in t.split("|") if x.strip()]
+    parts = [x for x in parts if not _CHANNEL_BITS.match(x) and not re.match(r"(?i)^(movieclips|official\b)", x)]
+    if not parts:
+        return ""
+    # same grouping as box_fetch.title_key: "Better Call Saul - Lalo Tails Mike (S4E10)" -> "better call saul"
+    name = re.split(r"\s+-\s+|:\s+(?=(?:official|the\s+)?\w+\s+(?:scene|clip|gameplay|trailer)\b)",
+                    parts[0], maxsplit=1, flags=re.I)[0]
+    name = re.sub(r"\([^)]*\)|\[[^\]]*\]", " ", name)
+    name = re.sub(r"(?i)\b(official|gameplay|full\s+scene|scene|clip|4k|hd)\b.*$", " ", name)
+    name = work_title(re.sub(r"\s+", " ", name).strip(" -:"), category) or ""
+    k = re.sub(r"[^a-z0-9]+", " ", name.lower()).strip()
+    if len(k) < 3 or k in _TOPIC_STOP:
+        return ""
+    return k
+
+
+_TOPIC_STOP = frozenset({"the", "official", "movie", "scene", "bloopers", "trailer", "teaser", "clip",
+                         "behind the scenes", "deleted scene", "music video", "fight", "interview"})
+
+
+def done_topics(states: list) -> set[str]:
+    """Topics of every video already made (any state but failed) in the given platform state dicts."""
+    out: set[str] = set()
+    for d in states or []:
+        for v in (d.get("videos") if isinstance(d, dict) else None) or []:
+            if not isinstance(v, dict) or v.get("state") in DEAD_VIDEO_STATES:
+                continue
+            cat = v.get("category") or ""
+            for s in v.get("sources") or []:
+                if isinstance(s, dict):
+                    k = topic_key(s.get("title") or "", cat)
+                    if k:
+                        out.add(k)
+    return out
+
+
+def stock_source_ids(states: list) -> set[str]:
+    """Source ids inside made (not failed) videos: their clips stay, the video may still need them."""
+    out: set[str] = set()
+    for d in states or []:
+        for v in (d.get("videos") if isinstance(d, dict) else None) or []:
+            if not isinstance(v, dict) or v.get("state") in DEAD_VIDEO_STATES:
+                continue
+            for s in v.get("sources") or []:
+                if isinstance(s, dict):
+                    sid = str(s.get("src_id") or s.get("id") or "")
+                    if sid:
+                        out.add(re.sub(r"_c\d+$", "", sid))
+    return out

@@ -169,6 +169,15 @@ def rejected_from_states(states: list) -> set[str]:
     return out
 
 
+def topic_dead_ids(man: dict, done: set[str], keep: set[str]) -> set[str]:
+    """Manifest clip ids whose title already has a made video (never ids inside a made video)."""
+    if not done:
+        return set()
+    from pipeline_lib.titles import topic_key
+    return {m["id"] for m in (man.get("clips") or []) if isinstance(m, dict) and m.get("id")
+            and m["id"] not in keep and topic_key(m.get("title") or "", m.get("category")) in done}
+
+
 def usable_pool(man: dict, assets: set[str], rejected: set[str], category: str) -> set[str]:
     """Clip ids in the release that the runner can actually use for `category`."""
     return {m["id"] for m in (man.get("clips") or []) if isinstance(m, dict) and m.get("category") == category
@@ -474,6 +483,12 @@ class Box:
             except Exception:
                 log(f"rejected list: {plat}/state.json is not JSON -> ignored")
         self.rejected = rejected_from_states(states)
+        try:  # topic no-repeat: titles that already have a made video
+            from pipeline_lib.titles import done_topics, stock_source_ids
+            self.done_topics = done_topics(states)
+            self.stock_ids = stock_source_ids(states)
+        except Exception as ex:
+            log("done topics unreadable (ignored):", str(ex)[:100])
         try:  # produce-time reservations (pipeline-state/clip_reservations.json): plain JSON data, never executed
             from pipeline_lib.used_clips import RESERV_COPY
             r = gh("api", f"repos/{self.repo}/contents/clip_reservations.json?ref=pipeline-state",
@@ -751,6 +766,8 @@ class Box:
                 log("gemini discovery skipped:", str(ex)[:120])
         got, recs = [], []
         skip_ids = set(getattr(self, "rejected", set())) | set(getattr(self, "box_rejects", {}))
+        done_t = set(getattr(self, "done_topics", set()))
+        from pipeline_lib.titles import topic_key
         n_sib = max(0, int(os.environ.get("BOX_FETCH_SIBLINGS", "2") or 2))  # 2-3 clips per title
         min_free = float(os.environ.get("BOX_FETCH_MIN_FREE_GB", "10") or 10)
 
@@ -890,6 +907,8 @@ class Box:
             if len(recs) >= limit or getattr(self, "disk_low", False):
                 break
             if not e.get("id") or e["id"] in have or e["id"] in skip_ids:
+                continue
+            if done_t and topic_key(e.get("title") or "", category) in done_t:
                 continue
             if not safe_url(e.get("url")):
                 continue
@@ -1048,6 +1067,12 @@ class Box:
         man = self.manifest()
         assets = self.release_assets(TAG) or set()
         rejected = self.load_rejected()
+        dead_topic = topic_dead_ids(man, getattr(self, "done_topics", set()), getattr(self, "stock_ids", set()))
+        if dead_topic:
+            log(f"topic no-repeat: {len(dead_topic)} pool clip(s) belong to titles that already have a video "
+                "-> not counted, deleted from the release")
+            rejected = rejected | dead_topic
+            self.rejected = set(self.rejected) | dead_topic
         try:
             self.clean_release_assets(man, assets, rejected | set(getattr(self, "box_rejects", {})))
             man = self.manifest()

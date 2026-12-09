@@ -79,6 +79,8 @@ def collect(now: dt.datetime):
                     if s.get("url") and not e.get("url"):
                         e["url"] = str(s["url"])
                     e.setdefault("category", v.get("category"))
+                    if s.get("title") and not e.get("title"):
+                        e["title"] = str(s["title"])[:200]
                     e.setdefault("first_used", p.get("posted_at") or p.get("updated_at") or now.isoformat())
                     if vid not in e["videos"]:
                         e["videos"].append(vid)
@@ -116,7 +118,7 @@ def main():
     before = len(ledger)
     for sid, e in new.items():
         cur = ledger.setdefault(sid, {"id": sid, "videos": []})
-        for k in ("url", "category", "first_used"):
+        for k in ("url", "category", "first_used", "title"):
             if e.get(k) and not cur.get(k):
                 cur[k] = e[k]
         for v in e["videos"]:
