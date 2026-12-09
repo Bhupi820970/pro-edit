@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:02:15.767036+05:30",
+ "updated": "2026-12-10T05:19:54.621354+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (7/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
@@ -1517,24 +1517,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-09T15:06:07.329169+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-09T15:11:46.517039+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-09T15:12:59.145516+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
    "at": "2026-12-09T15:16:41.445004+05:30",
    "platform": "instagram",
    "category": "romance",
@@ -1605,6 +1587,24 @@
    "platform": "instagram",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T05:09:44.019289+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T05:11:52.403262+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T05:19:23.992889+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "pattern_history": [
@@ -1731,7 +1731,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 14.3,
+  "age_hours": 18.6,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -1752,6 +1752,6 @@
    "pool marvel: Object of type bool is not JSON serializable",
    "pool marvel: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 14h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 19h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
