@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:45:33.021282+05:30",
+ "updated": "2026-12-10T01:02:40.918329+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -17,7 +17,7 @@
    "ready": 2,
    "target": 30,
    "warning": true,
-   "produced_today": 2,
+   "produced_today": 0,
    "per_day": [
     6,
     7
@@ -2347,42 +2347,6 @@
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   },
   {
-   "at": "2026-12-09T14:23:33.403517+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-09T14:38:35.403492+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-09T14:40:48.948422+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-09T14:41:38.125055+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-09T14:42:35.017988+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-09T14:44:07.952659+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-09T15:06:07.329169+05:30",
    "platform": "instagram",
    "category": "movie",
@@ -2432,6 +2396,42 @@
   },
   {
    "at": "2026-12-09T18:43:37.702012+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T00:33:29.212391+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T00:44:48.635860+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T00:50:48.381251+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T00:51:49.308567+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T00:52:05.597482+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T01:01:24.882940+05:30",
    "platform": "instagram",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
