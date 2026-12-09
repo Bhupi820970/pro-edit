@@ -55,6 +55,27 @@ def parse_json_list(text: str) -> list[dict]:
 
 
 def _post(url: str, key: str, body: dict, timeout: float) -> str:
+    """Hard wall-clock cap: urllib's timeout is per socket read, so a slow free model that trickles its answer
+    could hold an attempt for 2+ min (Dec 9 run: 127 s) and push the attempt over its 10 min budget."""
+    import threading
+    box: dict = {}
+
+    def run():
+        try:
+            box["ok"] = _post_once(url, key, body, timeout)
+        except Exception as ex:          # re-raised in the caller's thread
+            box["err"] = ex
+    t = threading.Thread(target=run, daemon=True)
+    t.start()
+    t.join(timeout + 5)
+    if t.is_alive():
+        raise TimeoutError(f"no answer within {timeout + 5:g}s")
+    if "err" in box:
+        raise box["err"]
+    return box.get("ok", "")
+
+
+def _post_once(url: str, key: str, body: dict, timeout: float) -> str:
     req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST", headers={
         "Authorization": f"Bearer {key}", "Content-Type": "application/json", "User-Agent": "pro-edit/1.0",
         "HTTP-Referer": "https://github.com/Bhupi820970/pro-edit", "X-Title": "pro-edit"})

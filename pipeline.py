@@ -176,7 +176,7 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
     T = timer or StepTimer()
     pre_cap = float(os.environ.get("VICE_ATTEMPT_MAX_MIN", CFG.get("attempt_max_min", 10)))
     render_cap = float(os.environ.get("VICE_RENDER_MAX_MIN", CFG.get("render_max_min", 15)))
-    _arm_budget(pre_cap, "sourcing + song + scan/plan")
+    _arm_budget(pre_cap, "sourcing + song")
     T.step("gather")
     want = ccfg.get("sources_per_video", 3)
     clips = sourcer.gather(category, attempt_seed, want, need_dialogue=1)
@@ -260,6 +260,10 @@ def produce_one(platform: str, category: str | None, state: State, gem, sourcer,
         # (1-2, separate places), the drop is the last punch word, then a 9-10 s flashback of the lead. Only games /
         # sports / live music (story_edit.montage_allowed) may still get the old beat-cut montage.
         story = None
+        # Dec 9: scanning gets its own budget - one 10 min cap for gather + song + scan made attempts time out
+        # right before the plan was ready (0 videos). Scan results (shots, words) are cached for the next attempt.
+        _disarm_budget()
+        _arm_budget(float(os.environ.get("VICE_SCAN_MAX_MIN", CFG.get("scan_max_min", 8))), "scan/plan")
         T.step("scan_plan")
         try:
             segs, story = splan()
@@ -717,6 +721,7 @@ def cmd_produce(a, count: int | None = None, until_target: bool = False):
     # One attempt can take up to pre_cap + render_cap minutes, so none starts with less time left:
     # the job ends by max_minutes instead of max_minutes + a whole attempt.
     attempt_cap = (float(os.environ.get("VICE_ATTEMPT_MAX_MIN", CFG.get("attempt_max_min", 10)))
+                   + float(os.environ.get("VICE_SCAN_MAX_MIN", CFG.get("scan_max_min", 8)))
                    + float(os.environ.get("VICE_RENDER_MAX_MIN", CFG.get("render_max_min", 15))))
 
     if gem.quota_exhausted() and os.environ.get("VICE_IGNORE_QUOTA_GATE", "").lower() not in ("1", "true", "yes"):

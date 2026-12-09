@@ -192,7 +192,7 @@ class StoryPlanAndRender(unittest.TestCase):
             with mock.patch.object(V, "dedupe_clips", side_effect=lambda fs: fs), \
                     mock.patch.object(V, "scan_clip", side_effect=lambda f: shots[str(f)]), \
                     mock.patch.object(V, "probe_duration", return_value=300.0), \
-                    mock.patch.object(V, "transcribe", side_effect=lambda f, s, du: wmap[str(f)]), \
+                    mock.patch.object(V, "transcribe", side_effect=lambda f, s, du, **k: wmap[str(f)]), \
                     mock.patch.object(V, "is_real_dialogue", return_value=True), \
                     mock.patch.object(V, "color_hist", side_effect=hist):
                 segs, tl = V.story_plan(d / "s.wav", d, {"beats": BEATS, "period": 0.5, "duration": 200.0,

@@ -158,8 +158,10 @@ def pick_song_start(binfo: dict, total_beats: int) -> float:
 _WHISPER = None
 
 
-def transcribe(src: Path, start: float, dur: float) -> list[dict]:
-    """Word timings (absolute source seconds) for src[start:start+dur]. Cached."""
+def transcribe(src: Path, start: float, dur: float, beam: int = 5) -> list[dict]:
+    """Word timings (absolute source seconds) for src[start:start+dur]. Cached.
+    beam=1 is the fast whole-clip screening pass (finding conversations); the captions themselves are always
+    re-transcribed per segment at render with beam 5 (different cache key), so caption quality is unchanged."""
     ck = cache_dir() / f"words_{file_key(src, round(start, 2), round(dur, 2))}.json"
     if ck.exists():
         return json.loads(ck.read_text())
@@ -167,10 +169,10 @@ def transcribe(src: Path, start: float, dur: float) -> list[dict]:
     from faster_whisper import WhisperModel
     if _WHISPER is None:
         size = os.environ.get("VICESTYLE_WHISPER", "small")
-        _WHISPER = WhisperModel(size, device="cpu", compute_type="int8")
+        _WHISPER = WhisperModel(size, device="cpu", compute_type="int8", cpu_threads=os.cpu_count() or 4)
     a = load_audio(src, 16000, start, dur).mean(axis=1).astype(np.float32)
     segs, _ = _WHISPER.transcribe(a, language="en", word_timestamps=True, vad_filter=True,
-                                  beam_size=5, condition_on_previous_text=False)
+                                  beam_size=beam, condition_on_previous_text=False)
     words = []
     for s in segs:
         n = len(s.words or [])
@@ -1392,7 +1394,7 @@ def scan_clip(path: Path) -> list[Shot]:
 
 def dialogue_windows(path: Path, shots: list[Shot]) -> list[dict]:
     dur = probe_duration(path)
-    words = transcribe(path, 0.0, dur)
+    words = transcribe(path, 0.0, dur, beam=1)    # Dec 9: fast screening pass (scan_plan was timing out)
     # group into sentences by whisper segment id
     sents = {}
     for w in words:
@@ -1884,7 +1886,7 @@ def story_plan(song: Path, clips: Path, binfo: dict, exclude: dict | None = None
     for f in files:
         allshots += scan_clip(f)
         dur = probe_duration(f)
-        words = transcribe(f, 0.0, dur)
+        words = transcribe(f, 0.0, dur, beam=1)      # Dec 9: fast screening pass (scan_plan was timing out)
         spoken += [(str(f), w["s"] - 0.3, w["e"] + 0.3) for w in words]
         for c in SE.conversation_candidates(str(f), words, dur, min_words):
             if excluded(c["src"], c["s"] - 0.3, c["e"] + 0.3):
