@@ -50,6 +50,7 @@ HERE = Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
 from pipeline_lib.util import run, log, now_local  # noqa: E402
 from pipeline_lib import sourcing as S  # noqa: E402
+from pipeline_lib import clip_claims as CC  # noqa: E402
 from pipeline_lib.queue_trust import REPO as TRUST_REPO, trust_queue_commit  # noqa: E402
 
 CFG = json.loads((HERE / "config" / "pipeline.json").read_text())
@@ -391,6 +392,35 @@ def speech_scan(f: Path) -> dict | None:
     except Exception as ex:
         log("whisper pre-cut skipped:", str(ex)[:160])
         return None
+
+
+class _SkipCleanup(Exception):
+    """Extra downloaders leave release cleanup and songs to the main one."""
+
+
+def dialogue_gate(f: Path, category: str) -> tuple[bool | None, str]:
+    """Download-time copy of the render's dialogue check (BiBi Dec 9): the clip must hold at least one real,
+    continuous spoken conversation that passes vicestyle.is_real_dialogue (clear words, no music bed between the
+    words, faces on screen) - the exact test the story edit runs later. Clips that fail are rejected here, so a
+    music-bed / low-confidence clip never reaches the pool or wastes a render attempt.
+    Returns (True, why) pass, (False, why) reject, (None, why) when the check could not run (clip kept)."""
+    if os.environ.get("BOX_DIALOGUE_GATE", "1") == "0":
+        return None, "dialogue gate off"
+    try:
+        import vicestyle as V
+        from pipeline_lib import story_edit as SE
+        dur = V.probe_duration(f)
+        words = V.transcribe(f, 0.0, dur)
+        need = V.min_dialogue_words(category)
+        cands = SE.conversation_candidates(str(f), words, dur, need)
+        for c in sorted(cands, key=lambda c: -float(c.get("score") or 0))[:12]:
+            if V.is_real_dialogue(c):
+                return True, f"real dialogue at {c['s']:.1f}-{c['e']:.1f}s"
+        return False, (f"no real dialogue scene ({len(words)} words, {len(cands)} candidate(s) failed "
+                       f"the music-bed / word-confidence / face check)")
+    except Exception as ex:
+        log("dialogue gate skipped:", f"{type(ex).__name__}: {str(ex)[:140]}")
+        return None, "dialogue gate error"
 
 
 class Box:
@@ -749,6 +779,12 @@ class Box:
                               if safe_url(e.get("url"))]
             except Exception as ex:
                 log("gemini discovery skipped:", str(ex)[:120])
+        # extra downloaders start at a different place in the list (BiBi Dec 9, like Skywalker --start-at)
+        k = int(getattr(self.a, "start_at", 0) or 0)
+        if k and len(cands) > links_n:
+            tail = cands[links_n:]
+            k %= len(tail)
+            cands = cands[:links_n] + tail[k:] + tail[:k]
         got, recs = [], []
         skip_ids = set(getattr(self, "rejected", set())) | set(getattr(self, "box_rejects", {}))
         n_sib = max(0, int(os.environ.get("BOX_FETCH_SIBLINGS", "2") or 2))  # 2-3 clips per title
@@ -757,17 +793,31 @@ class Box:
         def flush():
             # upload what we have and free the box disk right away (keeps local use to a few clips)
             if got and not self.a.dry_run:
-                man2 = self.manifest()          # re-read: Actions may have added pool clips meanwhile
-                man2["clips"] += [r for r in recs if r.get("_new")]
-                for r in recs:
-                    r.pop("_new", None)
-                (self.dir / "manifest.json").write_text(json.dumps(man2, indent=1))
-                self.upload(got + [self.dir / "manifest.json"])
+                # one downloader at a time: re-read -> add -> upload (BiBi Dec 9, several downloaders)
+                with CC.manifest_lock():
+                    man2 = self.manifest()      # re-read: Actions / other downloaders may have added clips
+                    known = {m.get("id") for m in man2["clips"]}
+                    man2["clips"] += [r for r in recs if r.get("_new") and r["id"] not in known]
+                    for r in recs:
+                        r.pop("_new", None)
+                    (self.dir / "manifest.json").write_text(json.dumps(man2, indent=1))
+                    self.upload(got + [self.dir / "manifest.json"])
             for f in got:
                 f.unlink(missing_ok=True)
             got.clear()
 
         def download(e: dict, work: str = "") -> bool:
+            # shared claim register: another downloader has (or finished) this video -> skip it
+            if not CC.claim_video(e["id"]):
+                have.add(e["id"])
+                return False
+            try:
+                return _download(e, work)
+            finally:
+                CC.finish_video(e["id"])
+
+        def _download(e: dict, work: str = "") -> bool:
+            _d: dict = {}
             if free_gb(self.dir) < min_free:
                 flush()
                 prune_own_media(self.dir, 3600)
@@ -800,6 +850,9 @@ class Box:
                     _h = (_d or {}).get("dhash") or []
                     _dbp = self.dir / "scene_hashes.json"
                     _db = SD.load(_dbp)
+                    # scenes the OTHER downloaders took (their own scene_hashes.json is in another dir)
+                    for _k, _v in (CC.shared_fingerprints().get("clips") or {}).items():
+                        _db.setdefault(_k, {"h": _v})
                     _dup = SD.find_duplicate(_h, _db, exclude=e["id"])
                     if _dup:
                         clean, why = False, f"same scene as {_dup[0]} ({_dup[1]:.0%} frames match)"
@@ -809,6 +862,13 @@ class Box:
                             SD.save(_dbp, _db)
                         except OSError:
                             pass
+                if clean:
+                    # dialogue check at download time, same test as the render (no music bed, clear words)
+                    _ok, _dwhy = dialogue_gate(f, category)
+                    if _ok is False:
+                        clean, why = False, _dwhy
+                    elif _ok:
+                        log(f"dialogue check [{e['id']}]: {_dwhy}")
                 if not clean:
                     f.unlink(missing_ok=True)
                     self.box_rejects[e["id"]] = {"reason": why, "title": (e.get("title") or "")[:120],
@@ -847,6 +907,7 @@ class Box:
                 rec["work"] = work
             got.append(f)
             recs.append(rec)
+            CC.name_uploaded(e["id"], (_d or {}).get("dhash"))
             log("fetched", f.name, rec["title"][:60] + (f"  [title group: {work}]" if work else ""))
             if len(got) >= 4:
                 flush()
@@ -1008,7 +1069,8 @@ class Box:
         done += info.pop("processed_now", [])
         hb.write_text(json.dumps({"last_run": now_local().isoformat(), "host": socket.gethostname(),
                                   "processed": done, **info}, indent=1))
-        if not self.a.dry_run:
+        # only the main downloader publishes the heartbeat (it carries the processed queue list)
+        if not self.a.dry_run and not int(getattr(self.a, "start_at", 0) or 0):
             try:
                 self.upload([hb])
             except Exception as ex:
@@ -1026,7 +1088,8 @@ class Box:
         prune_used_clips(self.dir, float(os.environ.get("BOX_FETCH_MIN_FREE_GB", "10") or 10))
         log(f"disk: {free_gb(self.dir):.1f} GB free on {self.dir} (stop below "
             f"{os.environ.get('BOX_FETCH_MIN_FREE_GB', '10')} GB)")
-        for r in self.queue():
+        extra = int(getattr(self.a, "start_at", 0) or 0) > 0   # extra downloader: pool top-up only
+        for r in ([] if extra else self.queue()):
             if r.get("id") in done or r.get("category") not in CFG["categories"]:
                 continue
             try:
@@ -1038,7 +1101,8 @@ class Box:
                 errors.append(f"queue {r.get('id')}: {str(ex)[:150]}")
         # re-upload / re-download clips that are in the manifest but missing from the release
         try:
-            fetched += self.sync_missing_clips()
+            if not extra:
+                fetched += self.sync_missing_clips()
         except Exception as ex:
             errors.append(f"sync: {str(ex)[:150]}")
         # pool top-up (no Gemini): ~100 clean unused clips spread over the genres. Refill starts when the
@@ -1049,9 +1113,13 @@ class Box:
         assets = self.release_assets(TAG) or set()
         rejected = self.load_rejected()
         try:
+            if extra:
+                raise _SkipCleanup
             self.clean_release_assets(man, assets, rejected | set(getattr(self, "box_rejects", {})))
             man = self.manifest()
             assets = self.release_assets(TAG) or set()
+        except _SkipCleanup:
+            pass
         except Exception as ex:
             errors.append(f"asset cleanup: {str(ex)[:150]}")
         state_p = self.dir / "pool_state.json"
@@ -1063,7 +1131,11 @@ class Box:
         plan, refilling = pool_refill_plan(counts, POOL_TARGET, refilling)
         log(f"pool: {sum(counts.values())} usable clips {counts}; refilling={refilling}; plan={plan or 'none'}")
         cap = max(1, int(os.environ.get("BOX_FETCH_MAX_PER_CAT", "35") or 35))
-        for cat in sorted(plan, key=lambda k: counts.get(k, 0)):
+        order = sorted(plan, key=lambda k: counts.get(k, 0))
+        if extra and order:     # each extra downloader starts on a different genre
+            k = int(self.a.start_at) % len(order)
+            order = order[k:] + order[:k]
+        for cat in order:
             tgt = counts.get(cat, 0) + plan[cat]
             have = usable_pool(man, assets, rejected, cat)
             fetched_cat = 0
@@ -1106,10 +1178,14 @@ class Box:
         except OSError:
             pass
         try:
+            if extra:
+                raise _SkipCleanup
             fetched += self.fetch_songs()
             # per-genre stock: refill any genre at/below stock.refill_at from curated seeds (box cookies)
             from pipeline_lib import song_stock
             fetched += song_stock.refill(dry_run=self.a.dry_run, extra=self.extra or None)
+        except _SkipCleanup:
+            pass
         except Exception as ex:
             errors.append(f"songs: {str(ex)[:150]}")
         man = self.manifest()
@@ -1139,6 +1215,9 @@ def main():
     ap.add_argument("--repo", default="Bhupi820970/pro-edit")
     ap.add_argument("--dir", type=Path, default=Path(os.environ.get("BOX_FETCH_DIR") or (Path(os.environ.get("VICE_BOX_ROOT") or Path(__file__).resolve().parent.parent) / "box_fetch")))
     ap.add_argument("--dry-run", action="store_true", help="download only, do not upload")
+    ap.add_argument("--start-at", type=int, default=0,
+                    help="extra downloader N (1, 2): starts on other genres / candidates; skips queue, "
+                         "release cleanup and songs, which only the main downloader (0) does")
     a = ap.parse_args()
     if a.cmd == "should-run":   # used by box/watchdog_kick.sh; prints yes/no, reads only pool_state.json
         try:
