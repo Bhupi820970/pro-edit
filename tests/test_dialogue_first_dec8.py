@@ -123,7 +123,7 @@ class Captions(unittest.TestCase):
         heads = [e for e in ev if not e.get("sub")]
         self.assertGreaterEqual(len(heads), len(LINES) - 1)
         styles = [e["style"] for e in heads]
-        self.assertGreaterEqual(len(set(styles)), 13)
+        self.assertEqual(len(set(styles)), len(RS.STYLES))      # all 6 own styles used
         self.assertTrue(all(a != b for a, b in zip(styles, styles[1:])))
         fx = RC._px_faces([face], W, H)[0]
         for e in ev:
@@ -145,8 +145,8 @@ class Captions(unittest.TestCase):
         self.assertLess(alpha[-1], alpha[peak] * 0.5)             # fading out at the end
         self.assertEqual(ev[-1]["f1"], int(round(ch[0][3] * 30)))
 
-    def test_fifteen_reference_styles_with_real_fonts(self):
-        self.assertEqual(len(RS.STYLES), 15)
+    def test_six_own_caption_styles_with_real_fonts(self):
+        self.assertEqual(len(RS.STYLES), 6)                   # BiBi Dec 9: pro-edit's own family, not Skywalker's
         for f in set(RS.FONT_FILES.values()):
             self.assertTrue((ROOT / "assets" / "fonts" / f).exists(), f)
 

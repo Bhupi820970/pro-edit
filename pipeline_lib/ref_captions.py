@@ -1,7 +1,7 @@
-"""Reference captions for pro-edit (BiBi Dec 8 2026, t633u; same 15 styles as Skywalker, ref_caption_styles.py).
+"""Reference captions for pro-edit (BiBi Dec 8 2026, t633u; Dec 9: its own 6 styles, not the Skywalker ones, ref_caption_styles.py).
 
 One short phrase at a time, centred around the middle of the picture and never on a face; the STYLE CHANGES EVERY
-LINE (all 15 before a repeat, never twice in a row); words appear as they are spoken (a quick fade-in, letters typed
+LINE (all 6 before a repeat, never twice in a row); words appear as they are spoken (a quick fade-in, letters typed
 for the digital looks); the key word gets its accent colour + glow; the phrase fades out. Drawn with PIL into the
 same caption events vicestyle composites (f0, f1, img, x, y)."""
 from __future__ import annotations
@@ -42,8 +42,20 @@ def _word_sprite(it: dict, scale_px: float, n_letters: int | None = None, alpha:
             d.line([(0, y), (w, y)], fill=95)
         mask = ImageChops.multiply(mask, lines)
     out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    if it.get("box"):                                   # keyword in a rounded colour box (P04 amber box)
+        bb = mask.getbbox()
+        if bb:
+            pd = max(4, int(size * 0.2))
+            bx = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+            ImageDraw.Draw(bx).rounded_rectangle((bb[0] - pd, bb[1] - pd, bb[2] + pd, bb[3] + pd),
+                                                 radius=max(4, int(size * 0.22)), fill=_rgb(it["box"]) + (255,))
+            out.alpha_composite(bx)
+    gs = float(it.get("gs", 1.0))
+    cap = 200 if "gs" in it else 255                    # new styles: glow never washes the word out
     for rad, a in ((size * 0.30, 0.85), (size * 0.12, 0.9)):
-        g = mask.filter(ImageFilter.GaussianBlur(rad)).point(lambda v, a=a: min(255, int(v * 2.2 * a)))
+        if it.get("box"):
+            break
+        g = mask.filter(ImageFilter.GaussianBlur(rad)).point(lambda v, a=a: min(cap, int(v * 2.2 * a * gs)))
         out.alpha_composite(Image.merge("RGBA", (*[Image.new("L", (w, h), c) for c in glow], g)))
     sh = mask.filter(ImageFilter.GaussianBlur(max(1, size * 0.05))).point(lambda v: int(v * 0.55))
     out.alpha_composite(Image.merge("RGBA", (*[Image.new("L", (w, h), 0)] * 3, sh)), (0, max(1, size // 30)))
@@ -52,7 +64,18 @@ def _word_sprite(it: dict, scale_px: float, n_letters: int | None = None, alpha:
         for c, off in (((255, 40, 60), -dx), ((40, 230, 255), dx)):
             lay = Image.merge("RGBA", (*[Image.new("L", (w, h), v) for v in c], mask.point(lambda v: int(v * 0.7))))
             out.alpha_composite(lay, (max(0, off), 0)) if off > 0 else out.alpha_composite(lay.crop((-off, 0, w, h)), (0, 0))
-    out.alpha_composite(Image.merge("RGBA", (*[Image.new("L", (w, h), c) for c in col], mask)))
+    if it.get("grad"):                                  # vertical gradient fill (P01 chrome, P06 sunset)
+        c1, c2 = _rgb(it["grad"][0]), _rgb(it["grad"][1])
+        bb = mask.getbbox() or (0, 0, w, h)
+        ys = [min(1.0, max(0.0, (y - bb[1]) / max(1, bb[3] - bb[1]))) for y in range(h)]
+        chans = []
+        for i in range(3):
+            col_i = Image.new("L", (1, h))
+            col_i.putdata([int(c1[i] + (c2[i] - c1[i]) * t) for t in ys])
+            chans.append(col_i.resize((w, h)))
+        out.alpha_composite(Image.merge("RGBA", (*chans, mask)))
+    else:
+        out.alpha_composite(Image.merge("RGBA", (*[Image.new("L", (w, h), c) for c in col], mask)))
     if it.get("italic"):
         k = 0.2
         out = out.transform((w, h), Image.AFFINE, (1, k, -k * h / 2, 0, 1, 0), Image.BICUBIC)   # lean, centred
@@ -82,7 +105,7 @@ def render_phrase(lines: list[dict], bw: int, bh: int, pad: int, style: dict, t:
                     dur = max(0.12, it["e"] - it["s"])
                     nl = len(it["t"]) if first and t < it["s"] else \
                         max(1, math.ceil(len(it["t"]) * min(1.0, max(0.0, (t - it["s"] + 0.04) / dur))))
-                sp = _word_sprite(it, scale_px, nl, a * fade, glitch=style["fx"] == "glitch" and it["key"],
+                sp = _word_sprite(it, scale_px, nl, a * fade, glitch=style["fx"] == "glitch",
                                   scan=style["fx"] == "scan")
                 m = int(it["size"] * scale_px * 0.55)
                 img.alpha_composite(sp, (max(0, int(x) - m), max(0, int(y + (ln["h"] - it["size"] * 1.18) / 2) - m)))

@@ -26,47 +26,52 @@ FONT_FILES = {
     "rajdhani": "Rajdhani-Bold.ttf", "russo": "RussoOne-Regular.ttf", "montserrat": "Montserrat-VF.ttf",
     "inter": "Inter-VF.ttf", "poppins": "Poppins-Black.ttf", "barlow": "BarlowCondensed-BlackItalic.ttf",
     "fredoka": "Fredoka-VF.ttf",
+    "kanit_b": "Kanit-Bold.ttf", "kanit_bi": "Kanit-BlackItalic.ttf", "kanit_ebi": "Kanit-ExtraBoldItalic.ttf",
+    "teko": "Teko-VariableFont_wght.ttf", "unbounded": "Unbounded-VariableFont_wght.ttf",
 }
 # variable-font weight used for measuring; SkyCaptions.tsx draws with the same CSS weight (event word "wt")
-VAR_FONTS = {"orbitron", "exo2i", "montserrat", "inter", "fredoka"}
+VAR_FONTS = {"orbitron", "exo2i", "montserrat", "inter", "fredoka", "teko", "unbounded"}
 
 WHITE, GOLD, YELLOW, CYAN = (255, 255, 255), (250, 204, 21), (255, 226, 64), (34, 230, 255)
 RED, GREEN, MINT, PURPLE = (239, 35, 60), (110, 255, 120), (110, 255, 210), (178, 92, 255)
 ICE, BEIGE, AMBER = (175, 235, 255), (245, 225, 190), (255, 214, 90)
+SILVER, VIOLET, PINK, SHADE = (235, 236, 242), (150, 60, 255), (255, 62, 165), (30, 0, 18)
+ICE2, INK, AMBER2, LIME, LIMEG = (91, 216, 255), (15, 15, 15), (255, 176, 32), (182, 255, 59), (120, 200, 30)
+SUN1, SUN2, DUSK = (255, 190, 70), (255, 60, 140), (90, 0, 40)
 
-# id: name, font, weight, case, base colour, key colour, glow colour, italic, fx, reveal, size mul, line-2 font
-#   fx: "" | "scan" (scanline letters) | "glitch" (RGB split on the key word) | "fade_rest" (non-key words faded)
-#   reveal: "word" (each word fades in on its start) | "letters" (letters typed in while the word is said)
+# BiBi Dec 9 2026 (t686u/t687u): pro-edit gets its OWN caption family, different from Skywalker - the 6 styles he
+# approved from the sample sheet (pe_sheet2), changing line to line. Medium size, lower third, never on a face.
+# id: name, font, weight, case, base colour, key colour, glow colour, italic, fx, reveal, size mul, key size mul,
+#     glow strength, fill gradient (top, bottom) for "all"/"key" words, key box colour
+#   fx: "" | "glitch" (RGB split on every word)
 _S = [
-    ("G01", "Gold digital glow", "orbitron", 800, "upper", GOLD, WHITE, GOLD, False, "", "letters", 1.0, None),
-    ("G02", "Cyan glow italic", "exo2i", 800, "upper", CYAN, WHITE, CYAN, True, "", "letters", 1.05, None),
-    ("G03", "Yellow two-tone glow", "russo", 400, "upper", YELLOW, WHITE, YELLOW, False, "", "word", 0.98, "audiowide"),
-    ("G04", "White + red key word", "inter", 700, "sentence", WHITE, RED, WHITE, False, "", "word", 0.92, None),
-    ("G05", "White + cyan key word", "montserrat", 700, "sentence", WHITE, CYAN, WHITE, False, "", "word", 0.92, None),
-    ("G06", "Yellow italic key + white caps", "russo", 400, "upper", WHITE, YELLOW, YELLOW, False, "", "word", 1.0, "barlow"),
-    ("G07", "Mint scanline caps", "orbitron", 900, "upper", MINT, CYAN, MINT, False, "scan", "letters", 0.95, None),
-    ("G08", "Green glow rounded", "audiowide", 400, "sentence", GREEN, WHITE, GREEN, False, "", "word", 0.92, None),
-    ("G09", "Amber glow rounded", "audiowide", 400, "sentence", AMBER, WHITE, AMBER, False, "", "word", 0.92, None),
-    ("G10", "Red glitch key word", "russo", 400, "upper", WHITE, RED, RED, True, "glitch", "word", 1.05, None),
-    ("G11", "White glowing caps", "montserrat", 800, "upper", WHITE, WHITE, WHITE, False, "", "word", 1.0, None),
-    ("G12", "Gold key over faded white", "montserrat", 800, "upper", WHITE, GOLD, GOLD, False, "fade_rest", "word", 1.0, None),
-    ("G13", "Purple glow lowercase", "fredoka", 600, "lower", WHITE, (225, 190, 255), PURPLE, False, "", "word", 1.0, None),
-    ("G14", "Soft ice subtitle", "inter", 600, "sentence", ICE, WHITE, CYAN, False, "", "word", 0.86, None),
-    ("G15", "Warm beige glow", "montserrat", 700, "lower", BEIGE, (255, 196, 120), AMBER, False, "", "word", 0.92, None),
+    ("P01", "Chrome violet", "russo", 400, "upper", SILVER, WHITE, VIOLET, False, "", "word", 1.0, 1.15, 0.75,
+     ("all", (255, 255, 255), (165, 170, 188)), None),
+    ("P02", "Hot pink key", "kanit_bi", 900, "sentence", WHITE, PINK, SHADE, False, "", "word", 1.0, 1.1, 0.55,
+     None, None),
+    ("P03", "Ice outline", "unbounded", 700, "upper", WHITE, ICE2, ICE2, False, "", "word", 0.86, 1.0, 0.7,
+     None, None),
+    ("P04", "Amber box", "kanit_b", 700, "sentence", WHITE, INK, SHADE, False, "", "word", 1.0, 1.0, 0.5,
+     None, AMBER2),
+    ("P05", "Lime glitch", "teko", 700, "upper", LIME, WHITE, LIMEG, False, "glitch", "word", 1.45, 1.1, 0.6,
+     None, None),
+    ("P06", "Sunset gradient", "kanit_ebi", 800, "sentence", WHITE, SUN1, DUSK, False, "", "word", 0.95, 1.3, 0.55,
+     ("key", SUN1, SUN2), None),
 ]
 STYLES = {s[0]: {"id": s[0], "name": s[1], "font": s[2], "wt": s[3], "case": s[4], "color": s[5], "key": s[6],
-                 "glow": s[7], "italic": s[8], "fx": s[9], "reveal": s[10], "mul": s[11], "font2": s[12]}
+                 "glow": s[7], "italic": s[8], "fx": s[9], "reveal": s[10], "mul": s[11], "kmul": s[12],
+                 "gs": s[13], "grad": s[14], "box": s[15], "font2": None}
           for s in _S}
 IDS = [s[0] for s in _S]
-assert len(IDS) == 15 and len({(s["font"], s["fx"], s["color"], s["key"]) for s in STYLES.values()}) == 15
+assert len(IDS) == 6 and len({(s["font"], s["color"], s["key"]) for s in STYLES.values()}) == 6
 
 FILLER = set("""a an the to of and or but so is are am was were be been i you he she it we they me him her us them my
 your his its our their this that these those in on at for with as by from up out do does did not no yes yeah oh uh um
 huh hey just got get gonna gotta will would can could should there here what who how why when where if then than all
 some kind i'm it's that's don't you're i'll we're""".split())
 WORDS_PER_PHRASE = 4          # one short phrase at a time (reference: 1-5 words)
-BASE_PX = 64                  # key size on the 1080-wide frame (reference ~55-70 px)
-MAX_LINE_FRAC = 0.84          # a line never wider than 84 % of the picture
+BASE_PX = 68                  # medium size on the 1080-wide frame (BiBi t686u: not too big)
+MAX_LINE_FRAC = 0.66          # a line never wider than 66 % of the picture (two short lines, like the samples)
 FADE_IN_S, FADE_OUT_S = 0.12, 0.16
 
 
@@ -75,7 +80,7 @@ def hexcol(c) -> str:
 
 
 def sequence(n: int, seed: str = "") -> list[str]:
-    """Per-line style ids: all 15 used before any repeats, never the same style on two lines in a row."""
+    """Per-line style ids: all styles used before any repeats, never the same style on two lines in a row."""
     order = sorted(IDS, key=lambda s: zlib.crc32(f"{seed}:{s}".encode()))
     out: list[str] = []
     rnd = 0
@@ -93,13 +98,13 @@ def _base(t: str) -> str:
 
 
 def key_index(words: list[str], style: dict) -> int | None:
-    """The punch word of the phrase: last non-filler word (G06: the first one, like 'STOLE that from me!')."""
+    """The punch word of the phrase: last non-filler word ."""
     keys = [i for i, w in enumerate(words) if _base(w) and _base(w) not in FILLER and len(_base(w)) > 2]
     if not keys:
         keys = [i for i, w in enumerate(words) if _base(w)]
     if not keys:
         return None
-    return keys[0] if style["id"] == "G06" else keys[-1]
+    return keys[-1]
 
 
 def apply_case(t: str, case: str, first: bool) -> str:
@@ -142,15 +147,15 @@ def items_for(words: list[dict], style: dict, scale: float = 1.0) -> list[dict]:
         if not r:
             continue
         is_key = i == ki
-        f, wt, italic = style["font"], style["wt"], style["italic"] and (is_key or style["fx"] != "glitch")
-        if style["id"] == "G06" and is_key:          # yellow italic key word in another font
-            f, wt, italic = style["font2"], 400, True
+        gr = style.get("grad")
         out.append({"t": apply_case(r, style["case"], first=not out), "s": float(w["s"]), "e": float(w["e"]),
                     "c": hexcol(style["key"] if is_key else style["color"]),
-                    "g": hexcol(style["glow"] if not (is_key and style["id"] in ("G04", "G05")) else style["key"]),
-                    "f": f, "wt": wt, "italic": bool(italic), "key": is_key,
-                    "dim": bool(style["fx"] == "fade_rest" and not is_key),
-                    "size": int(size * (1.12 if is_key and style["id"] in ("G10", "G12") else 1.0))})
+                    "g": hexcol(style["glow"]),
+                    "f": style["font"], "wt": style["wt"], "italic": bool(style["italic"]), "key": is_key,
+                    "dim": False, "gs": float(style.get("gs") or 1.0),
+                    "grad": [hexcol(gr[1]), hexcol(gr[2])] if gr and (gr[0] == "all" or is_key) else None,
+                    "box": hexcol(style["box"]) if style.get("box") and is_key else None,
+                    "size": int(size * (float(style.get("kmul") or 1.0) if is_key else 1.0))})
     return out
 
 
@@ -159,18 +164,18 @@ def _wwidth(it: dict) -> float:
     return float(f.getlength(it["t"])) + (0.12 * it["size"] if it.get("italic") else 0.0)
 
 
+def _gap(it: dict) -> float:
+    """Space after/before a word: condensed Teko and boxed key words need a little more air."""
+    return it["size"] * (0.28 + (0.12 if it["f"] == "teko" else 0.0) + (0.22 if it.get("box") else 0.0))
+
+
 def layout(items: list[dict], style: dict, max_w: float):
-    """Lines of the phrase. Two-tone styles (G03) put the last word(s) on a 2nd line in the 2nd font, like
-    'A FINAL GIFT FROM / MY WIFE.'; any line wider than max_w wraps. Returns (lines, w, h, pad)."""
+    """Lines of the phrase. Any line wider than max_w wraps. Returns (lines, w, h, pad)."""
     its = [dict(x) for x in items]
-    if style.get("font2") and style["id"] == "G03" and len(its) >= 3:
-        cut = max(1, len(its) - (2 if len(its) >= 4 else 1))
-        for it in its[cut:]:
-            it.update(f=style["font2"], wt=400, line2=True, c=hexcol(style["key"]) if it["key"] else it["c"])
     lines, cur, cw = [], [], 0.0
     for it in its:
         ww = _wwidth(it)
-        sp = it["size"] * 0.28
+        sp = max(_gap(it), _gap(cur[-1])) if cur else 0.0
         if cur and (cw + sp + ww > max_w or (it.get("line2") and not cur[-1].get("line2"))):
             lines.append(cur)
             cur, cw = [], 0.0
@@ -181,7 +186,7 @@ def layout(items: list[dict], style: dict, max_w: float):
     out = []
     for ln in lines:
         ws = [_wwidth(it) for it in ln]
-        sp = int(max(it["size"] for it in ln) * 0.28)
+        sp = int(max(_gap(it) for it in ln))
         h = max(int(it["size"] * 1.18) for it in ln)
         out.append({"words": ln, "w": int(sum(ws) + sp * (len(ln) - 1)), "h": h, "sp": sp})
     pad = 30
@@ -196,9 +201,10 @@ def centre_spots(lay: dict, bw: int, bh: int) -> list[tuple[int, int]]:
     x = int(px + (pw - bw) / 2)
     m = int(0.03 * ph)
     out = []
-    for fy in (0.52, 0.44, 0.60, 0.36, 0.68, 0.28, 0.76, 0.20, 0.84):
+    # BiBi t686u: lower third first (like the approved sample sheet), then up/down, never on a face
+    for fy in (0.76, 0.70, 0.82, 0.64, 0.58, 0.52, 0.44, 0.36, 0.28, 0.20):
         y = int(py + ph * fy - bh / 2)
-        y = min(max(y, py + m), py + ph - m - bh)
+        y = min(max(y, py + m), py + int(ph * 0.81) - bh)   # stays above the Vice Cartel glass logo
         if (x, y) not in out:
             out.append((x, y))
     return out
