@@ -21,7 +21,7 @@ jobs:
       github.repository == 'Bhupi820970/pro-edit' &&
       ((github.event_name == 'workflow_dispatch' && github.actor == github.repository_owner) ||
        github.event_name == 'schedule')
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     permissions:
       contents: write    # read the DRAFT stock release (no pushes)

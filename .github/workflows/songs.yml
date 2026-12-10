@@ -20,7 +20,7 @@ jobs:
       github.repository == 'Bhupi820970/pro-edit' &&
       ((github.event_name == 'workflow_dispatch' && github.actor == github.repository_owner) ||
        (github.event_name == 'schedule' && vars.SCHEDULE_ENABLED == 'true'))
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 120
     permissions:
       contents: write   # upload to the draft release "songs"
