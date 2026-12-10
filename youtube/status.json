@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:58:56.207889+05:30",
+ "updated": "2026-12-10T11:44:30.367987+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
@@ -638,42 +638,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-09T14:30:13.824311+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-09T14:34:18.827451+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-09T14:35:18.407545+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-09T14:36:08.798450+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-09T14:45:18.206637+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-10T05:01:07.479284+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
    "at": "2026-12-10T05:09:45.777938+05:30",
    "platform": "youtube",
    "category": "gaming",
@@ -723,6 +687,42 @@
   },
   {
    "at": "2026-12-10T07:58:30.908785+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T11:17:28.272177+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T11:18:55.201323+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T11:22:35.420136+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T11:23:59.546238+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T11:34:05.526916+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T11:44:09.646981+05:30",
    "platform": "youtube",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
@@ -851,28 +851,26 @@
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 21.2,
-  "healthy": false,
+  "last_run": "2026-12-10T09:49:27.899681+05:30",
+  "age_hours": 1.9,
+  "healthy": true,
   "pool": {
    "gta": 0,
    "gaming": 1,
    "movie": 2,
-   "sports": 6,
    "romance": 1,
-   "series": 6,
+   "series": 5,
    "marvel": 1,
    "dc": 0,
-   "anime": 8,
+   "anime": 7,
    "celebrity": 10,
-   "comedy": 11,
-   "music": 0
+   "comedy": 11
   },
   "errors": [
-   "pool marvel: Object of type bool is not JSON serializable",
-   "pool marvel: Object of type bool is not JSON serializable",
-   "pool marvel: Object of type bool is not JSON serializable"
+   "pool romance: Object of type bool is not JSON serializable",
+   "pool romance: Object of type bool is not JSON serializable",
+   "pool romance: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 21h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "OK"
  }
 }

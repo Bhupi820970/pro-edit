@@ -62207,6 +62207,18 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-10 02:07"
+  },
+  "qIcTM8WXFjk": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 05:45"
+  },
+  "6NZsaBLRuXU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 05:46"
   }
  },
  "failures": [
@@ -67852,6 +67864,42 @@
   },
   {
    "at": "2026-12-10T07:58:30.908785+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T11:17:28.272177+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T11:18:55.201323+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-10T11:22:35.420136+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T11:23:59.546238+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T11:34:05.526916+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T11:44:09.646981+05:30",
    "platform": "youtube",
    "category": "anime",
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
