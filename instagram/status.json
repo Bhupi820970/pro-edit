@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:08:31.474222+05:30",
+ "updated": "2026-12-10T23:09:28.149530+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (3/30 ready)",
@@ -1173,19 +1173,6 @@
    "platform": "instagram"
   }
  ],
- "last_run": {
-  "platform": "instagram",
-  "in_progress": true,
-  "made": [
-   "in-anime-20261210-225257"
-  ],
-  "last_video": {
-   "id": "in-anime-20261210-225257",
-   "category": "anime",
-   "title": "The moment the search for a zombie turns unexpected",
-   "at": "2026-12-10T23:08:31.108926+05:30"
-  }
- },
  "box_fetcher": {
   "last_run": "2026-12-10T11:29:07.136426+05:30",
   "age_hours": 11.7,
@@ -1193,68 +1180,5 @@
   "pool": null,
   "errors": [],
   "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
- },
- "stock": {
-  "updated": "2026-12-10T23:08:52.467273+05:30",
-  "ledger_readable": true,
-  "platforms": {
-   "instagram": {
-    "in_stock": 7,
-    "posted_still_in_stock": 0,
-    "unposted": 7,
-    "unposted_ids": [
-     "in-anime-20261208-120126",
-     "in-anime-20261210-225257",
-     "in-dc-20261207-194619",
-     "in-gaming-20261208-165546",
-     "in-gaming-20261209-014610",
-     "in-marvel-20261207-055252",
-     "in-marvel-20261208-192205"
-    ],
-    "posted_total": 54
-   },
-   "youtube": {
-    "in_stock": 34,
-    "posted_still_in_stock": 0,
-    "unposted": 34,
-    "unposted_ids": [
-     "yo-anime-20261208-120126",
-     "yo-anime-20261210-225257",
-     "yo-comedy-20261205-230602",
-     "yo-dc-20261203-230705",
-     "yo-dc-20261204-015721",
-     "yo-dc-20261204-152157",
-     "yo-dc-20261206-053054",
-     "yo-dc-20261207-055200",
-     "yo-dc-20261207-194619",
-     "yo-dc-20261207-234449",
-     "yo-gaming-20261204-203333",
-     "yo-gaming-20261207-052257",
-     "yo-gaming-20261208-032815",
-     "yo-gaming-20261208-165546",
-     "yo-gaming-20261209-014610",
-     "yo-marvel-20261206-104901",
-     "yo-marvel-20261206-105427",
-     "yo-marvel-20261206-110742",
-     "yo-marvel-20261206-225252",
-     "yo-marvel-20261207-055252",
-     "yo-marvel-20261208-192205",
-     "yo-movie-20261204-201444",
-     "yo-movie-20261205-110854",
-     "yo-movie-20261205-112940",
-     "yo-movie-20261205-224711",
-     "yo-romance-20261204-124210",
-     "yo-romance-20261205-204302",
-     "yo-romance-20261206-052114",
-     "yo-romance-20261208-000538",
-     "yo-series-20261204-123746",
-     "yo-series-20261204-225233",
-     "yo-series-20261205-204327",
-     "yo-series-20261205-210253",
-     "yo-series-20261209-112330"
-    ],
-    "posted_total": 64
-   }
-  }
  }
 }
