@@ -36085,6 +36085,40 @@
    "via": "official-channel",
    "category": "anime",
    "at": "2026-12-10 17:12"
+  },
+  "6VVhPqGMDAg": {
+   "accept": false,
+   "reject_reasons": [
+    "A PlayStation channel logo/overlay is present in the top-left corner of the image.",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Red Dead Redemption 2 -  Official Trailer #3 | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=6VVhPqGMDAg",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-10 19:33"
+  },
+  "iqaipBpnVRE": {
+   "accept": false,
+   "reject_reasons": [
+    "Rockstar Games logo present in the bottom right corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Red Dead Redemption 2: Official Trailer #2",
+   "channel": "Rockstar Games",
+   "credit": "Rockstar Games",
+   "url": "https://www.youtube.com/watch?v=iqaipBpnVRE",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-10 19:35"
   }
  },
  "videos": [
@@ -83430,6 +83464,36 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-10 17:12"
+  },
+  "6VVhPqGMDAg": {
+   "accept": false,
+   "reject_reasons": [
+    "A PlayStation channel logo/overlay is present in the top-left corner of the image.",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-10 19:33"
+  },
+  "gmA6MrX81z4": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 19:34"
+  },
+  "iqaipBpnVRE": {
+   "accept": false,
+   "reject_reasons": [
+    "Rockstar Games logo present in the bottom right corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-10 19:35"
+  },
+  "F63h3v9QV7w": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 19:35"
   }
  },
  "failures": [
@@ -92306,6 +92370,60 @@
    "platform": "instagram",
    "category": "series",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T01:09:19.358925+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T01:10:52.981529+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T01:17:37.233362+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T01:18:45.938116+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T01:19:02.530611+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T01:19:52.094281+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T01:20:36.703198+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T01:21:18.549313+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-11T01:23:59.140060+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -92529,6 +92647,10 @@
   "one call away charlie puth": {
    "ringtone": false,
    "score": 0.033
+  },
+  "hot n cold katy perry": {
+   "ringtone": false,
+   "score": 0.017
   }
  },
  "pattern_cycle": {

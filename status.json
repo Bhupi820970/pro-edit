@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:09:55.490283+05:30",
+ "updated": "2026-12-11T01:24:54.064608+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -17,7 +17,7 @@
    "ready": 3,
    "target": 30,
    "warning": true,
-   "produced_today": 1,
+   "produced_today": 0,
    "per_day": [
     6,
     7
@@ -1655,60 +1655,6 @@
    "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   },
   {
-   "at": "2026-12-10T11:13:53.166341+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-10T11:27:13.475236+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-10T11:32:58.685670+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-10T11:35:44.689563+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-10T13:54:08.135158+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-10T14:01:55.255615+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-10T14:03:38.588873+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-10T14:06:30.808288+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-10T14:15:40.006505+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
-  },
-  {
    "at": "2026-12-10T18:54:12.922981+05:30",
    "platform": "instagram",
    "category": "romance",
@@ -1743,15 +1689,69 @@
    "platform": "instagram",
    "category": "series",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T01:09:19.358925+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T01:10:52.981529+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T01:17:37.233362+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T01:18:45.938116+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T01:19:02.530611+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T01:19:52.094281+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T01:20:36.703198+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T01:21:18.549313+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-11T01:23:59.140060+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "box_fetcher": {
   "last_run": "2026-12-10T11:29:07.136426+05:30",
-  "age_hours": 11.7,
+  "age_hours": 13.9,
   "healthy": false,
   "pool": null,
   "errors": [],
-  "message": "BOX FETCHER DOWN for 12h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 14h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
  "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (3/30 ready)"
