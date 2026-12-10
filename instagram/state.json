@@ -82944,6 +82944,24 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-10 03:44"
+  },
+  "0oBFYy-mGU0": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 08:25"
+  },
+  "rSftvsZwYFc": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 08:27"
+  },
+  "eaW0tYpxyp0": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-10 08:27"
   }
  },
  "failures": [
@@ -91754,6 +91772,36 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T13:54:08.135158+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T14:01:55.255615+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-10T14:03:38.588873+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T14:06:30.808288+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-10T14:15:40.006505+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -91973,6 +92021,10 @@
   "last friday night tgif katy perry": {
    "ringtone": false,
    "score": 0.067
+  },
+  "one call away charlie puth": {
+   "ringtone": false,
+   "score": 0.033
   }
  },
  "pattern_cycle": {
