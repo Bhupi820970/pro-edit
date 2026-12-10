@@ -20,7 +20,7 @@ concurrency:
 jobs:
   token:
     if: github.repository == 'Bhupi820970/pro-edit' && github.actor == github.repository_owner
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 8
     permissions:
       contents: read
