@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-10T07:58:50.248553+05:30",
+ "updated": "2026-12-10T09:33:29.648373+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
- "message": "BACKUP LOW: refill youtube (7/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
+ "message": "BACKUP LOW: refill youtube (6/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
  "platforms": {
   "youtube": {
-   "ready": 7,
+   "ready": 6,
    "target": 30,
    "warning": true,
    "produced_today": 0,
@@ -13,7 +13,7 @@
     5,
     6
    ],
-   "message": "BACKUP LOW: refill youtube (7/30 ready)"
+   "message": "BACKUP LOW: refill youtube (6/30 ready)"
   },
   "instagram": {
    "ready": 2,
@@ -346,166 +346,6 @@
    "twin_of": "in-dc-20261204-160214",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders-dec4/yo-dc-20261204-160214.preview.mp4"
-  },
-  {
-   "id": "yo-dc-20261206-054313",
-   "platform": "youtube",
-   "category": "dc",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-06T05:57:07.775861+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-dc-20261206-054313.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-dc-20261206-054313.mp4",
-   "preview_mb": 21.5,
-   "size_mb": 56.2,
-   "title": "Vice Cartel | The Dark Knight Trilogy - Come As You Are",
-   "hook": "HE DIDN'T COME TO TALK",
-   "description": "Good cop, bad cop, and everything in between. Which version of the Dark Knight is your absolute favorite? Let us know below.\n\n🎵 Song: \"Come As You Are\" – Nirvana (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=vabnZ9-ex7o\n🎧 Spotify: https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are\n🎬 Footage: Movieclips – \"The Dark Knight Trilogy's Best Scenes\"\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#thedarkknight #batman #christianbale #heathledger #joker #dccomics #batmantrilogy #christophernolan #gotham #movieedits #bestscenes #nirvana #comeasyouare #vicecartel #capedcrusader #dcfilms #reelsinstagram #DC #DCEdit #Batman #Superman",
-   "hashtags": [
-    "thedarkknight",
-    "batman",
-    "christianbale",
-    "heathledger",
-    "joker",
-    "dccomics",
-    "batmantrilogy",
-    "christophernolan",
-    "gotham",
-    "movieedits",
-    "bestscenes",
-    "nirvana",
-    "comeasyouare",
-    "vicecartel",
-    "capedcrusader",
-    "dcfilms",
-    "reelsinstagram",
-    "DC",
-    "DCEdit",
-    "Batman",
-    "Superman"
-   ],
-   "song": {
-    "title": "Come As You Are",
-    "artist": "Nirvana",
-    "url": "https://www.youtube.com/watch?v=vabnZ9-ex7o",
-    "official_channel": "Nirvana",
-    "spotify_search": "https://open.spotify.com/search/Nirvana%20Come%20As%20You%20Are"
-   },
-   "song_credit": "\"Come As You Are\" – Nirvana",
-   "pattern": {
-    "id": "P07",
-    "name": "Karaoke"
-   },
-   "captions": [
-    "THE GOOD COP",
-    "BAD COP",
-    "NOT",
-    "EXACTLY",
-    "NEVER START WITH",
-    "THE HEAD THE",
-    "VICTIM GETS ALL",
-    "FUZZY",
-    "HE CAN'T FEEL",
-    "THE NECK"
-   ],
-   "duration": 17.47,
-   "sources": [
-    {
-     "id": "JlELZSdfWKs_c02",
-     "src_id": "JlELZSdfWKs",
-     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c02.mkv",
-     "title": "The Dark Knight Trilogy's Best Scenes",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
-    },
-    {
-     "id": "JlELZSdfWKs_c00",
-     "src_id": "JlELZSdfWKs",
-     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c00.mkv",
-     "title": "The Dark Knight Trilogy's Best Scenes",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
-    },
-    {
-     "id": "JlELZSdfWKs_c01",
-     "src_id": "JlELZSdfWKs",
-     "path": "/mnt/ph/instagram/sources/chunks/JlELZSdfWKs_c01.mkv",
-     "title": "The Dark Knight Trilogy's Best Scenes",
-     "credit": "Movieclips",
-     "url": "https://www.youtube.com/watch?v=JlELZSdfWKs"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 17.47
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -19.5
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 10
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 62.7,
-    "song": 26.7,
-    "beats": 0.6,
-    "scan_plan": 309.1,
-    "more_clips": 40.6,
-    "render": 268.0,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 91.1,
-    "qa": 5.1,
-    "preview": 29.7
-   },
-   "layout": "story",
-   "twin_of": "in-dc-20261206-054313",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-dc-20261206-054313.preview.mp4"
   },
   {
    "id": "yo-music-20261206-204628",
@@ -1517,36 +1357,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-10T05:19:23.992889+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-10T06:00:46.442022+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-10T06:04:00.850121+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-10T06:09:29.211620+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-10T06:09:45.987638+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-10T06:20:32.375841+05:30",
    "platform": "instagram",
    "category": "anime",
@@ -1605,6 +1415,36 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-10T09:06:03.692198+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-10T09:16:05.423844+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-10T09:17:39.951649+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-10T09:21:24.338704+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-10T09:32:44.056307+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "AttemptTimeout: scan/plan took longer than 8 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -1731,7 +1571,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-09T10:44:47.885174+05:30",
-  "age_hours": 21.2,
+  "age_hours": 22.8,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -1752,6 +1592,6 @@
    "pool marvel: Object of type bool is not JSON serializable",
    "pool marvel: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 21h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 23h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
