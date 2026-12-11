@@ -1,47 +1,11 @@
 {
  "requests": [
   {
-   "id": "youtube-202612110341-gaming",
-   "category": "gaming",
-   "limit": 3,
-   "at": "2026-12-11T03:41:16.949162+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "Red Dead Redemption 2 official trailer Rockstar Games",
-    "Cyberpunk 2077 official gameplay trailer CD PROJEKT RED"
-   ],
-   "links": []
-  },
-  {
-   "id": "youtube-202612110341-movie",
-   "category": "movie",
-   "limit": 3,
-   "at": "2026-12-11T03:41:16.949287+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "official action movie clip Sony Pictures",
-    "official car chase scene clip Universal Pictures"
-   ],
-   "links": []
-  },
-  {
-   "id": "youtube-202612110341-series",
-   "category": "series",
-   "limit": 3,
-   "at": "2026-12-11T03:41:16.949467+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
-   "queries": [
-    "official series clip Netflix",
-    "official scene clip Netflix"
-   ],
-   "links": []
-  },
-  {
-   "id": "youtube-202612110341-gta",
+   "id": "youtube-202612110722-gta",
    "category": "gta",
    "limit": 3,
-   "at": "2026-12-11T03:41:16.949611+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-11T07:22:46.210178+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
    "queries": [
     "Grand Theft Auto V Official Gameplay Video Rockstar Games",
     "GTA Online official gameplay Rockstar Games"
@@ -49,11 +13,47 @@
    "links": []
   },
   {
-   "id": "youtube-202612110341-anime",
+   "id": "youtube-202612110722-series",
+   "category": "series",
+   "limit": 3,
+   "at": "2026-12-11T07:22:46.210265+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
+   "queries": [
+    "official series clip Netflix",
+    "official scene clip Netflix"
+   ],
+   "links": []
+  },
+  {
+   "id": "youtube-202612110722-movie",
+   "category": "movie",
+   "limit": 3,
+   "at": "2026-12-11T07:22:46.210337+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
+   "queries": [
+    "official action movie clip Sony Pictures",
+    "official car chase scene clip Universal Pictures"
+   ],
+   "links": []
+  },
+  {
+   "id": "youtube-202612110722-gaming",
+   "category": "gaming",
+   "limit": 3,
+   "at": "2026-12-11T07:22:46.210409+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
+   "queries": [
+    "Red Dead Redemption 2 official trailer Rockstar Games",
+    "Cyberpunk 2077 official gameplay trailer CD PROJEKT RED"
+   ],
+   "links": []
+  },
+  {
+   "id": "youtube-202612110722-anime",
    "category": "anime",
    "limit": 3,
-   "at": "2026-12-11T03:41:16.949751+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-11T07:22:46.210477+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
    "queries": [
     "Crunchyroll official clip anime scene",
     "Toei Animation official clip"
@@ -61,11 +61,11 @@
    "links": []
   },
   {
-   "id": "youtube-202612110341-marvel",
+   "id": "youtube-202612110722-marvel",
    "category": "marvel",
    "limit": 3,
-   "at": "2026-12-11T03:41:16.949890+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-11T07:22:46.210546+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
    "queries": [
     "Marvel Studios official clip scene",
     "Marvel Entertainment official clip"
@@ -73,11 +73,11 @@
    "links": []
   },
   {
-   "id": "youtube-202612110341-dc",
+   "id": "youtube-202612110722-dc",
    "category": "dc",
    "limit": 3,
-   "at": "2026-12-11T03:41:16.950026+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-11T07:22:46.210612+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
    "queries": [
     "DC official clip scene",
     "The Batman official clip Warner Bros"
@@ -85,11 +85,11 @@
    "links": []
   },
   {
-   "id": "youtube-202612110341-comedy",
+   "id": "youtube-202612110722-comedy",
    "category": "comedy",
    "limit": 3,
-   "at": "2026-12-11T03:41:16.950161+05:30",
-   "reason": "thin=True download_failed=4 bot_checks=4",
+   "at": "2026-12-11T07:22:46.210678+05:30",
+   "reason": "thin=True download_failed=12 bot_checks=4",
    "queries": [
     "Tonight Show Jimmy Fallon official funny moment",
     "Jimmy Kimmel Live official funny clip"
@@ -97,5 +97,5 @@
    "links": []
   }
  ],
- "updated": "2026-12-11T03:41:16.950293+05:30"
+ "updated": "2026-12-11T07:22:46.210739+05:30"
 }
