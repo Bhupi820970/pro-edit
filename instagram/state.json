@@ -36136,6 +36136,23 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-10 21:49"
+  },
+  "-cI7W-5K2Yo": {
+   "accept": false,
+   "reject_reasons": [
+    "channel logo present in the bottom-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 — Official Trailer — The Gig",
+   "channel": "XBOX",
+   "credit": "XBOX",
+   "url": "https://www.youtube.com/watch?v=-cI7W-5K2Yo",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-11 05:35"
   }
  },
  "videos": [
@@ -85702,6 +85719,15 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-10 22:35"
+  },
+  "-cI7W-5K2Yo": {
+   "accept": false,
+   "reject_reasons": [
+    "channel logo present in the bottom-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-11 05:35"
   }
  },
  "failures": [
@@ -94833,6 +94859,60 @@
   },
   {
    "at": "2026-12-11T08:21:12.710327+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-11T11:09:25.209714+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T11:10:14.861521+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T11:11:45.950744+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T11:15:21.695814+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T11:16:52.565426+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T11:18:27.696670+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T11:18:43.499806+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T11:20:13.560220+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T11:20:27.514126+05:30",
    "platform": "instagram",
    "category": "dc",
    "error": "CategoryUnavailable: no clips of a single title for dc"
