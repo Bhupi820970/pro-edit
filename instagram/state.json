@@ -36153,6 +36153,25 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-11 05:35"
+  },
+  "JXZKLfLZkv8": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in top-left corner",
+    "Rockstar Games logo in bottom-right corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Red Dead Redemption 2 - Official Trailer #2 | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=JXZKLfLZkv8",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-11 13:06"
   }
  },
  "videos": [
@@ -85728,6 +85747,17 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-11 05:35"
+  },
+  "JXZKLfLZkv8": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in top-left corner",
+    "Rockstar Games logo in bottom-right corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-11 13:06"
   }
  },
  "failures": [
@@ -95024,6 +95054,60 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T18:35:36.991945+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T18:41:29.487220+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T18:42:40.721583+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T18:45:28.317873+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T18:46:01.705145+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T18:46:24.286549+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T18:48:06.300700+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T18:48:22.526138+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T18:48:37.211312+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
   }
  ],
  "vet_rules": "no-text-v2",
