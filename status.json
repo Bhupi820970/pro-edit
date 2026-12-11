@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:35:36.968523+05:30",
+ "updated": "2026-12-11T08:22:01.821845+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,7 +14,7 @@
    "message": "BACKUP LOW: refill youtube (4/30 ready)"
   },
   "instagram": {
-   "ready": 3,
+   "ready": 2,
    "target": 30,
    "warning": true,
    "produced_today": 0,
@@ -22,7 +22,7 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (3/30 ready)"
+   "message": "BACKUP LOW: refill instagram (2/30 ready)"
   }
  },
  "ready": [
@@ -1241,166 +1241,6 @@
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/yo-anime-20261209-095944.preview.mp4"
   },
   {
-   "id": "in-anime-20261210-225257",
-   "platform": "instagram",
-   "category": "anime",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-10T23:06:16.846576+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-anime-20261210-225257.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-anime-20261210-225257.mp4",
-   "preview_mb": 21.5,
-   "size_mb": 83.5,
-   "title": "The moment the search for a zombie turns unexpected",
-   "hook": "THEY CAME TO FIGHT",
-   "description": "Even zombies can't stop these flowers from blooming. Who is your favorite character in this series?\n\n🎵 Song: \"Firework\" – Katy Perry (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=QGJuMBdaqIw\n🎧 Spotify: https://open.spotify.com/search/Katy%20Perry%20Firework\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#anime #animedit #animeedits #crunchyroll #animeedit #zombieanime #animeeditsbadass #animeclips #animereels #animeboy #animegirl #amv #amvedit #katyperry #firework #animefan #animeworld #Anime #AnimeEdit #Crunchyroll #Cartoon",
-   "hashtags": [
-    "anime",
-    "animedit",
-    "animeedits",
-    "crunchyroll",
-    "animeedit",
-    "zombieanime",
-    "animeeditsbadass",
-    "animeclips",
-    "animereels",
-    "animeboy",
-    "animegirl",
-    "amv",
-    "amvedit",
-    "katyperry",
-    "firework",
-    "animefan",
-    "animeworld",
-    "Anime",
-    "AnimeEdit",
-    "Crunchyroll",
-    "Cartoon"
-   ],
-   "song": {
-    "title": "Firework",
-    "artist": "Katy Perry",
-    "url": "https://www.youtube.com/watch?v=QGJuMBdaqIw",
-    "official_channel": "Katy Perry",
-    "spotify_search": "https://open.spotify.com/search/Katy%20Perry%20Firework"
-   },
-   "song_credit": "\"Firework\" – Katy Perry",
-   "pattern": {
-    "id": "REF",
-    "name": "Reference mix: 15 styles, changing every line"
-   },
-   "captions": [
-    "THERE'S STILL A LOT",
-    "OF FLOWERS LEFT.",
-    "Come on,",
-    "Let's all do it!"
-   ],
-   "duration": 18.07,
-   "sources": [
-    {
-     "id": "JtJegycxF3w_c02",
-     "src_id": "JtJegycxF3w",
-     "path": "/mnt/ph/instagram/sources/chunks/JtJegycxF3w_c02.mkv",
-     "title": "# I'm Looking For a Zombie Episode 2 SUB/DUB | I'm Looking For My Friends",
-     "credit": "Crunchyroll",
-     "url": "https://www.youtube.com/watch?v=JtJegycxF3w"
-    },
-    {
-     "id": "JtJegycxF3w_c03",
-     "src_id": "JtJegycxF3w",
-     "path": "/mnt/ph/instagram/sources/chunks/JtJegycxF3w_c03.mkv",
-     "title": "# I'm Looking For a Zombie Episode 2 SUB/DUB | I'm Looking For My Friends",
-     "credit": "Crunchyroll",
-     "url": "https://www.youtube.com/watch?v=JtJegycxF3w"
-    },
-    {
-     "id": "9NH6l_pKlYM_c02",
-     "src_id": "9NH6l_pKlYM",
-     "path": "/mnt/ph/instagram/sources/chunks/9NH6l_pKlYM_c02.mkv",
-     "title": "# I'm Looking For a Zombie Episode 1 SUB/DUB | I'm Looking For My Dad",
-     "credit": "Crunchyroll",
-     "url": "https://www.youtube.com/watch?v=9NH6l_pKlYM"
-    },
-    {
-     "id": "9NH6l_pKlYM_c03",
-     "src_id": "9NH6l_pKlYM",
-     "path": "/mnt/ph/instagram/sources/chunks/9NH6l_pKlYM_c03.mkv",
-     "title": "# I'm Looking For a Zombie Episode 1 SUB/DUB | I'm Looking For My Dad",
-     "credit": "Crunchyroll",
-     "url": "https://www.youtube.com/watch?v=9NH6l_pKlYM"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 18.07
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -13.2
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 4
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 36.7,
-    "song": 18.9,
-    "beats": 0.0,
-    "scan_plan": 420.3,
-    "render": 216.1,
-    "gemini_meta": 1.0,
-    "shorts_9x16": 77.7,
-    "qa": 5.1,
-    "preview": 23.8
-   },
-   "layout": "story",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-anime-20261210-225257.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-anime-20261210-225257.preview.mp4"
-  },
-  {
    "id": "yo-anime-20261210-225257",
    "platform": "youtube",
    "category": "anime",
@@ -1655,60 +1495,6 @@
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
   },
   {
-   "at": "2026-12-11T04:10:57.236327+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-11T04:11:31.699182+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-11T04:11:54.331354+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-11T04:14:12.583041+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-11T04:15:04.376260+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-11T04:15:55.482055+05:30",
-   "platform": "instagram",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-11T04:16:35.044219+05:30",
-   "platform": "instagram",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-11T04:19:11.022865+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-11T07:14:58.280766+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
    "at": "2026-12-11T07:20:21.491198+05:30",
    "platform": "instagram",
    "category": "romance",
@@ -1743,6 +1529,60 @@
    "platform": "instagram",
    "category": "dc",
    "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-11T08:11:35.686598+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T08:13:01.137673+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T08:14:09.053434+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T08:15:00.983437+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T08:15:57.025738+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T08:16:44.881139+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T08:19:48.431048+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T08:20:32.420248+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T08:21:12.710327+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
   }
  ],
  "box_fetcher": {
@@ -1768,5 +1608,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (3/30 ready)"
+ "message": "BACKUP LOW: refill youtube (4/30 ready) | BACKUP LOW: refill instagram (2/30 ready)"
 }
