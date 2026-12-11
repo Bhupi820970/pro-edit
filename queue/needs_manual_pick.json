@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-11T18:49:24.930624+05:30",
+ "updated": "2026-12-11T18:50:07.937836+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
-   "updated": "2026-12-11T01:52:46+0000",
+   "updated": "2026-12-11T13:19:34+0000",
    "reason": "all Gemini keys quota-exhausted: these clips were not watch-checked (logo/watermark)",
-   "gemini_quota_resets": "2026-12-11 13:30 IST",
+   "gemini_quota_resets": "2026-12-12 13:30 IST",
    "categories": {},
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   },
