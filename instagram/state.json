@@ -36172,6 +36172,42 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-11 13:06"
+  },
+  "dJ9k6y2ckpA": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 | Gameplay Trailer | PS4",
+   "channel": "PlayStation Australia",
+   "credit": "PlayStation Australia",
+   "url": "https://www.youtube.com/watch?v=dJ9k6y2ckpA",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-11 17:08"
+  },
+  "P6RbHOeZS-Q": {
+   "accept": false,
+   "reject_reasons": [
+    "The top-left corner contains a PlayStation logo overlay.",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 - Official Trailer | The Gig | PS4",
+   "channel": "PlayStation España",
+   "credit": "PlayStation España",
+   "url": "https://www.youtube.com/watch?v=P6RbHOeZS-Q",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-11 17:10"
   }
  },
  "videos": [
@@ -85758,6 +85794,32 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-11 13:06"
+  },
+  "dJ9k6y2ckpA": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-11 17:08"
+  },
+  "P6RbHOeZS-Q": {
+   "accept": false,
+   "reject_reasons": [
+    "The top-left corner contains a PlayStation logo overlay.",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-11 17:10"
+  },
+  "-1JcsIbTBuU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-11 17:10"
   }
  },
  "failures": [
@@ -95105,6 +95167,60 @@
   },
   {
    "at": "2026-12-11T18:48:37.211312+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-11T22:37:23.371323+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-11T22:46:24.661592+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-11T22:48:05.795055+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T22:48:28.469747+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-11T22:48:53.480077+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-11T22:49:09.382834+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-11T22:50:40.200283+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-11T22:50:56.119714+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-11T22:51:10.370076+05:30",
    "platform": "instagram",
    "category": "dc",
    "error": "CategoryUnavailable: no clips of a single title for dc"
