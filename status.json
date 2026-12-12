@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:53:58.763093+05:30",
+ "updated": "2026-12-12T07:20:45.466497+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -1109,54 +1109,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-11T07:12:00.179363+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-11T07:13:01.074700+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-11T07:13:48.712591+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-11T07:19:37.671302+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
-  },
-  {
-   "at": "2026-12-11T07:19:54.014396+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-11T07:20:23.193842+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-11T07:22:44.724149+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-11T18:41:47.410151+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-11T18:42:19.040865+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -1194,6 +1146,54 @@
   },
   {
    "at": "2026-12-11T18:49:33.060380+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-12T07:08:31.496929+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-12T07:09:17.267848+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-12T07:10:08.260371+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-12T07:11:09.604799+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-12T07:17:12.552143+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-12T07:17:28.757705+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-12T07:17:57.607733+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-12T07:20:12.207107+05:30",
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
@@ -1291,7 +1291,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-11T23:00:05.702465+05:30",
-  "age_hours": 2.9,
+  "age_hours": 8.3,
   "healthy": true,
   "pool": {
    "gta": 0,
