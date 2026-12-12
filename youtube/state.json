@@ -28087,6 +28087,24 @@
    "via": "youtube-search",
    "category": "gta",
    "at": "2026-12-12 01:32"
+  },
+  "9d3poQHPkhM": {
+   "accept": false,
+   "reject_reasons": [
+    "Xbox logo in the bottom-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 — Official E3 2019 Cinematic Trailer",
+   "channel": "XBOX",
+   "credit": "XBOX",
+   "url": "https://www.youtube.com/watch?v=9d3poQHPkhM",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-12 09:15"
   }
  },
  "videos": [
@@ -66232,6 +66250,22 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-12 01:32"
+  },
+  "9d3poQHPkhM": {
+   "accept": false,
+   "reject_reasons": [
+    "Xbox logo in the bottom-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-12 09:15"
+  },
+  "IzIKr54rgJ4": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-12 09:16"
   }
  },
  "failures": [
@@ -72108,6 +72142,42 @@
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-12T14:36:54.220736+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-12T14:46:55.795899+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-12T14:50:52.799881+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-12T14:52:25.901889+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-12T14:53:48.009531+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-12T15:00:02.315114+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
