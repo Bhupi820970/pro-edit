@@ -85908,6 +85908,12 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-11 17:40"
+  },
+  "yv2QKmf8p78": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-12 02:57"
   }
  },
  "failures": [
@@ -95462,6 +95468,60 @@
    "platform": "instagram",
    "category": "dc",
    "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-12T08:21:11.478763+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-12T08:25:55.535557+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-12T08:28:49.505680+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-12T08:29:53.681733+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-12T08:32:26.828785+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-12T08:33:20.256712+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-12T08:34:03.017132+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-12T08:34:45.010909+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-12T08:37:50.934715+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "vet_rules": "no-text-v2",
