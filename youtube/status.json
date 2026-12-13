@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:00:16.841973+05:30",
+ "updated": "2026-12-13T05:55:56.799109+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
@@ -503,54 +503,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-11T18:49:33.060380+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-12T07:08:31.496929+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-12T07:09:17.267848+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-12T07:10:08.260371+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-12T07:11:09.604799+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-12T07:17:12.552143+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
-  },
-  {
-   "at": "2026-12-12T07:17:28.757705+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-12T07:17:57.607733+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
    "at": "2026-12-12T07:20:12.207107+05:30",
    "platform": "youtube",
    "category": "comedy",
@@ -591,6 +543,54 @@
    "platform": "youtube",
    "category": "anime",
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-13T05:39:13.456541+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-13T05:41:18.672307+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-13T05:42:50.022873+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-13T05:44:12.726114+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-13T05:51:05.002485+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-13T05:52:36.157512+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-13T05:53:04.421221+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-13T05:55:38.791086+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
   }
  ],
  "pattern_history": [
@@ -716,8 +716,8 @@
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-12T11:38:31.640448+05:30",
-  "age_hours": 3.4,
+  "last_run": "2026-12-13T02:09:37.158815+05:30",
+  "age_hours": 3.8,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -732,9 +732,7 @@
    "comedy": 11
   },
   "errors": [
-   "queue youtube-202612120720-movie: Object of type bool is not JSON serializable",
-   "queue youtube-202612120720-anime: Object of type bool is not JSON serializable",
-   "queue youtube-202612120720-comedy: Object of type bool is not JSON serializable"
+   "queue youtube-202612121500-movie: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
  }
