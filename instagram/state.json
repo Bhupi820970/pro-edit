@@ -36242,6 +36242,42 @@
    "via": "official-channel",
    "category": "gta",
    "at": "2026-12-11 17:38"
+  },
+  "67bMQXpy0As": {
+   "accept": false,
+   "reject_reasons": [
+    "top-right corner contains a channel watermark 'GTASERIES.COM'",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "GTA 6 - Opening Intro & Theme Song [PS5 4K]",
+   "channel": "GTA Series Videos",
+   "credit": "GTA Series Videos",
+   "url": "https://www.youtube.com/watch?v=67bMQXpy0As",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-13 03:53"
+  },
+  "HYGZK5ZjcCU": {
+   "accept": false,
+   "reject_reasons": [
+    "on-screen text overlay over the footage (titles, handles, hashtags, tickers)",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "GTA 6 on RTX 5070Ti | Best PC Port So Far.. ( Finally beats PS5 Pro... )",
+   "channel": "Sree05",
+   "credit": "Sree05",
+   "url": "https://www.youtube.com/watch?v=HYGZK5ZjcCU",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-13 03:54"
   }
  },
  "videos": [
@@ -85760,6 +85796,32 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-12 09:06"
+  },
+  "42O9AyEZ01M": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-13 03:52"
+  },
+  "67bMQXpy0As": {
+   "accept": false,
+   "reject_reasons": [
+    "top-right corner contains a channel watermark 'GTASERIES.COM'",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-13 03:53"
+  },
+  "HYGZK5ZjcCU": {
+   "accept": false,
+   "reject_reasons": [
+    "on-screen text overlay over the footage (titles, handles, hashtags, tickers)",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-13 03:54"
   }
  },
  "failures": [
@@ -95800,6 +95862,60 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-13T09:18:56.668077+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-13T09:19:41.799853+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-13T09:21:35.318273+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-13T09:26:16.385764+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-13T09:28:07.017879+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-13T09:28:27.623669+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-13T09:30:04.073450+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-13T09:30:20.567567+05:30",
+   "platform": "instagram",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-13T09:30:34.998733+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
   }
  ],
  "vet_rules": "no-text-v2",
