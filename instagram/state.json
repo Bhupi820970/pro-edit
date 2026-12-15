@@ -36401,6 +36401,23 @@
    "via": "youtube-search",
    "category": "gta",
    "at": "2026-12-15 09:31"
+  },
+  "7wKmJ-0ViBE": {
+   "accept": false,
+   "reject_reasons": [
+    "The bottom-right corner contains a Rockstar Games logo watermark.",
+    "flag:watermark"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Rockstar Just Abandoned GTA 5 Online?! (No December DLC)",
+   "channel": "Digital Car Addict",
+   "credit": "Digital Car Addict",
+   "url": "https://www.youtube.com/watch?v=7wKmJ-0ViBE",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-15 16:59"
   }
  },
  "videos": [
@@ -84202,6 +84219,21 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-15 09:31"
+  },
+  "7wKmJ-0ViBE": {
+   "accept": false,
+   "reject_reasons": [
+    "The bottom-right corner contains a Rockstar Games logo watermark.",
+    "flag:watermark"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-15 16:59"
+  },
+  "o3oK31NM-HY": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-15 17:00"
   }
  },
  "failures": [
@@ -95340,6 +95372,42 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-15T22:27:36.571396+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-15T22:31:20.997861+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-15T22:33:53.113095+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-15T22:35:39.417959+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-15T22:37:04.834068+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-15T22:45:24.220518+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
