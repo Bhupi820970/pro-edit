@@ -28286,6 +28286,25 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-15 09:18"
+  },
+  "JXZKLfLZkv8": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo",
+    "PlayStation logo in top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Red Dead Redemption 2 - Official Trailer #2 | PS4",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=JXZKLfLZkv8",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-16 05:37"
   }
  },
  "videos": [
@@ -66483,6 +66502,17 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-16 03:49"
+  },
+  "JXZKLfLZkv8": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo",
+    "PlayStation logo in top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-16 05:37"
   }
  },
  "failures": [
@@ -72758,6 +72788,54 @@
   },
   {
    "at": "2026-12-16T09:36:36.232333+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-16T11:04:46.453189+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-16T11:10:42.993588+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-16T11:12:09.259222+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-16T11:12:30.731245+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-16T11:14:49.140356+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-16T11:15:32.041135+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-16T11:16:12.299662+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-16T11:19:32.798635+05:30",
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
