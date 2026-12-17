@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:59:47.200748+05:30",
+ "updated": "2026-12-18T01:21:29.910651+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -1199,30 +1199,6 @@
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
   },
   {
-   "at": "2026-12-17T17:59:17.683535+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-17T18:02:47.561158+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-17T18:11:06.515421+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
-  },
-  {
-   "at": "2026-12-17T18:36:37.037708+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-17T18:47:17.365896+05:30",
    "platform": "instagram",
    "category": "anime",
@@ -1287,16 +1263,40 @@
    "platform": "instagram",
    "category": "anime",
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
+  },
+  {
+   "at": "2026-12-18T01:06:08.074269+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-18T01:12:56.696770+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-18T01:15:53.163787+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-18T01:20:44.694890+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-17T17:06:12.286617+05:30",
-  "age_hours": 3.8,
+  "last_run": "2026-12-18T00:49:14.626286+05:30",
+  "age_hours": 0.5,
   "healthy": true,
   "pool": {
    "gta": 0,
    "gaming": 1,
-   "movie": 3,
+   "movie": 1,
    "romance": 1,
    "series": 5,
    "marvel": 1,
@@ -1306,8 +1306,7 @@
    "comedy": 11
   },
   "errors": [
-   "queue youtube-202612170954-comedy: Object of type bool is not JSON serializable",
-   "pool gta: Object of type bool is not JSON serializable"
+   "queue youtube-202612172050-comedy: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
  },
