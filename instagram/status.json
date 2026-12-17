@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:02:53.802014+05:30",
+ "updated": "2026-12-17T21:59:22.590116+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
@@ -640,24 +640,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-17T17:46:54.000324+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-17T17:48:15.334358+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
-  },
-  {
-   "at": "2026-12-17T17:55:04.777357+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
    "at": "2026-12-17T17:59:17.683535+05:30",
    "platform": "instagram",
    "category": "gta",
@@ -725,6 +707,24 @@
   },
   {
    "at": "2026-12-17T21:01:23.561086+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
+  },
+  {
+   "at": "2026-12-17T21:43:41.928494+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-17T21:48:07.734909+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-17T21:58:42.465038+05:30",
    "platform": "instagram",
    "category": "anime",
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
@@ -854,7 +854,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-17T17:06:12.286617+05:30",
-  "age_hours": 4.0,
+  "age_hours": 4.9,
   "healthy": true,
   "pool": {
    "gta": 0,
