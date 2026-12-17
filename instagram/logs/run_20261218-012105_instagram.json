@@ -1,0 +1,726 @@
+{
+ "platform": "instagram",
+ "made": [],
+ "failures": [
+  "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt",
+  "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage",
+  "CategoryUnavailable: no clips of a single title for gaming",
+  "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 600.1,
+    "total": 600.1
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "romance",
+   "ok": false,
+   "timings": {
+    "gather": 112.1,
+    "song": 88.6,
+    "beats": 0.0,
+    "scan_plan": 29.1,
+    "more_clips": 180.0,
+    "total": 409.9
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 175.2,
+    "total": 175.2
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "anime",
+   "ok": false,
+   "timings": {
+    "gather": 28.6,
+    "song": 59.5,
+    "beats": 0.0,
+    "scan_plan": 185.8,
+    "more_clips": 18.9,
+    "total": 292.7
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 916.0,
+  "song": 148.1,
+  "beats": 0.0,
+  "scan_plan": 214.9,
+  "more_clips": 198.9
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 4,
+  "vetted": 26,
+  "rejected": [
+   {
+    "id": "N4oPYN13n90",
+    "title": "Resident Evil (2026) 4K - F*ck Off, Zombie Lady!!! (1/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo watermark present in bottom left corner",
+     "4K resolution badge overlay present in bottom left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "W5tp9eVxH2E",
+    "title": "Resident Evil (2026) 4K - The Paul Walter Hauser Monster Chase (5/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo present in the bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "PKZdYv4KDnM",
+    "title": "Resident Evil (2026) 4K - He's F*cking Infected! (10/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo watermark present in bottom left corner",
+     "4K resolution badge overlay present in bottom left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "f4zeZXYTfUw",
+    "title": "Resident Evil (2026) 4K - Are They Zombies??? (3/10) | Movieclips",
+    "reasons": [
+     "Channel logo (RT) and resolution watermark (4K) present in the bottom left corner.",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "cuDPtSiKmro",
+    "title": "Resident Evil (2026) 4K - BAD DOG! (2/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo and 4K text overlay in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "5PkMNypeI9U",
+    "title": "Resident Evil (2026) 4K - Freaky Little Girl! (4/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo watermark in the bottom left corner",
+     "4K resolution badge overlay in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "miVAjPFAyFQ",
+    "title": "Resident Evil (2026) 4K - Acid Puke Monster & The Elevator (8/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo watermark in the bottom-left corner",
+     "4K resolution badge overlay in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "rfC0wiJds7M",
+    "title": "Casino Royale (2006) 4K - Vesper's Last Breath (Heartbreaking) (10/10) | Movieclips",
+    "reasons": [
+     "Channel watermark and RT logo present in the bottom left corner",
+     "4K text overlay in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "imzXkBaA14c",
+    "title": "Casino Royale (2006) 4K - Bond and Vesper in Love (9/10) | Movieclips",
+    "reasons": [
+     "Channel watermark 'RT' logo present in the bottom-left corner.",
+     "Overlay text '4K' present in the bottom-left area.",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "js2zDiiZguM",
+    "title": "Casino Royale (2006) 4K - Mads Mikkelsen Goes ALL IN (6/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo watermark in bottom-left corner",
+     "4K overlay graphic in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "eI6ItSQ1XYk",
+    "title": "Casino Royale (2006) 4K - The Embassy Infiltration (SUPER Illegal) (3/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes watermark present in bottom left corner",
+     "4K overlay present in bottom left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "1XlNo5VrAh8",
+    "title": "Casino Royale (2006) 4K - Eva Green IS Bond Girl Vesper Lynd (5/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo watermark present in bottom left corner",
+     "4K resolution badge overlay present in bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "gTXrgJ9baPM",
+    "title": "Casino Royale (2006) 4K - Daniel Craig Is BUILT (4/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and 4K resolution watermark present in the bottom-left corner.",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "P89daudt6sA",
+    "title": "Casino Royale (2006) 4K - Bond POISONED?! (7/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo present in bottom-left corner",
+     "4K badge present in bottom-left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "8GAuWL9d3pQ",
+    "title": "The End of Oak Street | Dinosaur In The Backyard | Movie Clip | Warner Bros. Entertainment",
+    "reasons": [
+     "channel_logo present in the top-left corner",
+     "flag:channel_logo"
+    ],
+    "via": "youtube-search"
+   },
+   {
+    "id": "j6_g9Wty2y8",
+    "title": "Seven 4K Movie Clip | How Much Money Do You Got? | Warner Bros. Entertainment",
+    "reasons": [
+     "thumbnail has on-screen text overlays (MOVIE CLIP and SE7EN)"
+    ],
+    "via": "youtube-search"
+   },
+   {
+    "id": "YeOZwM-jurA",
+    "title": "The End of Oak Street | Titanoboa Snake Attack | Movie Clip | Warner Bros. Entertainment",
+    "reasons": [
+     "channel_logo",
+     "text_overlay",
+     "flag:channel_logo"
+    ],
+    "via": "youtube-search"
+   },
+   {
+    "id": "5dNLS60IIEI",
+    "title": "Weeds - At a Cartel Doctor (S5E1) (2/5) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes / Movieclips logo present in the bottom-left corner.",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "stwQo5nc_xU",
+    "title": "Weeds - Let's Go Have Sex! (S5E1) (1/5) | Movieclips",
+    "reasons": [
+     "channel logo in bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ZdrU1jg_z-E",
+    "title": "Weeds - They Won't Take Her Organs! (S5E1) (3/5) | Movieclips",
+    "reasons": [
+     "channel logo present in the bottom-left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "N0ErRg0_Acc",
+    "title": "Weeds - Everybody's PISSED at Nancy (S5E1) (4/5) | Movieclips",
+    "reasons": [
+     "bottom-left corner contains the Movieclips RT logo watermark",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "-3qOt4EmrGI",
+    "title": "Weeds - Flashmob Dance! (S5E1) (5/5) | Movieclips",
+    "reasons": [
+     "bottom-left channel logo present",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "3j2qtOs8SwM",
+    "title": "The Devil Wears Prada 2 | Official Clip",
+    "reasons": [
+     "on-screen text overlay over the footage"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "TDYFdc3xA-c",
+    "title": "The Devil Wears Prada 2 | Official Clip",
+    "reasons": [
+     "Contains prominent overlay text including movie title 'THE DEVIL WEARS PRADA 2' and 'OFFICIAL CLIP'"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "1-u-e2TLwhs",
+    "title": "The Devil Wears Prada 2 | Official Clip",
+    "reasons": [
+     "burnt-in title card and official clip text overlay over the footage"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ClDBtHbwT-E",
+    "title": "The Dog Stars | Official Clip",
+    "reasons": [
+     "burnt_in_subtitles_or_captions"
+    ],
+    "via": "official-channel"
+   }
+  ],
+  "accepted": [],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "romance",
+   "gaming",
+   "anime"
+  ],
+  "runner_skipped": 27,
+  "box_clips_used": 4,
+  "failed_ids": [
+   "-TOuZ0j-MSY",
+   "ZGFbd-zF_Cg",
+   "-lRkaY8QFMo",
+   "EQh1XpjH9bk"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key9",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  }
+ ],
+ "skipped_categories": [
+  "anime",
+  "gaming",
+  "romance"
+ ],
+ "quota_blocked": false,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0
+  },
+  "exhausted": true,
+  "reset_at": "2026-12-18 13:30 IST"
+ }
+}
