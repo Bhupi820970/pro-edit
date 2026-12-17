@@ -28322,6 +28322,24 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-16 18:58"
+  },
+  "SdapMauuxAA": {
+   "accept": false,
+   "reject_reasons": [
+    "Xbox logo in the bottom-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 — Official Gameplay Trailer",
+   "channel": "XBOX",
+   "credit": "XBOX",
+   "url": "https://www.youtube.com/watch?v=SdapMauuxAA",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-16 23:49"
   }
  },
  "videos": [
@@ -66557,6 +66575,16 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-16 18:58"
+  },
+  "SdapMauuxAA": {
+   "accept": false,
+   "reject_reasons": [
+    "Xbox logo in the bottom-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-16 23:49"
   }
  },
  "failures": [
@@ -72946,6 +72974,54 @@
   },
   {
    "at": "2026-12-17T00:43:57.183393+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-17T05:16:06.240836+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-17T05:17:36.302341+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for movie, need 2"
+  },
+  {
+   "at": "2026-12-17T05:26:45.723620+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-17T05:27:07.135638+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-17T05:27:27.103930+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-17T05:27:42.603257+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-17T05:27:56.670987+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-17T05:29:48.312090+05:30",
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
