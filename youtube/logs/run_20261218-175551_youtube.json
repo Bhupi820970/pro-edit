@@ -1,0 +1,80 @@
+{
+ "platform": "youtube",
+ "made": [],
+ "failures": [
+  "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt",
+  "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt",
+  "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 600.0,
+    "total": 600.1
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 600.0,
+    "total": 600.0
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 600.0,
+    "total": 600.0
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 1800.0
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 3,
+  "vetted": 0,
+  "rejected": [],
+  "accepted": [],
+  "bot_checks": 0,
+  "fallback_used": false,
+  "thin": [],
+  "runner_skipped": 0,
+  "box_clips_used": 0,
+  "failed_ids": [
+   "BO8lX3hDU30",
+   "8X2kIfS6fb8",
+   "BO8lX3hDU30"
+  ]
+ },
+ "gemini_calls": [],
+ "skipped_categories": [],
+ "quota_blocked": false,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 12,
+   "gemini-3.1-flash-lite": 12,
+   "gemini-flash-lite-latest": 12,
+   "gemini-3-flash-preview": 12,
+   "gemini-3.8-flash": 12,
+   "gemini-flash-latest": 12,
+   "gemini-3.1-flash-lite-preview": 12,
+   "gemini-3.5-flash": 12,
+   "gemini-3.6-flash": 12,
+   "gemma-4-31b-it": 12,
+   "gemma-4-26b-a4b-it": 12
+  },
+  "exhausted": false,
+  "reset_at": "2026-12-19 13:30 IST"
+ }
+}
