@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:52:55.865979+05:30",
+ "updated": "2026-12-18T17:56:14.166556+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -1109,24 +1109,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-17T20:47:06.816955+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-17T20:50:09.445313+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-18T03:17:25.350749+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-18T03:19:04.167094+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -1197,6 +1179,24 @@
    "platform": "youtube",
    "category": "anime",
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-18T17:35:35.476899+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-18T17:45:35.753137+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-18T17:55:36.052729+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
   },
   {
    "at": "2026-12-18T14:22:44.760271+05:30",
