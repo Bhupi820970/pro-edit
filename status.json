@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:34:35.801444+05:30",
+ "updated": "2026-12-18T11:33:08.299121+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -14,7 +14,7 @@
    "message": "BACKUP LOW: refill youtube (3/30 ready)"
   },
   "instagram": {
-   "ready": 3,
+   "ready": 2,
    "target": 30,
    "warning": true,
    "produced_today": 1,
@@ -22,7 +22,7 @@
     6,
     7
    ],
-   "message": "BACKUP LOW: refill instagram (3/30 ready)"
+   "message": "BACKUP LOW: refill instagram (2/30 ready)"
   }
  },
  "ready": [
@@ -1104,355 +1104,6 @@
    "twin_of": "in-anime-20261209-095944",
    "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/yo-anime-20261209-095944.mp4",
    "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/test-renders/yo-anime-20261209-095944.preview.mp4"
-  },
-  {
-   "id": "in-movie-20261218-091225",
-   "platform": "instagram",
-   "category": "movie",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-18T09:31:02.621510+05:30",
-   "path": "/mnt/ph/instagram/ready/instagram/in-movie-20261218-091225.mp4",
-   "preview": "/mnt/ph/instagram/prev/in-movie-20261218-091225.mp4",
-   "preview_mb": 22.5,
-   "size_mb": 217.5,
-   "title": "The moment Peter Parker met Mary Jane Watson in Spider-Man 2002",
-   "hook": "WHERE IT ALL STARTED",
-   "description": "Tobey Maguire as Peter Parker set the ultimate standard for the friendly neighborhood hero. What is your all-time favorite scene from the 2002 movie?\n\n🎵 Song: \"Immigrant Song\" – Led Zeppelin (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=y8OtzJtp-EM\n🎧 Spotify: https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#spiderman #tobeymaguire #spiderman2002 #peterparker #maryjanewatson #marvel #sonyrictures #mcu #spidermanedit #movceedit #nostalgia #classicmovies #superhero #samraimi #comicbooks #filmtok #cinematography #MovieEdit #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "spiderman",
-    "tobeymaguire",
-    "spiderman2002",
-    "peterparker",
-    "maryjanewatson",
-    "marvel",
-    "sonyrictures",
-    "mcu",
-    "spidermanedit",
-    "movceedit",
-    "nostalgia",
-    "classicmovies",
-    "superhero",
-    "samraimi",
-    "comicbooks",
-    "filmtok",
-    "cinematography",
-    "MovieEdit",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Immigrant Song",
-    "artist": "Led Zeppelin",
-    "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM",
-    "official_channel": "Led Zeppelin",
-    "spotify_search": "https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song"
-   },
-   "song_credit": "\"Immigrant Song\" – Led Zeppelin",
-   "pattern": {
-    "id": "REF",
-    "name": "Reference mix: 15 styles, changing every line"
-   },
-   "captions": [
-    "HEY,",
-    "UH,",
-    "Can I take your",
-    "Picture?",
-    "I need one with",
-    "A STUDENT IN IT.",
-    "SURE,",
-    "YEAH.",
-    "Great.",
-    "Where do you want",
-    "Me?",
-    "OH,",
-    "Over here.",
-    "CHARLES,",
-    "CAN WE DRIVE AROUND",
-    "THE CORNER,",
-    "Please?",
-    "Why?",
-    "DAD,",
-    "Kids.",
-    "FOR THE FIELD TRIP",
-    "And the roles.",
-    "Why,",
-    "You want me to",
-    "TRADE IN MY CAR",
-    "FOR A JET OF",
-    "JUST BECAUSE YOU FLUNKED",
-    "Out of every private",
-    "You to?",
-    "Don't ever be ashamed",
-    "Of who you are.",
-    "I AM.",
-    "JUST WITH HIM.",
-    "Forget it."
-   ],
-   "duration": 47.7,
-   "sources": [
-    {
-     "id": "OS9lmBStQ9c_c00",
-     "src_id": "OS9lmBStQ9c",
-     "path": "/mnt/ph/instagram/sources/chunks/OS9lmBStQ9c_c00.mkv",
-     "title": "SPIDER-MAN [2002] - First 10 Minutes",
-     "credit": "Sony Pictures Entertainment",
-     "url": "https://www.youtube.com/watch?v=OS9lmBStQ9c"
-    },
-    {
-     "id": "OS9lmBStQ9c_c01",
-     "src_id": "OS9lmBStQ9c",
-     "path": "/mnt/ph/instagram/sources/chunks/OS9lmBStQ9c_c01.mkv",
-     "title": "SPIDER-MAN [2002] - First 10 Minutes",
-     "credit": "Sony Pictures Entertainment",
-     "url": "https://www.youtube.com/watch?v=OS9lmBStQ9c"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 47.7
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -17.3
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 34
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 39.8,
-    "song": 61.0,
-    "beats": 0.0,
-    "scan_plan": 169.1,
-    "render": 563.6,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 214.9,
-    "qa": 14.8,
-    "preview": 52.4
-   },
-   "layout": "story",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261218-091225.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/in-movie-20261218-091225.preview.mp4"
-  },
-  {
-   "id": "yo-movie-20261218-091225",
-   "platform": "youtube",
-   "category": "movie",
-   "format": "shorts",
-   "state": "ready",
-   "created": "2026-12-18T09:31:02.621510+05:30",
-   "path": "/mnt/ph/instagram/ready/youtube/yo-movie-20261218-091225.mp4",
-   "preview": "/mnt/ph/instagram/prev/yo-movie-20261218-091225.mp4",
-   "preview_mb": 22.5,
-   "size_mb": 217.5,
-   "title": "The moment Peter Parker met Mary Jane Watson in Spider-Man 2002",
-   "hook": "WHERE IT ALL STARTED",
-   "description": "Tobey Maguire as Peter Parker set the ultimate standard for the friendly neighborhood hero. What is your all-time favorite scene from the 2002 movie?\n\n🎵 Song: \"Immigrant Song\" – Led Zeppelin (original recording)\n🔗 Official audio: https://www.youtube.com/watch?v=y8OtzJtp-EM\n🎧 Spotify: https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song\n✂️ Edit by Vice Cartel\nFan-made edit for entertainment. All rights to the music and footage belong to their owners; no copyright infringement intended. Rights holders: contact us and we'll credit or remove.\n\n#spiderman #tobeymaguire #spiderman2002 #peterparker #maryjanewatson #marvel #sonyrictures #mcu #spidermanedit #movceedit #nostalgia #classicmovies #superhero #samraimi #comicbooks #filmtok #cinematography #MovieEdit #MovieScenes #Cinema #FilmEdit",
-   "hashtags": [
-    "spiderman",
-    "tobeymaguire",
-    "spiderman2002",
-    "peterparker",
-    "maryjanewatson",
-    "marvel",
-    "sonyrictures",
-    "mcu",
-    "spidermanedit",
-    "movceedit",
-    "nostalgia",
-    "classicmovies",
-    "superhero",
-    "samraimi",
-    "comicbooks",
-    "filmtok",
-    "cinematography",
-    "MovieEdit",
-    "MovieScenes",
-    "Cinema",
-    "FilmEdit"
-   ],
-   "song": {
-    "title": "Immigrant Song",
-    "artist": "Led Zeppelin",
-    "url": "https://www.youtube.com/watch?v=y8OtzJtp-EM",
-    "official_channel": "Led Zeppelin",
-    "spotify_search": "https://open.spotify.com/search/Led%20Zeppelin%20Immigrant%20Song"
-   },
-   "song_credit": "\"Immigrant Song\" – Led Zeppelin",
-   "pattern": {
-    "id": "REF",
-    "name": "Reference mix: 15 styles, changing every line"
-   },
-   "captions": [
-    "HEY,",
-    "UH,",
-    "Can I take your",
-    "Picture?",
-    "I need one with",
-    "A STUDENT IN IT.",
-    "SURE,",
-    "YEAH.",
-    "Great.",
-    "Where do you want",
-    "Me?",
-    "OH,",
-    "Over here.",
-    "CHARLES,",
-    "CAN WE DRIVE AROUND",
-    "THE CORNER,",
-    "Please?",
-    "Why?",
-    "DAD,",
-    "Kids.",
-    "FOR THE FIELD TRIP",
-    "And the roles.",
-    "Why,",
-    "You want me to",
-    "TRADE IN MY CAR",
-    "FOR A JET OF",
-    "JUST BECAUSE YOU FLUNKED",
-    "Out of every private",
-    "You to?",
-    "Don't ever be ashamed",
-    "Of who you are.",
-    "I AM.",
-    "JUST WITH HIM.",
-    "Forget it."
-   ],
-   "duration": 47.7,
-   "sources": [
-    {
-     "id": "OS9lmBStQ9c_c00",
-     "src_id": "OS9lmBStQ9c",
-     "path": "/mnt/ph/instagram/sources/chunks/OS9lmBStQ9c_c00.mkv",
-     "title": "SPIDER-MAN [2002] - First 10 Minutes",
-     "credit": "Sony Pictures Entertainment",
-     "url": "https://www.youtube.com/watch?v=OS9lmBStQ9c"
-    },
-    {
-     "id": "OS9lmBStQ9c_c01",
-     "src_id": "OS9lmBStQ9c",
-     "path": "/mnt/ph/instagram/sources/chunks/OS9lmBStQ9c_c01.mkv",
-     "title": "SPIDER-MAN [2002] - First 10 Minutes",
-     "credit": "Sony Pictures Entertainment",
-     "url": "https://www.youtube.com/watch?v=OS9lmBStQ9c"
-    }
-   ],
-   "qa": {
-    "pass": true,
-    "checks": {
-     "duration": {
-      "ok": true,
-      "value": 47.7
-     },
-     "resolution": {
-      "ok": true,
-      "value": "2160x3840",
-      "want": "2160x3840"
-     },
-     "min_1080p": {
-      "ok": true,
-      "value": "2160x3840"
-     },
-     "audio": {
-      "ok": true,
-      "mean_db": -17.3
-     },
-     "black_frames": {
-      "ok": true,
-      "mid_video": [],
-      "ending_black": false
-     },
-     "captions_safe_area": {
-      "ok": true,
-      "outside": [],
-      "count": 34
-     },
-     "captions_clear_of_faces": {
-      "ok": true,
-      "covering": []
-     },
-     "captions_only_in_dialogue": {
-      "ok": true,
-      "stray": []
-     },
-     "no_name_pops": {
-      "ok": true
-     },
-     "real_spoken_lines_sfx_song": {
-      "ok": true,
-      "problems": []
-     },
-     "story_structure": {
-      "ok": true,
-      "problems": []
-     },
-     "ending_not_ringtone": {
-      "ok": true,
-      "score": 0.0
-     }
-    }
-   },
-   "timings": {
-    "gather": 39.8,
-    "song": 61.0,
-    "beats": 0.0,
-    "scan_plan": 169.1,
-    "render": 563.6,
-    "gemini_meta": 1.1,
-    "shorts_9x16": 214.9,
-    "qa": 14.8,
-    "preview": 52.4
-   },
-   "layout": "story",
-   "twin_of": "in-movie-20261218-091225",
-   "release_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261218-091225.mp4",
-   "preview_url": "https://github.com/Bhupi820970/pro-edit/releases/download/vc-ready/yo-movie-20261218-091225.preview.mp4"
   }
  ],
  "approved": [],
@@ -1548,48 +1199,6 @@
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   },
   {
-   "at": "2026-12-18T03:37:52.593005+05:30",
-   "platform": "instagram",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-18T04:43:51.257450+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-18T04:44:17.315993+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-18T04:50:51.875819+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-18T04:57:57.826166+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-18T04:59:08.561267+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-18T05:00:32.590469+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "CategoryUnavailable: no clips of a single title for movie"
-  },
-  {
    "at": "2026-12-18T05:02:30.942199+05:30",
    "platform": "instagram",
    "category": "marvel",
@@ -1636,6 +1245,48 @@
    "platform": "instagram",
    "category": "gta",
    "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-18T11:05:19.683310+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-18T11:15:30.888274+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-18T11:22:51.495613+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-18T11:23:46.053164+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-18T11:24:35.441357+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-18T11:25:31.363291+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-18T11:32:12.008512+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
   }
  ],
  "box_fetcher": {
@@ -1658,5 +1309,5 @@
   "message": "OK"
  },
  "warning": true,
- "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (3/30 ready)"
+ "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (2/30 ready)"
 }
