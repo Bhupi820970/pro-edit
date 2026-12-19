@@ -37738,6 +37738,23 @@
    "via": "youtube-search",
    "category": "gta",
    "at": "2026-12-19 03:33"
+  },
+  "uWoX3jNfEmU": {
+   "accept": false,
+   "reject_reasons": [
+    "Bottom-right corner contains a Rockstar Games logo watermark.",
+    "flag:watermark"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "GTA 6 ONLINE - EVERYTHING YOU NEED TO KNOW!",
+   "channel": "T5G",
+   "credit": "T5G",
+   "url": "https://www.youtube.com/watch?v=uWoX3jNfEmU",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-19 22:54"
   }
  },
  "videos": [
@@ -86589,6 +86606,21 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-19 10:55"
+  },
+  "_HzoxenmVdA": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-19 22:51"
+  },
+  "uWoX3jNfEmU": {
+   "accept": false,
+   "reject_reasons": [
+    "Bottom-right corner contains a Rockstar Games logo watermark.",
+    "flag:watermark"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-19 22:54"
   }
  },
  "failures": [
@@ -99557,6 +99589,42 @@
    "platform": "instagram",
    "category": "anime",
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-20T04:20:00.228830+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-20T04:26:36.908265+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-20T04:27:28.616656+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-20T04:33:40.570311+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-20T04:34:37.580904+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-20T04:41:04.996523+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -99812,6 +99880,10 @@
   "headlights alok and alan walker ft kiddo": {
    "ringtone": false,
    "score": 0.0
+  },
+  "new rules dua lipa": {
+   "ringtone": false,
+   "score": 0.017
   }
  },
  "pattern_cycle": {
