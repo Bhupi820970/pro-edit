@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T05:55:00.682828+05:30",
+ "updated": "2026-12-19T08:55:58.991973+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
@@ -11,12 +11,31 @@
   },
   "instagram": {
    "platform": "instagram",
-   "updated": "2026-12-19T00:23:45+0000",
+   "updated": "2026-12-19T03:25:15+0000",
    "reason": "all Gemini keys quota-exhausted: these clips were not watch-checked (logo/watermark)",
    "gemini_quota_resets": "2026-12-19 13:30 IST",
-   "categories": {},
+   "categories": {
+    "gta": [
+     {
+      "id": "FoeY-ojQJUs",
+      "url": "https://www.youtube.com/watch?v=FoeY-ojQJUs",
+      "title": "Rockstar Has MASSIVE Plans for GTA 6",
+      "channel": "Hazard",
+      "via": "youtube-search",
+      "on_runner": false
+     },
+     {
+      "id": "3oMufTQsu1E",
+      "url": "https://www.youtube.com/watch?v=3oMufTQsu1E",
+      "title": "GTA 6 vs GTA 5 [CAR INTERIOR COMPARISON]",
+      "channel": "Vučko100",
+      "via": "youtube-search",
+      "on_runner": false
+     }
+    ]
+   },
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   }
  },
- "waiting": 0
+ "waiting": 2
 }
