@@ -1,0 +1,812 @@
+{
+ "platform": "youtube",
+ "made": [],
+ "failures": [
+  "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt",
+  "CategoryUnavailable: no clips of a single title for gaming",
+  "CategoryUnavailable: only 1 distinct source video(s) for series, need 2",
+  "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+ ],
+ "attempts": [
+  {
+   "attempt": 1,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 600.1,
+    "total": 600.1
+   }
+  },
+  {
+   "attempt": 2,
+   "category": "gaming",
+   "ok": false,
+   "timings": {
+    "gather": 143.0,
+    "total": 143.0
+   }
+  },
+  {
+   "attempt": 3,
+   "category": "series",
+   "ok": false,
+   "timings": {
+    "gather": 164.2,
+    "total": 164.2
+   }
+  },
+  {
+   "attempt": 4,
+   "category": "movie",
+   "ok": false,
+   "timings": {
+    "gather": 164.0,
+    "song": 22.6,
+    "beats": 10.4,
+    "scan_plan": 227.1,
+    "more_clips": 89.8,
+    "total": 513.8
+   }
+  }
+ ],
+ "step_totals_s": {
+  "gather": 1071.3,
+  "song": 22.6,
+  "beats": 10.4,
+  "scan_plan": 227.1,
+  "more_clips": 89.8
+ },
+ "slowest_step": "gather",
+ "sourcing": {
+  "downloaded": 0,
+  "download_failed": 8,
+  "vetted": 33,
+  "rejected": [
+   {
+    "id": "wSJQfZqG6Hs",
+    "title": "The Fugitive (1993) 4K - The Prison Bus Crash (1/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo present in bottom-left corner",
+     "4K text overlay / channel graphic present in bottom-left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "hRiMKW8EPK0",
+    "title": "The Fugitive (1993) 4K - Tommy Lee Jones Shoots Copeland (3/10) | Movieclips",
+    "reasons": [
+     "Channel logo in bottom left corner",
+     "Watermark in bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ROAZy12jfQ0",
+    "title": "The Fugitive (1993) 4K - Harrison Ford Saves Tommy Lee Jones (10/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo watermark in bottom-left corner",
+     "4K overlay in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "SU8RsOp4nWo",
+    "title": "The Fugitive (1993) 4K - The Samples Were Switched (8/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes / Movieclips logo overlay in the bottom left corner",
+     "4K resolution badge overlay in the bottom left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "pWAJ3uUCbUs",
+    "title": "The Fugitive (1993) 4K - The Dam Jump (2/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) channel logo in the bottom-left corner",
+     "4K resolution badge in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "D82BE8wo9Ug",
+    "title": "The Fugitive (1993) 4K - Harrison Ford Calls Tommy Lee Jones (6/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and 4K resolution badge in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "eQ4uDBHBjFU",
+    "title": "The Fugitive (1993) 4K - The Staircase Chase (4/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes watermark present in bottom-left corner",
+     "4K badge present in bottom-left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "5YKDc4EhztU",
+    "title": "The Fugitive (1993) 4K - The Rooftop Fight (9/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo present in bottom-left corner",
+     "4K overlay present in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "96QG-IFjz9g",
+    "title": "The Fugitive (1993) 4K - St. Patrick's Day Parade Manhunt (5/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo watermark in bottom-left corner",
+     "4K badge overlay in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "Yj149C89P2s",
+    "title": "The Fugitive (1993) 4K - Elevated Train Standoff (7/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo present in the bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ieh0oIrCs3k",
+    "title": "Quantum of Solace (2008) 4K - Epic Italian Chase (2/10) | Movieclips",
+    "reasons": [
+     "channel watermark in bottom left corner",
+     "on-screen text overlay in bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "II9HUgZKVts",
+    "title": "Quantum of Solace (2008) 4K - James Bond Interrogates Mr. White (1/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and 4K text overlay in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "VBNyqW65l-o",
+    "title": "Quantum of Solace (2008) 4K - Camille's Fiery Revenge (8/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes Movieclips logo in bottom-left corner",
+     "4K resolution badge overlay in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "Dkxgk-BCZ3o",
+    "title": "Quantum of Solace (2008) 4K - Wild Airplane Chase (7/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo and 4K resolution badge are present in the bottom-left corner.",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "hRlgIg4SOh0",
+    "title": "Quantum of Solace (2008) 4K - Bond's Unfinished Business (10/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and filmstrip icon in bottom-left corner",
+     "4K resolution badge overlay next to the logo",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "Q8BpUmrFNls",
+    "title": "Quantum of Solace (2008) 4K - Brutal Knife Fight (3/10) | Movieclips",
+    "reasons": [
+     "Channel watermark present in bottom left corner (Rotten Tomatoes RT logo)",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "LSAkphldmDk",
+    "title": "Quantum of Solace (2008) 4K - Mathis Dies (6/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo present in the bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "oN0WwM9qylQ",
+    "title": "Quantum of Solace (2008) 4K - The Opera Shootout (5/10) | Movieclips",
+    "reasons": [
+     "Watermark or channel logo present in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "sik9JKhaNck",
+    "title": "Quantum of Solace (2008) 4K - Bond Girl Boat Rescue (4/10) | Movieclips",
+    "reasons": [
+     "Channel logo and watermark present in the bottom-left corner.",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "mZ2Q10sBMgI",
+    "title": "Quantum of Solace (2008) 4K - Bond Makes Greene Drink Oil (9/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes / Movieclips logo in bottom left corner",
+     "4K resolution badge in bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ijup4VyEz94",
+    "title": "Street Fighter (2026) 4K - Chun-Li, Ken, and Dan vs. Evil Ryu (10/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes watermark present in bottom left corner",
+     "4K overlay present in bottom left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "-aXkvDgRv8k",
+    "title": "Street Fighter (2026) 4K - Ken vs. 50 Cent (4/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes logo present in bottom-left corner",
+     "4K text overlay present in bottom-left area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "Ze4E1sqche4",
+    "title": "Street Fighter (2026) 4K - Dhalsim vs. Ken (6/10) | Movieclips",
+    "reasons": [
+     "Channel watermark or logo present in the bottom-left corner.",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "X6jQ25JLoqA",
+    "title": "Street Fighter (2026) 4K - BAR FIGHT!!! (3/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo present in bottom-left corner",
+     "4K badge present in bottom-left/center area",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "tlbsg-kU6-g",
+    "title": "Street Fighter (2026) 4K - Akuma Kills Master Gouken & Hotel Fight (1/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes watermark and 4K logo in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "ROudF9_4IJ8",
+    "title": "Street Fighter (2026) 4K - Ryu vs. Akuma (9/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and 4K watermark present in bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "fHp7X_wRng8",
+    "title": "Street Fighter (2026) 4K - Ken vs. Ryu (8/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) channel logo in the bottom left corner",
+     "4K resolution badge overlay in the bottom left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "vkpE7yhvUCo",
+    "title": "Street Fighter (2026) 4K - Jason Momoa Is Blanka (5/10) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo and 4K resolution badge present in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "7o_yIPoN1rY",
+    "title": "Street Fighter (2026) 4K - E. Honda vs. Ryu (2/10) | Movieclips",
+    "reasons": [
+     "channel logo present in bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "5HdkE3PZrVg",
+    "title": "Street Fighter (2026) 4K - Chun-Li, Ryu, and Ken Fight Bison's Men (7/10) | Movieclips",
+    "reasons": [
+     "channel logo present in bottom left corner",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "O-_-gNXszOA",
+    "title": "Doomsday Avengers (2026) - Zeus Battles the Gods (5/8) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes channel logo present in the bottom-left corner.",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "YF8Vf0g90LY",
+    "title": "Doomsday Avengers (2026) - Zeus Kills Apollo (1/8) | Movieclips",
+    "reasons": [
+     "channel_logo",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   },
+   {
+    "id": "s5AlwgdkiLA",
+    "title": "Doomsday Avengers (2026) - Zeus vs. Baba Yaga (7/8) | Movieclips",
+    "reasons": [
+     "Rotten Tomatoes (RT) logo present in the bottom-left corner",
+     "flag:watermark",
+     "flag:channel_logo"
+    ],
+    "via": "official-channel"
+   }
+  ],
+  "accepted": [],
+  "bot_checks": 4,
+  "fallback_used": true,
+  "thin": [
+   "gaming",
+   "series",
+   "movie"
+  ],
+  "runner_skipped": 16,
+  "box_clips_used": 3,
+  "reserve_denied": 1,
+  "failed_ids": [
+   "ixl31324UxE",
+   "qIcTM8WXFjk",
+   "-509nF2PeXU",
+   "8X2kIfS6fb8",
+   "F1nxEGme7e8",
+   "UnA7tepsc7s",
+   "-1JcsIbTBuU",
+   "BO8lX3hDU30"
+  ]
+ },
+ "gemini_calls": [
+  {
+   "key": "key2",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.8-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-flash-latest",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.1-flash-lite-preview",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.5-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key2",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key3",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key4",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key5",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key6",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key7",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key8",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key9",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key10",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key12",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key13",
+   "model": "gemini-3.6-flash",
+   "ok": false,
+   "note": "429 You exceeded your current quota, please check your plan and billing details. For"
+  },
+  {
+   "key": "key1",
+   "model": "gemma-4-26b-a4b-it",
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "skipped_categories": [
+  "gaming",
+  "movie",
+  "series"
+ ],
+ "quota_blocked": false,
+ "gemini": {
+  "invalid_keys": [],
+  "models": {
+   "gemini-3.5-flash-lite": 0,
+   "gemini-3.1-flash-lite": 0,
+   "gemini-flash-lite-latest": 0,
+   "gemini-3-flash-preview": 0,
+   "gemini-3.8-flash": 0,
+   "gemini-flash-latest": 0,
+   "gemini-3.1-flash-lite-preview": 0,
+   "gemini-3.5-flash": 0,
+   "gemini-3.6-flash": 0,
+   "gemma-4-26b-a4b-it": 12
+  },
+  "exhausted": false,
+  "reset_at": "2026-12-20 13:30 IST"
+ }
+}
