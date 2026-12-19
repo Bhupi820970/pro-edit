@@ -37721,6 +37721,23 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-19 00:03"
+  },
+  "Hcokpvh2kss": {
+   "accept": false,
+   "reject_reasons": [
+    "channel_logo",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "$3.7B in day 1 sales: GTA 6 now one of history’s biggest entertainment launches",
+   "channel": "CNN",
+   "credit": "CNN",
+   "url": "https://www.youtube.com/watch?v=Hcokpvh2kss",
+   "via": "youtube-search",
+   "category": "gta",
+   "at": "2026-12-19 03:33"
   }
  },
  "videos": [
@@ -84618,6 +84635,27 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-19 00:04"
+  },
+  "iiC7BmPkGVQ": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-19 03:32"
+  },
+  "Hcokpvh2kss": {
+   "accept": false,
+   "reject_reasons": [
+    "channel_logo",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-19 03:33"
+  },
+  "3oMufTQsu1E": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-19 03:33"
   }
  },
  "failures": [
@@ -97220,6 +97258,36 @@
    "platform": "instagram",
    "category": "gaming",
    "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-19T09:06:47.608011+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-19T09:10:31.918745+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-19T09:11:55.671930+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-19T09:17:56.383013+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-19T09:24:40.654668+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -97471,6 +97539,10 @@
   "dark horse katy perry": {
    "ringtone": false,
    "score": 0.017
+  },
+  "headlights alok and alan walker ft kiddo": {
+   "ringtone": false,
+   "score": 0.0
   }
  },
  "pattern_cycle": {
