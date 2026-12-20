@@ -100074,6 +100074,30 @@
    "platform": "instagram",
    "category": "movie",
    "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-20T20:06:04.861133+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
+  },
+  {
+   "at": "2026-12-20T20:11:59.239614+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-20T20:14:20.283663+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-20T20:24:21.730048+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -100333,6 +100357,10 @@
   "new rules dua lipa": {
    "ringtone": false,
    "score": 0.017
+  },
+  "et katy perry": {
+   "ringtone": false,
+   "score": 0.033
   }
  },
  "pattern_cycle": {
