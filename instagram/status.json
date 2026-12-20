@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:55:57.094563+05:30",
+ "updated": "2026-12-20T09:07:11.155670+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
@@ -640,24 +640,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-20T02:38:46.947291+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
-   "at": "2026-12-20T02:44:42.717305+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
-  },
-  {
-   "at": "2026-12-20T04:20:00.228830+05:30",
-   "platform": "instagram",
-   "category": "romance",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
-  },
-  {
    "at": "2026-12-20T04:26:36.908265+05:30",
    "platform": "instagram",
    "category": "gta",
@@ -728,6 +710,24 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-20T08:46:34.821211+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-20T08:56:35.121231+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-20T09:06:35.433387+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
   }
  ],
  "pattern_history": [
@@ -854,7 +854,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-20T01:26:15.428509+05:30",
-  "age_hours": 6.5,
+  "age_hours": 7.7,
   "healthy": true,
   "pool": {
    "gta": 0,
