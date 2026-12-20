@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T09:07:42.943560+05:30",
+ "updated": "2026-12-20T13:08:35.526612+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -1199,30 +1199,6 @@
    "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
   },
   {
-   "at": "2026-12-20T04:26:36.908265+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-20T04:27:28.616656+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-20T04:33:40.570311+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
-  },
-  {
-   "at": "2026-12-20T04:34:37.580904+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-20T04:41:04.996523+05:30",
    "platform": "instagram",
    "category": "movie",
@@ -1287,11 +1263,35 @@
    "platform": "instagram",
    "category": "gaming",
    "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-20T12:48:14.891386+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-20T12:56:03.093869+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-20T13:05:05.756465+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
+  },
+  {
+   "at": "2026-12-20T13:07:45.714389+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "box_fetcher": {
-  "last_run": "2026-12-20T01:26:15.428509+05:30",
-  "age_hours": 7.5,
+  "last_run": "2026-12-20T10:16:07.989412+05:30",
+  "age_hours": 2.9,
   "healthy": true,
   "pool": {
    "gta": 0,
@@ -1306,8 +1306,9 @@
    "comedy": 11
   },
   "errors": [
-   "queue youtube-202612192219-series: Object of type bool is not JSON serializable",
-   "queue instagram-202612192217-romance: Object of type bool is not JSON serializable"
+   "queue youtube-202612200239-dc: Object of type bool is not JSON serializable",
+   "queue youtube-202612200239-comedy: Object of type bool is not JSON serializable",
+   "pool romance: Object of type bool is not JSON serializable"
   ],
   "message": "OK"
  },
