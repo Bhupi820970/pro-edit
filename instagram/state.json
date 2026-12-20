@@ -81918,7 +81918,8 @@
     "channel": "Saturday Night Live",
     "verified": true
    }
-  ]
+  ],
+  "https://www.youtube.com/@DC/videos|2026-12-20": []
  },
  "song_fail": {},
  "pre_vet": {
@@ -100098,6 +100099,54 @@
    "platform": "instagram",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-20T22:14:31.614639+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-20T22:17:33.823700+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-20T22:23:36.465335+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-20T22:28:54.426556+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-20T22:31:13.207144+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-20T22:31:29.892058+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-20T22:32:24.787998+05:30",
+   "platform": "instagram",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-20T22:35:06.072738+05:30",
+   "platform": "instagram",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "vet_rules": "no-text-v2",
