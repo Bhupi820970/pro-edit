@@ -37952,6 +37952,24 @@
    "via": "official-channel",
    "category": "movie",
    "at": "2026-12-20 11:47"
+  },
+  "tqno3NoaZBM": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 | Cinematic Trailer | PS4",
+   "channel": "PlayStation Australia",
+   "credit": "PlayStation Australia",
+   "url": "https://www.youtube.com/watch?v=tqno3NoaZBM",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-21 19:45"
   }
  },
  "videos": [
@@ -88967,6 +88985,16 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-21 03:36"
+  },
+  "tqno3NoaZBM": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-21 19:45"
   }
  },
  "failures": [
@@ -102562,6 +102590,30 @@
   },
   {
    "at": "2026-12-21T23:48:37.057154+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-22T01:09:39.394119+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
+  },
+  {
+   "at": "2026-12-22T01:14:34.436958+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-22T01:17:40.132294+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-22T01:21:28.062922+05:30",
    "platform": "instagram",
    "category": "movie",
    "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
