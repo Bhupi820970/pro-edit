@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:54:36.695867+05:30",
+ "updated": "2026-12-21T13:57:42.166188+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (2/30 ready) | BACKUP LOW: refill instagram (2/30 ready)",
@@ -640,42 +640,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-21T06:39:37.376410+05:30",
-   "platform": "instagram",
-   "category": "movie",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T06:40:48.184094+05:30",
-   "platform": "instagram",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-21T06:49:20.215199+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
-  },
-  {
-   "at": "2026-12-21T09:05:00.422332+05:30",
-   "platform": "instagram",
-   "category": "anime",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T09:10:14.534797+05:30",
-   "platform": "instagram",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-21T09:12:46.597022+05:30",
-   "platform": "instagram",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-21T09:15:20.595033+05:30",
    "platform": "instagram",
    "category": "romance",
@@ -728,6 +692,42 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-21T13:32:09.717301+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-21T13:40:16.940300+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-21T13:41:22.384578+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-21T13:49:06.811359+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-21T13:50:00.307850+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-21T13:57:13.155642+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
   }
  ],
  "pattern_history": [
@@ -854,8 +854,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-21T01:16:09.143865+05:30",
-  "age_hours": 8.7,
-  "healthy": true,
+  "age_hours": 12.7,
+  "healthy": false,
   "pool": {
    "gta": 0,
    "gaming": 1,
@@ -873,6 +873,6 @@
    "pool gaming: Object of type bool is not JSON serializable",
    "pool gaming: Object of type bool is not JSON serializable"
   ],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 13h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
