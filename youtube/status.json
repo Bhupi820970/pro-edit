@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:17:21.955131+05:30",
+ "updated": "2026-12-21T19:51:39.719777+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
@@ -503,60 +503,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-21T02:43:58.434056+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-21T02:45:41.009283+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-21T02:46:30.447331+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-21T02:47:19.188441+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-21T02:48:00.572532+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-21T02:48:40.464086+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-21T02:51:09.587630+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T09:06:01.356055+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T09:11:05.529991+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
    "at": "2026-12-21T09:12:44.531298+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -591,6 +537,60 @@
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-21T19:32:28.227792+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-21T19:39:03.635352+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: 15DhIwtQKWtPaEU6kiF9l1-dW8o6JzGOQ5wB2Qed2sE4iyFaHBuxQg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:41:26.090836+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: LhFBb-Z8j08JURkV2neff38RrFU3v4sA70BKv-wcjW_aLSqYLwBYmQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:43:12.304336+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: aCVYBIFgVuF5cO6TIFxiiLYjcxYEkWN31B-hBy3WkOJrASpoWnJ_ag==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:44:36.632408+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: Ey_dMAuOBDNvVt_jEAqTWxHcNiN1qin3b-6VQhiYax772J2S4sU2Hg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:45:04.442830+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-21T19:46:37.789920+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: no clips of a single title for movie"
+  },
+  {
+   "at": "2026-12-21T19:48:49.190919+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-21T19:51:10.561157+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: rL_PgGH0zMZzr7ORbQe6-mO_aHpPIF6LimsBcK3kMM_ABLdG_eRMQQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
   }
  ],
  "pattern_history": [
@@ -717,8 +717,8 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-21T01:16:09.143865+05:30",
-  "age_hours": 8.0,
-  "healthy": true,
+  "age_hours": 18.6,
+  "healthy": false,
   "pool": {
    "gta": 0,
    "gaming": 1,
@@ -736,6 +736,6 @@
    "pool gaming: Object of type bool is not JSON serializable",
    "pool gaming: Object of type bool is not JSON serializable"
   ],
-  "message": "OK"
+  "message": "BOX FETCHER DOWN for 19h: check the box crontab entry for box/fetch_sources.sh"
  }
 }

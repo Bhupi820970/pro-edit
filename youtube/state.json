@@ -65623,6 +65623,12 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-21 03:38"
+  },
+  "uWoX3jNfEmU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-21 13:59"
   }
  },
  "failures": [
@@ -72909,6 +72915,60 @@
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-21T19:32:28.227792+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-21T19:39:03.635352+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: 15DhIwtQKWtPaEU6kiF9l1-dW8o6JzGOQ5wB2Qed2sE4iyFaHBuxQg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:41:26.090836+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: LhFBb-Z8j08JURkV2neff38RrFU3v4sA70BKv-wcjW_aLSqYLwBYmQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:43:12.304336+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: aCVYBIFgVuF5cO6TIFxiiLYjcxYEkWN31B-hBy3WkOJrASpoWnJ_ag==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:44:36.632408+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: Ey_dMAuOBDNvVt_jEAqTWxHcNiN1qin3b-6VQhiYax772J2S4sU2Hg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
+  },
+  {
+   "at": "2026-12-21T19:45:04.442830+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-21T19:46:37.789920+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: no clips of a single title for movie"
+  },
+  {
+   "at": "2026-12-21T19:48:49.190919+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-21T19:51:10.561157+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: rL_PgGH0zMZzr7ORbQe6-mO_aHpPIF6LimsBcK3kMM_ABLdG_eRMQQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
   }
  ],
  "vet_rules": "no-text-v2",
