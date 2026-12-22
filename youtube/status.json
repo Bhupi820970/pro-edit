@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T05:55:36.209321+05:30",
+ "updated": "2026-12-22T11:15:41.316608+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
@@ -503,54 +503,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-21T19:44:36.632408+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: Ey_dMAuOBDNvVt_jEAqTWxHcNiN1qin3b-6VQhiYax772J2S4sU2Hg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
-  },
-  {
-   "at": "2026-12-21T19:45:04.442830+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-21T19:46:37.789920+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "CategoryUnavailable: no clips of a single title for movie"
-  },
-  {
-   "at": "2026-12-21T19:48:49.190919+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-21T19:51:10.561157+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: rL_PgGH0zMZzr7ORbQe6-mO_aHpPIF6LimsBcK3kMM_ABLdG_eRMQQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
-  },
-  {
-   "at": "2026-12-21T23:32:46.120618+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T23:42:47.817994+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
-  },
-  {
-   "at": "2026-12-21T23:52:48.239142+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
-  },
-  {
    "at": "2026-12-22T05:36:18.740779+05:30",
    "platform": "youtube",
    "category": "gta",
@@ -591,6 +543,54 @@
    "platform": "youtube",
    "category": "dc",
    "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-22T11:02:53.410222+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-22T11:05:19.798265+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-22T11:05:44.888896+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-22T11:12:41.755738+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-22T11:13:02.176299+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-22T11:13:14.575308+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: no clips of a single title for marvel"
+  },
+  {
+   "at": "2026-12-22T11:13:25.009005+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-22T11:15:21.261513+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
   }
  ],
  "pattern_history": [
@@ -717,7 +717,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-21T01:16:09.143865+05:30",
-  "age_hours": 28.7,
+  "age_hours": 34.0,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -736,6 +736,6 @@
    "pool gaming: Object of type bool is not JSON serializable",
    "pool gaming: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 29h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 34h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
