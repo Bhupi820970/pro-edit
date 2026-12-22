@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T04:45:32.580985+05:30",
+ "updated": "2026-12-22T05:55:51.316859+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "platforms": {
   "youtube": {
@@ -1109,48 +1109,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-21T09:14:43.448122+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
-  },
-  {
-   "at": "2026-12-21T09:15:09.466833+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-21T09:17:02.694577+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-21T19:32:28.227792+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-21T19:39:03.635352+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: 15DhIwtQKWtPaEU6kiF9l1-dW8o6JzGOQ5wB2Qed2sE4iyFaHBuxQg==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
-  },
-  {
-   "at": "2026-12-21T19:41:26.090836+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: LhFBb-Z8j08JURkV2neff38RrFU3v4sA70BKv-wcjW_aLSqYLwBYmQ==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
-  },
-  {
-   "at": "2026-12-21T19:43:12.304336+05:30",
-   "platform": "youtube",
-   "category": "movie",
-   "error": "LocalEntryNotFoundError: Got: HfHubHTTPError: (Amz CF ID: aCVYBIFgVuF5cO6TIFxiiLYjcxYEkWN31B-hBy3WkOJrASpoWnJ_ag==)\n\n429 Too Many Requests for url: https://huggingface.co/api/models/Systran/faster-whisper-small/revision/main.\nAn error happened while trying to locate the files on the Hub, and we cannot find the appropriate s"
-  },
-  {
    "at": "2026-12-21T19:44:36.632408+05:30",
    "platform": "youtube",
    "category": "movie",
@@ -1197,6 +1155,48 @@
    "platform": "youtube",
    "category": "gta",
    "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-22T05:36:18.740779+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-22T05:40:16.094685+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-22T05:47:59.473402+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-22T05:49:29.435232+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-22T05:51:15.881944+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-22T05:53:01.447973+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: no clips of a single title for marvel"
+  },
+  {
+   "at": "2026-12-22T05:55:02.160554+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
   },
   {
    "at": "2026-12-21T23:30:08.330477+05:30",
@@ -1291,7 +1291,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-21T01:16:09.143865+05:30",
-  "age_hours": 22.6,
+  "age_hours": 28.7,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -1310,7 +1310,7 @@
    "pool gaming: Object of type bool is not JSON serializable",
    "pool gaming: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 23h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 29h: check the box crontab entry for box/fetch_sources.sh"
  },
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (2/30 ready)"
