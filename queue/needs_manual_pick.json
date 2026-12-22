@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:07:51.037622+05:30",
+ "updated": "2026-12-23T00:09:13.777231+05:30",
  "platforms": {
   "youtube": {
    "platform": "youtube",
@@ -11,11 +11,19 @@
   },
   "instagram": {
    "platform": "instagram",
-   "updated": "2026-12-22T16:36:43+0000",
+   "updated": "2026-12-22T18:38:27+0000",
    "reason": "all Gemini keys quota-exhausted: these clips were not watch-checked (logo/watermark)",
    "gemini_quota_resets": "2026-12-23 13:30 IST",
    "categories": {
     "gta": [
+     {
+      "id": "BDRNhYlQHuk",
+      "url": "https://www.youtube.com/watch?v=BDRNhYlQHuk",
+      "title": "GTA 6 Christmas Winter Update – Snow, Gifts & More!",
+      "channel": "Mr Lawrence",
+      "via": "youtube-search",
+      "on_runner": false
+     },
      {
       "id": "_19PHik8_Jg",
       "url": "https://www.youtube.com/watch?v=_19PHik8_Jg",
@@ -25,26 +33,26 @@
       "on_runner": false
      },
      {
-      "id": "aDPQYPnM2To",
-      "url": "https://www.youtube.com/watch?v=aDPQYPnM2To",
-      "title": "GTA 6 Has Details You Would Never Notice...",
-      "channel": "TGG",
+      "id": "bV6h3bYkfHs",
+      "url": "https://www.youtube.com/watch?v=bV6h3bYkfHs",
+      "title": "Rockstar's HUGE UPDATE To GTA 6... (Multiplayer & Single Player DLCs!)",
+      "channel": "GTA6Videos",
       "via": "youtube-search",
       "on_runner": false
      },
      {
-      "id": "VBZt7ev7cIY",
-      "url": "https://www.youtube.com/watch?v=VBZt7ev7cIY",
-      "title": "Rockstar Just Told Us The Future of GTA...",
-      "channel": "MrRoflWaffles",
+      "id": "gtOLVulhwzg",
+      "url": "https://www.youtube.com/watch?v=gtOLVulhwzg",
+      "title": "Rockstar Games Has Gone Insane, This Is Too Much Grinding Even For Me",
+      "channel": "TheProfessional",
       "via": "youtube-search",
       "on_runner": false
      },
      {
-      "id": "BDRNhYlQHuk",
-      "url": "https://www.youtube.com/watch?v=BDRNhYlQHuk",
-      "title": "GTA 6 Christmas Winter Update – Snow, Gifts & More!",
-      "channel": "Mr Lawrence",
+      "id": "wY4AlVqx2jM",
+      "url": "https://www.youtube.com/watch?v=wY4AlVqx2jM",
+      "title": "We Need to Talk Rockstar... New GTA Online Kortz Center Heist DLC",
+      "channel": "Hazard",
       "via": "youtube-search",
       "on_runner": false
      }
@@ -53,5 +61,5 @@
    "how_to_pick": "Check each clip for watermarks, channel logos, burned subtitles and HUD. Then write queue/manual_picks.json on branch pipeline-state: {\"picks\": [{\"id\": \"...\", \"category\": \"...\", \"accept\": true|false, \"has_dialogue\": true|false, \"reasons\": [\"...\"]}]}. The next produce run uses accepted picks."
   }
  },
- "waiting": 4
+ "waiting": 5
 }
