@@ -90203,6 +90203,12 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-23 17:05"
+  },
+  "wY4AlVqx2jM": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-23 22:42"
   }
  },
  "failures": [
@@ -104569,6 +104575,36 @@
    "platform": "instagram",
    "category": "marvel",
    "error": "CategoryUnavailable: no clips of a single title for marvel"
+  },
+  {
+   "at": "2026-12-24T04:04:41.262397+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-24T04:11:15.392970+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-24T04:13:18.363891+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-24T04:18:19.672117+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-24T04:25:46.209972+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
