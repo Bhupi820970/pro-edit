@@ -86278,6 +86278,12 @@
    "reject_reasons": [],
    "vet_via": "preview",
    "at": "2026-12-24 04:26"
+  },
+  "HOR_xO1lbws": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-24 16:01"
   }
  },
  "failures": [
@@ -100818,6 +100824,30 @@
    "platform": "instagram",
    "category": "romance",
    "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-24T21:21:18.258783+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)"
+  },
+  {
+   "at": "2026-12-24T21:29:26.066514+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-24T21:33:39.046406+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-24T21:36:01.935676+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
   }
  ],
  "vet_rules": "no-text-v2",
