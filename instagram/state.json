@@ -38983,6 +38983,40 @@
    "via": "youtube-search",
    "category": "movie",
    "at": "2026-12-24 22:44"
+  },
+  "bSO0CWrmWpg": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo overlay in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Call of Duty: Modern Warfare | Multiplayer Trailer | PS4",
+   "channel": "PlayStation Europe",
+   "credit": "PlayStation Europe",
+   "url": "https://www.youtube.com/watch?v=bSO0CWrmWpg",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-25 09:18"
+  },
+  "ObyEoWBYk0g": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation PS4 channel logo overlay in bottom-left corner",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Red Dead Redemption 2 | Official Trailer #3 | PS4",
+   "channel": "PlayStation Europe",
+   "credit": "PlayStation Europe",
+   "url": "https://www.youtube.com/watch?v=ObyEoWBYk0g",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-25 09:18"
   }
  },
  "videos": [
@@ -90627,6 +90661,30 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-24 22:44"
+  },
+  "bSO0CWrmWpg": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo overlay in the top-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-25 09:18"
+  },
+  "ObyEoWBYk0g": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation PS4 channel logo overlay in bottom-left corner",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-25 09:18"
+  },
+  "cdjKAtvv0EU": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-25 09:18"
   }
  },
  "failures": [
@@ -105419,6 +105477,42 @@
    "platform": "instagram",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): not enough distinct silent shots of this title for the ending montage"
+  },
+  {
+   "at": "2026-12-25T14:44:32.658060+05:30",
+   "platform": "instagram",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-25T14:46:07.654234+05:30",
+   "platform": "instagram",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-25T14:49:22.408284+05:30",
+   "platform": "instagram",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-25T14:49:41.333226+05:30",
+   "platform": "instagram",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-25T14:56:33.019003+05:30",
+   "platform": "instagram",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-25T15:00:37.665957+05:30",
+   "platform": "instagram",
+   "category": "romance",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for romance): not enough distinct silent shots of this title for the ending montage"
   }
  ],
  "vet_rules": "no-text-v2",
