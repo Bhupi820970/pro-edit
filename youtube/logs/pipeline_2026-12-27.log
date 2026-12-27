@@ -1,608 +1,805 @@
-[2026-12-27 02:50:50 IST] pull-sources: +48 clips, 7 accepted / 41 unvetted listed, 4.0 GB local
-[2026-12-27 02:50:53 IST] === yo-series-20261227-025053: platform=youtube category=series format=shorts seed=701467192
-[2026-12-27 02:51:26 IST] x search failed: official series clip Netflix full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 02:51:40 IST] x search failed: official scene clip Netflix full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 02:51:42 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key1|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:42 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key2|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:42 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key3|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:42 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key4|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:42 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key5|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:42 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:42 IST] gemini: key6|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key7|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key8|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key9|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key10|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key12|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key13|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key1|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key2|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:43 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:43 IST] gemini: key3|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key4|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key5|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key6|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key7|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key8|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key9|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key10|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key12|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key13|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key1|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:44 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:44 IST] gemini: key2|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key3|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key4|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key5|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key6|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key7|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key8|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key9|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key10|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key12|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key13|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 02:51:45 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:45 IST] gemini: key1|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key2|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key3|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key4|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key5|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key6|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key7|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key8|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key9|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key10|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:46 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:46 IST] gemini: key12|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key13|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key1|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key2|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key3|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key4|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key5|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key6|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key7|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key8|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key9|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key10|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:47 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:47 IST] gemini: key12|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key13|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key1|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key2|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key3|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key4|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key5|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key6|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key7|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key8|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key9|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:48 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:48 IST] gemini: key10|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key12|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key13|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key1|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key2|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key3|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key4|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key5|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key6|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key7|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key8|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:49 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:49 IST] gemini: key9|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key10|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key12|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key13|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key1|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key2|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key3|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key4|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key5|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key6|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key7|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:50 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:50 IST] gemini: key8|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key9|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key10|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key12|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key13|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key1|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key2|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key3|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key4|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key5|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key6|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key7|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:51 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:51 IST] gemini: key8|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:52 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:52 IST] gemini: key9|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:52 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:52 IST] gemini: key10|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:52 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:52 IST] gemini: key12|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:51:52 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 02:51:52 IST] gemini: key13|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 02:52:40 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:52:44 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:52:45 IST] gemini key1/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:53:22 IST] gemini discovery failed: Extra data: line 1 column 51 (char 50)
-[2026-12-27 02:53:22 IST] content thin for series (1/3) -> fallback search (5 candidates)
-[2026-12-27 02:53:22 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
-[2026-12-27 02:53:24 IST] category series: no usable sources -> fallback to gaming
-[2026-12-27 02:53:24 IST] attempt 1 FAIL in 151s: gather=151s
-[2026-12-27 02:53:24 IST] === yo-movie-20261227-025324: platform=youtube category=movie format=shorts seed=951373288
-[2026-12-27 02:54:06 IST] x search failed: official action movie clip Sony Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 02:54:21 IST] x search failed: official car chase scene clip Universal Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 02:55:11 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:56:30 IST] gemini key2/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-12-27 02:56:30 IST] gemini key2/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-12-27 02:56:30 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:56:34 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:56:34 IST] gemini discovery failed: all Gemini keys/models failed: key2/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key2/gemma-4-31b-it: 599 The read operati
-[2026-12-27 02:56:34 IST] content thin for movie (1/4) -> fallback search (2 candidates)
-[2026-12-27 02:56:35 IST] note: only 1 source video for movie; using single-source edit
-[2026-12-27 02:56:35 IST] warning: no clip with dialogue; edit will be montage-only (no captions)
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
-[2026-12-27 02:56:35 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
-[2026-12-27 02:56:35 IST] song stock for movie: 52 tagged songs with audio
-[2026-12-27 02:56:35 IST] BiBi song list only: 22 BiBi songs for movie
-[2026-12-27 02:56:35 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:56:44 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 02:57:35 IST] gemini song pick failed/timed out, rotating the genre stock: TimeoutError 
-[2026-12-27 02:57:45 IST] backup song brain: nvidia/nemotron-3.5-super-vl:free key 1 failed HTTPError 503
-[2026-12-27 02:57:45 IST] backup song brain: google/gemma-4-31b-it:free key 1 failed HTTPError 429
-[2026-12-27 02:57:45 IST] backup song brain: google/gemma-4-31b-it:free key 2 failed HTTPError 401
-[2026-12-27 02:57:46 IST] backup song brain: google/gemma-4-31b-it:free key 3 failed HTTPError 429
-[2026-12-27 02:57:46 IST] backup song brain: google/gemma-4-31b-it:free key 4 failed HTTPError 429
-[2026-12-27 02:57:46 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 1 failed HTTPError 429
-[2026-12-27 02:57:46 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 2 failed HTTPError 401
-[2026-12-27 02:57:46 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 3 failed HTTPError 429
-[2026-12-27 02:57:47 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 4 failed HTTPError 429
-[2026-12-27 02:57:48 IST] backup song brain: openai/gpt-oss-120b (key 1) gave 6 options
-[2026-12-27 02:57:48 IST] using stock song (backup AI pick): Firework - Katy Perry
-[2026-12-27 02:57:48 IST] song: Firework – Katy Perry (https://www.youtube.com/watch?v=QGJuMBdaqIw)
-[2026-12-27 02:57:48 IST] caption pattern: REF Reference mix: 15 styles, changing every line
-[2026-12-27 02:57:59 IST] gemini key2/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-12-27 02:57:59 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-12-27 02:59:18 IST] gemini key2/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
-[2026-12-27 02:59:18 IST] gemini: gemma-4-26b-a4b-it timed out twice -> skipped for this run
-[2026-12-27 02:59:18 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
-[2026-12-27 03:00:38 IST] story edit not possible with these clips (NoConversation: no real continuous conversation in 1 clip(s)); adding more vetted box clips
-[2026-12-27 03:01:19 IST] x search failed: official action movie clip Sony Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:01:34 IST] x search failed: official car chase scene clip Universal Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:02:05 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 03:02:12 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 03:02:12 IST] gemini discovery failed: all Gemini keys/models failed: key2/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key2/gemma-4-31b-it: 503 This model is cu
-[2026-12-27 03:02:12 IST] content thin for movie (1/7) -> fallback search (2 candidates)
-[2026-12-27 03:02:13 IST] attempt failed, retrying with different sources/song: ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)
-[2026-12-27 03:02:15 IST] category movie: no usable sources -> fallback to gta
-[2026-12-27 03:02:15 IST] attempt 2 FAIL in 531s: gather=190s, song=74s, beats=0s, scan_plan=173s, more_clips=94s
-[2026-12-27 03:02:15 IST] === yo-gaming-20261227-030215: platform=youtube category=gaming format=shorts seed=872739841
-[2026-12-27 03:02:53 IST] x search failed: Red Dead Redemption 2 official trailer Rockstar Games full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:03:08 IST] x search failed: Cyberpunk 2077 official gameplay trailer CD PROJEKT RED full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:03:13 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
-[2026-12-27 03:03:19 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
-[2026-12-27 03:03:21 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] BO8lX3hDU30: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:03:30 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] BO8lX3hDU30: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:03:30 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-27 03:03:36 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
-[2026-12-27 03:03:41 IST] yt-dlp: not downloadable without login (age-restricted/private/removed) -> skip
-[2026-12-27 03:03:44 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] LembwKDo1Dk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:03:54 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] LembwKDo1Dk: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:03:54 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-27 03:03:56 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] -509nF2PeXU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:04:05 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] -509nF2PeXU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:04:05 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-27 03:04:07 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] aHH4pobfuqM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:04:17 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] aHH4pobfuqM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
-[2026-12-27 03:04:17 IST] yt-dlp: bot check persists, skipping remaining clients
-[2026-12-27 03:04:17 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
-[2026-12-27 03:04:17 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:17 IST] gemini: key2|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:17 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:17 IST] gemini: key3|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:17 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:17 IST] gemini: key4|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:17 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:17 IST] gemini: key5|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:17 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key6|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key7|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key8|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key9|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key10|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key12|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key13|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key1|gemini-3.5-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key2|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:18 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:18 IST] gemini: key3|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key4|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key5|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key6|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key7|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key8|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key9|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key10|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key12|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key13|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key1|gemini-3.1-flash-lite rate-limited/failed -> next key
-[2026-12-27 03:04:19 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:19 IST] gemini: key2|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key3|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key4|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key5|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key6|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key7|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key8|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key9|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key10|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key12|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key13|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:20 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:20 IST] gemini: key1|gemini-flash-lite-latest rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key2|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key3|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key4|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key5|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key6|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key7|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key8|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key9|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key10|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:21 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:21 IST] gemini: key12|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key13|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key1|gemini-3-flash-preview rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key2|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key3|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key4|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key5|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key6|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key7|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key8|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key9|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:22 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:22 IST] gemini: key10|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key12|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key13|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key1|gemini-3.8-flash rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key2|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key3|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key4|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key5|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key6|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key7|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key8|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:23 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:23 IST] gemini: key9|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key10|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key12|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key13|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key1|gemini-flash-latest rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key2|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key3|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key4|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key5|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key6|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:24 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:24 IST] gemini: key7|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key8|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key9|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key10|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key12|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key13|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key1|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key2|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key3|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key4|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:25 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:25 IST] gemini: key5|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key6|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key7|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key8|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key9|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key10|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key12|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key13|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key1|gemini-3.5-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key2|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:26 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:26 IST] gemini: key3|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key4|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key5|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key6|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key7|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key8|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key9|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key10|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key12|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key13|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
-[2026-12-27 03:04:27 IST] gemini: key1|gemini-3.6-flash rate-limited/failed -> next key
-[2026-12-27 03:04:27 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 03:04:32 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
-[2026-12-27 03:04:32 IST] gemini discovery failed: all Gemini keys/models failed: key10/gemini-3.6-flash: 429 You exceeded your current quota, please check your plan and billing details. For more information on | key12/gemini-3.6-flash: 429 You exceed
-[2026-12-27 03:04:32 IST] content thin for gaming (0/3) -> fallback search (1 candidates)
-[2026-12-27 03:04:32 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single title for gaming
-[2026-12-27 03:04:32 IST] category gaming: no usable sources -> fallback to gta
-[2026-12-27 03:04:32 IST] attempt 3 FAIL in 137s: gather=137s
-[2026-12-27 03:04:32 IST] === yo-gta-20261227-030432: platform=youtube category=gta format=shorts seed=925619375
-[2026-12-27 03:06:01 IST] gemini key2/gemma-4-31b-it: TimeoutError The read operation timed out
-[2026-12-27 03:06:01 IST] gemini: gemma-4-31b-it timed out twice -> skipped for this run
-[2026-12-27 03:06:01 IST] gemini key2/gemma-4-31b-it: HTTP 599 The read operation timed out
-[2026-12-27 03:06:01 IST] gemini discovery failed: all Gemini keys/models failed: key2/gemma-4-31b-it: 599 The read operation timed out
-[2026-12-27 03:06:01 IST] content thin for gta (0/6) -> fallback search (1 candidates)
-[2026-12-27 03:06:01 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
-[2026-12-27 03:06:01 IST] category gta: no usable sources -> fallback to anime
-[2026-12-27 03:06:01 IST] attempt 4 FAIL in 89s: gather=89s
-[2026-12-27 03:06:01 IST] === yo-anime-20261227-030601: platform=youtube category=anime format=shorts seed=405772990
-[2026-12-27 03:06:31 IST] x search failed: Crunchyroll official clip anime scene full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:06:47 IST] x search failed: Toei Animation official clip full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:06:49 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-27 03:06:49 IST] content thin for anime (2/3) -> fallback search (3 candidates)
-[2026-12-27 03:06:49 IST] note: only 1 source video for anime; using single-source edit
-[2026-12-27 03:06:49 IST] warning: no clip with dialogue; edit will be montage-only (no captions)
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
-[2026-12-27 03:06:49 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
-[2026-12-27 03:06:49 IST] song stock for anime: 34 tagged songs with audio
-[2026-12-27 03:06:49 IST] BiBi song list only: 16 BiBi songs for anime
-[2026-12-27 03:06:49 IST] gemini song pick failed/timed out, rotating the genre stock: GeminiError all Gemini keys/models (backup models included) are quota-exhausted until the Pacific midnight reset; skipping retries
-[2026-12-27 03:06:56 IST] backup song brain: nvidia/nemotron-3.5-super-vl:free key 1 failed HTTPError 503
-[2026-12-27 03:06:56 IST] backup song brain: google/gemma-4-31b-it:free key 1 failed HTTPError 429
-[2026-12-27 03:06:56 IST] backup song brain: google/gemma-4-31b-it:free key 2 failed HTTPError 401
-[2026-12-27 03:06:56 IST] backup song brain: google/gemma-4-31b-it:free key 3 failed HTTPError 429
-[2026-12-27 03:06:57 IST] backup song brain: google/gemma-4-31b-it:free key 4 failed HTTPError 429
-[2026-12-27 03:06:57 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 1 failed HTTPError 429
-[2026-12-27 03:06:57 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 2 failed HTTPError 401
-[2026-12-27 03:06:57 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 3 failed HTTPError 429
-[2026-12-27 03:06:57 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 4 failed HTTPError 429
-[2026-12-27 03:06:59 IST] backup song brain: openai/gpt-oss-120b (key 1) gave 6 options
-[2026-12-27 03:06:59 IST] using stock song (backup AI pick): Firework - Katy Perry
-[2026-12-27 03:06:59 IST] song: Firework – Katy Perry (https://www.youtube.com/watch?v=QGJuMBdaqIw)
-[2026-12-27 03:06:59 IST] caption pattern: REF Reference mix: 15 styles, changing every line
-[2026-12-27 03:10:41 IST] story edit not possible with these clips (NoConversation: no real continuous conversation in 2 clip(s)); adding more vetted box clips
-[2026-12-27 03:11:12 IST] x search failed: Crunchyroll official clip anime scene full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:11:27 IST] x search failed: Toei Animation official clip full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:11:27 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-27 03:11:27 IST] content thin for anime (2/6) -> fallback search (3 candidates)
-[2026-12-27 03:11:28 IST] attempt failed, retrying with different sources/song: ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 2 clip(s)
-[2026-12-27 03:11:29 IST] category anime: no usable sources -> fallback to marvel
-[2026-12-27 03:11:29 IST] attempt 5 FAIL in 328s: gather=48s, song=10s, beats=0s, scan_plan=225s, more_clips=45s
-[2026-12-27 03:11:30 IST] === yo-marvel-20261227-031130: platform=youtube category=marvel format=shorts seed=985246677
-[2026-12-27 03:11:53 IST] x search failed: Marvel Studios official clip scene full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:12:08 IST] x search failed: Marvel Entertainment official clip full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:12:12 IST] backup vet: nvidia/nemotron-3.5-super-vl:free key 1 failed HTTPError 503
-[2026-12-27 03:12:12 IST] backup vet: google/gemma-4-31b-it:free key 1 failed HTTPError 429
-[2026-12-27 03:12:12 IST] backup vet: google/gemma-4-31b-it:free key 2 failed HTTPError 401
-[2026-12-27 03:12:12 IST] backup vet: google/gemma-4-31b-it:free key 3 failed HTTPError 429
-[2026-12-27 03:12:13 IST] backup vet: google/gemma-4-31b-it:free key 4 failed HTTPError 429
-[2026-12-27 03:12:13 IST] backup vet: google/gemma-4-26b-a4b-it:free key 1 failed HTTPError 429
-[2026-12-27 03:12:13 IST] backup vet: google/gemma-4-26b-a4b-it:free key 2 failed HTTPError 401
-[2026-12-27 03:12:13 IST] backup vet: google/gemma-4-26b-a4b-it:free key 3 failed HTTPError 429
-[2026-12-27 03:12:13 IST] backup vet: google/gemma-4-26b-a4b-it:free key 4 failed HTTPError 429
-[2026-12-27 03:12:24 IST] vet ACCEPT [IBeDsLDNYJM] Marvel Studios’ Loki Season 2 | | 'It's Embarrassing' | Official Clip — 
-[2026-12-27 03:12:25 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-27 03:12:25 IST] content thin for marvel (1/3) -> fallback search (0 candidates)
-[2026-12-27 03:12:25 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2
-[2026-12-27 03:12:27 IST] category marvel: no usable sources -> fallback to dc
-[2026-12-27 03:12:27 IST] attempt 6 FAIL in 57s: gather=57s
-[2026-12-27 03:12:27 IST] === yo-dc-20261227-031227: platform=youtube category=dc format=shorts seed=750201959
-[2026-12-27 03:12:50 IST] x search failed: DC official clip scene full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:13:06 IST] x search failed: The Batman official clip Warner Bros full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
-[2026-12-27 03:13:06 IST] gemini discovery skipped: all keys quota-exhausted
-[2026-12-27 03:13:06 IST] content thin for dc (0/3) -> fallback search (0 candidates)
-[2026-12-27 03:13:06 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single title for dc
-[2026-12-27 03:13:06 IST] category dc: no usable sources -> fallback to comedy
-[2026-12-27 03:13:06 IST] attempt 7 FAIL in 39s: gather=39s
-[2026-12-27 03:13:06 IST] time budget reached (38 min left < 38 min for one more attempt)
-[2026-12-27 03:13:06 IST] step totals over 7 attempts: gather=11.9min, scan_plan=6.6min, more_clips=2.3min, song=1.4min, beats=0.0min -> slowest step: gather
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-series
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-movie
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-gaming
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-gta
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-anime
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-marvel
-[2026-12-27 03:13:06 IST] queued box fetch request youtube-202612270313-dc
-[2026-12-27 03:13:20 IST] cleanup sweep: freed 0.0 MB (2 files)
-[2026-12-27 03:13:20 IST] done: 0 made, 7 failed attempts; youtube buffer 3/30 — BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)
-[2026-12-27 03:13:20 IST] time budget reached (38 min left < 38 min for one more attempt)
-[2026-12-27 03:13:21 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
-[2026-12-27 03:13:24 IST] vc-ready manifest: 39 videos
+[2026-12-27 09:14:20 IST] pull-sources: +48 clips, 8 accepted / 40 unvetted listed, 4.0 GB local
+[2026-12-27 09:14:23 IST] === yo-movie-20261227-091423: platform=youtube category=movie format=shorts seed=131213630
+[2026-12-27 09:15:50 IST] x search failed: official action movie clip Sony Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:16:06 IST] x search failed: official car chase scene clip Universal Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:16:08 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:08 IST] gemini: key1|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key2|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key3|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key4|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key5|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key6|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key7|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key8|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:09 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:09 IST] gemini: key9|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key10|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key12|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key13|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key1|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key2|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key3|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key4|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:10 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:10 IST] gemini: key5|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key6|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key7|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key8|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key9|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key10|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key12|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key13|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key1|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:11 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:11 IST] gemini: key2|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key3|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key4|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key5|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key6|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key7|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key8|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key9|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:12 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:12 IST] gemini: key10|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key12|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key13|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key1|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key2|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key3|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key4|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key5|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key6|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:13 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:13 IST] gemini: key7|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key8|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key9|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key10|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key12|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key13|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key1|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key2|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:14 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:14 IST] gemini: key3|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key4|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key5|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key6|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key7|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key8|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key9|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key10|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key12|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:15 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:15 IST] gemini: key13|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key1|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key2|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key3|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key4|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key5|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key6|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key7|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key8|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:16 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:16 IST] gemini: key9|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key10|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key12|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key13|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key1|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key2|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key3|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key4|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key5|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key6|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:17 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:17 IST] gemini: key7|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key8|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key9|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key10|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key12|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key13|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key1|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key2|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key3|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:18 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:18 IST] gemini: key4|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key5|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key6|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key7|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key8|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key9|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key10|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key12|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key13|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:16:19 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:19 IST] gemini: key1|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key2|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key3|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key4|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key5|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key6|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key7|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key8|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key9|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key10|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:20 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:20 IST] gemini: key12|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:16:21 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:16:21 IST] gemini: key13|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:17:36 IST] gemini key1/gemma-4-31b-it: TimeoutError The read operation timed out
+[2026-12-27 09:17:36 IST] gemini key1/gemma-4-31b-it: HTTP 599 The read operation timed out
+[2026-12-27 09:18:33 IST] gemini key1/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:18:50 IST] gemini discovery failed: Expecting value: line 1 column 2 (char 1)
+[2026-12-27 09:18:50 IST] content thin for movie (1/4) -> fallback search (2 candidates)
+[2026-12-27 09:18:50 IST] note: only 1 source video for movie; using single-source edit
+[2026-12-27 09:18:50 IST] warning: no clip with dialogue; edit will be montage-only (no captions)
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
+[2026-12-27 09:18:50 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
+[2026-12-27 09:18:50 IST] song stock for movie: 52 tagged songs with audio
+[2026-12-27 09:18:50 IST] BiBi song list only: 22 BiBi songs for movie
+[2026-12-27 09:19:50 IST] gemini song pick failed/timed out, rotating the genre stock: TimeoutError 
+[2026-12-27 09:19:55 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:19:59 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:19:59 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:20:03 IST] gemini key2/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:20:04 IST] backup song brain: nvidia/nemotron-3.5-super-vl:free key 1 failed HTTPError 503
+[2026-12-27 09:20:04 IST] backup song brain: google/gemma-4-31b-it:free key 1 failed HTTPError 429
+[2026-12-27 09:20:04 IST] backup song brain: google/gemma-4-31b-it:free key 2 failed HTTPError 401
+[2026-12-27 09:20:05 IST] backup song brain: google/gemma-4-31b-it:free key 3 failed HTTPError 429
+[2026-12-27 09:20:05 IST] backup song brain: google/gemma-4-31b-it:free key 4 failed HTTPError 429
+[2026-12-27 09:20:05 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 1 failed HTTPError 429
+[2026-12-27 09:20:05 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 2 failed HTTPError 401
+[2026-12-27 09:20:06 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 3 failed HTTPError 429
+[2026-12-27 09:20:06 IST] backup song brain: google/gemma-4-26b-a4b-it:free key 4 failed HTTPError 429
+[2026-12-27 09:20:08 IST] backup song brain: openai/gpt-oss-120b (key 1) gave 6 options
+[2026-12-27 09:20:08 IST] using stock song (backup AI pick): Firework - Katy Perry
+[2026-12-27 09:20:08 IST] song: Firework – Katy Perry (https://www.youtube.com/watch?v=QGJuMBdaqIw)
+[2026-12-27 09:20:08 IST] caption pattern: REF Reference mix: 15 styles, changing every line
+[2026-12-27 09:23:51 IST] story edit not possible with these clips (NoConversation: no real continuous conversation in 1 clip(s)); adding more vetted box clips
+[2026-12-27 09:24:35 IST] x search failed: official action movie clip Sony Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:24:50 IST] x search failed: official car chase scene clip Universal Pictures full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:24:51 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:24:55 IST] gemini key2/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:26:00 IST] gemini discovery failed: Expecting value: line 1 column 2 (char 1)
+[2026-12-27 09:26:00 IST] content thin for movie (1/7) -> fallback search (2 candidates)
+[2026-12-27 09:26:01 IST] attempt failed, retrying with different sources/song: ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)
+[2026-12-27 09:26:02 IST] category movie: no usable sources -> fallback to gta
+[2026-12-27 09:26:02 IST] attempt 1 FAIL in 699s: gather=267s, song=78s, beats=0s, scan_plan=225s, more_clips=129s
+[2026-12-27 09:26:02 IST] === yo-series-20261227-092602: platform=youtube category=series format=shorts seed=744258348
+[2026-12-27 09:26:54 IST] x search failed: official series clip Netflix full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:27:10 IST] x search failed: official scene clip Netflix full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:27:11 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:11 IST] gemini: key3|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:11 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:11 IST] gemini: key4|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:11 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:11 IST] gemini: key5|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key6|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key7|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key8|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key9|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key10|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key12|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key13|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key1|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:12 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:12 IST] gemini: key2|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key3|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key4|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key5|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key6|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key7|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key8|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key9|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key10|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:13 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:13 IST] gemini: key12|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key13|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key1|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key2|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key3|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key4|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key5|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key6|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key7|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:14 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:14 IST] gemini: key8|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key9|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key10|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key12|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key13|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key1|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key2|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key3|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key4|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:15 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:15 IST] gemini: key5|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key6|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key7|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key8|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key9|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key10|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key12|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key13|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key1|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key2|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:27:16 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:16 IST] gemini: key3|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key4|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key5|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key6|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key7|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key8|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key9|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key10|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key12|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:17 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:17 IST] gemini: key13|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key1|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key2|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key3|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key4|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key5|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key6|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key7|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key8|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:18 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:18 IST] gemini: key9|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key10|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key12|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key13|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key1|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key2|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key3|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key4|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key5|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key6|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:19 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:19 IST] gemini: key7|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key8|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key9|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key10|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key12|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key13|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key1|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key2|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:27:20 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:20 IST] gemini: key3|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key4|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key5|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key6|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key7|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key8|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key9|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key10|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key12|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key13|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:21 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:21 IST] gemini: key1|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key2|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key3|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key4|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key5|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key6|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key7|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key8|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key9|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:22 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:22 IST] gemini: key10|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:23 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:23 IST] gemini: key12|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:23 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:23 IST] gemini: key13|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:23 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:23 IST] gemini: key1|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:23 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:27:23 IST] gemini: key2|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:27:42 IST] gemini key3/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:28:22 IST] gemini discovery failed: Expecting value: line 1 column 1 (char 0)
+[2026-12-27 09:28:22 IST] content thin for series (1/3) -> fallback search (5 candidates)
+[2026-12-27 09:28:22 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 1 distinct source video(s) for series, need 2
+[2026-12-27 09:28:23 IST] category series: no usable sources -> fallback to gta
+[2026-12-27 09:28:23 IST] attempt 2 FAIL in 141s: gather=141s
+[2026-12-27 09:28:23 IST] === yo-gaming-20261227-092823: platform=youtube category=gaming format=shorts seed=94438360
+[2026-12-27 09:29:28 IST] x search failed: Red Dead Redemption 2 official trailer Rockstar Games full scene ERROR: Unsupported URL: https://x.com/search?q=Red%20Dead%20Redemption%202%20official%20trailer%20Rockstar%20Games%20full%20scene&src=typed_query&f=video
+[2026-12-27 09:29:29 IST] x search failed: Cyberpunk 2077 official gameplay trailer CD PROJEKT RED full scene ERROR: Unsupported URL: https://x.com/search?q=Cyberpunk%202077%20official%20gameplay%20trailer%20CD%20PROJEKT%20RED%20full%20scene&src=typed_query&f=video
+[2026-12-27 09:29:31 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] aHH4pobfuqM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:29:41 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] aHH4pobfuqM: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:29:41 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-27 09:29:43 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] 6NZsaBLRuXU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:29:53 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] 6NZsaBLRuXU: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:29:53 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-27 09:29:55 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] eaW0tYpxyp0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:30:05 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] eaW0tYpxyp0: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:30:05 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-27 09:30:07 IST] yt-dlp attempt 1/5 failed (bot check): ERROR: [youtube] gmA6MrX81z4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:30:17 IST] yt-dlp attempt 2/5 failed (bot check): ERROR: [youtube] gmA6MrX81z4: Sign in to confirm you’re not a bot. This helps protect our community. Use --cookies-from-browser or --cookies for the authenticat
+[2026-12-27 09:30:17 IST] yt-dlp: bot check persists, skipping remaining clients
+[2026-12-27 09:30:17 IST] runner: 4 YouTube bot checks -> no more runner downloads this run; using box clips (release 'sources') only
+[2026-12-27 09:30:17 IST] gemini key4/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:30:21 IST] gemini key4/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:30:21 IST] gemini key4/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:31:28 IST] content thin for gaming (0/3) -> fallback search (9 candidates)
+[2026-12-27 09:31:28 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: no clips of a single title for gaming
+[2026-12-27 09:31:28 IST] category gaming: no usable sources -> fallback to gta
+[2026-12-27 09:31:28 IST] attempt 3 FAIL in 185s: gather=185s
+[2026-12-27 09:31:29 IST] === yo-gta-20261227-093129: platform=youtube category=gta format=shorts seed=819744455
+[2026-12-27 09:32:15 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:32:38 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:32:39 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:32:43 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:32:43 IST] gemini discovery failed: all Gemini keys/models failed: key5/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key5/gemma-4-31b-it: 503 This model is cu
+[2026-12-27 09:32:43 IST] content thin for gta (0/6) -> fallback search (1 candidates)
+[2026-12-27 09:32:43 IST] attempt failed, retrying with different sources/song: CategoryUnavailable: only 0 clean sources for gta
+[2026-12-27 09:32:43 IST] category gta: no usable sources -> fallback to anime
+[2026-12-27 09:32:43 IST] attempt 4 FAIL in 74s: gather=74s
+[2026-12-27 09:32:43 IST] === yo-anime-20261227-093243: platform=youtube category=anime format=shorts seed=47897474
+[2026-12-27 09:33:02 IST] channel listing failed: https://www.youtube.com/@ToeiAnimation/videos ERROR: [youtube:tab] @ToeiAnimation: This channel does not have a videos tab
+[2026-12-27 09:33:03 IST] channel listing failed: https://www.youtube.com/@cartoonnetwork/videos ERROR: [youtube:tab] @cartoonnetwork: YouTube said: This channel is not available.
+[2026-12-27 09:33:22 IST] channel listing failed: https://www.youtube.com/@DreamWorks/videos ERROR: [youtube:tab] @DreamWorks: This channel does not have a videos tab
+[2026-12-27 09:33:50 IST] x search failed: Crunchyroll official clip anime scene full scene ERROR: Unsupported URL: https://x.com/search?q=Crunchyroll%20official%20clip%20anime%20scene%20full%20scene&src=typed_query&f=video
+[2026-12-27 09:33:51 IST] x search failed: Toei Animation official clip full scene ERROR: Unsupported URL: https://x.com/search?q=Toei%20Animation%20official%20clip%20full%20scene&src=typed_query&f=video
+[2026-12-27 09:34:07 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:34:11 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:35:26 IST] gemini key5/gemma-4-26b-a4b-it: TimeoutError The read operation timed out
+[2026-12-27 09:35:26 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 599 The read operation timed out
+[2026-12-27 09:35:31 IST] gemini key5/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:35:31 IST] gemini discovery failed: all Gemini keys/models failed: key5/gemma-4-31b-it: 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try | key5/gemma-4-31b-it: 503 This model is cu
+[2026-12-27 09:35:31 IST] content thin for anime (2/3) -> fallback search (3 candidates)
+[2026-12-27 09:35:31 IST] note: only 1 source video for anime; using single-source edit
+[2026-12-27 09:35:31 IST] warning: no clip with dialogue; edit will be montage-only (no captions)
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Kesariya - Arijit Singh: deny-list: 'lofi' in uploader/url
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Raataan Lambiyan - Jubin Nautiyal: SoundCloud account 'richk11' is not Jubin Nautiyal or their label
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Pehle Bhi Main - Vishal Mishra: SoundCloud account 'oz-874126972' is not Vishal Mishra or their label
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Tujhe Kitna Chahne Lage - Arijit Singh: SoundCloud account 'bilal-elahi-8' is not Arijit Singh or their label
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Apna Bana Le - Arijit Singh: uploader 'Soulful Arijit Singh Songs' is not Arijit Singh, their Topic/VEVO or label
+[2026-12-27 09:35:31 IST] song pool: skip unofficial Agar Tum Saath Ho - Alka Yagnik: anonymous SoundCloud account 'user-373072623'
+[2026-12-27 09:35:31 IST] song stock for anime: 34 tagged songs with audio
+[2026-12-27 09:35:31 IST] BiBi song list only: 16 BiBi songs for anime
+[2026-12-27 09:35:31 IST] gemini key5/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:36:04 IST] gemini: answered by backup model gemma-4-31b-it (key5)
+[2026-12-27 09:36:04 IST] using stock song (gemini pick): Physical - Dua Lipa
+[2026-12-27 09:36:04 IST] song: Physical – Dua Lipa (https://www.youtube.com/watch?v=u5vtgpt5nmg)
+[2026-12-27 09:36:04 IST] caption pattern: REF Reference mix: 15 styles, changing every line
+[2026-12-27 09:40:20 IST] story edit not possible with these clips (NoConversation: no real continuous conversation in 2 clip(s)); adding more vetted box clips
+[2026-12-27 09:40:51 IST] x search failed: Crunchyroll official clip anime scene full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:41:07 IST] x search failed: Toei Animation official clip full scene ERROR: [generic] Got HTTP Error 403 caused by Cloudflare anti-bot challenge; try again with  --extractor-args "generic:impersonate"
+[2026-12-27 09:41:09 IST] gemini key6/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key6|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key7/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key7|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key8/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key8|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key9/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key9|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key10/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key10|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key12/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key12|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key13/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key13|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:09 IST] gemini key1/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:09 IST] gemini: key1|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key2/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key2|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key3/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key3|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key4/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key4|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key5/gemini-3.5-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key5|gemini-3.5-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key6/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key6|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key7/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key7|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key8/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key8|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key9/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key9|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:10 IST] gemini key10/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:10 IST] gemini: key10|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key12/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key12|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key13/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key13|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key1/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key1|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key2/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key2|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key3/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key3|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key4/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key4|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key5/gemini-3.1-flash-lite: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key5|gemini-3.1-flash-lite rate-limited/failed -> next key
+[2026-12-27 09:41:11 IST] gemini key6/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:11 IST] gemini: key6|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key7/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key7|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key8/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key8|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key9/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key9|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key10/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key10|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key12/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key12|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key13/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key13|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key1/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key1|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key2/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key2|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:12 IST] gemini key3/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:12 IST] gemini: key3|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key4/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key4|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key5/gemini-flash-lite-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key5|gemini-flash-lite-latest rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key6/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key6|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key7/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key7|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key8/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key8|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key9/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key9|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key10/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key10|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key12/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key12|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:13 IST] gemini key13/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:13 IST] gemini: key13|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key1/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key1|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key2/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key2|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key3/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key3|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key4/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key4|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key5/gemini-3-flash-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key5|gemini-3-flash-preview rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key6/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key6|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key7/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key7|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key8/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key8|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:14 IST] gemini key9/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:14 IST] gemini: key9|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key10/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key10|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key12/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key12|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key13/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key13|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key1/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key1|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key2/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key2|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key3/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key3|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key4/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key4|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key5/gemini-3.8-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key5|gemini-3.8-flash rate-limited/failed -> next key
+[2026-12-27 09:41:15 IST] gemini key6/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:15 IST] gemini: key6|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key7/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key7|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key8/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key8|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key9/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key9|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key10/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key10|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key12/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key12|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key13/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key13|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key1/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key1|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key2/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key2|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:16 IST] gemini key3/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:16 IST] gemini: key3|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key4/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key4|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key5/gemini-flash-latest: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key5|gemini-flash-latest rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key6/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key6|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key7/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key7|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key8/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key8|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key9/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key9|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key10/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key10|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key12/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key12|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key13/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key13|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:17 IST] gemini key1/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:17 IST] gemini: key1|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key2/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key2|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key3/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key3|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key4/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key4|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key5/gemini-3.1-flash-lite-preview: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key5|gemini-3.1-flash-lite-preview rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key6/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key6|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key7/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key7|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key8/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key8|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key9/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key9|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:18 IST] gemini key10/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:18 IST] gemini: key10|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key12/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key12|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key13/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key13|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key1/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key1|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key2/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key2|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key3/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key3|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key4/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key4|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key5/gemini-3.5-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key5|gemini-3.5-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key6/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key6|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:19 IST] gemini key7/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:19 IST] gemini: key7|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key8/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key8|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key9/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key9|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key10/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key10|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key12/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key12|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key13/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key13|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key1/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key1|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key2/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key2|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key3/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key3|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:20 IST] gemini key4/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:20 IST] gemini: key4|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:21 IST] gemini key5/gemini-3.6-flash: HTTP 429 You exceeded your current quota, please check your plan and billing details. For more info
+[2026-12-27 09:41:21 IST] gemini: key5|gemini-3.6-flash rate-limited/failed -> next key
+[2026-12-27 09:41:21 IST] gemini key6/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:41:25 IST] gemini key6/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:41:25 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:41:29 IST] gemini key6/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:41:29 IST] gemini discovery failed: all Gemini keys/models failed: key4/gemini-3.6-flash: 429 You exceeded your current quota, please check your plan and billing details. For more information on | key5/gemini-3.6-flash: 429 You exceeded
+[2026-12-27 09:41:29 IST] content thin for anime (1/6) -> fallback search (3 candidates)
+[2026-12-27 09:41:29 IST] +1 clips: sXGuMfFk-eI
+[2026-12-27 09:41:44 IST] attempt failed, retrying with different sources/song: ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)
+[2026-12-27 09:41:45 IST] category anime: no usable sources -> fallback to marvel
+[2026-12-27 09:41:45 IST] attempt 5 FAIL in 542s: gather=168s, song=33s, beats=0s, scan_plan=271s, more_clips=70s
+[2026-12-27 09:41:45 IST] time budget reached (33 min left < 38 min for one more attempt)
+[2026-12-27 09:41:45 IST] step totals over 5 attempts: gather=13.9min, scan_plan=8.3min, more_clips=3.3min, song=1.9min, beats=0.0min -> slowest step: gather
+[2026-12-27 09:42:21 IST] gemini: answered by backup model gemma-4-31b-it (key6)
+[2026-12-27 09:42:21 IST] queued box fetch request youtube-202612270941-movie
+[2026-12-27 09:43:04 IST] gemini key7/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:08 IST] gemini key7/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:08 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key7)
+[2026-12-27 09:43:08 IST] queued box fetch request youtube-202612270942-series
+[2026-12-27 09:43:09 IST] gemini key8/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:13 IST] gemini key8/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:13 IST] gemini key8/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:17 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key8)
+[2026-12-27 09:43:17 IST] queued box fetch request youtube-202612270943-gaming
+[2026-12-27 09:43:18 IST] gemini key9/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:22 IST] gemini key9/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:22 IST] gemini: answered by backup model gemma-4-26b-a4b-it (key9)
+[2026-12-27 09:43:22 IST] queued box fetch request youtube-202612270943-gta
+[2026-12-27 09:43:41 IST] gemini key10/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:46 IST] gemini key10/gemma-4-31b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:46 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:50 IST] gemini key10/gemma-4-26b-a4b-it: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporary. 
+[2026-12-27 09:43:50 IST] queued box fetch request youtube-202612270943-anime
+[2026-12-27 09:44:05 IST] cleanup sweep: freed 0.0 MB (1 files)
+[2026-12-27 09:44:05 IST] done: 0 made, 5 failed attempts; youtube buffer 3/30 — BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)
+[2026-12-27 09:44:05 IST] time budget reached (30 min left < 38 min for one more attempt)
+[2026-12-27 09:44:06 IST] pool-sync: uploaded 0 clips (0.0 GB), pruned 0
+[2026-12-27 09:44:10 IST] vc-ready manifest: 39 videos
