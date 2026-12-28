@@ -74283,6 +74283,24 @@
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-28T20:58:17.128816+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-28T21:08:17.402007+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "AttemptTimeout: sourcing + song took longer than 10 min -> skip attempt"
+  },
+  {
+   "at": "2026-12-28T21:14:27.167767+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
@@ -74428,6 +74446,10 @@
    "score": 0.0
   },
   "dark horse katy perry": {
+   "ringtone": false,
+   "score": 0.017
+  },
+  "new rules dua lipa": {
    "ringtone": false,
    "score": 0.017
   }
