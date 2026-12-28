@@ -29106,6 +29106,43 @@
    "via": "youtube-search",
    "category": "gaming",
    "at": "2026-12-28 04:10"
+  },
+  "Y4x_FjuwV4M": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo present (PlayStation logo in top-left corner)",
+    "on-screen text overlay (NEXT-GEN UPDATE LAUNCH TRAILER)",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 - Next-Gen Update Launch Trailer | PS5",
+   "channel": "PlayStation",
+   "credit": "PlayStation",
+   "url": "https://www.youtube.com/watch?v=Y4x_FjuwV4M",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-28 19:08"
+  },
+  "bsS3o2o0McU": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "bad_ranges": [],
+   "checked_by": "gemini",
+   "vet_via": "preview",
+   "title": "Cyberpunk 2077 | Next-Gen Update Launch Trailer | PS5",
+   "channel": "PlayStation Australia",
+   "credit": "PlayStation Australia",
+   "url": "https://www.youtube.com/watch?v=bsS3o2o0McU",
+   "via": "youtube-search",
+   "category": "gaming",
+   "at": "2026-12-28 19:09"
   }
  },
  "videos": [
@@ -65863,6 +65900,33 @@
    ],
    "vet_via": "preview",
    "at": "2026-12-28 04:10"
+  },
+  "Y4x_FjuwV4M": {
+   "accept": false,
+   "reject_reasons": [
+    "corner logo present (PlayStation logo in top-left corner)",
+    "on-screen text overlay (NEXT-GEN UPDATE LAUNCH TRAILER)",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-28 19:08"
+  },
+  "bsS3o2o0McU": {
+   "accept": false,
+   "reject_reasons": [
+    "PlayStation logo in the top-left corner",
+    "flag:watermark",
+    "flag:channel_logo"
+   ],
+   "vet_via": "preview",
+   "at": "2026-12-28 19:09"
+  },
+  "E3Huy2cdih0": {
+   "accept": true,
+   "reject_reasons": [],
+   "vet_via": "preview",
+   "at": "2026-12-28 19:10"
   }
  },
  "failures": [
@@ -74301,6 +74365,36 @@
    "platform": "youtube",
    "category": "movie",
    "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-29T00:37:21.258827+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for movie): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-29T00:41:54.820355+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-29T00:43:56.175477+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-29T00:45:31.109869+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-29T00:53:47.115259+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for anime): no real continuous conversation in 3 clip(s)"
   }
  ],
  "vet_rules": "no-text-v2",
