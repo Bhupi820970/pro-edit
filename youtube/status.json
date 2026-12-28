@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:42:35.831273+05:30",
+ "updated": "2026-12-28T09:58:20.556190+05:30",
  "timezone": "Asia/Calcutta (IST)",
  "warning": true,
  "message": "BACKUP LOW: refill youtube (3/30 ready) | BACKUP LOW: refill instagram (0/30 ready)",
@@ -503,54 +503,6 @@
  "approved": [],
  "recent_failures": [
   {
-   "at": "2026-12-27T20:59:17.936922+05:30",
-   "platform": "youtube",
-   "category": "series",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
-  },
-  {
-   "at": "2026-12-27T21:04:19.216412+05:30",
-   "platform": "youtube",
-   "category": "gaming",
-   "error": "CategoryUnavailable: no clips of a single title for gaming"
-  },
-  {
-   "at": "2026-12-27T21:06:12.513890+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
-   "at": "2026-12-27T21:08:19.058652+05:30",
-   "platform": "youtube",
-   "category": "anime",
-   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
-  },
-  {
-   "at": "2026-12-27T21:10:09.240008+05:30",
-   "platform": "youtube",
-   "category": "marvel",
-   "error": "CategoryUnavailable: no clips of a single title for marvel"
-  },
-  {
-   "at": "2026-12-27T21:12:16.088622+05:30",
-   "platform": "youtube",
-   "category": "dc",
-   "error": "CategoryUnavailable: no clips of a single title for dc"
-  },
-  {
-   "at": "2026-12-27T21:17:58.946868+05:30",
-   "platform": "youtube",
-   "category": "comedy",
-   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
-  },
-  {
-   "at": "2026-12-28T03:21:46.104201+05:30",
-   "platform": "youtube",
-   "category": "gta",
-   "error": "CategoryUnavailable: only 0 clean sources for gta"
-  },
-  {
    "at": "2026-12-28T03:23:57.062011+05:30",
    "platform": "youtube",
    "category": "series",
@@ -588,6 +540,54 @@
   },
   {
    "at": "2026-12-28T03:42:15.268897+05:30",
+   "platform": "youtube",
+   "category": "comedy",
+   "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
+  },
+  {
+   "at": "2026-12-28T09:43:32.915253+05:30",
+   "platform": "youtube",
+   "category": "gaming",
+   "error": "CategoryUnavailable: no clips of a single title for gaming"
+  },
+  {
+   "at": "2026-12-28T09:46:09.471345+05:30",
+   "platform": "youtube",
+   "category": "gta",
+   "error": "CategoryUnavailable: only 0 clean sources for gta"
+  },
+  {
+   "at": "2026-12-28T09:47:45.467893+05:30",
+   "platform": "youtube",
+   "category": "series",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for series, need 2"
+  },
+  {
+   "at": "2026-12-28T09:49:16.237140+05:30",
+   "platform": "youtube",
+   "category": "movie",
+   "error": "CategoryUnavailable: no clips of a single title for movie"
+  },
+  {
+   "at": "2026-12-28T09:52:06.928626+05:30",
+   "platform": "youtube",
+   "category": "anime",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for anime, need 2"
+  },
+  {
+   "at": "2026-12-28T09:52:52.584808+05:30",
+   "platform": "youtube",
+   "category": "marvel",
+   "error": "CategoryUnavailable: only 1 distinct source video(s) for marvel, need 2"
+  },
+  {
+   "at": "2026-12-28T09:53:51.625741+05:30",
+   "platform": "youtube",
+   "category": "dc",
+   "error": "CategoryUnavailable: no clips of a single title for dc"
+  },
+  {
+   "at": "2026-12-28T09:57:39.871616+05:30",
    "platform": "youtube",
    "category": "comedy",
    "error": "ShortPlan: story edit not possible (dialogue-first required for comedy): no real continuous conversation in 1 clip(s)"
@@ -717,7 +717,7 @@
  ],
  "box_fetcher": {
   "last_run": "2026-12-21T01:16:09.143865+05:30",
-  "age_hours": 170.4,
+  "age_hours": 176.7,
   "healthy": false,
   "pool": {
    "gta": 0,
@@ -736,6 +736,6 @@
    "pool gaming: Object of type bool is not JSON serializable",
    "pool gaming: Object of type bool is not JSON serializable"
   ],
-  "message": "BOX FETCHER DOWN for 170h: check the box crontab entry for box/fetch_sources.sh"
+  "message": "BOX FETCHER DOWN for 177h: check the box crontab entry for box/fetch_sources.sh"
  }
 }
