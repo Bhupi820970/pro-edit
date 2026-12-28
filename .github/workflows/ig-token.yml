@@ -36,10 +36,12 @@ jobs:
         with: {python-version: "3.12"}
       - name: Install cryptography (pinned)
         timeout-minutes: 3
-        run: python -m pip install --quiet "cryptography==43.0.3"
+        run: python -m pip install --quiet "cryptography==51.0.1"
       - name: Token ${{ github.event.inputs.mode }}
         timeout-minutes: 3
-        run: python -m pipeline_lib.ig_token "${{ github.event.inputs.mode }}" --out "$RUNNER_TEMP/ig_handoff.bin"
+        env:
+          WF_INPUT_MODE: ${{ github.event.inputs.mode }}
+        run: python -m pipeline_lib.ig_token "${WF_INPUT_MODE}" --out "$RUNNER_TEMP/ig_handoff.bin"
       - name: Encrypted handoff (box only)
         if: github.event.inputs.mode == 'refresh' && hashFiles(format('{0}/ig_handoff.bin', runner.temp)) != ''
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02

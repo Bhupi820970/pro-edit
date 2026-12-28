@@ -133,10 +133,11 @@ jobs:
       - name: Upload one video per platform
         id: up
         env:
+          WF_INPUT_MODE: ${{ github.event.inputs.mode }}
           DRY_RUN: ${{ github.event.inputs.dry_run == 'true' && '1' || '0' }}
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            MODE="${{ github.event.inputs.mode }}"
+            MODE="${WF_INPUT_MODE}"
           else
             MODE=slot
           fi

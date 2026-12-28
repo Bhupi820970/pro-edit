@@ -79,8 +79,10 @@ jobs:
           if [ "$IGNORE_GATE" = "true" ]; then echo "quota gate skipped (manual override)"; echo "blocked=false" >> "$GITHUB_OUTPUT"; exit 0; fi
           python3 -m pipeline_lib.quota_gate check || echo "blocked=false" >> "$GITHUB_OUTPUT"
       - id: p
+        env:
+          WF_INPUT_PLATFORM: ${{ github.event.inputs.platform || 'both' }}
         run: |
-          P="${{ github.event.inputs.platform || 'both' }}"
+          P="${WF_INPUT_PLATFORM}"
           case "$P" in
             youtube|instagram) echo "platforms=[\"$P\"]" >> "$GITHUB_OUTPUT" ;;
             both) echo 'platforms=["instagram","youtube"]' >> "$GITHUB_OUTPUT" ;;   # Instagram first (priority)
@@ -205,24 +207,31 @@ jobs:
       - name: Produce
         timeout-minutes: 75
         env:
+          WF_INPUT_MODE: ${{ github.event.inputs.mode || 'ensure' }}
+          WF_INPUT_COUNT: ${{ github.event.inputs.count || '1' }}
+          WF_INPUT_AUTO: ${{ github.event.inputs.auto }}
+          WF_INPUT_CATEGORY: ${{ github.event.inputs.category }}
+          WF_INPUT_YOUTUBE_CATEGORY: ${{ github.event.inputs.youtube_category }}
+          WF_INPUT_INSTAGRAM_CATEGORY: ${{ github.event.inputs.instagram_category }}
+          WF_INPUT_MAX_MINUTES: ${{ github.event.inputs.max_minutes || '60' }}
           # production stock only: each video goes to vc-ready as soon as it passes QA (test runs wait for the end)
           VICE_ATTACH_EACH_TAG: ${{ github.event.inputs.release_tag == '' && 'vc-ready' || '' }}
           VICE_IGNORE_QUOTA_GATE: ${{ github.event.inputs.ignore_quota_gate || 'false' }}
         run: |
-          MODE="${{ github.event.inputs.mode || 'ensure' }}"
-          COUNT="${{ github.event.inputs.count || '1' }}"
-          if [ "${{ github.event.inputs.auto }}" = "true" ]; then
+          MODE="${WF_INPUT_MODE}"
+          COUNT="${WF_INPUT_COUNT}"
+          if [ "${WF_INPUT_AUTO}" = "true" ]; then
             # buffer refill: 3-4 videos, Instagram the bigger batch; 0 = this platform is already full
             COUNT="$(python -m pipeline_lib.autoproduce count --platform "${{ matrix.platform }}" || echo 3)"
             echo "auto refill: $COUNT video(s) for ${{ matrix.platform }}"
             if [ "$COUNT" = "0" ]; then exit 0; fi
           fi
-          CAT="${{ github.event.inputs.category }}"
-          YCAT="${{ github.event.inputs.youtube_category }}"
-          ICAT="${{ github.event.inputs.instagram_category }}"
+          CAT="${WF_INPUT_CATEGORY}"
+          YCAT="${WF_INPUT_YOUTUBE_CATEGORY}"
+          ICAT="${WF_INPUT_INSTAGRAM_CATEGORY}"
           if [ "${{ matrix.platform }}" = "youtube" ] && [ -n "$YCAT" ]; then CAT="$YCAT"; fi
           if [ "${{ matrix.platform }}" = "instagram" ] && [ -n "$ICAT" ]; then CAT="$ICAT"; fi
-          ARGS=(--platform "${{ matrix.platform }}" --max-minutes "${{ github.event.inputs.max_minutes || '60' }}")
+          ARGS=(--platform "${{ matrix.platform }}" --max-minutes "${WF_INPUT_MAX_MINUTES}")
           [ -n "$CAT" ] && ARGS+=(--category "$CAT")
           if [ "$MODE" = "produce" ]; then python pipeline.py produce "${ARGS[@]}" --count "$COUNT";
           else python pipeline.py ensure "${ARGS[@]}"; fi
@@ -243,17 +252,26 @@ jobs:
           REL_TAG: ${{ github.event.inputs.release_tag }}
         run: python pipeline.py attach-release --tag "${REL_TAG:-vc-ready}"
 
-      - name: Ready videos, previews + logs as artifact
+      - name: Encrypt artifact 12
+        id: encrypt_artifact_12
         if: always()
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
-        with:
-          name: ${{ matrix.platform }}-ready-${{ github.run_id }}
-          path: |
+        working-directory: ${{ github.workspace }}
+        shell: bash
+        env:
+          PRIVATE_ARTIFACT_PATHS: |
             /mnt/ph/${{ matrix.platform }}/ready/${{ matrix.platform }}/*.mp4
             /mnt/ph/${{ matrix.platform }}/ready/${{ matrix.platform }}/*.json
             /mnt/ph/${{ matrix.platform }}/prev/*.mp4
             /mnt/ph/${{ matrix.platform }}/logs/
             /mnt/ph/${{ matrix.platform }}/status.json
+        run: |
+          python3 "$GITHUB_WORKSPACE/.github/private-artifacts/artifacts.py" encrypt "$RUNNER_TEMP/private-artifact-12"
+      - name: Ready videos, previews + logs as artifact
+        if: always()
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: ${{ matrix.platform }}-ready-${{ github.run_id }}
+          path: ${{ runner.temp }}/private-artifact-12/data.enc
           retention-days: 7
           if-no-files-found: warn
 
